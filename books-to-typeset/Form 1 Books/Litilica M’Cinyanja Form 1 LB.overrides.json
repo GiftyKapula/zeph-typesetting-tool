@@ -94,7 +94,7 @@
     "Book type and author label in the book's own words: BUKU LA MPHUNZI (its cover, title page and footers; the word list leads with BUKU LA M'PHUNZI) and MLEMBI (one author - its own heading over the author page)."
   ],
   "_comment_tight": [
-    "Front matter: each foreword with its name on one page, as the reviewed PDF has them (no signatures)."
+    "Front matter: each foreword on one page with its name (no signatures), all three at the same paragraph spacing and gap above the name."
   ],
   "dropBreaks": [
     3,
@@ -124,13 +124,13 @@
     },
     {
       "title": "MAU A WA KUMPANDO",
-      "spacing": "0.7em",
-      "sig": "4mm"
+      "spacing": "0.9em",
+      "sig": "8mm"
     },
     {
       "title": "MAU A OYANG’ANILA KAMPANI",
-      "spacing": "0.7em",
-      "sig": "4mm"
+      "spacing": "0.9em",
+      "sig": "8mm"
     }
   ],
   "_comment_marker": [
