@@ -1,0 +1,157 @@
+{
+  "_comment": [
+    "Litilica M’Cinyanja Form 1 Teacher’s Guide (Literature in Cinyanja). No Word manuscript exists: the book was laid out in InDesign",
+    "elsewhere and came back from proofreading as \"LIITILICHA M’CINYANJA FOMU 1 TG-1.pdf\" (193 pp, 543 highlight comments, 30 Nov 2026).",
+    "The .docx beside this file is rebuilt from that PDF (text, boxes, the plot triangle redrawn; no signatures) with the reviewer’s round 1",
+    "already applied; recipe in C:/z/lntg (extract -> parse -> resolve/rules/apply -> final -> build), adapted from the LB’s C:/z/lnf1."
+  ],
+  "_comment_cover": [
+    "Cover/title words are the book’s own: LITILICA M’CINYANJA, FOMU 1, BUKU LA MPHUNZITSI (the reviewer’s correction of MPHUNZISI); author as on its title page.",
+    "Cover photo = the TG’s own cover picture (learners at a library table), from page 1 of the reviewed PDF, Real-ESRGAN x4 then 2816 px wide."
+  ],
+  "subject": "LITILICA M’CINYANJA",
+  "localLabels": {
+    "teachers_guide": "BUKU LA MPHUNZITSI",
+    "authors_label": "MLEMBI"
+  },
+  "authors": [
+    "Emmanuel Phiri"
+  ],
+  "coverImage": "Litilica Cinyanja F1 TG-art/cover-photo-hires.jpg",
+  "coversInBook": true,
+  "coverWords": {
+    "printedBy": "Yopulintiwa ndi"
+  },
+  "tocTitle": "ZAM’MKATIMU",
+  "_comment_imprint": [
+    "Imprint in the book's own Cinyanja labels (its page ii); layout credit as on every book; ISBN and the two names the book leaves dotted stay dotted."
+  ],
+  "imprint": {
+    "copyright": "© Zambia Educational Publishing House, 2026",
+    "rights": "Ufulu wonse wasungidwa. Palibe gawo lililonse la buku ili lomwe lingabwezedwe, kusungidwa mu dongosolo la mabuku, kapena kutumizidwa m’njila iliyonse — ya pa intaneti, ya makina, ya kujambula, ya kujambula mau, kapena ina iliyonse — popanda cilolezo colembedwa kucokela kwa mwini ufulu kapena wofalitsa buku ili.",
+    "groups": [
+      {
+        "label": "Yosindikizidwa ndi:",
+        "lines": [
+          "……………………"
+        ]
+      },
+      {
+        "label": "Yojambulidwa ndi:",
+        "lines": [
+          "……………………"
+        ]
+      },
+      {
+        "label": "Cikuto ndi Makonzedwe a Buku:",
+        "lines": [
+          "Teddy Ng`ambi"
+        ]
+      },
+      {
+        "label": "Yoyamba Kufalitsidwa ndi:",
+        "lines": [
+          "Zambia Educational Publishing House",
+          "Light Industrial Area",
+          "Chishango Road",
+          "P.O. Box 32708",
+          "Lusaka, Zambia"
+        ]
+      },
+      {
+        "label": "ISBN:",
+        "lines": [
+          "……………………………"
+        ]
+      },
+      {
+        "label": "Yopulintiwa ndi a:",
+        "lines": [
+          "Zambia Educational Publishing House"
+        ]
+      }
+    ]
+  },
+  "_comment_topSections": [
+    "The seven chapters are 'MUTU 1.1: …' to 'MUTU 1.7: …'; with topSections set the Cinyanja word list no longer promotes its unit word (a play's 'Gawo 1', a test's 'GAWO B')."
+  ],
+  "topSections": "^MUTU 1\\.[0-9]",
+  "topSectionsMatchCase": true,
+  "tocDepth": 2,
+  "asPara": [
+    {
+      "find": "ZAMBIA EDUCATIONAL PUBLISHING HOUSE",
+      "bold": true
+    },
+    {
+      "find": "MINISTRY OF EDUCATION",
+      "bold": true
+    }
+  ],
+  "tidySpacing": true,
+  "hyphenate": false,
+  "_comment_tight": [
+    "Front matter: each foreword on one page with its name (no signatures), all three at the same paragraph spacing and gap above the name."
+  ],
+  "tightSection": [
+    {
+      "title": "MAU OYAMBA",
+      "spacing": "0.9em",
+      "sig": "8mm"
+    },
+    {
+      "title": "MAU A WA KUMPANDO",
+      "spacing": "0.9em",
+      "sig": "8mm"
+    },
+    {
+      "title": "MAU A OYANG’ANILA KAMPANI",
+      "spacing": "0.9em",
+      "sig": "8mm"
+    }
+  ],
+  "_comment_breaks": [
+    "Every Mutu Waung’ono opens a fresh page; where that left the previous page part-empty the break is dropped (numbers from _breaks.json)."
+  ],
+  "dropBreaks": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    12,
+    13,
+    14,
+    16,
+    17,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "newPage": [
+    {
+      "find": "Miyezo Yoyembekezeleka",
+      "near": "Mutu Waung’ono 1.1.1"
+    },
+    {
+      "find": "ZOCITA",
+      "near": "Kukayikila – Kusunga cidwi"
+    },
+    {
+      "find": "MAYESO A KUMAPETO KWA MUTU",
+      "near": "Kukayikila – Kusunga cidwi"
+    }
+  ],
+  "_comment_newPage": [
+    "Headings left alone at a page foot (p11 Miyezo Yoyembekezeleka; p136 ZOCITA with its MAYANKHO) open the next page with their list; chapter 1.6’s test then opens its own page rather than leave two lines overleaf."
+  ]
+}
