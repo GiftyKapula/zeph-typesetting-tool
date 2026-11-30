@@ -1,0 +1,298 @@
+{
+  "_comment": [
+    "Mathematics -- Primary Teachers' Diploma syllabus, Years 1-2. Rebuilt 2026-11-30.",
+    "SOURCE: no Word manuscript was available. The .docx is rebuilt (C:/z/mpd-rebuild/build.js) from the reviewed typeset copy 'Mathematics Syllabus - Primary Teachers' Diploma.pdf' (Downloads, 30 Nov 2026: front matter, Year 1, scope chart, readings) with Year 2 taken from 'MATHEMATICS SYLLABUS-PRIMARY DIP TERMS 1 and 3.docx' (Year 2 by term: Term 1, Term 2 School Experience, Term 3), which replaces the PDF's Year 2.",
+    "Review round on that PDF: 10 comments, applied below (_why says which)."
+  ],
+  "subject": "Mathematics",
+  "level": "Primary Teachers' Diploma",
+  "year": 2026,
+  "coverColour": "d35400",
+  "_coverColourWhy": "Comment p1: 'color should be aligned to orange for mathematics'. The orange of the other Mathematics syllabuses.",
+  "setHeading": [
+    {
+      "_why": "AIM is a sub-head of RATIONALE (as in the reviewed copy), not a section of its own.",
+      "find": "AIM",
+      "as": "head",
+      "keep": true
+    }
+  ],
+  "replaceBlocks": [
+    {
+      "_why": "The weightings were loose bold/plain lines (every bold one set as a heading and filed in the contents). Set as two-column grids like the other syllabuses, with the reviewed copy's own figures, order and wording ('60 %' closed up to '60%', 'Year 1 mark' -> 'Year 1 Mark').",
+      "find": "ASSESSMENT METHODS AND WEIGHTINGS",
+      "with": [
+        {
+          "h1": "ASSESSMENT METHODS AND WEIGHTINGS"
+        },
+        {
+          "para": "**Year 1:**"
+        },
+        {
+          "raw": {
+            "t": "colgrid",
+            "ncol": 2,
+            "hasMarker": false,
+            "rows": [
+              {
+                "marker": "",
+                "cells": [
+                  "Continuous Assessment",
+                  "60%"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "Assorted Course Work Activities",
+                  "20%"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "Peer Teaching",
+                  "20%"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "2 Tests",
+                  "20%"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "Promotion Examination",
+                  "40%"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "Total",
+                  "100%"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Year 2:**"
+        },
+        {
+          "raw": {
+            "t": "colgrid",
+            "ncol": 2,
+            "hasMarker": false,
+            "rows": [
+              {
+                "marker": "",
+                "cells": [
+                  "Continuous Assessment",
+                  "60%"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "Year 1 Mark",
+                  "10%"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "Assorted Course Work Activities",
+                  "30%"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "Project",
+                  "20%"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "Final Examination",
+                  "40%"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "Total",
+                  "100%"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "_why": "\"4 Hours per week\" set as item 4 of a numbered list (a paragraph opening with a number); a word joiner after the 4 keeps it plain text.",
+      "find": "4 Hours per week",
+      "with": [
+        {
+          "para": "4⁠ Hours per week"
+        }
+      ]
+    }
+  ],
+  "descriptorBullets": true,
+  "_descriptorBulletsWhy": "The reviewed copy sets the GENERAL COMPETENCES descriptors as bullets; kept.",
+  "editCell": [
+    {
+      "_why": "Comment p16 (1.1.3.1): 'teaching practices to respond to emerging issues correctly'.",
+      "find": "Cross-cutting and emerging issues adapted, conceptualised and integrated correctly in the teaching practices of mathematics.",
+      "with": "Teaching practices adapted to respond to emerging issues correctly."
+    },
+    {
+      "_why": "Comments p16 (1.2.1.1): 'applied correctly' -> 'used in everyday life correctly' / 'used'. Word order as every other standard in the book ('used correctly in everyday life').",
+      "find": "Roman and Hindu-Arabic numeration systems applied correctly.",
+      "with": "Roman and Hindu-Arabic numeration systems used correctly in everyday life."
+    },
+    {
+      "_why": "Comment p17 (1.3.1.1): 'group of thing distinguished according to their characteristics correctly'.",
+      "find": "Technological, Pedagogical and Content knowledge applied correctly to teaching the concept of set.",
+      "with": "Groups of things distinguished correctly according to their characteristics."
+    },
+    {
+      "_why": "Comment p20 (1.5.2.1, standard empty): 'put expected standard as multiples applied in everyday life'; 'correctly' as in every other standard.",
+      "row": "1.5.2.1 Apply Multiples in everyday life.",
+      "col": 4,
+      "with": "Multiples applied correctly in everyday life."
+    },
+    {
+      "_why": "Comments p27 (2.4.1.3): 'under expected standards' / 'data presented, interpreted and read correctly'. The reviewer's wording over the Year 2 .docx's 'Presented data read and interpreted correctly'.",
+      "row": "2.4.1.3 Read and interpret presented data.",
+      "col": 4,
+      "with": "Data presented, interpreted and read correctly."
+    },
+    {
+      "_why": "FINANCIAL LITERACY descriptors: six run together on one line in the source; one bullet each like every other descriptor.",
+      "pattern": "Understand foreign currencies Calculate exchange rates Set financial goals Make a saving plan Prepare a simple budget Calculate interest",
+      "with": "Understand foreign currencies\n• Calculate exchange rates\n• Set financial goals\n• Make a saving plan\n• Prepare a simple budget\n• Calculate interest"
+    },
+    {
+      "_why": "Year 2 competence typed \".5.1.1\" (the leading 2 dropped).",
+      "pattern": "^\\.5\\.1\\.1 Use plane",
+      "with": "2.5.1.1 Use plane"
+    },
+    {
+      "_why": "\"non -standard\" / \"non- standard\": a stray space at the hyphen.",
+      "pattern": "non\\s*-\\s*standard",
+      "flags": "g",
+      "with": "non-standard"
+    },
+    {
+      "_why": "A word dropped: \"Measuring different lengths objects\".",
+      "pattern": "lengths objects",
+      "with": "lengths of objects"
+    },
+    {
+      "_why": "Square and cubic units typed as plain 2 and 3.",
+      "pattern": "\\(mm2, cm2, m2\\)",
+      "with": "(mm², cm², m²)"
+    },
+    {
+      "_why": "Square and cubic units typed as plain 2 and 3.",
+      "pattern": "\\(mm3, cm3, m3\\)",
+      "with": "(mm³, cm³, m³)"
+    },
+    {
+      "_why": "One spelling: \"real-life\", the book's majority form, hyphenated as an adjective.",
+      "pattern": "\\breal life\\b",
+      "flags": "g",
+      "with": "real-life"
+    },
+    {
+      "_why": "\"in real-life situation\": plural like every other standard.",
+      "pattern": "real-life situation$",
+      "with": "real-life situations"
+    }
+  ],
+  "_tocGapWhy": "The contents ran three lines onto a page of its own; closed up.",
+  "tocGap": "3pt",
+  "_pageBreakBeforeWhy": "The weightings start on a fresh page so the Year 1 grid is not split across two.",
+  "pageBreakBefore": [
+    "ASSESSMENT METHODS AND WEIGHTINGS"
+  ],
+  "_tableWidthsWhy": "Matrices: the Learning Activities column (the longest text) was the narrowest, so rows like 1.6 Fractions ran a page tall beside half-empty columns. Scope chart: wider Year columns.",
+  "tableWidths": [
+    {
+      "startsWith": "1.1.1 Mathematics",
+      "widths": [
+        34,
+        44,
+        52,
+        104,
+        50
+      ]
+    },
+    {
+      "startsWith": "2.1.1 Length",
+      "widths": [
+        34,
+        40,
+        44,
+        112,
+        52
+      ]
+    },
+    {
+      "startsWith": "2.4.1 Data",
+      "widths": [
+        38,
+        42,
+        48,
+        92,
+        52
+      ]
+    },
+    {
+      "startsWith": "Mathematics and Mathematics Education",
+      "widths": [
+        36,
+        76,
+        46
+      ]
+    }
+  ],
+  "keepRowWhole": [
+    {
+      "_why": "One activity line carried over alone into an empty row.",
+      "startsWith": "1.9.2 Schemes of Work"
+    },
+    {
+      "_why": "One activity carried over alone into an empty row.",
+      "startsWith": "1.5.2 Multiples"
+    }
+  ],
+  "tightTable": [
+    {
+      "_why": "The scope chart left its last row (2.5 SHAPES) alone on a page.",
+      "find": "Plane shapes."
+    },
+    {
+      "_why": "Term 1 table: its last activity line went overleaf alone; kept whole, 2.3.3 left a page two-thirds empty.",
+      "find": "Calculating speed, distance and time"
+    }
+  ],
+  "splitRow": [
+    {
+      "_why": "1.6.1 is taller than a page; it left its last sub-item alone overleaf. Cut so the whole last activity goes over.",
+      "startsWith": "1.6.1 Common Fractions",
+      "at": "Illustrating procedures for:"
+    }
+  ]
+}
