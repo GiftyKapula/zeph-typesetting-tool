@@ -2,7 +2,7 @@
   "_comment": [
     "Litilica M’Cinyanja Form 1 Learner's Book (Literature in Cinyanja). No Word manuscript exists: the book was laid out in InDesign",
     "elsewhere and came back from proofreading as 'LITILICHA M'CHINYANJA FOMU 1 L BOOK-1.pdf' (199 pp, 1819 highlight comments, 30 Nov 2026).",
-    "The .docx beside this file is rebuilt from that PDF (text, boxes, tables, the 7 chapter pictures, the two signatures) with the",
+    "The .docx beside this file is rebuilt from that PDF (text, boxes, tables, the 7 chapter pictures; the front-matter signatures left out on request, 30 Nov) with the",
     "reviewer's round 1 already applied; recipe in C:/z/lnf1 (extract -> parse -> resolve/rules/apply -> tables -> final -> build)."
   ],
   "_comment_cover": [
@@ -94,7 +94,7 @@
     "Book type and author label in the book's own words: BUKU LA MPHUNZI (its cover, title page and footers; the word list leads with BUKU LA M'PHUNZI) and MLEMBI (one author - its own heading over the author page)."
   ],
   "_comment_tight": [
-    "Front matter: each foreword with its signature and name on one page, as the reviewed PDF has them."
+    "Front matter: each foreword with its name on one page, as the reviewed PDF has them (no signatures)."
   ],
   "dropBreaks": [
     3,
@@ -113,17 +113,6 @@
     27,
     28
   ],
-  "_comment_images": [
-    "The two signatures (cropped from the reviewed PDF) at signature size, 12 mm high - at the template's picture floor each pushed its name onto a page of its own."
-  ],
-  "images": {
-    "4bc633ecea7d0d6eb1f53d591e3c3a6b5b48295f.png": {
-      "hmm": 12
-    },
-    "e8b27ac9315321bd24c35fdb69a70b302d62eb78.png": {
-      "hmm": 12
-    }
-  },
   "_comment_breaks": [
     "Every Mutu Waung'ono opens a fresh page; where that left the previous page part-empty the break is dropped (numbers from _breaks.json)."
   ],
