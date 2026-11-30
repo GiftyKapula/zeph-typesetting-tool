@@ -291,7 +291,10 @@ async function typesetOne(docxPath, themeName) {
   // Only the language's UNIT word counts (never the Topic word), and when the book uses
   // several Unit words (Cinyanja: CAPAMUTU chapters holding CIGAWO sections) only the
   // least frequent one is the top level.
-  if (getLang()) {
+  // A book that names its own top level (`topSections`, below) has said what its units
+  // are, so the word list stands down — otherwise a play's scene label "Gawo 1" in a
+  // Literature in Cinyanja book was promoted to a unit beside its "MUTU 1.x" chapters.
+  if (getLang() && !ov.topSections) {
     // (h1 included: a Unit word whose headings are ALREADY top-level still counts, so a
     // more frequent word below it is not mistaken for the top level)
     // a plain paragraph counts too when it is short and the unit word is followed by a
@@ -335,6 +338,14 @@ async function typesetOne(docxPath, themeName) {
       b.t = "h1"; b.text = t; b.top = true; delete b.segs; n++;
     }
     if (n) console.log(`   topSections: ${n} top-level section heading(s)`);
+    // the importer already made any "<unit word> <number>" line a unit (h1); with the book's
+    // own top level named, one it does not match is an ordinary heading ("Gawo 1", a scene)
+    let d = 0;
+    for (const b of blocks) {
+      if (b.t !== "h1" || b.top || !/\d/.test(b.text || "") || !LEXI.startsWith(["unit"], b.text)) continue;
+      b.t = "head"; d++;
+    }
+    if (d) console.log(`   topSections: ${d} unit-word line(s) left as ordinary headings`);
   }
   // insertPictures: [{ find, file }] — the author left a note ("INSERT A PICTURE SHOWING
   // PEOPLE AT THE MARKET") where a picture belongs: the block holding that note (a line or
