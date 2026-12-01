@@ -1710,7 +1710,7 @@
      Light Industrial Area \
      Chishango Road \
      P.O. Box 32708 \
-     Lusaka Zambia]
+     Lusaka, Zambia]
     v(20pt)
     [Printed by: \
      *Zambia Educational Publishing House (ZEPH)*]
