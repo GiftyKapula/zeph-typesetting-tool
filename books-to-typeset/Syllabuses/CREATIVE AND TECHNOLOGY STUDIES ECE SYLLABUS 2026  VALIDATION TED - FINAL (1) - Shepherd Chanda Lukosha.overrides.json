@@ -20,7 +20,8 @@
     "method as a bold line over its bullets; Year 1 types the method as the first bullet.",
     "",
     "ROUND 2 (1 Dec 2026): 134 editorial comments, Mooka Godfrey Mukelabai -- printed EDITORIAL REVIEW panel on our typeset PDF.",
-    "Every comment applied; [nnn] in a _why is the reviewer's comment number. [042] reverses round 1's \"explored\" -> \"exploited\"."
+    "Every comment applied; [nnn] in a _why is the reviewer's comment number. [042] reverses round 1's \"explored\" -> \"exploited\".",
+    "ROUND 3 (2 Dec 2026): 36 highlight comments on the 36-page 13 Nov copy (zeph #9772-#9807). 28 were already met by round 2; the 7 still open are applied here (Round 3 #nnnn in a _why = zeph comment id). #9788 (Kitchen safety rules 'observed' -> 'explored') is left as round 2 [058] rewrote that standard."
   ],
   "subject": "Creative and Technology Studies",
   "level": "Early Childhood Education Teachers' Diploma",
@@ -234,6 +235,16 @@
       "_why": "Round 2 [134] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
       "find": "Pascal, C. Bertram. T. (eds)",
       "with": "Pascal, C., & Bertram, T. (eds.)"
+    },
+    {
+      "_why": "Round 3 #9774 (reviewer's highlights on the 13 Nov copy, 2 Dec 2026): colon after 'include' deleted.",
+      "find": "These include: lecturers",
+      "with": "These include lecturers"
+    },
+    {
+      "_why": "Round 3 #9778 (reviewer's highlights on the 13 Nov copy, 2 Dec 2026): sentence deleted.",
+      "find": " In view of the foregoing, this syllabus had to be developed.",
+      "with": ""
     }
   ],
   "mergePara": [
@@ -849,6 +860,31 @@
       "_why": "Round 2 [025]: one subject name, Physical Education and Sports, as the front matter now has it.",
       "from": "Physical Education and Sport (PES)",
       "to": "Physical Education and Sports (PES)"
+    },
+    {
+      "_why": "Round 3 #9784 (reviewer's highlights on the 13 Nov copy, 2 Dec 2026)",
+      "from": "Role-play emergency response",
+      "to": "Role-playing emergency response"
+    },
+    {
+      "_why": "Round 3 #9792 (reviewer's highlights on the 13 Nov copy, 2 Dec 2026)",
+      "from": "Drafting aids to create drawing used correctly",
+      "to": "Drafting aids to create drawing utilised correctly"
+    },
+    {
+      "_why": "Round 3 #9797 (reviewer's highlights on the 13 Nov copy, 2 Dec 2026)",
+      "from": "Customer service performed confidently",
+      "to": "Customer service skills performed confidently"
+    },
+    {
+      "_why": "Round 3 #9798 (reviewer's highlights on the 13 Nov copy, 2 Dec 2026)",
+      "from": "Food preserved correctly",
+      "to": "Food preserved in various ways correctly"
+    },
+    {
+      "_why": "Round 3 #9804 (reviewer's highlights on the 13 Nov copy, 2 Dec 2026)",
+      "from": "Food cooked using different methods correctly",
+      "to": "Food cooked using wet/moist and dry methods correctly"
     }
   ],
   "editAll": [
