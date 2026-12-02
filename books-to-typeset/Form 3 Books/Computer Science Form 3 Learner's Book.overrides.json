@@ -1520,6 +1520,10 @@
       "find": "holds a MSc",
       "with": "holds an MSc",
       "_why": "23 Nov grammar (a -> an MSc)"
+    },
+    {
+      "find": "PRODUCTIVITY TOOLS: PRESENTATIONS",
+      "with": "PRODUCTIVITY TOOLS: PRESENTATION"
     }
   ],
   "removeRange": [
