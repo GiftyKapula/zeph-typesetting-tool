@@ -2551,7 +2551,10 @@ async function importDocx(docxPath, opts = {}) {
         const k = mediaOut.filter((m) => m.cropOf === cropOf).length;
         if (k) name = name.replace(/(\.[a-z0-9]+)$/i, `_c${k}$1`);
       }
-      mediaOut.push({ src, name, crop, rot, emf: isEmf, ...(cropOf ? { cropOf } : {}) });
+      // { src, enhance: false }: a clean replacement on a near-white canvas (a redrawn
+      // screenshot) is not faint line art; skip the darkening pass so its colours hold.
+      const noEnhance = useOvr && ovrEntry.enhance === false;
+      mediaOut.push({ src, name, crop, rot, emf: isEmf, ...(cropOf ? { cropOf } : {}), ...(noEnhance ? { noEnhance } : {}) });
       let dispW = rec.w || 0, dispH = rec.h || 0;
       // Word records <wp:extent> for the UNROTATED frame, so a quarter-turned picture
       // occupies its transpose on the page.

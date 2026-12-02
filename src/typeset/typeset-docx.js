@@ -980,7 +980,7 @@ async function typesetOne(docxPath, themeName) {
       // rotateImage does the crop itself, in the right order.
       if (m.rot && rotateImage(m.src, dest, m.rot, m.crop, fs)) { rotated++; continue; }
       if (m.crop && cropImage(m.src, dest, m.crop, fs)) { cropped++; continue; }
-      if (enhanceLineArt(m.src, dest, fs)) enhanced++;
+      if (!m.noEnhance && enhanceLineArt(m.src, dest, fs)) enhanced++;
       else fs.copyFileSync(m.src, dest);
     } catch (e) { /* skip missing */ }
   }
