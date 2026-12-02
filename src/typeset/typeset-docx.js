@@ -6906,18 +6906,31 @@ function normaliseQuestionMarkBold(blocks) {
       // …and the SCOPE AND SEQUENCE CHART that closes some syllabuses, whatever follows
       // the words ("… CHART (PROPOSED FRAME-WORK)"): set as a sub-section it started
       // hard under the last row of the matrix and was filed in the contents under YEAR 2.
-      const isBack = (b) => { const t = isHeadB(b) ? (b.text || "").trim() : ""; return !!t && (t.split(/\s*\/\s*/).every((p) => BACKSECTION.test(p)) || /^scope\s+and\s+sequence\b/i.test(t)); };
+      // …and, only past the last matrix, the course sections some syllabuses close on
+      // (Teaching and Learning Methods, Assessment … Weightings, Time Allocation). In the
+      // front matter they are sub-sections and stay so; after the matrix they were set as
+      // small sub-heads and filed in the contents under YEAR 2 (CTS ECE round 2: the
+      // reviewer had all three put after the Year 2 content).
+      const CLOSING = /^(teaching\s+(and|&)\s+learning\s+(methods?|strategies)|teaching\s+methodology|assessment(\s+(methods|criteria|procedures))?(\s+(and|&)\s+weightings?)?|time\s+allocation)\b[\s.:]*$/i;
+      let lastMat = -1;
+      blocks.forEach((b, k) => {
+        if (b && b.t === "table" && Array.isArray(b.rows) && b.rows.length) {
+          const h = (b.rows[0] || []).map((c) => String((c && c.text) || "").toUpperCase()).join("|");
+          if (/\bTOPIC\b/.test(h) && /SUB[\s-]*TOPIC/.test(h)) lastMat = k;
+        }
+      });
+      const isBack = (b, i) => { const t = isHeadB(b) ? (b.text || "").trim() : ""; return !!t && (t.split(/\s*\/\s*/).every((p) => BACKSECTION.test(p)) || /^scope\s+and\s+sequence\b/i.test(t) || (lastMat >= 0 && i > lastMat && CLOSING.test(t))); };
       let underParent = false;
       for (let i = frontEnd; i < blocks.length; i++) {
         const b = blocks[i];
         if (!isHeadB(b)) continue;
         const t = (b.text || "").trim();
-        if (!isBack(b)) { if (b.t === "h1") underParent = false; continue; }
+        if (!isBack(b, i)) { if (b.t === "h1") underParent = false; continue; }
         if (underParent) { blocks[i] = { t: "h2", text: t }; continue; }
         blocks[i] = { t: "h1", text: t };
         let n = i + 1;
         while (n < blocks.length && blocks[n].t === "para" && !(blockPlain(blocks[n]) || "").trim()) n++;
-        if (isBack(blocks[n])) underParent = true;
+        if (isBack(blocks[n], n)) underParent = true;
       }
     }
     // COMPETENCES AND DESCRIPTORS table: the competence NAMES set in full capitals

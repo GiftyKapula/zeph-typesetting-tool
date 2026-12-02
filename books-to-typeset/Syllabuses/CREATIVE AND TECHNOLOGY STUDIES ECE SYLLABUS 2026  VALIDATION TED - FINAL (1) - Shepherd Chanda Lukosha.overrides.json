@@ -17,7 +17,11 @@
     "",
     "AUTHOR QUERIES, left as typed: topics 1.13 'INFORMATION AND COMMUNICATION TECHNOLOGY (ICT) DEVICES',",
     "1.14 'ICT DEVICES' and 1.29 'ICT DEVICES' -- two topics share a title. Year 2 sets each cell's teaching",
-    "method as a bold line over its bullets; Year 1 types the method as the first bullet."
+    "method as a bold line over its bullets; Year 1 types the method as the first bullet.",
+    "",
+    "ROUND 2 (1 Dec 2026): 134 editorial comments, Mooka Godfrey Mukelabai -- printed EDITORIAL REVIEW panel on our typeset PDF.",
+    "Every comment applied; [nnn] in a _why is the reviewer's comment number. [042] reverses round 1's \"explored\" -> \"exploited\".",
+    "ROUND 3 (2 Dec 2026): 36 highlight comments on the 36-page 13 Nov copy (zeph #9772-#9807). 28 were already met by round 2; the 7 still open are applied here (Round 3 #nnnn in a _why = zeph comment id). #9788 (Kitchen safety rules 'observed' -> 'explored') is left as round 2 [058] rewrote that standard."
   ],
   "subject": "Creative and Technology Studies",
   "level": "Early Childhood Education Teachers' Diploma",
@@ -38,9 +42,9 @@
   },
   "edit": [
     {
-      "_why": "Choksy's publisher, typed at the head of the next entry.",
+      "_why": "Choksy's publisher, typed at the head of the next entry. Round 2 [130]: 2nd ed.",
       "find": "(2 ed.). New Jersey:",
-      "with": "(2 ed.). New Jersey: Prentice Hall."
+      "with": "(2nd ed.). New Jersey: Prentice Hall."
     },
     {
       "_why": "...and taken off the Craft entry.",
@@ -56,6 +60,191 @@
       "_why": "User, 13 Nov 2026: every syllabus ready for printing, consistent - year 2026 throughout",
       "find": "the 2025 Creative and Technology Studies Syllabus",
       "with": "the 2026 Creative and Technology Studies Syllabus"
+    },
+    {
+      "_why": "Round 2 [004] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "two (2) years diploma course",
+      "with": "two-year diploma course"
+    },
+    {
+      "_why": "Round 2 [005] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "provide a nationwide guidance",
+      "with": "provide national guidance"
+    },
+    {
+      "_why": "Round 2 [006] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "Physical Education and Sports, Home Economics, and Music.",
+      "with": "Physical Education and Sports, Home Economics and Music, with Information and Communication Technology (ICT) integrated across them as a strand."
+    },
+    {
+      "_why": "Round 2 [006] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "the five learning areas, and Cross-cutting Issues",
+      "with": "the five learning areas, the integrated ICT strand and Cross-cutting Issues"
+    },
+    {
+      "_why": "Round 2 [007] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "attainment of CBC implementation",
+      "with": "effective implementation of the CBC"
+    },
+    {
+      "_why": "Round 2 [008] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "implementation of the Competence-Based Education",
+      "with": "implementation of competence-based education"
+    },
+    {
+      "_why": "Round 2 [009] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "skilled man power",
+      "with": "personnel"
+    },
+    {
+      "_why": "Round 2 [010] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "Specialised Services (TESS), Early Childhood Education (ECE)",
+      "with": "Specialised Services (TESS) and Early Childhood Education (ECE)"
+    },
+    {
+      "_why": "Round 2 [011] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "development process is completed",
+      "with": "development process was successfully completed"
+    },
+    {
+      "_why": "Round 2 [012] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "in Zambia, has prompted",
+      "with": "in Zambia has prompted"
+    },
+    {
+      "_why": "Round 2 [013] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "up-skilling",
+      "with": "upskilling"
+    },
+    {
+      "_why": "Round 2 [014] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "This syllabus therefore,",
+      "with": "This syllabus, therefore,"
+    },
+    {
+      "_why": "Round 2 [015] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "expected standard practice",
+      "with": "expected standards of professional practice"
+    },
+    {
+      "_why": "Round 2 [016] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "meet diverse needs",
+      "with": "meet the diverse needs"
+    },
+    {
+      "_why": "Round 2 [017] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "appreciate multiplier effect",
+      "with": "appreciate the wider benefits"
+    },
+    {
+      "_why": "Round 2 [018] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "By aligning CTS syllabus",
+      "with": "By aligning the CTS syllabus"
+    },
+    {
+      "_why": "Round 2 [019] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "to Zambia’s educational transformation",
+      "with": "to Zambia’s educational transformation."
+    },
+    {
+      "_why": "Round 2 [020] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "two-year competency-based syllabus",
+      "with": "two-year competence-based syllabus"
+    },
+    {
+      "_why": "Round 2 [021] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "Competency-Based Curriculum (CBC)",
+      "with": "Competence-Based Curriculum (CBC)"
+    },
+    {
+      "_why": "Round 2 [022] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "entrepreneurial competencies",
+      "with": "entrepreneurial competences"
+    },
+    {
+      "_why": "Round 2 [023] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "performance-based competencies",
+      "with": "performance-based competences"
+    },
+    {
+      "_why": "Round 2 [024] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "the competencies required",
+      "with": "the competences required"
+    },
+    {
+      "_why": "Round 2 [025] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "Physical Education and Sport skills",
+      "with": "Physical Education and Sports skills"
+    },
+    {
+      "_why": "Round 2 [026] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "at Early Childhood Teacher Education,",
+      "with": "in early childhood teacher education,"
+    },
+    {
+      "_why": "Round 2 [027] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "to teacher classroom practice",
+      "with": "to classroom practice"
+    },
+    {
+      "_why": "Round 2 [028] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "Producing a teacher who will be able to manage and use resources within the environment",
+      "with": "Manage and utilise locally available resources for teaching CTS."
+    },
+    {
+      "_why": "Round 2 [029] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "Equip teachers with knowledge, skills, values and positive attitudes in CTS",
+      "with": "Apply CTS knowledge, skills, values and positive attitudes in ECE teaching."
+    },
+    {
+      "_why": "Round 2 [030] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "Equip teachers with entrepreneurship skills",
+      "with": "Apply entrepreneurial skills in developing creative products and learning resources."
+    },
+    {
+      "_why": "Round 2 [031] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "Equip teachers with ability to integrate cross-cutting issues and inclusivity in education",
+      "with": "Integrate cross-cutting issues and inclusive practices into CTS instruction."
+    },
+    {
+      "_why": "Round 2 [032] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "To encourage creative thinking, exploration of new ideas and develop innovative solutions",
+      "with": "Demonstrate creative thinking, explore new ideas and develop innovative solutions."
+    },
+    {
+      "_why": "Round 2 [033] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "To equip teachers with skills to promote holistic child development Fostering literacy in CTS  through competences necessary for performance nurturing essential cognitive and social skills",
+      "with": "Promote holistic child development and literacy through creative, practical and performance-based activities that nurture cognitive and social skills."
+    },
+    {
+      "_why": "Round 2 [127] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "Buckingham:Open",
+      "with": "Buckingham: Open"
+    },
+    {
+      "_why": "Round 2 [132] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "Enhancing Learning through Play: London",
+      "with": "Enhancing Learning through Play. London"
+    },
+    {
+      "_why": "Round 2 [133] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "Moyles, J.R (ed)",
+      "with": "Moyles, J. R. (ed.)"
+    },
+    {
+      "_why": "Round 2 [134] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "find": "Pascal, C. Bertram. T. (eds)",
+      "with": "Pascal, C., & Bertram, T. (eds.)"
+    },
+    {
+      "_why": "Round 3 #9774 (reviewer's highlights on the 13 Nov copy, 2 Dec 2026): colon after 'include' deleted.",
+      "find": "These include: lecturers",
+      "with": "These include lecturers"
+    },
+    {
+      "_why": "Round 3 #9778 (reviewer's highlights on the 13 Nov copy, 2 Dec 2026): sentence deleted.",
+      "find": " In view of the foregoing, this syllabus had to be developed.",
+      "with": ""
     }
   ],
   "mergePara": [
@@ -86,8 +275,12 @@
       "startsWith": "1.31.2.1"
     },
     {
-      "_why": "Split at the page foot, row 2.10.3 (Songs and dances) left only its method line; every activity went overleaf. Kept whole.",
-      "startsWith": "2.10.3.1"
+      "_why": "Split at the page foot, row 2.10.3 (Songs and dances) left only its method line; every activity went overleaf. Kept whole. (2.11.3 from round 2: topic 2.1 added ahead of it.)",
+      "startsWith": "2.11.3.1"
+    },
+    {
+      "_why": "Round 2: split at the page foot, row 1.17.5 (Non-Locomotor Skills) carried its last bullet overleaf. Kept whole.",
+      "startsWith": "1.17.5.1"
     }
   ],
   "editCell": [
@@ -100,6 +293,18 @@
       "_why": "Two activities typed as one line in the manuscript (row 1.29.1, ICT Devices).",
       "pattern": "\\(switching on/off…\\)\\s*Operating ICT devices",
       "with": "(switching on/off…)\n• Operating ICT devices"
+    },
+    {
+      "_why": "Round 2 [035] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026): column heading DESCRIPTORS (repeats on both pages).",
+      "find": "Descriptor",
+      "with": "Descriptors"
+    },
+    {
+      "_why": "Round 2 [124/125] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026): the scales spelt out. The cell held B-flat/E-flat as maths; rewritten whole, method bolded by cellSubtext.",
+      "row": "2.13.1.1 Perform musical scales",
+      "col": 3,
+      "bold": false,
+      "with": "Presentation/Role-play\n• Describing the first three major scales: C major (no sharps or flats), G major (one sharp) and D major (two sharps)\n• Describing the first three major scales with flats: F major (one flat), B-flat major (two flats) and E-flat major (three flats)\n• Building key signatures using the staff (C, G, D...)\n• Performing musical scales (sight singing and instruments)"
     }
   ],
   "_coverSocialSciences": "CDC Social Sciences colour code is green; the Teaching Courses Creative and Technological Studies, Expressive Arts and Social Studies were added to Social Sciences (CDC, 2026-11-12). One green for all (#0f6b3a), peach band and dark Impact title as on the other Social Sciences syllabuses.",
@@ -109,10 +314,928 @@
   "coverTitleFont": "Impact",
   "cellSubtext": [
     {
-      "_why": "Round 1 (user, 13 Nov 2026): expected standards read \"exploited\", not \"explored\" (every one).",
-      "from": "explored",
-      "to": "exploited",
-      "all": true
+      "_why": "Round 2 [036] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "different media symbols and",
+      "to": "different media, symbols and"
+    },
+    {
+      "_why": "Round 2 [037] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "before making conclusions",
+      "to": "before drawing conclusions"
+    },
+    {
+      "_why": "Round 2 [038] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Show initiative by initiating play-based activities that bring out financial value",
+      "to": "Initiate play-based activities that develop entrepreneurial awareness"
+    },
+    {
+      "_why": "Round 2 [039] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Practice keeping",
+      "to": "Practise keeping"
+    },
+    {
+      "_why": "Round 2 [040] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Appreciate money, coins and their uses in daily life",
+      "to": "Recognise money, including coins and notes, and its uses in daily life"
+    },
+    {
+      "_why": "Round 2 [041] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Explore history and philosophy",
+      "to": "Explore the history and philosophy"
+    },
+    {
+      "_why": "Round 2 [043] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Physical Education and Sports,)",
+      "to": "Physical Education and Sports)"
+    },
+    {
+      "_why": "Round 2 [044] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "work environment (PPE attire)",
+      "to": "work environment, including personal protective equipment (PPE)"
+    },
+    {
+      "_why": "Round 2 [045] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Recognise dangers of interacting with strangers",
+      "to": "Identify unsafe interactions and demonstrate age-appropriate protective behaviours and help-seeking"
+    },
+    {
+      "_why": "Round 2 [045] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Mentioning the dangers of interacting with strangers\n• Role playing/dramatising the dangers of interacting with strangers",
+      "to": "Role-play/Discussion\n• Discussing the dangers of interacting with strangers\n• Role-playing help-seeking from trusted adults, keeping personal boundaries and reporting unsafe behaviour"
+    },
+    {
+      "_why": "Round 2 [045] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Dangers of interacting with strangers recognised correctly",
+      "to": "Unsafe interactions identified and protective behaviours demonstrated appropriately"
+    },
+    {
+      "_why": "Round 2 [046] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Practicing",
+      "to": "Practising",
+      "all": true,
+      "every": true
+    },
+    {
+      "_why": "Round 2 [046] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "practiced",
+      "to": "practised",
+      "all": true,
+      "every": true
+    },
+    {
+      "_why": "Round 2 [046] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Practice safety in the environment",
+      "to": "Practise safety in the environment"
+    },
+    {
+      "_why": "Round 2 [046] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Practice road safety",
+      "to": "Practise road safety"
+    },
+    {
+      "_why": "Round 2 [046] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Practice personal hygiene",
+      "to": "Practise personal hygiene"
+    },
+    {
+      "_why": "Round 2 [046] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Practice food hygiene",
+      "to": "Practise food hygiene"
+    },
+    {
+      "_why": "Round 2 [047] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Identifying common accidents in work environment",
+      "to": "Identifying common accidents in the work environment"
+    },
+    {
+      "_why": "Round 2 [048] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Demonstrate/role-play the provision",
+      "to": "Demonstrating or role-playing the provision"
+    },
+    {
+      "_why": "Round 2 [049] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Develop safety rules in work environment",
+      "to": "Developing safety rules in the work environment"
+    },
+    {
+      "_why": "Round 2 [050] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "drawings, painting...",
+      "to": "drawings, paintings"
+    },
+    {
+      "_why": "Round 2 [051] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "space form,",
+      "to": "space, form,"
+    },
+    {
+      "_why": "Round 2 [052] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Diverse artistic forms of art applied appropriately",
+      "to": "Diverse forms of art and design applied appropriately"
+    },
+    {
+      "_why": "Round 2 [053] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Producing drawings, paintings, prints, designing…",
+      "to": "Producing drawings, paintings, prints and designs"
+    },
+    {
+      "_why": "Round 2 [054] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "brittle, flexible, stiff, rigid, toxicity, nontoxic…",
+      "to": "brittleness, flexibility, stiffness, rigidity and toxicity"
+    },
+    {
+      "_why": "Round 2 [055] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Classifying of hand tools",
+      "to": "Classifying hand tools"
+    },
+    {
+      "_why": "Round 2 [056] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Packing tools in right places",
+      "to": "Packing tools in designated places"
+    },
+    {
+      "_why": "Round 2 [057] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "1.10.2 Food Hygiene",
+      "to": "1.10.2 Food hygiene"
+    },
+    {
+      "_why": "Round 2 [057] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "food Hygiene",
+      "to": "food hygiene",
+      "all": true,
+      "every": true
+    },
+    {
+      "_why": "Round 2 [058] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Explore common accidents that occur in the kitchen",
+      "to": "Identify common kitchen accidents and apply preventive safety measures"
+    },
+    {
+      "_why": "Round 2 [058] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Exploration/Discussion\n• Observing kitchen safety rules",
+      "to": "Exploration/Discussion/Demonstration\n• Identifying hazards in the kitchen\n• Observing kitchen safety rules\n• Demonstrating safe kitchen practices"
+    },
+    {
+      "_why": "Round 2 [058] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Kitchen safety rules observed correctly",
+      "to": "Common kitchen accidents identified and preventive safety measures applied correctly"
+    },
+    {
+      "_why": "Round 2 [059] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Using the kitchen utensil and equipment",
+      "to": "Using kitchen utensils and equipment"
+    },
+    {
+      "_why": "Round 2 [060] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Measured and weighed food and ingredients correctly",
+      "to": "Food and ingredients measured and weighed accurately"
+    },
+    {
+      "_why": "Round 2 [061] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "1.14. ICT DEVICES",
+      "to": "1.14. CLASSIFICATION OF ICT DEVICES"
+    },
+    {
+      "_why": "Round 2 [062] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "• Demonstrate understanding of the scope",
+      "to": "• Demonstrating understanding of the scope"
+    },
+    {
+      "_why": "Round 2 [063] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Conducting a Case study",
+      "to": "Conducting a case study"
+    },
+    {
+      "_why": "Round 2 [064] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Organising running, jumping, balancing games",
+      "to": "Organising running, jumping and balancing games"
+    },
+    {
+      "_why": "Round 2 [065] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Designing gross-motor activity plan.",
+      "to": "Designing a gross-motor activity plan"
+    },
+    {
+      "_why": "Round 2 [066] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "clay modeling",
+      "to": "clay modelling"
+    },
+    {
+      "_why": "Round 2 [067] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Learning corners setup",
+      "to": "Setting up learning corners"
+    },
+    {
+      "_why": "Round 2 [068] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "throwing and catching circles",
+      "to": "throwing and catching balls or soft rings"
+    },
+    {
+      "_why": "Round 2 [069] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "hip rotations) general",
+      "to": "hip rotations), general"
+    },
+    {
+      "_why": "Round 2 [070] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "(adduction abduction",
+      "to": "(adduction, abduction"
+    },
+    {
+      "_why": "Round 2 [071] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Appreciate the role of music education in ECE",
+      "to": "Explain the role of music education in ECE"
+    },
+    {
+      "_why": "Round 2 [071] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Appreciating the role of music education in ECE",
+      "to": "Explaining the role of music education in ECE"
+    },
+    {
+      "_why": "Round 2 [071] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Roles of music in ECE appreciated accordingly",
+      "to": "Roles of music in ECE explained using appropriate examples"
+    },
+    {
+      "_why": "Round 2 [072] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "skillfully",
+      "to": "skilfully"
+    },
+    {
+      "_why": "Round 2 [073] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "banana dried leaves",
+      "to": "dried banana leaves"
+    },
+    {
+      "_why": "Round 2 [075] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Exhibiting the finished created artifacts",
+      "to": "Exhibiting the completed artefacts"
+    },
+    {
+      "_why": "Round 2 [074] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "artifacts",
+      "to": "artefacts",
+      "all": true,
+      "every": true
+    },
+    {
+      "_why": "Round 2 [076] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "((Montage, collage, mosaic, weaving…)",
+      "to": "(montage, collage, mosaic and weaving)"
+    },
+    {
+      "_why": "Round 2 [077] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "tree barks",
+      "to": "tree bark"
+    },
+    {
+      "_why": "Round 2 [078] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "(stumping;",
+      "to": "(stamping;"
+    },
+    {
+      "_why": "Round 2 [079] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "for Practising",
+      "to": "for practising"
+    },
+    {
+      "_why": "Round 2 [080] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Creating aesthetic artefacts for sale",
+      "to": "Creating aesthetic artefacts for sale\n• Estimating production costs, setting prices and explaining the commercial value of finished artefacts"
+    },
+    {
+      "_why": "Round 2 [081] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "set-square, pencil, rule)",
+      "to": "set square and ruler)"
+    },
+    {
+      "_why": "Round 2 [082] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "into equal number of parts",
+      "to": "into an equal number of parts"
+    },
+    {
+      "_why": "Round 2 [083] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "various application of angles",
+      "to": "various applications of angles"
+    },
+    {
+      "_why": "Round 2 [084] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Sources of food and Terminologies used",
+      "to": "Sources of food and terminology used"
+    },
+    {
+      "_why": "Round 2 [084] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Explore Sources of food and terminologies",
+      "to": "Explore sources of food and terminology"
+    },
+    {
+      "_why": "Round 2 [084] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Explaining terminologies used",
+      "to": "Explaining terminology used"
+    },
+    {
+      "_why": "Round 2 [085] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "(body building, energy giving and protective)",
+      "to": "(body-building, energy-giving and protective)"
+    },
+    {
+      "_why": "Round 2 [086] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Discussing nutritional disorders (Diabetes, Kwashiorkor, Marasmus...)",
+      "to": "Discussing nutritional disorders: diet-related conditions (diabetes…) and undernutrition disorders (kwashiorkor, marasmus…)"
+    },
+    {
+      "_why": "Round 2 [087] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "various nutrition disorders",
+      "to": "various nutritional disorders"
+    },
+    {
+      "_why": "Round 2 [088] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Preserve food using various ways",
+      "to": "Preserve food using various methods"
+    },
+    {
+      "_why": "Round 2 [089] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "(care for leftover foods)",
+      "to": "(safe storage, handling and reheating of leftovers)"
+    },
+    {
+      "_why": "Round 2 [090] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Navigating the ICT devices interface",
+      "to": "Navigating the interfaces of ICT devices"
+    },
+    {
+      "_why": "Round 2 [091] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "smart phone",
+      "to": "smartphone"
+    },
+    {
+      "_why": "Round 2 [092] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "tablets, computer, and laptops",
+      "to": "tablets, desktop computers and laptops"
+    },
+    {
+      "_why": "Round 2 [093] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "time table",
+      "to": "timetable"
+    },
+    {
+      "_why": "Round 2 [094] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Skeletal - Muscular System",
+      "to": "Musculoskeletal System"
+    },
+    {
+      "_why": "Round 2 [095] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Explaining the role of major muscles of bones in human body",
+      "to": "Explaining the role of major muscles and bones in movement of the human body"
+    },
+    {
+      "_why": "Round 2 [096] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "benefits of exercise on heart health",
+      "to": "benefits of exercise for heart health"
+    },
+    {
+      "_why": "Round 2 [097] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Categorising different songs at ECE level",
+      "to": "Categorising different songs and dances at ECE level"
+    },
+    {
+      "_why": "Round 2 [098] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "PLANNING TO TEACH",
+      "to": "PREPARATION FOR SCHOOL EXPERIENCE"
+    },
+    {
+      "_why": "Round 2 [099] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "features of CTS school syllabus",
+      "to": "features of the CTS school syllabus"
+    },
+    {
+      "_why": "Round 2 [101] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Kodaly",
+      "to": "Kodály"
+    },
+    {
+      "_why": "Round 2 [104] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Practice micro, macro and peer teaching skills",
+      "to": "Practise microteaching, macroteaching and peer teaching"
+    },
+    {
+      "_why": "Round 2 [104] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Planning micro, macro and peer teaching",
+      "to": "Planning microteaching, macroteaching and peer teaching"
+    },
+    {
+      "_why": "Round 2 [104] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Practising macro teaching sessions",
+      "to": "Practising macroteaching sessions"
+    },
+    {
+      "_why": "Round 2 [104] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Micro, macro and peer teaching skills practised appropriately",
+      "to": "Microteaching, macroteaching and peer teaching practised appropriately"
+    },
+    {
+      "_why": "Round 2 [105] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Evaluating micro, macro peer teaching sessions",
+      "to": "Evaluating microteaching, macroteaching and peer teaching sessions"
+    },
+    {
+      "_why": "Round 2 [108] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "tradition identity",
+      "to": "traditional identity"
+    },
+    {
+      "_why": "Round 2 [109] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Computer Aided Design",
+      "to": "Computer-Aided Design",
+      "all": true,
+      "every": true
+    },
+    {
+      "_why": "Round 2 [109] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "COMPUTER AIDED DESIGN",
+      "to": "COMPUTER-AIDED DESIGN"
+    },
+    {
+      "_why": "Round 2 [110] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "TinkerCAD",
+      "to": "Tinkercad"
+    },
+    {
+      "_why": "Round 2 [111] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "NEEDLE WORK",
+      "to": "NEEDLEWORK"
+    },
+    {
+      "_why": "Round 2 [111] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "needle work",
+      "to": "needlework",
+      "all": true,
+      "every": true
+    },
+    {
+      "_why": "Round 2 [112] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Workout samples of temporary stitches",
+      "to": "Produce samples of temporary stitches"
+    },
+    {
+      "_why": "Round 2 [112] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Working out temporary stitches",
+      "to": "Producing samples of temporary stitches"
+    },
+    {
+      "_why": "Round 2 [113] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Samples of temporary stitches worked out correctly",
+      "to": "Samples of temporary stitches produced correctly"
+    },
+    {
+      "_why": "Round 2 [114] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "2.6.2 Attraction sites",
+      "to": "2.6.2 Tourist attractions"
+    },
+    {
+      "_why": "Round 2 [114] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Explore local attraction sites",
+      "to": "Explore local tourist attractions"
+    },
+    {
+      "_why": "Round 2 [114] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Exploring local attraction sites",
+      "to": "Exploring local tourist attractions"
+    },
+    {
+      "_why": "Round 2 [114] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Local attraction sites explored",
+      "to": "Local tourist attractions explored"
+    },
+    {
+      "_why": "Round 2 [115] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Practising travel etiquette",
+      "to": "• Practising travel etiquette"
+    },
+    {
+      "_why": "Round 2 [116] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Implementing developmental games in children",
+      "to": "Facilitating age-appropriate developmental games with children"
+    },
+    {
+      "_why": "Round 2 [117] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Age appropriate PES",
+      "to": "Age-appropriate PES"
+    },
+    {
+      "_why": "Round 2 [118] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Planning “mini sports day.”",
+      "to": "Planning a mini sports day"
+    },
+    {
+      "_why": "Round 2 [118] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Conducting a mock “mini sports day.”",
+      "to": "Conducting a mock mini sports day"
+    },
+    {
+      "_why": "Round 2 [119] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Applying basics skills",
+      "to": "Applying basic skills"
+    },
+    {
+      "_why": "Round 2 [120] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Perform traditional and contemporary dances",
+      "to": "Perform traditional and contemporary songs and dances"
+    },
+    {
+      "_why": "Round 2 [120] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Traditional and contemporary dances performed accordingly",
+      "to": "Traditional and contemporary songs and dances performed appropriately"
+    },
+    {
+      "_why": "Round 2 [124/125] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026)",
+      "from": "Presentation/Role-play",
+      "to": "Presentation/Role-play",
+      "bold": true
+    },
+    {
+      "_why": "Round 2 [025]: one subject name, Physical Education and Sports, as the front matter now has it.",
+      "from": "Concept of Physical Education and Sport",
+      "to": "Concept of Physical Education and Sports"
+    },
+    {
+      "_why": "Round 2 [025]: one subject name, Physical Education and Sports, as the front matter now has it.",
+      "from": "Physical Education and Sport (PES)",
+      "to": "Physical Education and Sports (PES)"
+    },
+    {
+      "_why": "Round 3 #9784 (reviewer's highlights on the 13 Nov copy, 2 Dec 2026)",
+      "from": "Role-play emergency response",
+      "to": "Role-playing emergency response"
+    },
+    {
+      "_why": "Round 3 #9792 (reviewer's highlights on the 13 Nov copy, 2 Dec 2026)",
+      "from": "Drafting aids to create drawing used correctly",
+      "to": "Drafting aids to create drawing utilised correctly"
+    },
+    {
+      "_why": "Round 3 #9797 (reviewer's highlights on the 13 Nov copy, 2 Dec 2026)",
+      "from": "Customer service performed confidently",
+      "to": "Customer service skills performed confidently"
+    },
+    {
+      "_why": "Round 3 #9798 (reviewer's highlights on the 13 Nov copy, 2 Dec 2026)",
+      "from": "Food preserved correctly",
+      "to": "Food preserved in various ways correctly"
+    },
+    {
+      "_why": "Round 3 #9804 (reviewer's highlights on the 13 Nov copy, 2 Dec 2026)",
+      "from": "Food cooked using different methods correctly",
+      "to": "Food cooked using wet/moist and dry methods correctly"
+    }
+  ],
+  "editAll": [
+    {
+      "_why": "Round 2 [128] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026) -- both entries.",
+      "find": "Mcpherson",
+      "with": "McPherson"
+    },
+    {
+      "_why": "Round 2 [129] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026) -- both entries.",
+      "find": "Oxford University press",
+      "with": "Oxford University Press"
+    },
+    {
+      "_why": "Round 2 [130] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026) -- both entries.",
+      "find": "(2 ed.)",
+      "with": "(2nd ed.)"
+    }
+  ],
+  "replaceBlocks": [
+    {
+      "_why": "Round 2 [126] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026): author, year and full title (Beetlestone, Open University Press, 1998); title in italics as the others.",
+      "find": "Children, Imaginative Teaching. Buckingham: Open University Press.",
+      "with": [
+        {
+          "listitem": "Beetlestone, F. (1998). *Creative Children, Imaginative Teaching*. Buckingham: Open University Press.",
+          "marker": "1."
+        }
+      ]
+    },
+    {
+      "_why": "Round 2 [034] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026): insert DURATION OF THE PROGRAMME (marked at AGE LIMIT). Set as the two headings round it are.",
+      "find": "Age Limit",
+      "with": [
+        {
+          "head": "Duration of the Programme"
+        },
+        {
+          "para": "Two (2) years of full-time study."
+        },
+        {
+          "head": "Age Limit"
+        }
+      ]
+    },
+    {
+      "_why": "Round 2 [123/122/121] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026) + [002]: after the Year 2 content, Teaching and Learning Methods, Assessment Methods and Weightings and Time Allocation, in [002]'s order, each filed in the contents. Wording and figures are the reviewer's. [121] gives no hours, and none are in the manuscript or any sibling ECE syllabus: the grid is left with dotted blanks for CDC to fill (ZECF 2023 sentence as in the ECE Mathematics and Science syllabus).",
+      "find": "REFERENCES",
+      "with": [
+        {
+          "h1": "TEACHING AND LEARNING METHODS"
+        },
+        {
+          "para": "The following teaching and learning methods are suggested for Creative and Technology Studies:"
+        },
+        {
+          "listitem": "Play-based learning"
+        },
+        {
+          "listitem": "Demonstration"
+        },
+        {
+          "listitem": "Inquiry"
+        },
+        {
+          "listitem": "Project work"
+        },
+        {
+          "listitem": "Practical tasks"
+        },
+        {
+          "listitem": "Peer teaching"
+        },
+        {
+          "listitem": "Field visits"
+        },
+        {
+          "listitem": "Reflective practice"
+        },
+        {
+          "para": "Lecturers should adapt these methods inclusively, so that every student teacher can take part, and ensure the safe use of materials, tools and equipment."
+        },
+        {
+          "h1": "ASSESSMENT METHODS AND WEIGHTINGS"
+        },
+        {
+          "para": "**Continuous Assessment: 40%**"
+        },
+        {
+          "raw": {
+            "t": "colgrid",
+            "ncol": 2,
+            "hasMarker": false,
+            "rows": [
+              {
+                "marker": "",
+                "cells": [
+                  "Assignments",
+                  "10%"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "Presentations",
+                  "10%"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "Projects",
+                  "10%"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "Tests",
+                  "10%"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Final Examination: 60%**"
+        },
+        {
+          "raw": {
+            "t": "colgrid",
+            "ncol": 2,
+            "hasMarker": false,
+            "rows": [
+              {
+                "marker": "",
+                "cells": [
+                  "Theory Examination",
+                  "30%"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "Practical Examination",
+                  "30%"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "Assessment rubrics are used for practical CTS work and for teaching performance."
+        },
+        {
+          "h1": "TIME ALLOCATION"
+        },
+        {
+          "para": "The standard period allocation for Creative and Technology Studies at Early Childhood Teacher Education level is prescribed in the Zambia Education Curriculum Framework (ZECF) of 2023 and set in the institutional timetable as follows:"
+        },
+        {
+          "raw": {
+            "t": "colgrid",
+            "ncol": 3,
+            "hasMarker": false,
+            "rows": [
+              {
+                "marker": "",
+                "cells": [
+                  "",
+                  "Year 1",
+                  "Year 2"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "Contact hours per week",
+                  "……",
+                  "……"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "Practical hours per week",
+                  "……",
+                  "……"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "School experience",
+                  "……",
+                  "……"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "Total hours",
+                  "……",
+                  "……"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "h1": "REFERENCES"
+        }
+      ]
+    }
+  ],
+  "insertText": [
+    {
+      "_why": "Round 2 [131] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026): keep the 2013 Framework and add the 2023 one the Background cites, beside it.",
+      "after": "Zambia Education Curriculum Framework, CDC, Lusaka.",
+      "as": "list",
+      "startNum": 16,
+      "text": "Ministry of Education. (2023). Zambia Education Curriculum Framework, CDC, Lusaka."
+    }
+  ],
+  "insertRow": [
+    {
+      "_why": "Round 2 [106 (2.1.1 Orientation)] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026): a second competence under the matching sub-topic (the reviewer kept the five sub-topics, [098]).",
+      "startsWith": "2.1.1 The concept of creativity",
+      "cells": [
+        "",
+        "",
+        "Interpret placement expectations and profile learner needs",
+        "**Demonstration/Discussion/Exposition**\n• Interpreting placement expectations\n• Profiling learner needs\n• Reviewing school experience guidelines and school safety procedures",
+        "• Placement requirements and learner profiles documented accurately"
+      ]
+    },
+    {
+      "_why": "Round 2 [106 (2.1.2 Planning)] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026): a second competence under the matching sub-topic (the reviewer kept the five sub-topics, [098]).",
+      "startsWith": "2.1.1 The concept of creativity",
+      "cells": [
+        "",
+        "",
+        "Prepare CBC schemes of work, lesson plans and accessible resources",
+        "**Demonstration/Discussion/Exposition**\n• Preparing CBC schemes of work and lesson plans\n• Mapping competences to lessons\n• Preparing and adapting accessible teaching and learning materials",
+        "• Coherent CTS teaching documents prepared correctly"
+      ]
+    },
+    {
+      "_why": "Round 2 [100 (2.1.3 Teaching approaches)] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026): a second competence under the matching sub-topic (the reviewer kept the five sub-topics, [098]).",
+      "startsWith": "2.1.1 The concept of creativity",
+      "cells": [
+        "",
+        "",
+        "Apply inclusive, play-based CTS approaches",
+        "**Demonstration/Discussion/Exposition**\n• Adapting art, music, movement and technology tasks\n• Demonstrating Universal Design for Learning (UDL)\n• Demonstrating safe classroom organisation",
+        "• Inclusive CTS approaches demonstrated effectively"
+      ]
+    },
+    {
+      "_why": "Round 2 [102 (2.1.4 Assessment)] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026): a second competence under the matching sub-topic (the reviewer kept the five sub-topics, [098]).",
+      "startsWith": "2.1.1 The concept of creativity",
+      "cells": [
+        "",
+        "",
+        "Design age-appropriate formative assessment tools",
+        "**Demonstration/Discussion/Exposition**\n• Developing observation checklists, portfolios and performance rubrics\n• Interpreting sample evidence",
+        "• Accessible assessment tools prepared and applied accurately"
+      ]
+    },
+    {
+      "_why": "Round 2 [103 (2.1.5 Microteaching and readiness)] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026): a second competence under the matching sub-topic (the reviewer kept the five sub-topics, [098]).",
+      "startsWith": "2.1.1 The concept of creativity",
+      "cells": [
+        "",
+        "",
+        "Demonstrate readiness for supervised school experience",
+        "**Demonstration/Discussion**\n• Delivering peer lessons\n• Practising safeguarding and referral\n• Reviewing feedback\n• Compiling a placement portfolio",
+        "• Safe inclusive CTS lessons delivered and portfolio completed"
+      ]
+    }
+  ],
+  "moveRow": [
+    {
+      "_why": "Round 2 [098] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026): topic 1.33 moved to open Year 2 (renumberMatrix makes it 2.1 and Year 2's old 2.1-2.11 into 2.2-2.12, [003] [107]).",
+      "startsWith": "1.33. PREPARATION",
+      "before": "Interpret placement expectations and profile learner needs"
+    },
+    {
+      "_why": "Round 2 [098] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026): topic 1.33 moved to open Year 2 (renumberMatrix makes it 2.1 and Year 2's old 2.1-2.11 into 2.2-2.12, [003] [107]).",
+      "startsWith": "1.33.2 Teaching Documents",
+      "before": "Prepare CBC schemes of work, lesson plans and accessible resources"
+    },
+    {
+      "_why": "Round 2 [098] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026): topic 1.33 moved to open Year 2 (renumberMatrix makes it 2.1 and Year 2's old 2.1-2.11 into 2.2-2.12, [003] [107]).",
+      "startsWith": "1.33.3Approaches",
+      "before": "Apply inclusive, play-based CTS approaches"
+    },
+    {
+      "_why": "Round 2 [098] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026): topic 1.33 moved to open Year 2 (renumberMatrix makes it 2.1 and Year 2's old 2.1-2.11 into 2.2-2.12, [003] [107]).",
+      "startsWith": "1.33.4 Assessment",
+      "before": "Design age-appropriate formative assessment tools"
+    },
+    {
+      "_why": "Round 2 [098] (editorial review, Mooka Godfrey Mukelabai, 1 Dec 2026): topic 1.33 moved to open Year 2 (renumberMatrix makes it 2.1 and Year 2's old 2.1-2.11 into 2.2-2.12, [003] [107]).",
+      "startsWith": "1.33.5 Micro",
+      "before": "Demonstrate readiness for supervised school experience"
+    }
+  ],
+  "setMarker": [
+    {
+      "_why": "Round 2 [131]: the 2023 Framework entry went in as 16, so the entries after it count on.",
+      "find": "Zambia Early Childhood Education School Syllabus",
+      "marker": "17."
+    },
+    {
+      "_why": "Round 2 [131]: the 2023 Framework entry went in as 16, so the entries after it count on.",
+      "find": "Teaching for musical understanding",
+      "marker": "18."
+    },
+    {
+      "_why": "Round 2 [131]: the 2023 Framework entry went in as 16, so the entries after it count on.",
+      "find": "Creating in music learning contexts",
+      "marker": "19."
+    }
+  ],
+  "_tocGap": "Round 2: the three new closing sections ran the contents two lines onto a third page; entries closed up to keep it to two.",
+  "tocGap": "6pt",
+  "tableWidths": [
+    {
+      "_why": "Round 2: with topic 2.1 added, row 2.1.3.1 left its last bullet alone overleaf; kept whole it left page 20 a third empty and pushed 2.12 onto a page of its own. The activities column a little wider (as the engine set it when the row was split) and the row fits on page 20.",
+      "startsWith": "2.1.1.2 Interpret placement",
+      "widths": [
+        148,
+        135,
+        136,
+        247,
+        136
+      ]
+    }
+  ],
+  "splitRow": [
+    {
+      "_why": "Round 2: topic 1.30 opener did not fit under 1.29 and left page 16 a third empty. Split before its last two activities.",
+      "startsWith": "1.30.1.1",
+      "at": "Demonstrating physical activities"
     }
   ]
 }
