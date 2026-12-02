@@ -131,6 +131,11 @@
       "_why": "User, 13 Nov 2026: every syllabus ready for printing, consistent - year 2026 throughout",
       "find": "Curriculum Development Centre, 2025",
       "with": "Curriculum Development Centre, 2026"
+    },
+    {
+      "_why": "PROOFREAD round 2 (2 Dec 2026), p6: remove comma and insert and between Life Skills and Health Education",
+      "find": "Life Skills, Health Education, Climate",
+      "with": "Life Skills and Health Education, Climate"
     }
   ],
   "cellSubtext": [
@@ -213,5 +218,12 @@
   "coverTitleFont": "Impact",
   "asPara": [
     "Two (2) years."
+  ],
+  "editAll": [
+    {
+      "_why": "PROOFREAD round 2 (2 Dec 2026), p6: competencies -> competences (word fix, carried to the 2 other places, pp7-8)",
+      "find": "competencies",
+      "with": "competences"
+    }
   ]
 }
