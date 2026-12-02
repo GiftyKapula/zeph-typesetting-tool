@@ -24,8 +24,12 @@
     "PROOFREAD ROUND 1 (2026-10-23, reviewer's PDF from the Mailo folder; its copies (1)-(3) are the same file): 7 comments,",
     " all made. 'in board' is read as 'in bold'. Page numbers in the rules are the reviewer's PDF's.",
     "",
-    "ROUND 1, Drive e-mails after the Mailo copy (Hope Monde, 23 Oct + 2 Nov 2026): year 2026 throughout; 25mm signing space above both signatories (sigSpace). 'Discussing method should not be bold' and the bold Mentorship / Group Discussion labels were already right. One comment, 'To be moved to the next page' (23 Oct 07:30), came with no anchor text and could not be placed."
+    "ROUND 1, Drive e-mails after the Mailo copy (Hope Monde, 23 Oct + 2 Nov 2026): year 2026 throughout; 25mm signing space above both signatories (sigSpace). 'Discussing method should not be bold' and the bold Mentorship / Group Discussion labels were already right. One comment, 'To be moved to the next page' (23 Oct 07:30), came with no anchor text and could not be placed.",
+    "",
+    "ROUND 2 (2 Dec 2026, user uploaded the reviewer's commented PDF of 20 Oct again): its 16 comments are round 1's, all made but two. Now made: 'Discussing method should not be bold' (typed bold in the manuscript, set plain) and 'To be moved to the next page', which this copy anchors on EXPECTED OUTPUTS AND IMPACT (it stood at the foot of p45 with one line). Also: 1.5.1.2 'Practising suitable Saving / Methods', one activity typed over two lines, joined."
   ],
+  "coverColour": "5b2a6e",
+  "_coverColour": "2 Dec 2026, user: make the cover purple. Deep purple 5b2a6e (white cover text stays readable); the ICT/Computer Science syllabi keep their lighter 996ab5, so this one is still told apart on the shelf.",
   "theme": "gensyl",
   "subject": "Entrepreneurship and Financial Education",
   "level": "Teachers' Diploma",
@@ -42,6 +46,10 @@
     {
       "_why": "PROOFREAD 2026-10-23, p9: 'structure of the syllabus which start on the new page'.",
       "find": "STRUCTURE OF THE SYLLABUS"
+    },
+    {
+      "_why": "ROUND 2 (2 Dec 2026), reviewer p45: EXPECTED OUTPUTS AND IMPACT 'To be moved to the next page'.",
+      "find": "Expected Outputs and Impact"
     }
   ],
   "methodLabels": true,
@@ -197,6 +205,17 @@
       "from": "Salesmans hip",
       "to": "Salesmanship",
       "all": true
+    },
+    {
+      "_why": "ROUND 2 (2 Dec 2026), reviewer p28: 'The word Discussing method should not be bold' (typed bold).",
+      "from": "Discussing Methods",
+      "to": "Discussing Methods",
+      "bold": false
+    },
+    {
+      "_why": "2 Dec 2026: 1.5.1.2 activity typed over two lines, the second as a bullet of its own (Practising suitable Saving / Methods).",
+      "from": "Practising suitable Saving Methods",
+      "to": "Practising suitable Saving Methods"
     }
   ],
   "editCell": [
