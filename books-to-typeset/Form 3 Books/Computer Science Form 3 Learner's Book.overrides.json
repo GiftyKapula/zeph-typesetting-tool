@@ -1674,7 +1674,8 @@
     },
     "image34.jpeg": {
       "src": "Computer Science Form 3 Learner's Book-hires/image34.png",
-      "w": 432
+      "w": 432,
+      "enhance": false
     },
     "image73.jpeg": {
       "src": "Computer Science Form 3 Learner's Book-hires/image73.png"
@@ -1687,19 +1688,23 @@
     },
     "image33.jpeg": {
       "src": "Computer Science Form 3 Learner's Book-hires/image33.png",
-      "w": 432
+      "w": 432,
+      "enhance": false
     },
     "image35.jpeg": {
       "src": "Computer Science Form 3 Learner's Book-hires/image35.png",
-      "w": 432
+      "w": 432,
+      "enhance": false
     },
     "image37.jpeg": {
       "src": "Computer Science Form 3 Learner's Book-hires/image37.png",
-      "w": 336
+      "w": 336,
+      "enhance": false
     },
     "image36.jpeg": {
       "src": "Computer Science Form 3 Learner's Book-hires/image36.png",
-      "w": 432
+      "w": 432,
+      "enhance": false
     },
     "image62.jpeg": {
       "src": "Computer Science Form 3 Learner's Book-hires/image62.png"
