@@ -18,7 +18,9 @@
     "PROOFREAD round 1 (Google Drive comments, 2026-10-22..25): 392 comments. 350 'Remove Boldface' -- the manuscript sets activities/standards in Word's Strong style with bold switched off by hand; the importer now honours that (engine). The rest below.",
     "PAGE BREAKS: 1.1.4.3.1, 1.3.1.1.2 and 1.3.6.1.2 each carry one 3-line bullet onto the next page. Keeping them whole was tried (2026-10-26): it left pages 49-61% empty and a 2-line carry-over at 1.3.6.1.4, so they stay split.",
     "",
-    "ROUND 1, late comments (Drive, M. C. Mabbola, 26 Oct 2026): publication year 2025 -> 2026 (year key); Director signatory -> Samutete M. Petronella (Ms)."
+    "ROUND 1, late comments (Drive, M. C. Mabbola, 26 Oct 2026): publication year 2025 -> 2026 (year key); Director signatory -> Samutete M. Petronella (Ms).",
+    "",
+    "ROUND 2 (reviewer comments on the 13 Nov build, returned 3 Dec 2026): term heads carry the year (\"YEAR ONE – TERM 1\", engine courseOutline, as Computer Science); Year 2 is Term 1 Cyber Security, Term 2 Teaching Practice – School Experience (under the 2.1 matrix, p110), Term 3 Web Design Technologies -- the manuscript typed \"YEAR 2 – TERM 3\" over both Year 2 courses."
   ],
   "subject": "Information and Communication Technology",
   "level": "Secondary Teachers' Diploma",
@@ -516,6 +518,11 @@
       "_why": "ROUND 1, late comments (Drive, M. C. Mabbola, 26 Oct 2026): 'Change the publication year to 2026' (copyright line)",
       "find": "Curriculum Development Centre, 2025",
       "with": "Curriculum Development Centre, 2026"
+    },
+    {
+      "_why": "ROUND 2 (reviewer comments on the 13 Nov build, returned 3 Dec 2026), p102: \"CHANGE to YEAR TWO TERM 1\"",
+      "find": "YEAR 2 – TERM 3",
+      "with": "YEAR 2 – TERM 1"
     }
   ],
   "editAll": [
@@ -543,6 +550,29 @@
       "_why": "User, 13 Nov 2026 (consistency is key): the Foreword and Acknowledgement typed it without the apostrophe",
       "find": "Secondary School Teachers Diploma",
       "with": "Secondary Teachers’ Diploma"
+    }
+  ],
+  "insertText": [
+    {
+      "_why": "ROUND 2 (reviewer comments on the 13 Nov build, returned 3 Dec 2026), p110: \"ADD this here YEAR TWO TERM 2 / TEACHING PRACTICE - SCHOOL EXPERIENCE\"",
+      "before": "Course 2.2: Web Design Technologies",
+      "as": "head",
+      "text": [
+        "YEAR 2 – TERM 2"
+      ]
+    },
+    {
+      "_why": "as above",
+      "before": "Course 2.2: Web Design Technologies",
+      "text": "TEACHING PRACTICE – SCHOOL EXPERIENCE"
+    },
+    {
+      "_why": "ROUND 2 (reviewer comments on the 13 Nov build, returned 3 Dec 2026), p111: \"ADD this here YEAR TWO TERM 3\"",
+      "before": "Course 2.2: Web Design Technologies",
+      "as": "head",
+      "text": [
+        "YEAR 2 – TERM 3"
+      ]
     }
   ]
 }
