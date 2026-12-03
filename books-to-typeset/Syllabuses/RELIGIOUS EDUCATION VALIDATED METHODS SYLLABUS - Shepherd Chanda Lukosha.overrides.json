@@ -20,7 +20,11 @@
     " stage (with its '• '; TE1 types the same standards with other capitals; the competence numbers are not reliable, '2.2.2.4 Uphold').",
     " #4795: renumberMatrix then counts CHALLENGES IN TEACHING RE as 2.2.",
     "#4788/#4793 2.1 TEACHING EXPERIENCE without the '1'. #4789/#4796/#4797 Prescribed and Recommended Readings deleted (to the end).",
-    "#4791 'College-Based Assessment' -> 'College-Based Assessments'. #4792 Key Competences descriptors in bullet form: descriptorBullets."
+    "#4791 'College-Based Assessment' -> 'College-Based Assessments'. #4792 Key Competences descriptors in bullet form: descriptorBullets.",
+    "",
+    "ROUND 2 (reviewer highlights on the 14 Nov print, Walima, 3 Dec 2026): 4 comments, all p22, answering the AUTHOR QUERY above.",
+    " 1.5.3 Management of TLSM gets its own SUB-TOPIC cell beside \"Integrate different TLSM\" (editCell x2); renumberMatrix then counts",
+    " Use reflection and feedback 1.5.2.1, Integrate different TLSM 1.5.3.1, Implement classroom routines 1.5.3.2, as the reviewer marked (and as the manuscript typed them)."
   ],
   "subject": "Religious Education Teaching Methods",
   "level": "Secondary Teachers' Diploma",
@@ -43,6 +47,18 @@
       "_why": "round 1 #4788/#4793: delete the '1'",
       "pattern": "(TEACHING\\s+EXPERIENCE)\\s*1\\s*$",
       "with": "$1"
+    },
+    {
+      "_why": "ROUND 2: 1.5.3 out of the 1.5.2 sub-topic cell",
+      "pattern": "\\n1\\.5\\.3\\s+Management of[\\s\\S]*$",
+      "with": ""
+    },
+    {
+      "_why": "ROUND 2: 1.5.3 in its own cell, beside Integrate different TLSM",
+      "row": "• Different TLSM to sustain learner engagement in the teaching and learning RE integrated appropriately",
+      "col": 1,
+      "with": "1.5.3 Management of Teaching and Learning Support Materials (TLSM)",
+      "bold": false
     }
   ],
   "_coverSocialSciences": "CDC Social Sciences colour code is green (Mr. Musonda, CDC, 2026-11-11); one green for all of them (#0f6b3a, History Content's; user 2026-11-11), peach band and dark Impact title as on Civic Education Content (matched to CDC Form 1-4).",
