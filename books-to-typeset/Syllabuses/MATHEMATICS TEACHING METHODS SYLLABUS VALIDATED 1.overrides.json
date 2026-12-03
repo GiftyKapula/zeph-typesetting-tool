@@ -7,8 +7,11 @@
     "FRONT MATTER (as the Content syllabus): the manuscript's own 'Contents' heading after the Acknowledgement dropped; heading levels as Content (RATIONALE under INTRODUCTION; AIM, STRUCTURE OF THE SYLLABUS own pages); copyright year 2025 -> 2026; Preface signed 'Kelvin Mambwe (PhD)' as in Content (typed 'Mambwe Kelvin, (Phd)').",
     "WEIGHTINGS: typed as tab-aligned lines per year (Year 1: Peer Teaching, Promotion Examination; Year 2: Project, Final Diploma Examination); set as one table like Content's, figures and wording as written ('Test (3)' in Year 2 shares the Tests (3) row).",
     "MATRICES: the 1.8-1.9 table's header 'LEARNING ACTIVITIES' set as the other two ('SUGGESTED ACTIVITIES'); all three pinned to one set of column widths.",
+    "ROUND 1 (reviewer highlights on the 27 Nov print, 'with corrections', received 3 Dec 2026): 4 comments, all the same -- the rule under PREFACE (p7), ACKNOWLEDGEMENT (p8), INTRODUCTION (p9) and STRUCTURE OF THE SYLLABUS (p11) 'is short, make it long' -> headRuleWidth 100%.",
     ""
   ],
+  "headRuleWidth": "100%",
+  "_headRuleWidthWhy": "ROUND 1: reviewer marked the 50pt rule under each top-level head as too short; run it the full text width",
   "coverColour": "d35400",
   "_coverColourWhy": "User, 27 Nov 2026: the two Mathematics syllabus covers orange. A brighter pumpkin than Travel and Tourism (c45911) so the shelves still tell them apart; deep enough for the white cover text.",
   "subject": "Mathematics Teaching Methods",

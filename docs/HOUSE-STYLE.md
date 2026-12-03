@@ -437,6 +437,7 @@ off, so a change only touches the books that opt in. Keys:
 | `fixExercise` | repair a mis-parsed exercise/assessment heading: `renumber: true` renumbers it in place, `heading: "EXERCISE 9"` overwrites a wrong/missing title (matched via `match` + `near`), `parentBefore` fixes a lettered sub-part that lost its parent number |
 | `tocDepth` | how many heading levels the table of contents lists (default 2: top-level + one sub-level) |
 | `tocGap` | space above each top-level contents entry (default `"10pt"`) — close it up (`"6pt"`) when the contents runs one line onto a page of its own |
+| `headRuleWidth` | syllabus family: width of the accent rule under a top-level head (PREFACE, ACKNOWLEDGEMENT, INTRODUCTION…), default `"50pt"`; `"100%"` runs it the full text width. For a reviewer who marks the line "too short" (Mathematics Methods, ECE Maths & Science) |
 | `tocUnitsOnly` | `false` also lists front/back matter (Authors, Foreword, References, …) in the TOC, not just units/topics |
 
 **Lists / questions / tables**

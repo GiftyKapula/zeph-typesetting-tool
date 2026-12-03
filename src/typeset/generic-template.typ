@@ -1688,6 +1688,12 @@
 // headings below — subhead — flow with the text so short sections don't leave
 // near-empty pages.)
 #let tocUnitsOnly = T.at("tocUnitsOnly", default: false)
+// width of the accent rule under a top-level section head (overrides `headRuleWidth`:
+// "120pt", or "100%" for the text width); 50pt by default
+#let headRuleWidth = {
+  let w = T.at("headRuleWidth", default: none)
+  if w == none { 50pt } else if w.ends-with("%") { float(w.slice(0, -1)) * 1% } else { float(w.slice(0, -2)) * 1pt }
+}
 #let isUnitTitle(t) = {
   let u = upper(t)
   u.starts-with("UNIT") or u.starts-with("TOPIC") or u.starts-with("CHAPTER") or u.starts-with("CHIBALU") or u.starts-with("CIPATI")
@@ -1839,7 +1845,7 @@
     block(breakable: false)[
       #text(fill: T.primary, size: hm(16pt), weight: "bold")[#t]
       #v(3pt)
-      #box(fill: T.accent, width: 50pt, height: 2.5pt, radius: 1.5pt)]
+      #box(fill: T.accent, width: headRuleWidth, height: 2.5pt, radius: 1.5pt)]
     v(6pt)
   }
 }
