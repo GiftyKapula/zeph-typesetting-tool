@@ -5536,7 +5536,7 @@ function markCourses(blocks, courses) {
   console.log(`   courses:${blocks.filter((b) => b.course).length} of ${courses.length} set as sections`);
 }
 
-function applySyllabusFront(blocks, { year = "", level = "", isbn = null, levelAfterCompetences = false } = {}) {
+function applySyllabusFront(blocks, { year = "", level = "", isbn = null, levelAfterCompetences = false, copyrightBold = false } = {}) {
   const coverIdx = blocks.findIndex((b) => b.t === "cover");
   const cov = coverIdx >= 0 ? blocks[coverIdx] : null;
   // Where the VISIBLE roman numbering starts: the first prose front-matter section.
@@ -5593,7 +5593,8 @@ function applySyllabusFront(blocks, { year = "", level = "", isbn = null, levelA
   // several ways (a semicolon, serial commas, "No reproduction, copy or transmission
   // …", the notice split over two paragraphs, the owner line in bold), so a shelf of
   // syllabuses showed several different copyright pages. Set the house wording, in
-  // one paragraph, under a plain owner line.
+  // one paragraph, under a plain owner line -- or a bold one where a reviewer asked
+  // for it (`copyrightBold`, Geography Content).
   {
     const at = blocks.findIndex((b) => b.t === "para" && /all rights reserved/i.test(blockPlain(b) || ""));
     if (at >= 0) {
@@ -5607,7 +5608,7 @@ function applySyllabusFront(blocks, { year = "", level = "", isbn = null, levelA
       for (let i = Math.max(0, at - 3); i < at; i++) {
         const b = blocks[i];
         if (b.t === "para" && /^©\s*curriculum development centre/i.test((blockPlain(b) || "").trim()) && Array.isArray(b.segs))
-          b.segs = b.segs.map((x) => ({ ...x, b: false }));
+          b.segs = b.segs.map((x) => ({ ...x, b: copyrightBold }));
       }
     }
   }
@@ -7073,7 +7074,7 @@ function normaliseQuestionMarkBold(blocks) {
     markCourses(blocks, ov.courses);
     blocks = applySyllabusFront(blocks, { year: sylYear || sylMsYear || "",
       level: (sylId ? sylId.level.toUpperCase() : Tsyl.eyebrow) || "", isbn: ov.isbn || null,
-      levelAfterCompetences: !!ov.levelPageAfterCompetences });
+      levelAfterCompetences: !!ov.levelPageAfterCompetences, copyrightBold: !!ov.copyrightBold });
   }
 
   // Restructure the front matter (title page, roman/arabic numbering, etc.).

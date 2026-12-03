@@ -6,11 +6,15 @@
     "ROUND 1 (Google Drive, Aaron Sinkala, 27-28 Oct 2026): 35 comments. Year 2025 -> 2026 (year key + copyright and First Published lines); Director signatory -> Samutete M. Petronella (Ms); lower-case geography/geographical capitalised (29 marked, every one in the book done as a word fix); competence 3 'Able translate' -> 'Translate'; Background 'an individual,' -> 'students,'; Acknowledgement 'Zambia Education Enhancement Project' -> 'Educational' (the comment names only the word 'Education'; this is the one capital Education in the front matter beside the other front-matter comments, placed from context); Year 2 competences: empty CITIZENSHIP/COLLABORATION/COMMUNICATION rows deleted, S/N counted again; 1.15 Field Project: stage lines 1.15.2-1.15.7 deleted from the sub-topic, its competence now 1.15.1.1.",
     "ROUND 2 (Google Drive, Aaron Sinkala, 12 Nov 2026): 13 comments, all on the Scope and Sequence chart. Stray 1.2/1.4/1.6/1.8 (and Year 2's two 2.2) in the YEAR column were Word list numbers of empty paragraphs -- now emptied by the engine; Year 2 rows TERM 1 and TERM 2 'SCHOOL TEACHING EXPERIENCE' deleted; TERM 3 -> TERM 1; topics renumber 2.1-2.3 by themselves once the two rows go; the first stray 2.2 (Entrepreneurship row) -> TERM 2; 2.5.1 before 'Components of Digital Literacy' dropped (engine: a one-line chart sub-topic is not numbered). The chart's Year 2 order (Geography of Zambia, Entrepreneurship, Digital Literacy) differs from the matrix's (2.2 Digital Literacy, 2.3 Entrepreneurship) -- left as the reviewer numbered it.",
     "",
-    "FRONT MATTER (user, 13 Nov 2026: front matter made standard for specialist verification): Duration of the Programme and Graduation Requirements (typed as list items 1, 2 under Admission Requirements) -> sub-headings like the others; the year-end '1. College-Based Assessment' / '2. Written Final Examinations' -> bold labels, out of the contents; 'Competences to be developed:' loses its colon; two missing full stops in the Acknowledgement."
+    "FRONT MATTER (user, 13 Nov 2026: front matter made standard for specialist verification): Duration of the Programme and Graduation Requirements (typed as list items 1, 2 under Admission Requirements) -> sub-headings like the others; the year-end '1. College-Based Assessment' / '2. Written Final Examinations' -> bold labels, out of the contents; 'Competences to be developed:' loses its colon; two missing full stops in the Acknowledgement.",
+    "",
+    "ROUND 3 (reviewer highlights on the 13 Nov print, 3 Dec 2026): 3 comments. p3 bold the copyright line; p7 Acknowledgement \"DELETE ARTICLE\": \"Lastly, but not the least\" -> \"Lastly, but not least\"; p11 Time Allocation inserted above the course outline, as the reviewer typed it (\"in align with\" -> \"in line with\", \"by institution\" -> \"by the institution\")."
   ],
   "subject": "Geography Content",
   "level": "Secondary Teachers' Diploma",
   "year": 2026,
+  "_copyrightBold": "ROUND 3: the reviewer wants the copyright owner line in bold (the family sets it plain)",
+  "copyrightBold": true,
   "renumberMatrix": true,
   "remove": [
     "General Competences and Descriptors:"
@@ -55,6 +59,11 @@
       "_why": "full stop missing",
       "find": "brought this syllabus to fruition",
       "with": "brought this syllabus to fruition."
+    },
+    {
+      "_why": "ROUND 3: delete the article",
+      "find": "Lastly, but not the least",
+      "with": "Lastly, but not least"
     }
   ],
   "subtext": [
@@ -171,6 +180,77 @@
       "_why": "no colon on a heading",
       "find": "Competences to be developed:",
       "with": "Competences to be developed"
+    }
+  ],
+  "insertText": [
+    {
+      "_why": "ROUND 3: Time Allocation above the course outline",
+      "before": "Geography Course Syllabus or Course Outline",
+      "text": "Time allocation to the subject area will be determined by institutions themselves. More time should be allowed to practical subjects in line with what has been provided for by the institution."
+    }
+  ],
+  "insertHead": [
+    {
+      "_why": "ROUND 3: heads the Time Allocation paragraph",
+      "before": "Time allocation to the subject area will be determined",
+      "head": "Time Allocation",
+      "as": "h2"
+    }
+  ],
+  "replaceBlocks": [
+    {
+      "_why": "ROUND 3 page break: Time Allocation pushed the last four teaching methods onto a page of their own; the twelve one-word methods set in three columns keep the section on one page",
+      "find": "Inquiry",
+      "with": [
+        {
+          "raw": {
+            "t": "colgrid",
+            "ncol": 3,
+            "hasMarker": false,
+            "rows": [
+              {
+                "marker": "",
+                "cells": [
+                  "• Inquiry",
+                  "• Discussions",
+                  "• Team teaching"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "• Fieldwork",
+                  "• Debates",
+                  "• Peer teaching"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "• Research",
+                  "• Blended learning",
+                  "• Demonstration"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "• Case study",
+                  "• Group work",
+                  "• Brainstorming"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "deleteRun": [
+    {
+      "_why": "the rest of the list, now in the grid above",
+      "from": "Fieldwork",
+      "to": "Brainstorming"
     }
   ]
 }
