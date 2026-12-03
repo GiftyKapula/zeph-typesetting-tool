@@ -12,6 +12,8 @@
   ],
   "headRuleWidth": "100%",
   "_headRuleWidthWhy": "ROUND 1: reviewer marked the 50pt rule under each top-level head as too short; run it the full text width",
+  "tocGap": "5pt",
+  "_tocGapWhy": "ROUND 1: the contents ran two lines (2.5, 2.6) onto a page of their own; closed up.",
   "coverColour": "d35400",
   "_coverColourWhy": "User, 27 Nov 2026: the two Mathematics syllabus covers orange. A brighter pumpkin than Travel and Tourism (c45911) so the shelves still tell them apart; deep enough for the white cover text.",
   "subject": "Mathematics Teaching Methods",

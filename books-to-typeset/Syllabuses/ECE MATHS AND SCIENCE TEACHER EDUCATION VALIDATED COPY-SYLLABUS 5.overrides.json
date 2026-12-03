@@ -3,11 +3,14 @@
     "Mathematics and Science -- Early Childhood Teacher Education Diploma syllabus, Years 1-2. First typeset 2026-11-27.",
     "SOURCE: 'ECE MATHS AND SCIENCE TEACHER EDUCATION VALIDATED COPY-SYLLABUS 5.docx' (Downloads, 27 Nov 2026).",
     "TITLE / LEVEL as the manuscript's own title page ('MATHEMATICS AND SCIENCE SYLLABUS', 'EARLY CHILDHOOD TEACHER EDUCATION DIPLOMA'); the file name is not the title.",
-    "YEAR 2026 like every other syllabus (the manuscript's copyright line says 2025)."
+    "YEAR 2026 like every other syllabus (the manuscript's copyright line says 2025).",
+    "ROUND 1 (reviewer highlights on the 27 Nov print, received 3 Dec 2026): 29 comments. p6-p8 heading rules extended (headRuleWidth 100%); p10 weightings: Assignment -> Assignments, Year 1 and Year 2 1 Assignment -> 2 Assignments, Year 2 1 Test -> 2 Tests (percentages unchanged, none given); p20-p22 the kinds of addition/subtraction/multiplication/division indented without bullets, part-part whole + number track/line strategies, two new number-track activities; p24, p29, p31 (x2) activities replaced with the reviewer's enhanced lists; p26 frameworks/guidelines added; p35 Basic dropped x3 + to; p36 new sub-topic 2.5.2 row."
   ],
   "subject": "Mathematics and Science",
   "level": "Early Childhood Education Teachers' Diploma",
   "year": 2026,
+  "headRuleWidth": "100%",
+  "_headRuleWidthWhy": "ROUND 1 p6-p8: Extend the line (the rule under PREFACE, ACKNOWLEDGEMENT, INTRODUCTION)",
   "coverColour": "d35400",
   "_coverColourWhy": "User, 27 Nov 2026: 'cover page should be orange'. The same orange as the two Mathematics syllabuses (d35400) so the maths family reads as one.",
   "renumberMatrix": true,
@@ -21,6 +24,80 @@
       "_why": "Typo in sub-topic 2.1.1: \"T8eaching\".",
       "pattern": "T8eaching",
       "with": "Teaching"
+    },
+    {
+      "_why": "ROUND 1 p20 (1.5.1 Addition): 'remove the dots and indent the types of addition'; strategies + 'part-part whole' and 'number track and number [line]'; a new activity before 'Analysing common errors'.",
+      "pattern": "Demonstrating addition as:\\n• Putting together\\n• Increase \\(counting on\\)\\n• Sum \\(Total\\)\\n• Demonstrating how to add by regrouping\\n• Demonstrating how to add using strategies such as ten frame, friends of ten, play money, bundles and sticks\\n• Analysing",
+      "with": "Demonstrating addition as:\n\tPutting together\n\tIncrease (counting on)\n\tSum (Total)\n• Demonstrating how to add by regrouping\n• Demonstrating how to add using strategies such as ten frame, friends of ten, part-part whole, play money, bundles, sticks, number track and number line\n• Demonstrating addition using number track, number line and number chart\n• Analysing"
+    },
+    {
+      "_why": "ROUND 1 p21 (1.5.2 Subtraction): types of subtraction indented without bullets; strategies + 'Part-part whole'; 'before this activity add … demonstrating subtraction using number track, numberline and number chart'.",
+      "pattern": "Demonstrating subtraction as:\\n• Taking away\\n• Reducing\\n• Difference\\n• Minus\\n• Reverse of addition\\n• Demonstrating how to subtract by regrouping\\n• Demonstrating how to subtract using strategies such as ten frame, friends of ten, play money, bundles and sticks\\n• Analysing",
+      "with": "Demonstrating subtraction as:\n\tTaking away\n\tReducing\n\tDifference\n\tMinus\n\tReverse of addition\n• Demonstrating how to subtract by regrouping\n• Demonstrating how to subtract using strategies such as ten frame, friends of ten, part-part whole, play money, bundles and sticks\n• Demonstrating subtraction using number track, number line and number chart\n• Analysing"
+    },
+    {
+      "_why": "ROUND 1 p21 (1.5.3 Multiplication): 'remove the bullets and indent these'.",
+      "pattern": "Demonstrating multiplication as:\\n• Repeated addition\\n• Rectangular array\\n• Cross product",
+      "with": "Demonstrating multiplication as:\n\tRepeated addition\n\tRectangular array\n\tCross product"
+    },
+    {
+      "_why": "ROUND 1 p22 (1.5.4 Division): 'remove the bullets here and indent'. The highlight ran on into 'Demonstrating division using strategies…', an activity of its own, which keeps its bullet.",
+      "pattern": "Demonstrating division as:\\n• Equal sharing\\n• Repeated subtraction\\n• Reverse of multiplication",
+      "with": "Demonstrating division as:\n\tEqual sharing\n\tRepeated subtraction\n\tReverse of multiplication"
+    },
+    {
+      "_why": "ROUND 1 p24 (1.7.2 Profit and Loss): 'replace these with the enhanced ones', as the reviewer typed them (full stops dropped, as every other activity).",
+      "pattern": "^• Identifying business opportunities\\n[\\s\\S]*[.,]?$",
+      "with": "• Exploring entrepreneurship opportunities relevant to Early Childhood Education (ECE) and local community needs\n• Identifying viable business opportunities such as producing learning materials, educational toys, children's storybooks and providing childcare services\n• Conducting simple market surveys to establish customer needs, demand, competition and pricing\n• Developing a business plan outlining business objectives, target customers, required resources, start-up capital and projected income and expenditure\n• Mobilising locally available resources and materials to establish a small-scale business\n• Establishing and managing a small-scale business project individually or collaboratively\n• Developing creative marketing strategies using posters, flyers, social media and other communication platforms\n• Practising appropriate customer care, financial management and ethical business practices\n• Maintaining simple business records of sales, purchases, income and expenditure\n• Calculating cost price, selling price, profit, loss, profit percentage and loss percentage\n• Analysing factors contributing to business profitability or losses, including pricing, production costs, competition and customer demand\n• Using ICT tools to manage business records, market products and monitor financial performance\n• Evaluating the performance and sustainability of the business and proposing strategies for improvement and growth"
+    },
+    {
+      "_why": "ROUND 1 p26 (1.9.1): 'add national numeracy framework, assessment guidelines and remedial guidelines'.",
+      "pattern": "Interpreting the curriculum framework and ECE school syllabus",
+      "with": "Interpreting the curriculum framework, ECE school syllabus, national numeracy framework, assessment guidelines and remedial guidelines"
+    },
+    {
+      "_why": "ROUND 1 p29 (1.11.3 Weight and Mass): 'replace this with these enhanced ones'.",
+      "pattern": "^• Practicing weighing using simple balances[.,]?$",
+      "with": "• Exploring and distinguishing between weight and mass using locally available materials and appropriate units of measurement\n• Designing and constructing simple balances using locally available materials\n• Estimating, measuring, comparing and recording masses and weights of objects using appropriate balances\n• Investigating the relationship between size and mass of objects to identify and address common misconceptions\n• Designing and demonstrating age-appropriate, play-based learning and assessment activities for teaching weight and mass in ECE using real-life situations"
+    },
+    {
+      "_why": "ROUND 1 p31 (1.12.4 Data Presentation): 'replace this with these ones shared'.",
+      "pattern": "^• Making graphs using pictures, objects, a and digital tools[.,]?$",
+      "with": "• Exploring pictographs, object graphs and simple bar charts using real-life situations\n• Collecting, sorting and organising data using locally available objects, pictures and everyday experiences\n• Constructing and interpreting object graphs, pictographs and simple bar charts using appropriate scales, symbols and labels\n• Using locally available materials and digital tools to develop appropriate resources for teaching data presentation\n• Designing and demonstrating age-appropriate, play-based learning and assessment activities for developing data presentation and interpretation competences in ECE learners"
+    },
+    {
+      "_why": "ROUND 1 p31 (1.12.6 Teaching Statistics): 'replace these with these'.",
+      "pattern": "^• Teaching peers,?\\n• Preparing lessons and classroom simulations[.,]?$",
+      "with": "• Exploring child-friendly approaches for introducing data handling concepts through play, storytelling, games and real-life experiences\n• Developing age-appropriate teaching and learning materials using locally available resources and digital tools\n• Preparing activity-based lessons involving collecting, sorting, classifying, presenting and interpreting data\n• Demonstrating appropriate pedagogical strategies for teaching data handling through peer teaching, microteaching and classroom simulations\n• Designing formative assessment activities to identify learners’ misconceptions, assess competences and provide appropriate support in data handling"
+    },
+    {
+      "_why": "ROUND 1 p35 (2.3.1): 'delete the word Basic' (sub-topic, competence, expected standard); 'add the word to' in the competence.",
+      "pattern": "Basic Scientific Inquiry",
+      "with": "Scientific Inquiry"
+    },
+    {
+      "_why": "ROUND 1 p35 (2.3.1.1): 'delete the word basic'; 'add the word to so that it can read to the immediate'.",
+      "pattern": "Apply basic scientific inquiry skills the immediate environment",
+      "with": "Apply scientific inquiry skills to the immediate environment"
+    },
+    {
+      "_why": "ROUND 1 p35 (2.3.1 expected standard): 'delete the word basic'.",
+      "pattern": "^Basic scientific inquiry skills applied",
+      "with": "Scientific inquiry skills applied"
+    }
+  ],
+  "insertRow": [
+    {
+      "_why": "ROUND 1 p36: 'Add 2.5.2 Analysis of mathematics syllabus and textbooks', competence '2.5.2.1 Analyse the school textbooks', the activities and expected standard as the reviewer typed them ('School text books analysed approprietely' spelt right). (The competence is typed 2.3.1.1 in the manuscript; renumberMatrix makes it 2.5.1.1.)",
+      "startsWith": "2.3.1.1 Analyse School",
+      "after": true,
+      "cells": [
+        "",
+        "2.5.2 Analysis of Mathematics Syllabus and Textbooks",
+        "2.5.2.1 Analyse the school textbooks",
+        "• Exploring the qualities of a good textbook, including accuracy, relevance, age-appropriateness, inclusivity, organisation and curriculum alignment\n• Distinguishing between different types of resource books, including course books, prescribed textbooks, recommended textbooks and reference books\n• Evaluating textbooks and supplementary materials for their suitability in teaching Mathematics and Science at ECE level\n• Selecting appropriate resource books that support play-based, inquiry-based and competence-based learning\n• Demonstrating effective use of textbooks and other resource books in lesson planning, classroom instruction and assessment",
+        "School textbooks analysed appropriately"
+      ]
     }
   ],
   "_tocGapWhy": "The contents ran three lines (2.4, 2.5, References) onto a page of its own; closed up.",
@@ -49,7 +126,7 @@
               {
                 "marker": "",
                 "cells": [
-                  "Assignment",
+                  "Assignments",
                   "5%"
                 ]
               },
@@ -95,7 +172,7 @@
               {
                 "marker": "",
                 "cells": [
-                  "1 Assignment",
+                  "2 Assignments",
                   "5%"
                 ]
               },
@@ -138,14 +215,14 @@
               {
                 "marker": "",
                 "cells": [
-                  "1 Assignment",
+                  "2 Assignments",
                   "5%"
                 ]
               },
               {
                 "marker": "",
                 "cells": [
-                  "1 Test",
+                  "2 Tests",
                   "20%"
                 ]
               },
@@ -189,14 +266,6 @@
       "startsWith": "1.4.2.1"
     },
     {
-      "_why": "Split at the page foot, row 1.5.2 (Subtraction) carried its last bullets overleaf. Kept whole.",
-      "startsWith": "1.5.2.1"
-    },
-    {
-      "_why": "Split at the page foot, row 1.5.4 (Division) carried its last bullets overleaf. Kept whole.",
-      "startsWith": "1.5.4.1"
-    },
-    {
       "_why": "Split at the page foot, row 1.6.2 (Separating Mixtures) carried its last bullets overleaf. Kept whole.",
       "startsWith": "1.6.2.1"
     },
@@ -207,6 +276,22 @@
     {
       "_why": "Split at the page foot, row 1.11.4 (Area and Volume) carried the end of its activities overleaf. Kept whole.",
       "startsWith": "1.11.4.1"
+    },
+    {
+      "_why": "ROUND 1 (wider Year 1 activities column): split at the page foot, row 1.11.2 (Length and Distance) left half its competence and one activity behind. Kept whole.",
+      "startsWith": "1.11.2.1"
+    },
+    {
+      "_why": "ROUND 1: the replaced 1.12.6 activities carried two lines overleaf. Kept whole.",
+      "startsWith": "1.12.6.1"
+    },
+    {
+      "_why": "ROUND 1: the new 2.5.2 row left its last three activities on a page of their own. Kept whole.",
+      "startsWith": "2.5.2.1"
+    },
+    {
+      "_why": "ROUND 1: row 1.7.5 Savings carried its last two activities overleaf. Kept whole.",
+      "startsWith": "1.7.5.1"
     }
   ],
   "tableWidths": [
@@ -220,6 +305,34 @@
         62,
         45
       ]
+    },
+    {
+      "_why": "ROUND 1: the reviewer's longer activity lists (1.7.2 Profit and Loss runs to thirteen) ran a row over most of three pages in the narrow activities column; the Year 1 matrix takes the Year 2 widths, so the two matrices match.",
+      "startsWith": "1.1.1.1",
+      "widths": [
+        40,
+        40,
+        40,
+        62,
+        45
+      ]
+    }
+  ],
+  "splitRow": [
+    {
+      "_why": "ROUND 1 (wider Year 1 activities column): row 1.5.2 Subtraction ran one activity (two lines) overleaf; kept whole, it left the Addition page half empty. Cut before the regrouping activity instead.",
+      "startsWith": "1.5.2.1",
+      "at": "Demonstrating how to subtract by regrouping"
+    },
+    {
+      "_why": "ROUND 1: kept whole, row 1.5.4 Division left page 9 a third empty; split freely it ran one activity overleaf. Cut before its last two activities.",
+      "startsWith": "1.5.4.1",
+      "at": "Demonstrating division using strategies"
+    },
+    {
+      "_why": "ROUND 1: the replaced 1.7.2 Profit and Loss list (thirteen activities) is taller than a page; cut before Maintaining simple business records so it fills page 11 and the rest heads page 12.",
+      "startsWith": "1.7.2.1",
+      "at": "Maintaining simple business records"
     }
   ]
 }

@@ -1743,7 +1743,9 @@ function applyOverrides(blocks, ov) {
             };
             const row = Array.isArray(ir.cells) ? ir.cells.map(cellOf)
               : [{ text: String(ir.text || ""), imgs: [], segs: null }];
-            b.rows.splice(at, 0, row);
+            // `after: true` puts it behind the matched row instead (a sub-topic a reviewer
+            // added at the end of a topic, the matrix's last row: ECE Mathematics and Science 2.5.2)
+            b.rows.splice(ir.after ? at + 1 : at, 0, row);
             done = true;
             continue;
           }
