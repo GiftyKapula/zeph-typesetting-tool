@@ -38,7 +38,8 @@
     " ATR standard spelt out; 1.8.2 standard 'Understanding of the concept of development ...' (reviewer's line lacked 'of'/'demonstrated');",
     " 1.9.1 'Understanding of the concept of self-esteem', competence 'concept of self-esteem'; 1.9.2.1 'skills/competences'; 'HIV and AIDS'.",
     "2.3.1 (p32): 'Examining sources of wealth' joins the activities above, the work standard is deleted and the wealth standard moves up;",
-    " the 2.3.1.1 competence spans the rows (Word merges it; engine now honours vMerge in every column)."
+    " the 2.3.1.1 competence spans the rows (Word merges it; engine now honours vMerge in every column).",
+    "Round 2 follow-up (user, 4 Dec: fix the unmarked ones too): preface third trainee -> student; Key Competences 'concept of self-esteem'; Buddhism competence (Key Competences + 1.3.6.1) 'Major World Religion' as Judaism/Zoroastrianism."
   ],
   "subject": "Religious Education Content",
   "level": "Secondary Teachers' Diploma",
@@ -204,6 +205,11 @@
       "_why": "round 2: 'It is hoped' -> 'I am confident', trainee -> student",
       "from": "It is hoped that trainee teachers",
       "to": "I am confident that student teachers"
+    },
+    {
+      "_why": "round 2 follow-up: third trainee -> student",
+      "from": "The content/topic equips trainee teachers",
+      "to": "The content/topic equips student teachers"
     }
   ],
   "cellSubtext": [
@@ -251,6 +257,17 @@
       "_why": "round 2 p30",
       "from": "HIVand AIDS",
       "to": "HIV and AIDS"
+    },
+    {
+      "_why": "round 2 follow-up: Key Competences copy of the 1.9.1.1 competence",
+      "from": "Demonstrate understanding of the concept self-esteem",
+      "to": "Demonstrate understanding of the concept of self-esteem"
+    },
+    {
+      "_why": "round 2 follow-up: as Judaism (Key Competences + 1.3.6.1)",
+      "from": "Examine Buddhism as a Major Religion",
+      "to": "Examine Buddhism as a Major World Religion",
+      "all": true
     }
   ],
   "removeRow": [
