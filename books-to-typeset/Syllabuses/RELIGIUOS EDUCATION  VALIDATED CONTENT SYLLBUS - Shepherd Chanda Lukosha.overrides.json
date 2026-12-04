@@ -210,6 +210,11 @@
       "_why": "round 2 follow-up: third trainee -> student",
       "from": "The content/topic equips trainee teachers",
       "to": "The content/topic equips student teachers"
+    },
+    {
+      "_why": "round 2 follow-up (user, 4 Dec): last trainee -> student, Teaching and Learning",
+      "from": "so that trainee teachers are",
+      "to": "so that student teachers are"
     }
   ],
   "cellSubtext": [
