@@ -2406,7 +2406,9 @@
   }
   // (a sidecar `splitRow` continuation row joins the row above in every column: no rule)
   let isCont(y) = y >= 1 and y < rows.len() and rows.at(y).len() > 0 and rows.at(y).at(0).at("cont", default: false)
-  let mergeTop(x, y) = (x <= tc + 1 and y >= 1 and isEmptyCell(x, y)) or isCont(y)
+  // (an empty cell Word merged into the one above, `vm`, joins it in any column)
+  let isVm(x, y) = y >= 1 and y < rows.len() and x < rows.at(y).len() and rows.at(y).at(x).at("vm", default: false)
+  let mergeTop(x, y) = (y >= 1 and isEmptyCell(x, y) and (x <= tc + 1 or isVm(x, y))) or isCont(y)
   let sylStroke = (x, y) => {
     let lastr = rows.len() - 1
     let lastc = rows.at(0).len() - 1

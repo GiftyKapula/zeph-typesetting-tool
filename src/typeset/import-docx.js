@@ -765,6 +765,12 @@ function cellRich(tcXml) {
   const rich = segs.some((s) => s.m || s.b || s.it || s.c) ? segs : null;
   const out = { text, imgs, segs: rich };
   if (subs.length) out.subs = subs;
+  // A Word vertical-merge CONTINUATION cell (<w:vMerge/> with no val="restart" in the
+  // cell's own tcPr): Word draws it as one cell with the one above. Flag it so the
+  // syllabus matrix leaves out the rule between them in every column, not only the
+  // topic / sub-topic columns it merges by position.
+  const tcPr = (tcXml.match(/^\s*<w:tcPr>[\s\S]*?<\/w:tcPr>/) || [""])[0];
+  if (/<w:vMerge(?![^>]*w:val="restart")[^>]*\/?>/.test(tcPr)) out.vm = true;
   return out;
 }
 
