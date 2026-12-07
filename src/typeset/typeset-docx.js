@@ -7603,6 +7603,7 @@ async function typesetOne(docxPath, themeName) {
   importOpts.bareActivityBox = ov.bareActivityBox;
   importOpts.learnerActivityBox = !!ov.learnerActivityBox;
   importOpts.activityListMarkers = !!ov.activityListMarkers;
+  importOpts.cellListsOnce = !!ov.cellListsOnce;
   importOpts.textboxCaptions = ov.textboxCaptions;
   let { blocks, media, tmp, proseFixes, droppedBoxes } = await importDocx(docxPath, importOpts);
   if (!blocks.length) {
@@ -8859,6 +8860,9 @@ function normaliseQuestionMarkBold(blocks) {
   // A larger book-type line on the front cover ("LEARNER'S BOOK"), e.g. "24pt" — a
   // reviewer's "increase font size" there (Geography Form 1 LB, CDC 2026-11). Opt-in.
   if (ov.coverBooktypeSize) themeOverrides.covBooktypeSize = ov.coverBooktypeSize;
+  // `coverArt: "faith"`: the science-family cover's rosette ornament, arched picture
+  // window and diamond title rule (Religious Studies Form 5 TG). Opt-in.
+  if (ov.coverArt) themeOverrides.covArt = ov.coverArt;
   // Activity box titles at a set size, e.g. "12pt" (CDC "reduce font size to 12" on the
   // Geography Form 4 TG's LEARNING ACTIVITY titles). Opt-in; other boxes keep theirs.
   if (ov.activityTitleSize) themeOverrides.activityTitleSize = ov.activityTitleSize;
