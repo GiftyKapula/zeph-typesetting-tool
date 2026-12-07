@@ -532,7 +532,13 @@ function emit(blocks) {
         // List of Tables line needs the same marker (ICT Form 3 LB: Table 3.3.1.1 fell back to
         // the manuscript's page 67 while it printed on 71).
         const tblcap = capOfTable(plain) || (nextIsImg && /^table\s*\d+(?:\.\d+)*\s*:/i.test(plain) && plain.length <= 120);
-        const pm0 = tblcap ? `#capmark(${S(plain)})` + p : p;
+        // A caption written UNDER its table (Religious Studies Form 5 LB) needs the marker
+        // too, or its List of Tables line prints no page. Only the marker: it is not made
+        // sticky, since that would pull it onto whatever follows rather than its table.
+        const prevB = blocks[bi - 1];
+        const tblcapBelow = !tblcap && prevB && prevB.t === "table"
+          && /^table\s*\d+(?:\.\d+)*\s*:/i.test(plain) && plain.length <= 120;
+        const pm0 = tblcap || tblcapBelow ? `#capmark(${S(plain)})` + p : p;
         // a short note that must not be split over a page turn (insertBlocks `keep`)
         const pm = b.keepWhole ? `#block(breakable: false)[${pm0.trim()}]\n` : pm0;
         out += (b.stickyNext || tblcap || capOpener(plain) || (nextIsImg && FIGLABEL.test(plain) && plain.length > 0 && plain.length <= 60)) ? stickyWrap(pm) : pm;
@@ -8195,6 +8201,18 @@ function normaliseQuestionMarkBold(blocks) {
   // The author's hand-typed LIST OF FIGURES/TABLES, reconciled against the captions the
   // book actually carries. Runs here, after reorderBackmatter has put the back matter into
   // its final order, so the entries are matched against the finished block list.
+  // First: a "Figure N: …" caption the author typed in a Heading style straight under an
+  // uncaptioned picture printed as a large bold heading and left no page marker, so its
+  // List of Figures line had no page (Religious Studies Form 5 LB, Figure 56). Make it
+  // the picture's caption.
+  for (let i = blocks.length - 1; i > 0; i--) {
+    const b = blocks[i], im = blocks[i - 1];
+    if (!b || !/^(head|label|h[123])$/.test(b.t) || !im || im.t !== "image" || im.caption) continue;
+    const t = (blockPlain(b) || "").trim();
+    if (!/^(Figure|Fig\.?)\s*\d+(?:\.\d+)*\s*:\s*\S/i.test(t) || t.length > 160) continue;
+    im.caption = t;
+    blocks.splice(i, 1);
+  }
   reconcileCaptionLists(blocks);
 
   // Primary Learner's Books drop the teacher/curriculum scaffolding (Sub-Topics,
@@ -8672,6 +8690,25 @@ function normaliseQuestionMarkBold(blocks) {
   // then deepening faint line-art diagrams (photos/crisp diagrams/cut-outs unchanged).
   // Falls back to a plain copy when neither applies or `canvas` isn't available.
   let enhanced = 0, cropped = 0, rotated = 0, emfConv = 0, dewatermarked = 0;
+  // A genuine VECTOR EMF (no bitmap inside — e.g. a Word box of text pasted as a
+  // picture) is drawn by LibreOffice when it is installed. If that fails too, the
+  // picture's blocks are dropped below — a reference to a file that was never written
+  // used to fail the whole Typst compile ("file not found … imp_imageN.png").
+  const emfLost = new Set();
+  const emfViaSoffice = (src) => {
+    const cands = [process.env.SOFFICE, "soffice",
+      "C:\\Program Files\\LibreOffice\\program\\soffice.exe", "/usr/bin/soffice",
+      "/Applications/LibreOffice.app/Contents/MacOS/soffice"].filter(Boolean);
+    const out = fs.mkdtempSync(path.join(os.tmpdir(), "emf-"));
+    for (const exe of cands) {
+      try {
+        require("child_process").execFileSync(exe, ["--headless", "--convert-to", "png", "--outdir", out, src], { stdio: "ignore", timeout: 120000 });
+        const f = path.join(out, path.basename(src).replace(/\.emf$/i, ".png"));
+        if (fs.existsSync(f)) return fs.readFileSync(f);
+      } catch (_) { /* try the next location */ }
+    }
+    return null;
+  };
   for (const m of media) {
     const dest = path.join(mediaDir, m.name);
     try {
@@ -8680,8 +8717,9 @@ function normaliseQuestionMarkBold(blocks) {
       // instead of being dropped (Typst can't read EMF). If it's genuine vector art
       // with no embedded bitmap, emfToPng returns null and the image is skipped.
       if (m.emf) {
-        const png = emfToPng(fs.readFileSync(m.src));
+        const png = emfToPng(fs.readFileSync(m.src)) || emfViaSoffice(m.src);
         if (png) { fs.writeFileSync(dest, png); emfConv++; wrote = true; }
+        else emfLost.add(m.name);
       // A picture the author turned in Word (a sideways phone photo of a poster, say):
       // bake the turn in, since the stored bytes are still in the original orientation.
       // rotateImage does the crop itself, in the right order.
@@ -8703,6 +8741,20 @@ function normaliseQuestionMarkBold(blocks) {
         }
       }
     } catch (e) { /* skip missing */ }
+  }
+  if (emfLost.size) {
+    const seen = new Set();
+    (function dropRefs(x) {
+      if (!x || typeof x !== "object" || seen.has(x)) return;
+      seen.add(x);
+      if (Array.isArray(x)) {
+        for (let i = x.length - 1; i >= 0; i--) if (x[i] && x[i].t === "image" && emfLost.has(x[i].file)) x.splice(i, 1);
+        for (const v of x) dropRefs(v);
+        return;
+      }
+      for (const k of Object.keys(x)) if (x[k] && typeof x[k] === "object") dropRefs(x[k]);
+    })(blocks);
+    console.warn(`!  ${emfLost.size} vector EMF picture(s) could not be converted and were LEFT OUT: ${[...emfLost].join(", ")} — retype them (insertBlocks) or supply a PNG via \`images\``);
   }
   // ---- re-encode the staged copies for embedding ----------------------------
   // The pictures the book is BUILT from stay exactly as they are on disk: print

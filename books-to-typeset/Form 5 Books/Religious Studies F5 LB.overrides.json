@@ -1,0 +1,164 @@
+{
+  "//subject": "The manuscript title page, Foreword and Preface say RELIGIOUS STUDIES (the Advanced Level subject); the religious theme default is the Form 1-4 name Religious Education.",
+  "subject": "Religious Studies",
+  "//insertBlocks": "Learning Activity 5.8.5.1 is pasted into the manuscript as a picture of text (word/media/image67.emf, vector, no bitmap inside). Retyped word for word as a real boxed activity, built like 5.8.3.1 (italic numbered items).",
+  "insertBlocks": [
+    {
+      "before": "imp_image67",
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "activity",
+            "title": "LEARNING ACTIVITY 5.8.5.1: Violation of Human Rights as a social problem",
+            "body": [
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Group Discussion: In groups, learners discuss common forms of human rights violations in Africa and Zambia, such as discrimination, gender-based violence, child abuse, political violence, torture and denial of access to basic services. Each group presents its findings to the class. ",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "plain": "Group Discussion: In groups, learners discuss common forms of human rights violations in Africa and Zambia, such as discrimination, gender-based violence, child abuse, political violence, torture and denial of access to basic services. Each group presents its findings to the class.",
+                "isList": true,
+                "numId": "ins_5851",
+                "lvl": 0,
+                "marker": "1."
+              },
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Case Study Analysis: Groups analyse a case involving violation of human rights in Zambia and identify the rights violated, causes, effects on victims and possible solutions. ",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "plain": "Case Study Analysis: Groups analyse a case involving violation of human rights in Zambia and identify the rights violated, causes, effects on victims and possible solutions.",
+                "isList": true,
+                "numId": "ins_5851",
+                "lvl": 0,
+                "marker": "2."
+              },
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Role Play: Learners act out a situation involving a human rights violation, such as discrimination or gender-based violence. After the presentation, the class discusses how the situation could be resolved while protecting the rights of those involved. ",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "plain": "Role Play: Learners act out a situation involving a human rights violation, such as discrimination or gender-based violence. After the presentation, the class discusses how the situation could be resolved while protecting the rights of those involved.",
+                "isList": true,
+                "numId": "ins_5851",
+                "lvl": 0,
+                "marker": "3."
+              },
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Research and Presentation: Groups research the role of institutions such as the Human Rights Commission, courts, religious organisations and civil society organisations in protecting human rights in Zambia. Each group presents its findings. ",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "plain": "Research and Presentation: Groups research the role of institutions such as the Human Rights Commission, courts, religious organisations and civil society organisations in protecting human rights in Zambia. Each group presents its findings.",
+                "isList": true,
+                "numId": "ins_5851",
+                "lvl": 0,
+                "marker": "4."
+              },
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Short Essay: Each learner writes a short essay explaining three major causes of human rights violations in Africa and Zambia and suggests ways of addressing them. ",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "plain": "Short Essay: Each learner writes a short essay explaining three major causes of human rights violations in Africa and Zambia and suggests ways of addressing them.",
+                "isList": true,
+                "numId": "ins_5851",
+                "lvl": 0,
+                "marker": "5."
+              },
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Rights Identification Exercise: Learners identify five human rights that are commonly violated in their communities and explain the possible effects of each violation on individuals, families and communities. ",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "plain": "Rights Identification Exercise: Learners identify five human rights that are commonly violated in their communities and explain the possible effects of each violation on individuals, families and communities.",
+                "isList": true,
+                "numId": "ins_5851",
+                "lvl": 0,
+                "marker": "6."
+              },
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Reflection Activity: Each learner reflects on the question: “What can I personally do to promote and protect human rights in my school and community?” Learners write down at least five practical actions. ",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "plain": "Reflection Activity: Each learner reflects on the question: “What can I personally do to promote and protect human rights in my school and community?” Learners write down at least five practical actions.",
+                "isList": true,
+                "numId": "ins_5851",
+                "lvl": 0,
+                "marker": "7."
+              },
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Poster or Awareness Message: Each learner prepares a poster, slogan or short awareness message encouraging people to respect human rights and report violations through appropriate authorities and institutions. ",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "plain": "Poster or Awareness Message: Each learner prepares a poster, slogan or short awareness message encouraging people to respect human rights and report violations through appropriate authorities and institutions.",
+                "isList": true,
+                "numId": "ins_5851",
+                "lvl": 0,
+                "marker": "8."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "//images": "image1 is the author mock-up cover (RELIGIOUS EDUCATION title, CDC seal, FORM 5 badge, slogan, author name baked in). Cover hero = word-free crop x522 y592 564x361 (river, beads, mosque), Real-ESRGAN x4, 1800 px.",
+  "images": {
+    "image1.png": {
+      "src": "Religious Studies F5 LB-art/cover-hero.png"
+    }
+  },
+  "//remove": "The manuscript APPENDICES heading holds only the List of Figures/Tables, which the engine sets as their own sections; the heading was left on an empty page.",
+  "remove": [
+    "APPENDICES"
+  ],
+  "//backmatterSpacing": "REFERENCES ran one entry (2 lines) onto a page of its own, and the GLOSSARY left two entries alone on its last page.",
+  "backmatterSpacing": {
+    "leading": "0.55em",
+    "spacing": "0.6em"
+  }
+}
