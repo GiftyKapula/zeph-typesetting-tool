@@ -1,0 +1,66 @@
+{
+  "//": "Art spec for `node tools/genimage.js`. Remakes of the manuscript pictures that are too small to upscale cleanly (148-330 px originals printing at 34-84 DPI) or carry a stock-library watermark (Shutterstock, Alamy, Getty). Each prompt keeps the picture's caption and teaching point. Learners in this book are Form 5: about 17 to 19 years old. Any picture with more than three people shows one person with albinism, one wheelchair user and one with a hearing aid.",
+  "figures": {
+    "image3.jpeg": {
+      "aspect": "landscape",
+      "//": "Figure 1: Learners and teacher discussing academic writing skills. Original 258x148 cartoon with a Shutterstock watermark.",
+      "prompt": "A Zambian secondary school classroom. A female teacher sits with six Form 5 learners (aged about 17 to 19, in school uniform) around a table, discussing academic writing. Open exercise books, printed essay drafts with handwritten corrections, a laptop and a dictionary are on the table. One learner points to a paragraph while the others listen and take notes. Among the learners: one learner with albinism, one learner in a wheelchair at the table, and one learner wearing a visible hearing aid. Warm daylight from the windows."
+    },
+    "image4.jpeg": {
+      "aspect": "landscape",
+      "//": "Figure 2: Learners practising academic writing skills. Original 188x148 photo.",
+      "prompt": "Close view of two Zambian Form 5 learners (aged about 17 to 19, in school uniform) writing essays at their desks in a classroom. In front, a girl writes carefully in an exercise book, a pen in her hand and a textbook open beside her; next to her, a boy wearing a visible hearing aid drafts his own work. Focused, calm, natural light."
+    },
+    "image27.jpeg": {
+      "aspect": "landscape",
+      "//": "Figure 25: Rituals being performed in African Traditional Religion. Original 220x148 with a title burnt in.",
+      "prompt": "A respectful scene of a ritual in African Traditional Religion in a Zambian village: an elder woman and several men and women kneel around a clay pot and calabashes, offering millet and pouring a libation on the ground beneath a large tree at the family shrine, at dusk. Dignified and solemn, not exotic. Among the people: one with albinism, one person in a wheelchair, and one wearing a visible hearing aid, all taking part."
+    },
+    "image34.jpeg": {
+      "aspect": "portrait",
+      "//": "Figure 32: The influence of Christianity and Islam on Africa. Original 183x275, a TV-channel poster with lettering and a credit.",
+      "prompt": "A split composition with no people: on the left, an ancient rock-hewn Ethiopian Orthodox church carved into red stone, with a simple cross; on the right, an old East African coastal mosque of white coral stone with a minaret, a wooden dhow on the sea behind it. The two halves meet under one sky over the African continent, suggesting how Christianity and Islam both came into Africa early in their history."
+    },
+    "image36.jpeg": {
+      "aspect": "landscape",
+      "//": "Figure 34: Challenges facing African Traditional Religion. Original 240x148 stock concept photo.",
+      "prompt": "An elderly Zambian traditional custodian, a man in a simple chitenge cloth wrap, stands thoughtfully at the edge of a widening crack in the ground. On his side: a small village shrine under a sacred tree. Across the gap: a modern town with a church spire, a mosque, a mobile phone mast and young people looking at their phones. The image expresses the pressures of modern change on traditional religion. Soft evening light."
+    },
+    "image39.jpeg": {
+      "aspect": "square",
+      "setting": "A busy public square in Lusaka where people of many backgrounds meet.",
+      "//": "Figure 37: Diversity of human identity. Original 204x192 cartoon.",
+      "prompt": "A crowd of about twelve people of many identities standing together, facing the viewer: Zambians of different ethnic groups, a South Asian woman in a sari, an East Asian man, a European woman, a Muslim woman in a hijab, a Sikh man in a turban, an elderly man with a walking stick, teenagers in school uniform, a mother with a baby. Among them: one young person with albinism, one person in a wheelchair, and one person wearing a visible hearing aid. Friendly, relaxed expressions; varied clothing and ages."
+    },
+    "image48.jpeg": {
+      "aspect": "landscape",
+      "setting": "India. The person, clothing and surroundings should read as Indian.",
+      "//": "Figure 46: A Hindu Studying Scriptures. Original 211x148 with an Alamy watermark.",
+      "prompt": "An elderly Hindu man with a white beard and an orange turban sits outdoors reading an old bound copy of a Hindu scripture held open in both hands, absorbed in study. Soft green background of a garden, warm light. He wears a visible hearing aid."
+    },
+    "image49.jpeg": {
+      "aspect": "landscape",
+      "setting": "India. The people, clothing and surroundings should read as Indian.",
+      "//": "Figure 47: Analysing Hindu beliefs and teachings through scriptures. Original 260x148.",
+      "prompt": "On the stone steps of a river ghat in India in the early morning, a Hindu teacher in a saffron shawl sits cross-legged with an open scripture on a low wooden book-stand, explaining a verse to a young woman and a young man who follow in their own copies and take notes. A small brass oil lamp and marigold flowers beside them; the river and temple towers softly in the background. The young woman uses a wheelchair."
+    },
+    "image53.jpeg": {
+      "aspect": "portrait",
+      "historical": true,
+      "setting": "Ancient Persia (Iran), about 3,000 years ago.",
+      "//": "Figure 51: Zarathustra Spitama (Zoroaster) founder of Zoroastrianism. Original 148x148 photo of a painting.",
+      "prompt": "A traditional, dignified portrait of the prophet Zarathustra (Zoroaster), founder of Zoroastrianism, as he is conventionally depicted: a tall bearded man in flowing white robes and a white head covering, raising his right hand with one finger pointing upward, holding a staff in his left hand, a small sacred fire burning in a stone fire altar beside him, mountains of ancient Iran behind under a clear sky."
+    },
+    "image26.jpeg": {
+      "aspect": "portrait",
+      "setting": "Places of worship from around the world, each true to its own tradition.",
+      "//": "Figure 24: Western and Eastern Religions. Replaces, on the user's instruction (7 Dec 2026), a 399x501 internet meme collage (a photo of Hitler, captions such as 'FGM, Kill other Religion' and 'Private Parts Worship') that is unfit for a textbook. Shows what the section teaches: Western (Abrahamic) religions above, Eastern religions below, with equal dignity.",
+      "prompt": "A respectful two-part composition with no people, divided by a soft horizontal band of light. Upper half, the Western (Abrahamic) religions: a Christian church with a cross on its spire, a Jewish synagogue with a Star of David on its facade, and a domed mosque with a slender minaret and a crescent, standing side by side under a morning sky. Lower half, the Eastern religions: a carved Hindu temple tower (gopuram), a Buddhist stupa with prayer flags, and a Sikh gurdwara with a golden dome and white marble, beside a calm pool, under an evening sky. Both halves are equally bright, warm and dignified."
+    },
+    "image62.jpeg": {
+      "aspect": "landscape",
+      "//": "Figure 60: People marching against corruption. Original carries a Getty Images credit in the frame. Placards are left blank because the image must carry no lettering.",
+      "prompt": "Zambian citizens of all ages march peacefully along a Lusaka street against corruption, carrying blank placards and a national flag-coloured banner with no writing, past a colourful painted wall. Determined, orderly and non-violent. Among the marchers: one person with albinism, one person in a wheelchair, and one person wearing a visible hearing aid."
+    }
+  }
+}

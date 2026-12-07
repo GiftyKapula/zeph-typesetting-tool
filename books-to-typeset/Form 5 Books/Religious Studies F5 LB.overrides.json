@@ -146,10 +146,210 @@
       ]
     }
   ],
-  "//images": "image1 is the author mock-up cover (RELIGIOUS EDUCATION title, CDC seal, FORM 5 badge, slogan, author name baked in). Cover hero = word-free crop x522 y592 564x361 (river, beads, mosque), Real-ESRGAN x4, 1800 px.",
   "images": {
-    "image1.png": {
-      "src": "Religious Studies F5 LB-art/cover-hero.png"
+    "image53.jpeg": {
+      "src": "Religious Studies F5 LB-art/image53.png"
+    },
+    "image3.jpeg": {
+      "src": "Religious Studies F5 LB-art/image3.png"
+    },
+    "image4.jpeg": {
+      "src": "Religious Studies F5 LB-art/image4.png"
+    },
+    "image34.jpeg": {
+      "src": "Religious Studies F5 LB-art/image34.png"
+    },
+    "image36.jpeg": {
+      "src": "Religious Studies F5 LB-art/image36.png"
+    },
+    "image39.jpeg": {
+      "src": "Religious Studies F5 LB-art/image39.png"
+    },
+    "image48.jpeg": {
+      "src": "Religious Studies F5 LB-art/image48.png"
+    },
+    "image49.jpeg": {
+      "src": "Religious Studies F5 LB-art/image49.png"
+    },
+    "image62.jpeg": {
+      "src": "Religious Studies F5 LB-art/image62.png"
+    },
+    "image26.jpeg": {
+      "src": "Religious Studies F5 LB-art/image26.png"
+    },
+    "image27.jpeg": {
+      "src": "Religious Studies F5 LB-art/image27.png"
+    },
+    "image7.jpeg": {
+      "src": "Religious Studies F5 LB-art/image7.png"
+    },
+    "image10.jpeg": {
+      "src": "Religious Studies F5 LB-art/image10.png"
+    },
+    "image16.jpeg": {
+      "src": "Religious Studies F5 LB-art/image16.png"
+    },
+    "image17.jpeg": {
+      "src": "Religious Studies F5 LB-art/image17.png"
+    },
+    "image20.jpeg": {
+      "src": "Religious Studies F5 LB-art/image20.png"
+    },
+    "image22.jpeg": {
+      "src": "Religious Studies F5 LB-art/image22.png"
+    },
+    "image29.jpeg": {
+      "src": "Religious Studies F5 LB-art/image29.png"
+    },
+    "image31.jpeg": {
+      "src": "Religious Studies F5 LB-art/image31.png"
+    },
+    "image35.jpeg": {
+      "src": "Religious Studies F5 LB-art/image35.png"
+    },
+    "image43.jpeg": {
+      "src": "Religious Studies F5 LB-art/image43.png"
+    },
+    "image58.jpeg": {
+      "src": "Religious Studies F5 LB-art/image58.png"
+    },
+    "image59.jpeg": {
+      "src": "Religious Studies F5 LB-art/image59.png"
+    },
+    "image60.jpeg": {
+      "src": "Religious Studies F5 LB-art/image60.png"
+    },
+    "image61.jpeg": {
+      "src": "Religious Studies F5 LB-art/image61.png"
+    },
+    "image57.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image57.png"
+    },
+    "image5.jpeg": {
+      "src": "Religious Studies F5 LB-art/image5.png"
+    },
+    "image68.jpeg": {
+      "src": "Religious Studies F5 LB-art/image68.png"
+    },
+    "image18.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image18.png"
+    },
+    "image72.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image72.png"
+    },
+    "image40.png": {
+      "src": "Religious Studies F5 LB-hires/image40.png"
+    },
+    "image21.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image21.png"
+    },
+    "image52.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image52.png"
+    },
+    "image24.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image24.png"
+    },
+    "image19.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image19.png"
+    },
+    "image13.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image13.png"
+    },
+    "image14.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image14.png"
+    },
+    "image38.png": {
+      "src": "Religious Studies F5 LB-hires/image38.png"
+    },
+    "image9.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image9.png"
+    },
+    "image33.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image33.png"
+    },
+    "image37.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image37.png"
+    },
+    "image45.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image45.png"
+    },
+    "image46.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image46.png"
+    },
+    "image51.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image51.png"
+    },
+    "image55.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image55.png"
+    },
+    "image56.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image56.png"
+    },
+    "image65.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image65.png"
+    },
+    "image66.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image66.png"
+    },
+    "image69.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image69.png"
+    },
+    "image70.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image70.png"
+    },
+    "image71.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image71.png"
+    },
+    "image23.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image23.png"
+    },
+    "image15.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image15.png"
+    },
+    "image41.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image41.png"
+    },
+    "image42.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image42.png"
+    },
+    "image6.png": {
+      "src": "Religious Studies F5 LB-hires/image6.png"
+    },
+    "image50.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image50.png"
+    },
+    "image28.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image28.png"
+    },
+    "image32.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image32.png"
+    },
+    "image25.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image25.png"
+    },
+    "image12.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image12.png"
+    },
+    "image11.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image11.png"
+    },
+    "image54.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image54.png"
+    },
+    "image30.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image30.png"
+    },
+    "image64.png": {
+      "src": "Religious Studies F5 LB-hires/image64.png"
+    },
+    "image63.png": {
+      "src": "Religious Studies F5 LB-hires/image63.png"
+    },
+    "image44.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image44.png"
+    },
+    "image8.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image8.png"
     }
   },
   "//remove": "The manuscript APPENDICES heading holds only the List of Figures/Tables, which the engine sets as their own sections; the heading was left on an empty page.",
@@ -160,5 +360,9 @@
   "backmatterSpacing": {
     "leading": "0.55em",
     "spacing": "0.6em"
-  }
+  },
+  "//coverImage": "Same cover picture as the Form 5 TG (C:/z/re-f5-tg, commit e48a863): the user asked on 7 Dec for the TG cover and picture on this book too.",
+  "coverImage": "Religious Studies F5 LB-art/cover-hero.png",
+  "coverArt": "faith",
+  "//images": "Remade (genimage, see .artprompts.json): too small to upscale or stock-watermarked. Redrawn as clean graphics: image5 (summary steps), image68 (religious freedom figures). image57: Shutterstock strip cropped off. Group photos (>3 people) edited with gpt-image-2 to show a person with albinism, a wheelchair user and a hearing aid (user, 7 Dec 2026), then Real-ESRGAN to 1800 px."
 }
