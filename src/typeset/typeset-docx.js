@@ -7603,6 +7603,7 @@ async function typesetOne(docxPath, themeName) {
   importOpts.bareActivityBox = ov.bareActivityBox;
   importOpts.learnerActivityBox = !!ov.learnerActivityBox;
   importOpts.activityListMarkers = !!ov.activityListMarkers;
+  importOpts.cellListsOnce = !!ov.cellListsOnce;
   importOpts.textboxCaptions = ov.textboxCaptions;
   let { blocks, media, tmp, proseFixes, droppedBoxes } = await importDocx(docxPath, importOpts);
   if (!blocks.length) {

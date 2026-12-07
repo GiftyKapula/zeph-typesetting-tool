@@ -1,0 +1,8 @@
+{
+  "//subject": "Form 5 is the A-level subject Religious Studies: the manuscript's title page, foreword, preface and acknowledgement all say so. The theme's own subject is \"Religious Education\" (Forms 1-4), and so is the lettering on the author's mock-up cover; the text wins.",
+  "subject": "Religious Studies",
+  "//coverImage": "The manuscript's cover (word/media/image1.png, 1086x1448) is a finished mock-up with the title, CDC seal, slogan and author baked in. Word-free band only: x 380-1086, y 588-970 (Bible and rosary, river valley at sunrise, mosque); the praying learners and the woman in chitenge sit beside or under lettering. Real-ESRGAN x4 (realesrgan-x4plus, -s 4), resampled to 2400x1299 (~420 DPI on the 144 mm card).",
+  "coverImage": "Religious Studies F5 TG-art/cover-hero.png",
+  "//cellListsOnce": "The ADDITIONAL ACTIVITY in Topic 5.1 (a one-cell table the engine does not box) numbered its learning outcomes and both question lists 5-8: the cell was read twice and Word's list counters ran on. Word itself shows 1-4.",
+  "cellListsOnce": true
+}

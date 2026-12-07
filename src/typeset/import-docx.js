@@ -1155,7 +1155,26 @@ let listResolve = () => null;
 
 // Ordered content of a cell: paragraphs, images AND nested tables, in order.
 // Returns [{t:"para",…} | {t:"img",images} | {t:"table",rows}].
+// One cell is read several times over (its title sniffed, its first line peeked by
+// rowLead, then the box or table built), and every read used to run listResolve again,
+// which advances Word's per-list counters: a list in a cell read twice printed 5-8
+// instead of 1-4. The Religious Studies Form 5 TG's ADDITIONAL ACTIVITY numbered its
+// learning outcomes and both question lists that way. So a cell is resolved once and
+// later reads get a copy. Word stamps every paragraph with its own w14:paraId, so two
+// different cells never share the same XML; a file saved without those ids (an empty
+// numbered S/N cell can then repeat byte for byte down a column) is read as before.
+// Opt-in (`cellListsOnce`): five books already reviewed (Geography Form 2 LB and Form 4
+// TG, Musical Arts Form 4 TG, Agriculture Science Form 5 LB, Silozi Grade 4 LB) print
+// different list numbers with it.
+let cellBlockCache = new Map();
+let CELL_LISTS_ONCE = false;
+const everyParaHasId = (xml) => !/<w:p(?=[\s>\/])(?![^>]*\bw14:paraId=)/.test(xml);
 function cellBlocks(tcXml) {
+  if (!CELL_LISTS_ONCE || !everyParaHasId(tcXml)) return cellBlocksOnce(tcXml);
+  if (!cellBlockCache.has(tcXml)) cellBlockCache.set(tcXml, cellBlocksOnce(tcXml));
+  return structuredClone(cellBlockCache.get(tcXml));
+}
+function cellBlocksOnce(tcXml) {
   const { masked, tables } = maskTables(tcXml);
   const out = [];
   const parts = masked.match(/@@TBL\d+@@|<w:p\b[^>]*\/>|<w:p\b[^>]*>[\s\S]*?<\/w:p>/g) || [];
@@ -2734,6 +2753,8 @@ async function importDocx(docxPath, opts = {}) {
   LEARNER_ACTIVITY = !!opts.learnerActivityBox;
   ACTIVITY_LIST_MARKERS = !!opts.activityListMarkers;
   proseFixes.length = 0;            // per-book tally (see the declaration at the top)
+  cellBlockCache = new Map();       // list counters are per book, so is what they resolved
+  CELL_LISTS_ONCE = !!opts.cellListsOnce;
   droppedBoxes.length = 0;          // ditto
   ROMAN_SUB_PARTS = !!opts.romanSubParts;
   BOX_ALL_ROWS = !!opts.boxAllRows;
