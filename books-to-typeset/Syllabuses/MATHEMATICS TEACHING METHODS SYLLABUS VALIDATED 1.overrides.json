@@ -11,6 +11,7 @@
     ""
   ],
   "headRuleWidth": "fit",
+  "headRuleColour": "000000",
   "_headRuleWidthWhy": "ROUND 1: reviewer marked the 50pt rule under each top-level head as too short; run it the full text width",
   "tocGap": "5pt",
   "_tocGapWhy": "ROUND 1: the contents ran two lines (2.5, 2.6) onto a page of their own; closed up.",

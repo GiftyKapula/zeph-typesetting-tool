@@ -1308,7 +1308,7 @@
   let w = headRuleSet
   if w == none or headRuleFit { 50pt } else if w.ends-with("%") { float(w.slice(0, -1)) * 1% } else { float(w.slice(0, -2)) * 1pt }
 }
-// a head over its accent rule; with "fit" the rule is as long as the head's widest line
+// a head over its accent rule (coloured `headRuleColour` when set); with "fit" the rule is as long as the head's widest line
 #let headWithRule(title, rule, w, h) = {
   if headRuleFit {
     layout(size => {
@@ -1326,7 +1326,7 @@
 #let tableofcontents() = {
   pagebreak(weak: true)
   block(breakable: false)[
-    #headWithRule(text(fill: T.primary, size: 20pt, weight: "bold")[#T.toctitle], iaccent, if headRuleSet == none { 60pt } else { headRuleWidth }, 3pt)]
+    #headWithRule(text(fill: T.primary, size: 20pt, weight: "bold")[#T.toctitle], T.at("headRuleColour", default: iaccent), if headRuleSet == none { 60pt } else { headRuleWidth }, 3pt)]
   v(8pt)
   set par(leading: 0.9em)
   let tgap = T.at("tocGap", default: 10pt)
@@ -1859,7 +1859,7 @@
   } else {
     v(9pt, weak: true)
     block(breakable: false)[
-      #headWithRule(text(fill: T.primary, size: hm(16pt), weight: "bold")[#t], T.accent, headRuleWidth, 2.5pt)]
+      #headWithRule(text(fill: T.primary, size: hm(16pt), weight: "bold")[#t], T.at("headRuleColour", default: T.accent), headRuleWidth, 2.5pt)]
     v(6pt)
   }
 }

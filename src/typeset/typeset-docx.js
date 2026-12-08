@@ -7293,6 +7293,7 @@ function normaliseQuestionMarkBold(blocks) {
   // …and the accent rule under a syllabus's top-level heads (PREFACE, ACKNOWLEDGEMENT…),
   // 50pt by default: a reviewer who reads it as too short gets it longer ("100%" = text width).
   if (ov.headRuleWidth !== undefined) themeOverrides.headRuleWidth = String(ov.headRuleWidth);
+  if (ov.headRuleColour) themeOverrides.headRuleColour = String(ov.headRuleColour).replace(/^#/, "");
   // A syllabus over 112 pages gets a cover spine sized from its page count; a printer's
   // exact width (in mm) replaces that figure.
   if (typeof ov.spineWidth === "number") themeOverrides.spineWidth = ov.spineWidth;

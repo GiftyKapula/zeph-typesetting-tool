@@ -438,6 +438,7 @@ off, so a change only touches the books that opt in. Keys:
 | `tocDepth` | how many heading levels the table of contents lists (default 2: top-level + one sub-level) |
 | `tocGap` | space above each top-level contents entry (default `"10pt"`) — close it up (`"6pt"`) when the contents runs one line onto a page of its own |
 | `headRuleWidth` | syllabus family: width of the accent rule under a top-level head (PREFACE, ACKNOWLEDGEMENT, INTRODUCTION…), default `"50pt"`; `"100%"` runs it the full text width; `"fit"` makes it exactly as long as the heading's own words (also the contents title). The maths syllabuses use `"fit"` (reviewer, 8 Dec: the line should just cover the heading's name) |
+| `headRuleColour` | syllabus family: colour of that rule (and the contents-title rule), hex like `"000000"`; default the theme accent (grey on the generic syllabus theme). The maths syllabuses use black (8 Dec: "lines are not very black") |
 | `tocUnitsOnly` | `false` also lists front/back matter (Authors, Foreword, References, …) in the TOC, not just units/topics |
 
 **Lists / questions / tables**
