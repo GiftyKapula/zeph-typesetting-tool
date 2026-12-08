@@ -422,7 +422,7 @@ function themeTypst(theme, overrides = {}) {
   font: "${t.font}", bodyFont: "${t.bodyFont || t.font}", displayFont: "${t.displayFont || t.font}", handFont: "${t.handFont || "Bradley Hand ITC"}", variant: "${t.variant}",
   paper: "${t.paper || "a4"}", landscape: ${t.landscape ? "true" : "false"}, bodySize: ${t.bodySize || "12pt"}, hMain: ${t.hMain || "none"}, hSub: ${t.hSub || "none"}, ink: ${c(t.ink)}, motif: ${q(t.motif || "atom")},
   year: ${q(t.year || "")}, covBand: ${c(t.covBand || t.signature || t.primary)}, covText: ${c(t.covText || "ffffff")}, covTitle: ${c(t.covTitle || t.primary)}, matHeader: ${c(t.matHeader || "d9d9d9")},
-  subject: ${q(t.subject)}, eyebrow: ${q(t.eyebrow || "Secondary Education Ordinary Level")}, tagline: ${q(t.tagline)}, tab: ${q(t.tab)}, toctitle: ${q(t.toctitle || "Table of Contents")}, hyphenate: ${t.hyphenate === false ? "false" : "true"}, boxStripe: ${t.boxStripe === false ? "false" : "true"}, capSize: ${t.capSize || "none"},
+  subject: ${q(t.subject)}, eyebrow: ${q(t.eyebrow || "Secondary Education Ordinary Level")}, tagline: ${q(t.tagline)}, tab: ${q(t.tab)}, toctitle: ${q(t.toctitle || "Table of Contents")}, hyphenate: ${t.hyphenate === false ? "false" : "true"}, justify: ${t.justify === false ? "false" : "true"}, boxStripe: ${t.boxStripe === false ? "false" : "true"}, capSize: ${t.capSize || "none"},
 
   authorsWord: ${q(t.authorsWord || "")}, printedBy: ${q(t.printedBy || "")}, titleAgeLine: ${q(t.titleAgeLine || "")},
   hdrleft: ${q(t.hdrleft)}, hdrtab: ${q(t.hdrtab || t.tab)},
@@ -430,9 +430,9 @@ function themeTypst(theme, overrides = {}) {
   primary: ${c(t.primary)}, primary2: ${c(t.primary2)}, accent: ${c(t.accent)}, cyan: ${c(t.cyan || t.primary2)}, signature: ${c(t.signature || t.primary)},
   covPrimary: ${c(t.covPrimary || t.primary)}, covPrimary2: ${c(t.covPrimary2 || t.primary2)}, covAccent: ${c(t.covAccent || t.accent)}, covSignature: ${c(t.covSignature || t.signature || t.primary)}, covCyan: ${c(t.covCyan || t.cyan || t.primary2)}, covInk: ${c(t.covInk || t.ink)}, covRulec: ${c(t.covRulec || t.rulec)},
   rulec: ${c(t.rulec)}, zebra: ${c(t.zebra)}, yellow: ${c(t.yellow)},
-  tocUnitsOnly: ${t.tocUnitsOnly ? "true" : "false"}, coverStyle: ${q(t.coverStyle || "")}, boxStyle: ${q(t.boxStyle || "")}, tocDepth: ${t.tocDepth || 2}, mono: ${t.mono ? "true" : "false"},
+  tocUnitsOnly: ${t.tocUnitsOnly ? "true" : "false"}, coverStyle: ${q(t.coverStyle || "")}, boxStyle: ${q(t.boxStyle || "")}, tocDepth: ${t.tocDepth || 2}, mono: ${t.mono ? "true" : "false"}, coverTech: ${t.coverTech ? "true" : "false"},
   ${t.tableSize ? `tableSize: ${t.tableSize},\n  ` : ""}
-  ${t.qgap ? `qgap: ${t.qgap},\n  ` : ""}${t.keepBoxMm ? `keepBoxMm: ${t.keepBoxMm},\n  ` : ""}${t.keepBoxesWhole ? `keepBoxesWhole: true,\n  ` : ""}${t.keepTableMm ? `keepTableMm: ${t.keepTableMm},\n  ` : ""}${t.tocGap ? `tocGap: ${t.tocGap},\n  ` : ""}act: ${box(t.act)}, ex: ${box(t.ex)}, kp: ${box(t.kp)}, fact: ${box(t.fact)}, asmt: ${box(t.asmt)},
+  ${t.qgap ? `qgap: ${t.qgap},\n  ` : ""}${t.keepBoxMm ? `keepBoxMm: ${t.keepBoxMm},\n  ` : ""}${t.keepBoxesWhole ? `keepBoxesWhole: true,\n  ` : ""}${t.keepTableMm ? `keepTableMm: ${t.keepTableMm},\n  ` : ""}${t.tocGap ? `tocGap: ${t.tocGap},\n  ` : ""}act: ${box(t.act)}, ex: ${box(t.ex)}, kp: ${box(t.kp)}, fact: ${box(t.fact)}, asmt: ${box(t.asmt)}, alt: ${box(t.alt || t.fact || t.act)},
 )\n`;
 }
 
@@ -491,4 +491,18 @@ function tgCoverSignature(theme) {
   return hslToHex(hu, s, target);
 }
 
-module.exports = { THEMES, autoTheme, themeTypst, tgCoverSignature };
+// A book's own colours (sidecar "palette"): { primary, primary2, accent, cyan, signature }
+// re-derive everything zeph() derives from them; "act" / "ex" / "alt" ({ fill, border,
+// title }) set a box outright. Keys left out keep the theme's own.
+function paletteColours(theme, p) {
+  const primary = p.primary || theme.primary, primary2 = p.primary2 || theme.primary2;
+  const cyan = p.cyan || theme.cyan || primary2;
+  const o = { primary, primary2, cyan, accent: p.accent || theme.accent, signature: p.signature || p.primary || theme.signature,
+    rulec: tint(primary, 0.78), zebra: tint(primary, 0.93),
+    act: { fill: tint(primary, 0.9), border: primary2, title: primary },
+    ex: { fill: tint(cyan, 0.9), border: cyan, title: primary } };
+  for (const k of ["act", "ex", "alt"]) if (p[k]) o[k] = { ...(o[k] || theme[k] || {}), ...p[k] };
+  return o;
+}
+
+module.exports = { THEMES, autoTheme, themeTypst, tgCoverSignature, paletteColours };

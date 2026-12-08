@@ -12,7 +12,7 @@ const path = require("path");
 const os = require("os");
 const { NodeCompiler } = require("@myriaddreamin/typst-ts-node-compiler");
 const { importDocx } = require("./import-docx.js");
-const { THEMES, autoTheme, themeTypst, tgCoverSignature } = require("./themes.js");
+const { THEMES, autoTheme, themeTypst, tgCoverSignature, paletteColours } = require("./themes.js");
 const { enhanceLineArt, cropImage, rotateImage, emfToPng } = require("./image-enhance.js");
 const { pngDamaged, placeholderPng } = require("./png-check.js");
 const LEXI = require("./lexicon/index.js");
@@ -27,7 +27,7 @@ const OUTPUT_DIR = process.env.ZEPH_OUTPUT_DIR ? path.resolve(process.env.ZEPH_O
 const { S, emit } = require("./emit.js");
 const { deriveTitle, titleCase, titleCaseGrade, isTeacherBookName, eduLevelFor } = require("./naming.js");
 const { blockPlain, setBlockText } = require("./blocktext.js");
-const { applyOverrides } = require("./overrides.js");
+const { applyOverrides, oneActivityPerBox } = require("./overrides.js");
 const { boxifyActivities, dedupeAdjacentHeadings, fixStrayBodyH1s, stripEditorialComments, clearStrayRed, clearAllInlineColor, boldSafetyAndSteps, normaliseLessonBanners, normaliseUnitHeads, forceUnitThemes, uniformBoxLabelCase, keepNumberedSubtopicsOnly } = require("./passes/structure.js");
 const { applySeriesFront, reorderFrontmatter, applyAutoFrontRefs, orderFrontMatter } = require("./passes/series-front.js");
 const { fixPhdCapitalisation, fixACappellaSpacing, reformatAcronyms, formatGlossary, reorderBackmatter, fillLayoutCredit, boldAuthorNames } = require("./passes/backmatter.js");
@@ -35,6 +35,8 @@ const { unboldLeadProse, mergeContinuationActivities, splitActivityTables, conve
 const { applyMarkFlushRight } = require("./passes/marks.js");
 const { columnizeLists, normaliseSpacing, splitAnswerLabels, displayifyColumnMath, stripPrimaryScaffold, proofPolish, normaliseQuestionMarkBold, joinBrokenLines, boxLooseActivities } = require("./passes/polish.js");
 const { syllabusPostProcess } = require("./passes/syllabus.js");
+const { boxAlternatives, liftCrossCutting } = require("./passes/alternatives.js");
+const { reshapeBoxes, dumpTree, joinCompetenceTails, exerciseBarBack, unwrapBoxTables } = require("./passes/reshape.js");
 
 async function typesetOne(docxPath, themeName) {
   const base = path.basename(docxPath).replace(/\.docx$/i, "");
@@ -120,6 +122,7 @@ async function typesetOne(docxPath, themeName) {
   importOpts.tabGap = !!ov.glossaryColumns;           // a single tab still separates two glossary columns
   importOpts.exerciseBullets = !!ov.exerciseBullets; // keep Word bullets inside exercises as bullets
   importOpts.answerListNumbered = ov.answerListNumbered || [];
+  importOpts.styleLists = !!ov.styleLists;           // lists set by the paragraph style alone (Word List Bullet / List Number)
   let { blocks, media, tmp } = await importDocx(docxPath, importOpts);
   if (!blocks.length) {
     console.warn("!  No content extracted from", docxPath);
@@ -152,6 +155,28 @@ async function typesetOne(docxPath, themeName) {
     };
     walk(blocks);
     console.log(`   wordFix: ${n} word(s) repaired`);
+  }
+  // midSentenceLower: ["Mau", "Mvekelo", …] — a manuscript whose find-and-replace left
+  // common words capitalised in the middle of sentences ("kuwelenga Mau ndi ziganizo",
+  // Cinyanja G1 LB). Lowercases each listed word in body text (paragraphs, list items,
+  // table cells) where it follows a lowercase word or a comma — never in a heading or a
+  // bold label, where the title case is right, and never at a sentence start.
+  if (Array.isArray(ov.midSentenceLower) && ov.midSentenceLower.length) {
+    const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const re = new RegExp(`([\\p{Ll},] +)(${ov.midSentenceLower.map(esc).join("|")})(?![\\p{L}])`, "gu");
+    let n = 0;
+    const low = (s) => s.replace(re, (m, pre, w) => { n++; return pre + w.charAt(0).toLowerCase() + w.slice(1); });
+    const walk = (arr, body) => {
+      for (const b of arr || []) {
+        if (!b || typeof b !== "object") continue;
+        const isBody = body || b.t === "para" || b.t === "listitem";
+        if (isBody && Array.isArray(b.segs)) for (const s of b.segs) if (typeof s.t === "string" && !s.b) s.t = low(s.t);
+        if (b.t === "table" && Array.isArray(b.rows)) for (const r of b.rows) for (const c of r || []) if (c && typeof c === "object") { if (typeof c.text === "string") c.text = low(c.text); walk(c.segs ? [{ t: "para", segs: c.segs }] : [], true); }
+        for (const k of ["body", "parts", "items", "blocks"]) if (Array.isArray(b[k])) walk(b[k], false);
+      }
+    };
+    walk(blocks, false);
+    console.log(`   midSentenceLower: ${n} word(s) lowercased`);
   }
   // glossaryColumns: true — a word list (English word, then the local word) the author
   // laid out with tabs in the glossary: every entry becomes a row of one two-column grid,
@@ -207,7 +232,12 @@ async function typesetOne(docxPath, themeName) {
       const lines = (c) => String(c && c.text || "").split(/\n/).map((s) => s.trim()).filter(Boolean);
       const labelled = rows && cells.some((c) => lines(c).some((t) => /:$/.test(t)))
         && cells.every((c) => !c || ((c.text || "").length <= 400 && !(c.imgs && c.imgs.length)));
-      const ok = rows && cells.some((c) => c && ((c.imgs && c.imgs.length) || (c.text || "").trim()))
+      // A text-only GRID (no pictures, three or more cells filled across two or more rows:
+      // a syllable chart "ba be bi bo bu / ca ce ci co cu") is a real table, not headings
+      // the author boxed — unpacked, each syllable became a heading of its own, one per line.
+      const filled = (r) => r.filter((c) => c && (c.text || "").trim()).length;
+      const grid = rows && !cells.some((c) => c && c.imgs && c.imgs.length) && rows.filter((r) => filled(r) >= 3).length >= 2;
+      const ok = rows && !grid && cells.some((c) => c && ((c.imgs && c.imgs.length) || (c.text || "").trim()))
         && (labelled || cells.every((c) => !c || ((c.text || "").trim().length <= 60 && !/\n.*\n.*\n/.test(c.text || ""))));
       if (!ok) { out.push(b); continue; }
       n++;
@@ -474,7 +504,7 @@ async function typesetOne(docxPath, themeName) {
     if (!media.some((m) => m.name === name)) media.push({ src, name });
     spec.raw = { t: "image", file: name, w: spec.w || 601, tall: false };
   }
-  if (ov.fill || ov.editCell || ov.alignLeft || ov.subtopicsRunOn || ov.renumberFigures || ov.joinSplitTables || ov.deleteExact || ov.textFix || ov.replace || ov.replaceExact || ov.editCell || ov.remove || ov.removeRange || ov.tables || ov.edit || ov.editAnswer || ov.setMarker || ov.moveBefore || ov.moveSectionBefore || ov.unitalic || ov.dropMath || ov.setCaption || ov.asHead || ov.pageBreakBefore || ov.forceFreshPage || ov.centre || ov.editAll || ov.unbold || ov.boldToItalic || ov.activityHeadsBlack || ov.insertHead || ov.recolor || ov.recolorHead || ov.italiciseFrom || ov.retext || ov.subtext || ov.replaceSection || ov.unlist || ov.asSection || ov.styleSection || ov.setHeading || ov.recase || ov.asPara || ov.mergePara || ov.renumberLessons || ov.renumberActivities || ov.renumberTopics || ov.renameNear || ov.centrePara || ov.boldFind || ov.underline || ov.splitBefore || ov.removeWhereNext || ov.fixExercise || ov.numberedTopics || ov.topicNumFirst || ov.stripCaptionLabels || ov.learnStatement || ov.recolorLabel || ov.insertText || ov.toTable || ov.stripUnderline || ov.replaceBlocks || ov.deleteRun || ov.monoLines || ov.imageToText || ov.unbox || ov.italicSections || ov.unsideFigure || ov.imageLabelCaptions || ov.recolorCell || ov.replaceRange || ov.insertUnitTopics || ov.renumberExercises || ov.italicPara || ov.boxRange || ov.fontRange || ov.splitBox || ov.tidySpacing) { applyOverrides(blocks, ov); }
+  if (ov.fill || ov.editCell || ov.alignLeft || ov.subtopicsRunOn || ov.renumberFigures || ov.joinSplitTables || ov.deleteExact || ov.textFix || ov.replace || ov.replaceExact || ov.editCell || ov.remove || ov.removeRange || ov.tables || ov.edit || ov.editAnswer || ov.setMarker || ov.moveBefore || ov.moveSectionBefore || ov.unitalic || ov.dropMath || ov.setCaption || ov.asHead || ov.pageBreakBefore || ov.forceFreshPage || ov.centre || ov.editAll || ov.unbold || ov.boldToItalic || ov.activityHeadsBlack || ov.insertHead || ov.recolor || ov.recolorHead || ov.italiciseFrom || ov.retext || ov.subtext || ov.replaceSection || ov.unlist || ov.asSection || ov.styleSection || ov.setHeading || ov.uniformLabel || ov.recase || ov.asPara || ov.mergePara || ov.renumberLessons || ov.renumberActivities || ov.renumberTopics || ov.renameNear || ov.centrePara || ov.boldFind || ov.underline || ov.splitBefore || ov.removeWhereNext || ov.fixExercise || ov.numberedTopics || ov.topicNumFirst || ov.stripCaptionLabels || ov.learnStatement || ov.recolorLabel || ov.insertText || ov.toTable || ov.stripUnderline || ov.replaceBlocks || ov.deleteRun || ov.monoLines || ov.codeBlocks || ov.imageToText || ov.unbox || ov.italicSections || ov.unsideFigure || ov.imageLabelCaptions || ov.recolorCell || ov.replaceRange || ov.insertUnitTopics || ov.renumberExercises || ov.italicPara || ov.boxRange || ov.fontRange || ov.splitBox || ov.tidySpacing || ov.justifySection) { applyOverrides(blocks, ov); }
   // glossaryColon: true — in the glossary, a term is followed by a colon, not the hyphen
   // the author typed: "Bacikombo- Caamba bamukowa" -> "Bacikombo: Caamba bamukowa".
   if (ov.glossaryColon) {
@@ -664,9 +694,14 @@ async function typesetOne(docxPath, themeName) {
   normaliseCompetenceLabels(blocks);
   if ((THEMES[theme] || {}).boxActivities) { proofPolish(blocks); blocks = boxifyActivities(blocks, boxOpts); }
   else if (ov.boxActivities) { if (ov.polish) proofPolish(blocks); blocks = boxifyActivities(blocks, boxOpts); }
+  if (ov.oneActivityPerBox) oneActivityPerBox(blocks, ov, true);
   // (a converted book again, now the boxes made from headings exist: each takes back its
   // own instructions and "Expected Responses" left after it)
   if (ov.joinBrokenLines) boxLooseActivities(blocks);
+  // every "Alternative Activity" in one box style of its own (theme box `alt`)
+  if (ov.boxAlternatives) blocks = boxAlternatives(blocks, typeof ov.boxAlternatives === "object" ? ov.boxAlternatives : {});
+  // each topic's CROSS-CUTTING ISSUES table out of the exercise box that swallowed it, all one shape
+  if (ov.liftCrossCutting) blocks = liftCrossCutting(blocks);
   // after boxing, so the assessment bodies exist to scan
   boldAssessmentSections(blocks);
   boldSafetyAndSteps(blocks);
@@ -674,6 +709,17 @@ async function typesetOne(docxPath, themeName) {
   splitAnswerLabels(blocks);
   // House style: make every structural box label read in one case across the book.
   uniformBoxLabelCase(blocks);
+  // converted books: box pages, competence lines and exercise bars the old PDF's layout broke
+  if (ov.joinBrokenLines) console.log(`   unwrapBoxTables: ${unwrapBoxTables(blocks)} box page(s) in a table opened back into the box`);
+  if (ov.joinBrokenLines) console.log(`   joinCompetenceTails: ${joinCompetenceTails(blocks)} broken competence line(s) joined`);
+  if (ov.reboxExercises) console.log(`   exerciseBarBack: ${exerciseBarBack(blocks)} exercise bar(s) put back over their questions`);
+  // a book's own box corrections, now the boxes exist (boxRange / unboxRange / splitTable)
+  if (ov.boxRange || ov.unboxRange || ov.unglueTail || ov.splitTable || ov.keepWhole || ov.newPage || ov.boldLead || ov.codeBlocks || ov.splitBefore || ov.codeConsole || ov.dropTable || ov.codeSql || ov.runOn || ov.mergeTables) {
+    blocks = reshapeBoxes(blocks, ov);
+    // (again: lines a split table gave back can be the rest of the paragraph before)
+    if (ov.joinBrokenLines) joinCompetenceTails(blocks);
+  }
+  if (process.env.ZEPH_TREE) fs.writeFileSync(process.env.ZEPH_TREE, dumpTree(blocks));
   // Group each lesson's header metadata into one distinct 14pt panel (Teacher's Guide).
   if (ov.polish) blocks = groupLessonMeta(blocks);
   reorderFrontmatter(blocks);   // house-style front-matter order (see the function)
@@ -686,6 +732,20 @@ async function typesetOne(docxPath, themeName) {
   const isPrimaryLB = eduLevel === "Primary Education Level" && !isTeacherBookName(base);
   if (isPrimaryLB && !ov.keepScaffold) blocks = stripPrimaryScaffold(blocks);
 
+  // A manuscript delivered BODY-ONLY — no cover page, no imprint, no contents — gives the
+  // cover-detection pass in import-docx.js nothing to find, so no `cover` block is created.
+  // Every hook below (the ZEPH logo, `coverImage`, the cover-line fallback) is guarded on
+  // that block existing, so such a book came out with NO cover at all — silently, even when
+  // the override named a perfectly good cover photo: the image was bundled into media and
+  // then never placed. Setting `coverImage` is an explicit statement that this book has a
+  // cover, so when the manuscript supplied no cover page, open one here and let the usual
+  // fallback below synthesise its lines from the theme subject + the grade/book-type in the
+  // file name. Guarded on `coverImage` so a book that genuinely wants no cover still gets
+  // none.
+  if (ov.coverImage && !blocks.some((b) => b.t === "cover")) {
+    blocks.unshift({ t: "cover", lines: [], byline: [] });
+    console.log("   manuscript ships no cover page — opened one for coverImage");
+  }
   // ZEPH house style: put the OFFICIAL ZEPH logo (zeph-logo/image.png — a clean
   // transparent-background mark) on the front + back covers of EVERY book,
   // regardless of theme/variant. This unconditionally overwrites whatever
@@ -938,6 +998,9 @@ async function typesetOne(docxPath, themeName) {
   // rather than the theme's short "English") feeds the cover title, eyebrow,
   // title page and running-header pill alike.
   if (ov.subject) themeOverrides.subject = ov.subject;
+  // "palette": a book's own colours in place of its theme's (CDC asked the Computer Science
+  // Form 3 LB to match the green of its Teacher's Guide) — the same fields zeph() derives
+  if (ov.palette) Object.assign(themeOverrides, paletteColours(THEMES[theme] || {}, ov.palette));
   // Align the running-header left text with the grade/form-derived education level
   // (the cover eyebrow already uses it), overriding the theme's fixed default so the
   // same local-language theme reads correctly at primary vs secondary level.
@@ -952,6 +1015,8 @@ async function typesetOne(docxPath, themeName) {
   if (gnum === "2" && eduLevel === "Primary Education Level") themeOverrides.coverStyle = "grade2";
   // a book may pin a specific cover style (e.g. to A/B-test a Grade 2 cover variant)
   if (ov.coverStyle) themeOverrides.coverStyle = ov.coverStyle;
+  // coverTech: true — extra computing texture on a circuit-motif cover (code lines, node network, globe)
+  if (ov.coverTech) themeOverrides.coverTech = true;
   // keepBoxMm: boxes shorter than this stay whole on one page (default 180 mm); a lower value lets
   // mid-size activity boxes split rather than leave half a page empty before them
   if (ov.keepBoxMm) themeOverrides.keepBoxMm = Number(ov.keepBoxMm);
@@ -980,12 +1045,21 @@ async function typesetOne(docxPath, themeName) {
   // Opt-in per book ("localLabels": true) once its words are checked: some word lists
   // give a long phrase for the level (Lunda's carries "Fomu 1 -4", which the cover would
   // then read as the form line), so this is not switched on for every language at once.
+  // "localLabels": { "grade": "Geledi", ... } (an object keyed by word-list id) switches
+  // the same thing on but spells a label the way THIS book does where it differs from
+  // the word list's first form (Icibemba G4 TG prints "GELEDI"; the list has "Giledi").
   if (getLang() && ov.localLabels) {
+    const own = typeof ov.localLabels === "object" ? ov.localLabels : {};
+    const word = (id) => own[id] || LEXI.label(id);
     const labels = {};
     for (const [k, id] of [["grade", "grade"], ["form", "form"], ["tg", "teachers_guide"], ["lb", "learners_book"], ["authors", "authors_label"]]) {
-      const w = LEXI.label(id);
+      const w = word(id);
       if (w) labels[k] = w;
     }
+    // coverWords.grade: the book's own grade word where the word list leads with
+    // another (Luvale lists "Guledi" first; the Grade 1 LB's own cover says "MANGO")
+    if (ov.coverWords && ov.coverWords.grade) labels.grade = ov.coverWords.grade;
+    if (ov.coverWords && ov.coverWords.authors) labels.authors = ov.coverWords.authors;
     themeOverrides.labels = labels;
     const tr = (s) => s
       .replace(/\bgrade\b/i, (m) => labels.grade || m)
@@ -995,7 +1069,7 @@ async function typesetOne(docxPath, themeName) {
     if (themeOverrides.hdrtab) themeOverrides.hdrtab = titleCase(tr(themeOverrides.hdrtab));
     const lvlId = { "Early Childhood Education Level": "level_ece", "Primary Education Level": "level_primary",
       "Secondary Education Ordinary Level": "level_ordinary", "Secondary Education Advanced Level": "level_advanced" }[eduLevel];
-    const lvl = lvlId && LEXI.label(lvlId);
+    const lvl = lvlId && word(lvlId);
     if (lvl) {
       const subj = ov.subject || (THEMES[theme] || {}).subject;
       if (subj) themeOverrides.hdrleft = lvl + " " + subj;
@@ -1076,6 +1150,9 @@ async function typesetOne(docxPath, themeName) {
   // "hyphenate": false — no word broken across two lines (a reviewer marked every
   // "repro-duced" break); otherwise the theme's own setting
   if (ov.hyphenate !== undefined) themeOverrides.hyphenate = !!ov.hyphenate;
+  // "raggedRight": true — body text set flush left, not justified: an ECE book's 18pt lines
+  // inside narrow activity boxes hold three or four words, and justifying them opens wide gaps
+  if (ov.raggedRight) themeOverrides.justify = false;
   // The colours the AUTHOR gave text runs in the manuscript (a blue sub-topic line, a red
   // word) print black in a black-and-white book: nothing in it is coloured. White text is
   // kept (it sits on a dark band or table header).
@@ -1129,6 +1206,8 @@ async function typesetOne(docxPath, themeName) {
   // Front-matter sections into the house order (Author … Acronyms); opt out per book.
   // Runs last, once the body-start marker and every heading are final.
   if (!ov.keepFrontOrder && variant !== "syllabus") blocks = orderFrontMatter(blocks);
+  // termInFront: true keeps the first term page as the last front-matter page instead, so a
+  // book with an odd count of front pages opens its unit 1 on a right-hand page with no blank.
   // termPages: "regex" — a heading/line matching it ("TEMU 1" = Term 1 in a Kiikaonde ECE
   // book) gets a page of its own in large type. One that would land just before the body
   // start is moved after it, so the term page opens the arabic-numbered body.
@@ -1147,7 +1226,7 @@ async function typesetOne(docxPath, themeName) {
       const tt = ov.termWord ? t.replace(/^\S+/, ov.termWord).toUpperCase() : t;
       blocks[i] = { t: "termpage", text: tt }; n++;
       const nx = blocks.findIndex((x, k) => k > i && x.t !== "vspace");
-      if (nx > 0 && blocks[nx].t === "bodystart") { const [bs] = blocks.splice(nx, 1); blocks.splice(i, 0, bs); i++; }
+      if (nx > 0 && blocks[nx].t === "bodystart" && !ov.termInFront) { const [bs] = blocks.splice(nx, 1); blocks.splice(i, 0, bs); i++; }
     }
     if (n) console.log(`   termPages: ${n} term page(s)`);
   }
@@ -1247,6 +1326,16 @@ async function typesetOne(docxPath, themeName) {
       }
       if (b.t === "listitem" && /^\d+[.)]$/.test(String(b.marker || "").trim())) b.marker = `${++k}.`;
       else if (/^(head|h1|h2|h3|label|termpage)$/.test(b.t)) k = 0;
+      // the numbered questions inside an activity box count 1..N too (a question the
+      // converted copy broke at a page end kept a Word number for each half); a bold
+      // sub-title line inside the box starts the count again
+      if (b.t === "activity" && Array.isArray(b.body)) {
+        let j = 0;
+        for (const x of b.body) {
+          if (x && x.t === "listitem" && /^\d+[.)]$/.test(String(x.marker || "").trim())) x.marker = `${++j}.`;
+          else if (x && (/^(head|label)$/.test(x.t) || (x.t === "para" && Array.isArray(x.segs) && x.segs.some((s) => (s.t || "").trim()) && x.segs.every((s) => !(s.t || "").trim() || s.b)))) j = 0;
+        }
+      }
     }
   }
   // listLabels: ["Mtundu wa otengamo mbali:"] — a line the author numbered as the FIRST item
@@ -1435,10 +1524,13 @@ async function typesetOne(docxPath, themeName) {
   // groups. The text size never changes.
   if (ov.imprintSpacing) {
     const i = blocks.findIndex((b) => b.t === "titlepage");
-    const j = blocks.findIndex((b, k) => k > i && b.t === "toc");
+    let j = blocks.findIndex((b, k) => k > i && b.t === "toc");
     if (i < 0 || j < 0) console.warn("!  imprintSpacing: no imprint page found");
     else {
       for (let k = i + 1; k < j; k++) if (blocks[k].t === "vspace") blocks[k].h = ov.imprintGap || "2mm";   // (imprintGap: breathing space kept between the credit groups)
+      // two gaps back to back (the manuscript's blank line + an override's own gap) added up to
+      // double the space above some groups only (Cinyanja G1 LB): one gap per group
+      for (let k = j - 1; k > i + 1; k--) if (blocks[k].t === "vspace" && blocks[k - 1].t === "vspace") { blocks.splice(k, 1); j--; }
       blocks.splice(j, 0, { t: "parspacing", v: "0.86em" });
       blocks.splice(i + 1, 0, { t: "parspacing", v: ov.imprintSpacing });
     }
@@ -1641,6 +1733,20 @@ async function typesetOne(docxPath, themeName) {
     walkH(blocks);
     if (n) console.log(`   tidySpacing: ${n} heading(s) with doubled spaces squeezed`);
   }
+  // stickyBetweenHeads: true — a labelled line sitting between two headings (the
+  // Cinyanja G1 LB's "Luso Lapadela: …" skill line under strand / topic / sub-topic, over
+  // "Nchito 1: …") stays on the page with the heading below it. Without it the heading
+  // stack above could be left alone at a page foot with its first activity overleaf.
+  // Only a line that OPENS with a bold label ending in a colon: an ordinary one-line
+  // instruction between "Zocita" and the next activity heading must not stick, or whole
+  // runs of short activities chain together and can never move up onto a part-empty page.
+  if (ov.stickyBetweenHeads) {
+    const isH = (x) => x && /^(h2|h3|head|label)$/.test(x.t);
+    const labelled = (x) => Array.isArray(x.segs) && x.segs[0] && x.segs[0].b && /:\s*$/.test(x.segs[0].t || "");
+    let n = 0;
+    for (let i = 1; i < blocks.length - 1; i++) if (blocks[i].t === "para" && labelled(blocks[i]) && isH(blocks[i - 1]) && isH(blocks[i + 1])) { blocks[i].sticky = true; n++; }
+    if (n) console.log(`   stickyBetweenHeads: ${n} line(s) kept with the heading below`);
+  }
   let breakPoints = null;
   if (ov.dropBreaks) {
     const drop = new Set(ov.dropBreaks);
@@ -1660,7 +1766,33 @@ async function typesetOne(docxPath, themeName) {
     breakPoints = points;
     console.log(`   dropBreaks: ${drop.size} of ${points.length} body page break(s) dropped`);
   }
-  const doc = `${themeTypst(theme, themeOverrides)}${tmpl}\n#show: doc.with(title: ${S(title)})\n\n${emit(blocks)}\n`;
+  // tocHeads: true — list the Heading 3 topics/sub-topics in the contents too (level 3,
+  // under their strand). They render as plain heads, which the outline never sees; the
+  // Icibemba G4 LB reviewer asked for its missing sub-topic ("4.6.3.2 Landilwa") there.
+  if (ov.tocHeads) for (const b of blocks) if (b.t === "h3" && b.text) b.toc = 3;
+  // Sound markers in phonics lessons ("/t/", "/aA/", "/ts TS/") are one unit: a line may
+  // break after the opening slash, which printed "… /t/, /b/, /" with "p/, /c/." on the
+  // next line (Cinyanja G1 LB, 15 places). A word joiner after the opening slash and a
+  // no-break space inside the marker keep each one whole. Unicode never breaks a line just
+  // BEFORE a slash, even after a space, so that bad break was the only one a run of markers
+  // ("/mv/, /mk/, /nj/, …") had: a zero-width space before each opening slash gives the
+  // line a good place to break instead, or the run cannot break and spills off the page.
+  // Every book, no override; it runs last, so overrides still find the plain text.
+  {
+    const re = /(^|[\s(\[,;:"“‘])\/(\p{L}{1,6}(?: \p{L}{1,6})?)\/(?=$|[\s,.;:)\]?!"”’])/gu;
+    let n = 0;
+    const WJ = String.fromCharCode(0x2060), NBSP = String.fromCharCode(0xa0), ZWSP = String.fromCharCode(0x200b);
+    const keep = (s) => s.replace(re, (m, pre, inner) => { n++; return pre + (pre ? ZWSP : "") + "/" + WJ + inner.replace(" ", NBSP) + "/"; });
+    const walk = (o) => {
+      if (o == null || typeof o !== "object") return;
+      if (Array.isArray(o)) { for (const x of o) walk(x); return; }
+      for (const k of ["t", "text", "plain", "q", "a", "title", "heading", "caption"]) if (typeof o[k] === "string" && o[k].includes("/")) o[k] = keep(o[k]);
+      for (const v of Object.values(o)) if (v && typeof v === "object") walk(v);
+    };
+    walk(blocks);
+    if (n) console.log(`   sound markers kept whole: ${n}`);
+  }
+  const doc = `${themeTypst(theme, themeOverrides)}${tmpl}\n#show: doc.with(title: ${S(title)})\n\n${ov.afterListGap ? `#let afterlist() = v(${ov.afterListGap}, weak: true)\n` : ""}${emit(blocks)}\n`;   // (afterListGap: the room above a heading that follows a list, house 28pt)
 
   // Include OS system fonts so specialty faces like Bradley Hand ITC (used for
   // Grade-2 handwriting exercises) resolve without being bundled in the repo.
@@ -1715,7 +1847,7 @@ async function typesetOne(docxPath, themeName) {
     if (hasSpine || ov.coversInBook) {
       const cov = blocks.find((b) => b.t === "cover") || {};
       const lines = cov.lines || [];
-      const LEVEL = /\b(form|fo+mu|grade)\s*\d+|\bECE(\s+(level|levo)\s+\d+)?\b/i;   // (an ECE level keeps its number: "ECE Levo 1")
+      const LEVEL = /\b(form|fo+mu|grade|musela)\s*\d+|\bECE(\s+(level|levo)\s+\d+)?\b/i;   // (an ECE level keeps its number: "ECE Levo 1")
       const lvLine = [...lines].reverse().find((l) => LEVEL.test(l)) || "";   // (last: a local eyebrow may name a form too)
       const level = (lvLine.match(LEVEL) || [""])[0];
       const T = THEMES[theme] || {};
@@ -1768,18 +1900,42 @@ async function typesetOne(docxPath, themeName) {
     } else if (fs.existsSync(spreadPath)) fs.rmSync(spreadPath);
   }
 
+  // "jpegQuality": 90 — store the pictures as JPEG at that quality, same pixels (see
+  // compress-pdf.js): a picture-heavy book drops from hundreds of MB to a few tens.
+  if (ov.jpegQuality) {
+    const { compressPdfFile } = require("./compress-pdf.js");
+    const quality = Number(ov.jpegQuality) || 90;
+    for (const p of [outPath, path.join(bookDir, `${base} - cover spread.pdf`)]) {
+      if (fs.existsSync(p)) console.log(`   ${path.basename(p)}: ${await compressPdfFile(p, p, { quality })}`);
+    }
+  }
+
+  // `--epub`: also write a reflowable EPUB 3 from the SAME final blocks the PDF was just
+  // printed from, so the e-book carries every override and engine fix by construction.
+  // Opt-in; without the flag nothing here runs. Must come before the temp cleanup below,
+  // because the pictures are read from the workspace's staged (cropped/enhanced) copies.
+  if (WANT_EPUB) {
+    const epubPath = path.join(bookDir, `${base}.epub`);
+    await require("./emit-epub.js").writeEpub({ blocks, workspace: ws, outPath: epubPath, pdfPath: outPath });
+    console.log(`EPUB:    ${epubPath} [${fs.statSync(epubPath).size} bytes]`);
+  }
+
   // best-effort cleanup of temp extraction dirs
   try { fs.rmSync(ws, { recursive: true, force: true }); } catch (e) {}
   try { fs.rmSync(tmp, { recursive: true, force: true }); } catch (e) {}
 }
 
+// Set by `--epub` on the command line (see the end of typesetOne).
+let WANT_EPUB = false;
+
 async function main() {
-  // Parse args: positional .docx paths + an optional `--theme NAME`.
+  // Parse args: positional .docx paths + an optional `--theme NAME` and `--epub`.
   const argv = process.argv.slice(2);
   let themeName = null;
   const paths = [];
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === "--theme") { themeName = argv[++i]; continue; }
+    if (argv[i] === "--epub") { WANT_EPUB = true; continue; }
     paths.push(argv[i]);
   }
   if (themeName && !THEMES[themeName]) {

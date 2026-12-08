@@ -200,6 +200,17 @@ function extractTextboxBoxes(rawDoc, out, numMap) {
     const d = rawDoc.slice(spanStart, spanEnd);
     const tbm = d.match(/<w:txbxContent>([\s\S]*?)<\/w:txbxContent>/);
     if (!tbm) continue;
+    // A book converted from a PDF draws each box as a GROUP of text boxes: the coloured
+    // title bar ("EXERCISE 1") in one, the questions in the next. Reading only the first
+    // gave a title-only box and lost every question. When the first text box holds just
+    // one line, the group's other text boxes are the box's body: read them all, in order.
+    const allTb = [...d.matchAll(/<w:txbxContent>([\s\S]*?)<\/w:txbxContent>/g)];
+    const titleBar = allTb.length > 1
+      && (tbm[1].match(/<w:p\b[\s\S]*?<\/w:p>/g) || []).filter((p) => /<w:t[\s>]/.test(p)).length === 1;
+    if (titleBar) {
+      if (/<a:blip\b/.test(allTb.reduce((s, m) => s.replace(m[0], ""), d))) continue;   // a picture group — leave it
+      tbm[1] = allTb.map((m) => m[1]).join("");
+    }
     // A drawing that's fundamentally a PHOTO (not a text box) carries its <a:blip>
     // outside the text box's own content — e.g. a picture-filled shape. A blip
     // belonging to a picture the box's OWN prose embeds (an illustrative diagram
@@ -209,7 +220,7 @@ function extractTextboxBoxes(rawDoc, out, numMap) {
     // so its title+body+list fell through to a generic paragraph-merge fallback
     // that flattened them into one garbled, unstyled block.
     const outsideTextbox = d.slice(0, tbm.index) + d.slice(tbm.index + tbm[0].length);
-    if (/<a:blip\b/.test(outsideTextbox)) continue;            // a real picture — leave it alone
+    if (!titleBar && /<a:blip\b/.test(outsideTextbox)) continue;   // a real picture — leave it alone
     // A box's floating shape can carry a NESTED TABLE (a reference table inside a
     // Learning Activity/Exercise/Assessment) — mask it out first (maskTables), like the
     // main body parser does, so the naive <w:p> scan below never grabs a stray cell
@@ -750,9 +761,20 @@ let imgResolve = () => [];
 // document's numbering). Returns { numId, lvl, marker } or null for non-list paras.
 let listResolve = () => null;
 
+// A cell is often read more than once (cellText/cellParas to decide what kind of table
+// it is, then cellRich to build it), and every read of a Word-numbered paragraph moves
+// that list's counter on: a 5-item list typed 1-5 in a box came out 6-10 (Icibemba G4
+// TG). So each cell is read ONCE per document and later reads get a copy of that result.
+// Cleared per import, where listResolve is set.
+let cellCache = new Map();
+function cellBlocks(tcXml) {
+  if (!cellCache.has(tcXml)) cellCache.set(tcXml, cellBlocksOnce(tcXml));
+  return structuredClone(cellCache.get(tcXml));
+}
+
 // Ordered content of a cell: paragraphs, images AND nested tables, in order.
 // Returns [{t:"para",…} | {t:"img",images} | {t:"table",rows}].
-function cellBlocks(tcXml) {
+function cellBlocksOnce(tcXml) {
   const { masked, tables } = maskTables(tcXml);
   const out = [];
   const parts = masked.match(/@@TBL\d+@@|<w:p\b[^>]*\/>|<w:p\b[^>]*>[\s\S]*?<\/w:p>/g) || [];
@@ -945,7 +967,9 @@ function markerFor(n, template) {
   let s;
   if (/^\d+$/.test(core)) s = String(n);
   else if (/^[IVXLCDM]+$/.test(core)) s = toRoman(n).toUpperCase();
-  else if (/^[ivxlcdm]{2,}$/.test(core)) s = toRoman(n);
+  // The template is the run's FIRST marker, so a lone "i" opens i, ii, iii — a lettered run
+  // would have opened at "a" (the Luvale G1 TG tests: "2. i. p / ii. w / iii. a" came out a/b/c)
+  else if (/^(?:[ivxlcdm]{2,}|i)$/.test(core)) s = toRoman(n);
   else if (/^[A-Z]$/.test(core)) s = String.fromCharCode(64 + n);
   else s = toLetter(n);
   return s + suf;
@@ -1769,7 +1793,9 @@ function classifyPara(pXml, segs, hmapLevel, colorHeads, noBoxes, flat) {
   // demoting ordinary sentences that merely begin with a label word. In the
   // "flat" (series) layout there are no boxes, so Activity/Exercise lines are
   // headings, not labels — skip this demotion there.
-  if (!noBoxes && plain.length <= 40 && boxKindFromTitle(plain)) return { t: "label", text: plain };
+  // A Word list item is never a box title: "3. Umulimo imo mu ilyashi." (an answer line in
+  // the Icibemba G4 LB) opened an exercise that swallowed the rest of its test section.
+  if (!noBoxes && plain.length <= 40 && !/<w:numPr>/.test(pXml) && boxKindFromTitle(plain)) return { t: "label", text: plain };
   // Series layout: an Activity / Exercise / Task / Assessment line (English or a
   // local language) is always a heading, even if the source didn't bold the whole
   // line — so they style consistently. (Table-wrapped boxes are still kept.)
@@ -1985,6 +2011,21 @@ async function importDocx(docxPath, opts = {}) {
   // the modern <mc:Choice>); otherwise a floating image encoded both ways is
   // imported twice.
   let rawDoc = read("word/document.xml").replace(/<mc:Fallback>[\s\S]*?<\/mc:Fallback>/g, "");
+  // A list can be set by the paragraph STYLE alone (Word's List Bullet / List Number carry
+  // the w:numPr in styles.xml), which every list test below misses because it reads the
+  // paragraph. Opt-in per book: copy the style's numPr onto its paragraphs.
+  if (opts.styleLists) {
+    const styleNum = {};
+    for (const m of read("word/styles.xml").matchAll(/<w:style\b[^>]*w:styleId="([^"]+)"[^>]*>[\s\S]*?<\/w:style>/g)) {
+      const id = (m[0].match(/<w:pPr>[\s\S]*?<w:numId w:val="(\d+)"/) || [])[1];
+      if (id) styleNum[m[1]] = id;
+    }
+    rawDoc = rawDoc.replace(/<w:pPr>(?:(?!<\/w:pPr>)[\s\S])*?<\/w:pPr>/g, (ppr) => {
+      const st = (ppr.match(/<w:pStyle w:val="([^"]+)"\/>/) || [])[1];
+      if (!st || !styleNum[st] || ppr.includes("<w:numPr>")) return ppr;
+      return ppr.replace(/<w:pStyle [^>]*\/>/, (x) => `${x}<w:numPr><w:ilvl w:val="0"/><w:numId w:val="${styleNum[st]}"/></w:numPr>`);
+    });
+  }
   // opts.sourceFix: [["find", "with"], …] — correct the manuscript's text BEFORE anything is
   // recognised from it (a box title typed "ZHAKWALI 2:" instead of "ZHAKWILA 2:" is then
   // boxed like every other activity). Applied inside each Word text run.
@@ -2255,6 +2296,7 @@ async function importDocx(docxPath, opts = {}) {
   };
   // Expose list level + marker for cell paragraphs (questions/sub-questions in
   // exercise & assessment tables), so their real numbering is preserved.
+  cellCache = new Map();
   listResolve = (x) => {
     if (!/<w:numPr>/.test(x)) return null;
     const numId = (x.match(/<w:numId\s+w:val="(\d+)"/) || [])[1];
@@ -2472,7 +2514,10 @@ async function importDocx(docxPath, opts = {}) {
       // just the diagram, so ignoring it renders the whole Word window/UI. Apply the
       // crop on extraction. A replacement image (override) is already clean, so it is
       // never cropped. A cropped picture is re-encoded to PNG, so force a .png name.
-      const crop = useOvr ? null : rec.crop;
+      // { src, crop: true }: the replacement is an upscaled copy of the WHOLE picture (same
+      // shape), so the author's crop still applies to it, use by use. One picture cropped
+      // three ways (a strip of three scenes, each place showing one) needs this.
+      const crop = useOvr ? (ovrEntry.crop ? rec.crop : null) : rec.crop;
       // Same reasoning as the crop: a replacement image is supplied ready to print, in the
       // orientation it should appear in, so the manuscript's rotation is not re-applied.
       const rot = useOvr ? 0 : (rec.rot || 0);
@@ -2498,8 +2543,15 @@ async function importDocx(docxPath, opts = {}) {
           else if (isJpg && ext !== ".jpg" && ext !== ".jpeg") outBase = outBase.slice(0, -ext.length) + ".jpg";
         } catch (_) { /* sniff best-effort; fall through with the original name */ }
       }
-      const name = imgPrefix + outBase;
-      mediaOut.push({ src, name, crop, rot, emf: isEmf });
+      let name = imgPrefix + outBase;
+      // each differently-cropped use of the same picture gets a file of its own
+      let cropOf;
+      if (useOvr && ovrEntry.crop && crop) {
+        cropOf = name;
+        const k = mediaOut.filter((m) => m.cropOf === cropOf).length;
+        if (k) name = name.replace(/(\.[a-z0-9]+)$/i, `_c${k}$1`);
+      }
+      mediaOut.push({ src, name, crop, rot, emf: isEmf, ...(cropOf ? { cropOf } : {}) });
       let dispW = rec.w || 0, dispH = rec.h || 0;
       // Word records <wp:extent> for the UNROTATED frame, so a quarter-turned picture
       // occupies its transpose on the page.
@@ -2570,7 +2622,7 @@ async function importDocx(docxPath, opts = {}) {
   // first real section begins, even when the manuscript didn't style it as a
   // Word heading (many don't). This stops the imprint's centred styling from
   // bleeding into the Authors/Foreword text.
-  const FM_SECTION = /^(THE\s+)?AUTHORS?$|^EDITORS?$|^FOREW(O|A)RD$|^PREFACE$|^ACKNOWLEDG|^INTRODUCTION$|^(GENERAL|KEY)\s+COMPETEN|^ACRONYMS\b|^LIST OF (TABLES|FIGURES)$|^HOW\s+TO\s+USE(\s+THIS\s+(BOOK|GUIDE))?$|^ABBREVIATIONS?$|^SUGGES+TED\s+TEACHING\s+METHODOLOGY$|^ANSONEKI$|^MAZU ATACHI$|^KULEMA\b.*\bWUNU$|^KUSAKILILA$|^KULUMBULULA$/i;
+  const FM_SECTION = /^(THE\s+)?AUTHORS?$|^EDITORS?$|^FOREW(O|A)RD$|^PREFACE$|^ACKNOWLEDG|^INTRODUCTION$|^(GENERAL|KEY)\s+COMPETEN|^ACRONYMS\b|^LIST OF (TABLES|FIGURES)$|^HOW\s+TO\s+USE(\s+THIS\s+(BOOK|GUIDE))?$|^(LIST OF )?ABBREVIATIONS?$|^SUGGES+TED\s+TEACHING\s+METHODOLOGY$|^ANSONEKI$|^MAZU ATACHI$|^KULEMA\b.*\bWUNU$|^KUSAKILILA$|^KULUMBULULA$/i;
   // Back-matter section names — a genuine back-matter heading (also reliably Word-
   // Heading-styled, same as a front-matter one above) must not be folded down to a
   // plain inline sub-head by the "numbered-topic short Heading-styled paragraph"
@@ -2793,6 +2845,7 @@ async function importDocx(docxPath, opts = {}) {
     const text = textOf(x);
     const kind = text && boxKindFromTitle(text);
     if (!kind || !boldFirstRun(x)) continue;
+    if (/<w:numPr>/.test(x)) continue;   // a numbered list item is never a box title (see classifyPara)
     const bodyIdx = [];
     let lastContent = -1;
     for (let j = i + 1; j < parts.length; j++) {
@@ -3115,7 +3168,10 @@ async function importDocx(docxPath, opts = {}) {
       continue;
     }
     if (/^[.·•…\/\\|]{1,3}$/.test(plainOf(segs).trim())) continue;  // stray punctuation-only line (a lone "." or "/")
-    if (/^[A-Za-z]$/.test(plainOf(segs).trim())) continue;  // stray single letter (manuscript artifact, e.g. a lone "s")
+    // stray single letter (manuscript artifact, e.g. a lone "s") — but not a Word list item:
+    // a phonics lesson lists the letters to write one per numbered line ("Lembani malembo
+    // awa: 1. j 2. z 3. y 4. l", Cinyanja G1 LB), and every such list vanished.
+    if (/^[A-Za-z]$/.test(plainOf(segs).trim()) && !/<w:numPr>/.test(x)) continue;
     if (/^(Top|Bottom) of Form$/i.test(plainOf(segs).trim())) continue;  // Word form-field artifact (from a protected/form section)
     // imprint page: centred plain text. Long runs of spaces were used as
     // pseudo line-breaks (e.g. the publisher address), so turn them into real

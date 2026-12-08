@@ -172,6 +172,7 @@ function boxifyActivities(blocks, opts = {}) {
       const y = blocks[j];
       if (altActDone) break;
       if (BOXBLOCK.has(y.t)) break;                                  // a pre-built box (exercise/activity/…) always ends this one
+      if (y.t === "pagebreak") break;                                // a page break (pageBreakBefore) ends the box; inside it, it was lost
       if (isLessonBanner(y)) break;                                  // "<STRAND>: LESSON N" always starts a new lesson
       if (isHeaderPara(y)) break;                                    // a bold inline section header
       if (isHead(y) && BACKMATTER.test(ht(y))) break;               // never absorb back matter (GLOSSARY/
@@ -293,7 +294,7 @@ function dedupeAdjacentHeadings(blocks) {
 // its text is kept but it stops polluting the TOC / forcing a page break.
 function fixStrayBodyH1s(blocks) {
   const UNIT = /^(TOPIC|UNIT|CHAPTER|CHIBALU|CIPATI)\b/i;
-  const FRONTBACK = /^((THE\s+)?AUTHORS?|EDITORS?|FOREW(O|A)RD|PREFACE|ACKNOWLEDGEMENTS?|INTRODUCTION|HOW\s+TO\s+USE(\s+THIS\s+(BOOK|GUIDE))?|ABBREVIATIONS?|SUGGES+TED\s+TEACHING\s+METHODOLOGY|(KEY\s+|SUMMARY\s+OF\s+(GENERAL\s+)?)COMPETEN\w*(\s+TO\s+BE\s+DEVELOPED)?|ACRONYMS|LIST\s+OF\s+(TABLES|FIGURES)|GLOSSARY(\s+OF\s+TERMS)?|REFERENCES?|BIBLIOGRAPHY|APPENDI(X|CES)|INDEX|TABLE\s+OF\s+CONTENTS)$/i;
+  const FRONTBACK = /^((THE\s+)?AUTHORS?|EDITORS?|FOREW(O|A)RD|PREFACE|ACKNOWLEDGEMENTS?|INTRODUCTION|HOW\s+TO\s+USE(\s+THIS\s+(BOOK|GUIDE))?|(LIST\s+OF\s+)?ABBREVIATIONS?|SUGGES+TED\s+TEACHING\s+METHODOLOGY|(KEY\s+|SUMMARY\s+OF\s+(GENERAL\s+)?)COMPETEN\w*(\s+TO\s+BE\s+DEVELOPED)?|ACRONYMS|LIST\s+OF\s+(TABLES|FIGURES)|GLOSSARY(\s+OF\s+TERMS)?|REFERENCES?|BIBLIOGRAPHY|APPENDI(X|CES)|INDEX|TABLE\s+OF\s+CONTENTS)$/i;
   // FRONTBACK requires an EXACT match end-to-end, which is right for most of its
   // entries (a stray body h1 could otherwise dodge demotion by coincidentally
   // starting with "Introduction" or "Preface"). But ACRONYMS and (KEY/GENERAL)
@@ -314,7 +315,7 @@ function fixStrayBodyH1s(blocks) {
   // (a local-language book's own Unit/Topic and section words count too)
   const isStray = (b) => {
     const t = (b.text || "").trim();
-    return b.t === "h1" && !b.top && !UNIT.test(t) && !FRONTBACK.test(t) && !FRONTBACK_LEAD.test(t) && !FRONTBACK_TRAIL.test(t)
+    return b.t === "h1" && !b.top && !b.unit && !b.keepSection && !UNIT.test(t) && !FRONTBACK.test(t) && !FRONTBACK_LEAD.test(t) && !FRONTBACK_TRAIL.test(t)
       && !LEXI.isTopSection(t) && !LEXI.isFrontSection(t) && !LEXI.isBackSection(t) && !LEXI.isContents(t);
   };
   const seen = new Set();

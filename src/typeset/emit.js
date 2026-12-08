@@ -23,7 +23,11 @@ const arr = (xs, el) => (xs.length ? "(" + xs.map(el).join(", ") + ",)" : "()");
 // An underscore answer line that ENDS the run (25+ underscores, only spaces/punctuation
 // after it) becomes U+2064: a rule drawn to the end of the line, so "Toloko ______…" is one
 // line instead of a line plus a stub wrapped onto the next.
-const zwspBlanks = (t) => t.replace(/\s*_{25,}[\s.,;:]*$/, "⁤").replace(/_+/g, (run) => {
+// Several such runs in a row at the end (a learner's writing lines typed as underscores
+// separated by spaces) become one rule per line: the first fills out the current line,
+// each of the others a full line of its own — instead of ragged broken underscore lines.
+const zwspBlanks = (t) => t.replace(/(?:\s*_{20,}){2,}[\s.,;:]*$/, (m) => m.match(/_{20,}/g).map((_, k) => (k ? "\n⁤" : "⁤")).join(""))
+  .replace(/\s*_{25,}[\s.,;:]*$/, "⁤").replace(/_+/g, (run) => {
   const SAFE_ATOMIC_MAX = 50;
   return run.length <= SAFE_ATOMIC_MAX ? run : Array.from(run).join("\u200B");
 }).replace(/\s*[.\u2026]{25,}/g, "\u2063");
@@ -35,7 +39,7 @@ const segArr = (segs) => arr(segs, (s) =>
   s.fr ? `(fr: true)`
   : s.brk ? `(brk: true)`
   : s.m ? `(m: true, display: ${s.display ? "true" : "false"}, t: ${S(s.t)})`
-      : `(t: ${S(zwspBlanks(s.t))}, b: ${s.b ? "true" : "false"}, it: ${s.it ? "true" : "false"}, c: ${s.c ? S(s.c) : "none"}${s.u ? ", u: true" : ""}${s.hw ? ", hw: true" : ""}${s.mono ? ", mono: true" : ""})`);
+      : `(t: ${S(zwspBlanks(s.t))}, b: ${s.b ? "true" : "false"}, it: ${s.it ? "true" : "false"}, c: ${s.c ? S(s.c) : "none"}${s.u ? ", u: true" : ""}${s.hw ? ", hw: true" : ""}${s.mono ? ", mono: true" : ""}${s.code ? ", code: true" : ""})`);
 
 const strArr = (a) => arr(a, S);
 
@@ -156,12 +160,14 @@ function markSubLists(blks) {
   return blks;
 }
 
-const bodyArr = (blks) => arr(markSubLists(blks), (b) =>
+// (keepNext: the item travels with the one after it — the template groups the two)
+const bodyArr = (blks) => arr(markSubLists(blks), (b) => { const s = bodyItem(b); return b.keepNext ? s.replace(/\)$/, ", keepnext: true)") : s; });
+const bodyItem = (b) =>
   b.t === "table" ? `(k: "table", r: ${rowArr(b.rows)}${b.noHeader ? ", nohdr: true" : ""})`
   : b.t === "match" ? `(k: "match", rows: ${matchArr(b.rows)})`
   : (b.t === "img" || b.t === "imagerow") ? `(k: "img", images: ${imgArr(b.images)})`
   : b.t === "image" ? `(k: "img", images: ${imgArr([{ file: b.file, w: b.w, tall: b.tall, caption: b.caption, hmm: b.hmm }])})`
-  : (b.t === "head" || b.t === "label" || b.t === "h3") ? `(k: "head", t: ${S(b.text || "")}${b.align === "center" ? ", center: true" : ""})`
+  : (b.t === "head" || b.t === "label" || b.t === "h3") ? `(k: "head", t: ${S(b.text || "")}${b.align === "center" ? ", center: true" : ""}${b.boxTitle ? ", big: true" : ""})`
   : b.t === "figcaption" ? `(k: "para", s: ${segArr([{ t: b.text || "", b: false, it: false, c: null }])})`
   : b.t === "listitem" ? `(k: "list", marker: ${S(b.marker || "•")}, s: ${segArr(b.segs)}${b._sub ? `, indent: ${b._sub}` : ""})`
   // a paragraph the writer made a real Word list item (a numbered activity question
@@ -169,7 +175,7 @@ const bodyArr = (blks) => arr(markSubLists(blks), (b) =>
   : (b.t === "para" && b.marker && b.isList) ? `(k: "list", marker: ${S(b.marker)}, s: ${segArr(b.segs)}${b._sub ? `, indent: ${b._sub}` : ""})`
   : (b.k === "colgrid" || b.t === "colgrid") ? `(k: "colgrid", ${colgridArg(b)})`
   : b.t === "colsum" ? `(k: "colsum", rows: ${strArr(b.rows || [])}, answer: ${strArr(b.answerRows || [])})`
-  : `(k: "para", s: ${segArr(b.segs || [])})`);
+  : `(k: "para", s: ${segArr(b.segs || [])})`;
 
 // Tolerates the colon landing on either side of the number ("TOPIC 1.4: Title" —
 // the house form — as well as a manuscript that instead types "TOPIC: 1.4 Title").
@@ -256,6 +262,10 @@ function emit(blocks) {
         // A short figure label ("(a) Histogram", "Figure 1") right before its picture
         // must not be orphaned at a page break — stick it to the image that follows.
         out += (nextIsImg && FIGLABEL.test((b.text || "").trim()) && (b.text || "").trim().length <= 60) ? stickyWrap(h) : h;
+        // tocHeads (typeset-docx.js): the contents anchor goes AFTER the heading. Placed before
+        // it, the anchor stayed at the foot of the old page whenever the heading moved to the
+        // top of the next one, and the contents listed that heading a page early.
+        if (b.toc) out += `#tocentry(${b.toc}, ${S(b.text)})\n`;
         break;
       }
       case "pagebreak": out += `#pagebreak(weak: true)\n`; break;
@@ -269,7 +279,10 @@ function emit(blocks) {
         const plain = (b.segs || []).map((s) => s.t || "").join("").trim();
         // (`sticky`: a pass asked for this line to stay with the next, e.g. a label over its lines)
         // (a short lead-in ending in a colon — "Litaelo:", "Instructions:" — stays with what follows)
-        const leadIn = plain.length > 0 && plain.length <= 40 && /:\s*$/.test(plain) && blocks[bi + 1] && /^(para|listitem|table)$/.test(blocks[bi + 1].t);
+        // (so does a Teacher's Guide role line with no colon — "(i) Mphunzitsi", "(ii) Aphunzi" —
+        // over the bullets it introduces)
+        const leadIn = plain.length > 0 && plain.length <= 40 && blocks[bi + 1] && /^(para|listitem|table)$/.test(blocks[bi + 1].t)
+          && (/:\s*$/.test(plain) || (/^\([ivx]+\)\s+\S+$/i.test(plain) && blocks[bi + 1].t === "listitem"));
         out += (b.sticky || leadIn || (nextIsImg && FIGLABEL.test(plain) && plain.length > 0 && plain.length <= 60)) ? stickyWrap(p) : p;
         break;
       }
@@ -305,14 +318,16 @@ function emit(blocks) {
       case "imagerow": out += `#imagerow(${imgArr(b.images)})\n`; break;
       case "match": out += `#matchpics(${matchArr(b.rows)})\n`; break;
       case "sidefig": out += `#sidefig(${S(b.side)}, ${b.frac || 0.4}, ${imgArr(b.images)}, ${bodyArr(b.body)})\n`; break;
-      case "activity": out += `#activity(${titleContent(b.title, b.titleSegs)}, ${bodyArr(b.body)}, force: ${b.forceFreshPage ? "true" : "false"})\n`; break;
+      // a title that is only a label and its number ("IFYAKUCITA 1:", "ACTIVITY 2.") drops the
+      // stray colon/full stop, so it reads like its sibling boxes
+      case "activity": out += `#activity(${titleContent(typeof b.title === "string" ? b.title.replace(/^(\S+\s+\d+)\s*[:.]\s*$/, "$1") : b.title, b.titleSegs)}, ${bodyArr(b.body)}, force: ${b.forceFreshPage ? "true" : "false"})\n`; break;
       case "fact": out += `#fact(${bodyArr(b.body)})\n`; break;
       case "keypoints": out += `#keypoints(${b.title ? titleContent(b.title, b.titleSegs) : "none"}, ${strArr(b.points)})\n`; break;
       case "exercise": out += `#exercise(${titleContent(b.heading, b.headingSegs)}, ${partsArr(b.parts || [])}, force: ${b.forceFreshPage ? "true" : "false"})\n`; break;
       case "assessment": out += `#assessment(${titleContent(b.title, b.titleSegs)}, ${strArr(b.intro || [])}, ${partsArr(b.parts || [])}, ${strArr(b.extra || [])}, force: ${b.forceFreshPage ? "true" : "false"})\n`; break;
       // an empty shaded box (a blank shaded table cell in the manuscript) prints nothing
       case "box": if ((b.body || []).length) out += `#genericbox(${bodyArr(b.body)})\n`; break;
-      case "framedsection": out += `#framedsection(${S(b.kind)}, ${S(b.title)}, ${bodyArr(b.body)})\n`; break;
+      case "framedsection": out += `#framedsection(${S(b.kind)}, ${S(b.title)}, ${bodyArr(b.body)}${b.forceFreshPage ? ", force: true" : ""})\n`; break;
       case "lessonmeta": out += `#lessonmeta(${S(b.title)}, ${bodyArr(b.body)})\n`; break;
       case "table": out += `#dtable(${rowArr(b.rows)}${b.noHeader ? ", noHeader: true" : ""}${b.widths ? `, widths: (${b.widths.join(", ")},)` : ""})\n`; break;
       case "colgrid": out += `#colgrid(${colgridArg(b)})\n`; break;

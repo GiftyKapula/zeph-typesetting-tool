@@ -83,7 +83,7 @@ function formatGrade3EngFrontMatter(blocks, detectName) {
 
 function applySeriesFront(blocks, { numberLessons = true, fmSpacing = "1.9em" } = {}, detectName = "") {
   formatGrade3EngFrontMatter(blocks, detectName);
-  const isUnit = (x) => x.t === "h1" && (x.top || /^(UNIT|TOPIC|CHAPTER|CHIBALU|CIPATI)\b/i.test(x.text || "") || LEXI.isTopSection(x.text));
+  const isUnit = (x) => x.t === "h1" && (x.top || x.unit || /^(UNIT|TOPIC|CHAPTER|CHIBALU|CIPATI)\b/i.test(x.text || "") || LEXI.isTopSection(x.text));
   // Front-matter section names — English plus local-language equivalents
   // (e.g. Lunda: ANSONEKI=Authors, MAZU ATACHI=Foreword, KULEMA …WUNU=Preface,
   // KUSAKILILA=Acknowledgement, KULUMBULULA=Introduction). "HOW TO USE THIS
@@ -95,7 +95,7 @@ function applySeriesFront(blocks, { numberLessons = true, fmSpacing = "1.9em" } 
   // here they fall through as a plain bold `head` block that looks like a
   // heading but never gets its own page or a Table of Contents entry.
   // "SUGGES+TED" tolerates the manuscript typo "SUGGESSTED" (a doubled S).
-  const FM = /^(THE\s+)?AUTHORS?$|^EDITORS?$|^FOREW(O|A)RD$|^PREFACE$|^ACKNOWLEDG|^INTRODUCTION$|^(GENERAL|KEY)\s+COMPETEN\w*|^(LIST OF )?ACRONYMS\b|^HOW\s+TO\s+USE(\s+THIS\s+(BOOK|GUIDE))?$|^ABBREVIATIONS?$|^SUGGES+TED\s+TEACHING\s+METHODOLOGY$|^ANSONEKI$|^MAZU ATACHI$|^KULEMA\b.*\bWUNU$|^KUSAKILILA$|^KULUMBULULA$/i;
+  const FM = /^(THE\s+)?AUTHORS?$|^EDITORS?$|^FOREW(O|A)RD$|^PREFACE$|^ACKNOWLEDG|^INTRODUCTION$|^(GENERAL|KEY)\s+COMPETEN\w*|^(LIST OF )?ACRONYMS\b|^HOW\s+TO\s+USE(\s+THIS\s+(BOOK|GUIDE))?$|^(LIST OF )?ABBREVIATIONS?$|^SUGGES+TED\s+TEACHING\s+METHODOLOGY$|^ANSONEKI$|^MAZU ATACHI$|^KULEMA\b.*\bWUNU$|^KUSAKILILA$|^KULUMBULULA$/i;
   // promote a stray front-matter section name (e.g. an un-styled "INTRODUCTION",
   // or one the source put in a bulleted list) to a real heading so it gets its
   // own page. Accept label/head AND listitem/para blocks, AND h2/h3 — a manuscript
@@ -175,6 +175,9 @@ function applySeriesFront(blocks, { numberLessons = true, fmSpacing = "1.9em" } 
     let k = out.length - 1;
     while (k >= 0 && out[k].t === "vspace") k--;
     if (k >= 0 && /^(para|head|label)$/.test(out[k].t) && DOTS.test(plainOfBlk(out[k]))) out.splice(k, 1);
+    // the signature space stands alone: a blank line just above it made one signatory's gap
+    // 5 mm taller than the others' (Cinyanja G1 LB)
+    while (out.length && out[out.length - 1].t === "vspace") out.pop();
   };
   const isBold = (x) => x.t === "head" || x.t === "label" || (x.segs ? x.segs.some((s) => s.b) : false);
   {
@@ -218,7 +221,11 @@ function applySeriesFront(blocks, { numberLessons = true, fmSpacing = "1.9em" } 
         dropDots(withSig); withSig.push({ t: "sigspace" });
         let j = i;
         const lines = [];
-        while (j < b.length && (isText(b[j]) || (h1Sig && sigH1(b[j])))) {
+        while (j < b.length) {
+          // a blank line the manuscript left before the organisation line ("MINISTRY OF
+          // EDUCATION", Cinyanja G1 LB) does not end the block: the organisation belongs in it
+          if (j > i && b[j].t === "vspace" && isText(b[j + 1]) && SIGORG.test(plainOfBlk(b[j + 1])) && !lines.some((l) => SIGORG.test(l.text || ""))) { j++; continue; }
+          if (!(isText(b[j]) || (h1Sig && sigH1(b[j])))) break;
           // The signatory's name (the first line) is always bold; an all-caps
           // organisation line (e.g. "ZAMBIA EDUCATIONAL PUBLISHING HOUSE") is bold
           // too; the title line (e.g. "Board Chairperson") is always regular weight.
