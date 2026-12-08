@@ -4,7 +4,8 @@
     "SOURCE: 'ECE MATHS AND SCIENCE TEACHER EDUCATION VALIDATED COPY-SYLLABUS 5.docx' (Downloads, 27 Nov 2026).",
     "TITLE / LEVEL as the manuscript's own title page ('MATHEMATICS AND SCIENCE SYLLABUS', 'EARLY CHILDHOOD TEACHER EDUCATION DIPLOMA'); the file name is not the title.",
     "YEAR 2026 like every other syllabus (the manuscript's copyright line says 2025).",
-    "ROUND 1 (reviewer highlights on the 27 Nov print, received 3 Dec 2026): 29 comments. p6-p8 heading rules extended (headRuleWidth 100%); p10 weightings: Assignment -> Assignments, Year 1 and Year 2 1 Assignment -> 2 Assignments, Year 2 1 Test -> 2 Tests (percentages unchanged, none given); p20-p22 the kinds of addition/subtraction/multiplication/division indented without bullets, part-part whole + number track/line strategies, two new number-track activities; p24, p29, p31 (x2) activities replaced with the reviewer's enhanced lists; p26 frameworks/guidelines added; p35 Basic dropped x3 + to; p36 new sub-topic 2.5.2 row."
+    "ROUND 1 (reviewer highlights on the 27 Nov print, received 3 Dec 2026): 29 comments. p6-p8 heading rules extended (headRuleWidth 100%); p10 weightings: Assignment -> Assignments, Year 1 and Year 2 1 Assignment -> 2 Assignments, Year 2 1 Test -> 2 Tests (percentages unchanged, none given); p20-p22 the kinds of addition/subtraction/multiplication/division indented without bullets, part-part whole + number track/line strategies, two new number-track activities; p24, p29, p31 (x2) activities replaced with the reviewer's enhanced lists; p26 frameworks/guidelines added; p35 Basic dropped x3 + to; p36 new sub-topic 2.5.2 row.",
+    "ROUND 2 (reviewer highlights on the round-1 print, received 8 Dec 2026): 4 comments. p3 copyright year 2025 -> 2026; p26 1.10.5 activities, p28 1.12.1 and 1.12.2 activities replaced with the reviewer lists."
   ],
   "subject": "Mathematics and Science",
   "level": "Early Childhood Education Teachers' Diploma",
@@ -84,6 +85,21 @@
       "_why": "ROUND 1 p35 (2.3.1 expected standard): 'delete the word basic'.",
       "pattern": "^Basic scientific inquiry skills applied",
       "with": "Scientific inquiry skills applied"
+    },
+    {
+      "_why": "ROUND 2 p26 (1.10.5 Teaching Shapes and Patterns): replace with these (the reviewer numbered list, set as bullets like every other activity; full stops dropped).",
+      "pattern": "^• Micro-teachings*\n• Planning lessons\n• Demonstrating lessons\n• Teaching peers[.,]?$",
+      "with": "• Exploring play-based and child-centred pedagogical approaches for teaching shapes and patterns\n• Designing and developing age-appropriate teaching and learning materials using locally available resources\n• Designing and demonstrating activities for teaching shapes and patterns through games, songs, rhymes, storytelling, movement and environmental exploration\n• Preparing and delivering inclusive lessons on shapes and patterns through microteaching and classroom simulations\n• Assessing children’s understanding of shapes and patterns, identifying misconceptions and devising appropriate intervention strategies"
+    },
+    {
+      "_why": "ROUND 2 p28 (1.12.1 Introduction to Statistics): replace this with these.",
+      "pattern": "^• Generating life applications of statistics[.,]?$",
+      "with": "• Discussing the concept and importance of statistics in everyday life and Early Childhood Education\n• Exploring real-life applications of statistics in areas such as health, education, business and the community\n• Conducting simple surveys, organising data and using findings to make informed decisions in real-life situations"
+    },
+    {
+      "_why": "ROUND 2 p28 (1.12.2 Data Collection): replace this with these.",
+      "pattern": "^• Carrying out class surveys by observing records, counting activities[.,]?$",
+      "with": "• Exploring data collection methods and developing simple observation checklists, interview guides and questionnaires\n• Collecting simple data from the school and surrounding environment through observation, interviews and surveys\n• Recording, organising and comparing data collected using different methods in real-life situations"
     }
   ],
   "insertRow": [
@@ -333,6 +349,13 @@
       "_why": "ROUND 1: the replaced 1.7.2 Profit and Loss list (thirteen activities) is taller than a page; cut before Maintaining simple business records so it fills page 11 and the rest heads page 12.",
       "startsWith": "1.7.2.1",
       "at": "Maintaining simple business records"
+    }
+  ],
+  "subtext": [
+    {
+      "_why": "ROUND 2 p3: © Curriculum Development Centre 2025. -> change to 2026.",
+      "from": "Curriculum Development Centre 2025",
+      "to": "Curriculum Development Centre 2026"
     }
   ]
 }
