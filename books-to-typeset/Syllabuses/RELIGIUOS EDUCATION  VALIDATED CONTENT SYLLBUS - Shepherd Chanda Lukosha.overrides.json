@@ -29,7 +29,17 @@
     " 'religion'; plural, as the list after it names several).",
     "#4779 Key Competences, Analytical Thinking: the second run of concept growth / types of growth / Hinduism deleted.",
     "#4780 assed -> assessed; #4781 Independence -> Independent churches; #4782 stray 'A' over the ATR standard; #4783 'Of' -> 'of';",
-    "#4784 'Use relevant themes' -> 'Use of relevant themes'. editCell patterns: the cells still carry the manuscript's '• ' when they run."
+    "#4784 'Use relevant themes' -> 'Use of relevant themes'. editCell patterns: the cells still carry the manuscript's '• ' when they run.",
+    "",
+    "ROUND 2 (Wana's marked copy of our 14 Nov build, zeph round 2, 4 Dec 2026, 18 comments, #9860-#9877).",
+    "Preface: 'taken place at the school level.' -> 'taken place.'; the 'The syllabus focuses on ... productive citizens.' sentence deleted;",
+    " 'trainee' -> 'student' twice (the two marked); 'It is hoped' -> 'I am confident'. Unmarked: 'The content/topic equips trainee teachers' left.",
+    "Matrix: 1.2.5.1 standard opens 'Understanding of phenomenological ...'; 1.3.2.1 'Major World Religion'; Buddhism standard 'a major Religion';",
+    " ATR standard spelt out; 1.8.2 standard 'Understanding of the concept of development ...' (reviewer's line lacked 'of'/'demonstrated');",
+    " 1.9.1 'Understanding of the concept of self-esteem', competence 'concept of self-esteem'; 1.9.2.1 'skills/competences'; 'HIV and AIDS'.",
+    "2.3.1 (p32): 'Examining sources of wealth' joins the activities above, the work standard is deleted and the wealth standard moves up;",
+    " the 2.3.1.1 competence spans the rows (Word merges it; engine now honours vMerge in every column).",
+    "Round 2 follow-up (user, 4 Dec: fix the unmarked ones too): preface third trainee -> student; Key Competences 'concept of self-esteem'; Buddhism competence (Key Competences + 1.3.6.1) 'Major World Religion' as Judaism/Zoroastrianism."
   ],
   "subject": "Religious Education Content",
   "level": "Secondary Teachers' Diploma",
@@ -92,6 +102,18 @@
       "_why": "round 1 #4784: insert 'of'",
       "pattern": "Use relevant themes from",
       "with": "Use of relevant themes from"
+    },
+    {
+      "_why": "round 2 p32: 'Examining sources of wealth' is the last activity of the work/wealth row",
+      "row": "• Understanding the concept of work demonstrated accordingly",
+      "col": 3,
+      "with": "• Discussing the concept of work, wealth and happiness\n• Describing types of work (formal and informal)\n• Analysing why people work\n• Examining sources of wealth"
+    },
+    {
+      "_why": "round 2 p32: work standard deleted, wealth standard merged up",
+      "row": "• Understanding the concept of work demonstrated accordingly",
+      "col": 4,
+      "with": "• Understanding the concept of wealth demonstrated accordingly"
     }
   ],
   "_coverSocialSciences": "CDC Social Sciences colour code is green (Mr. Musonda, CDC, 2026-11-11); one green for all of them (#0f6b3a, History Content's; user 2026-11-11), peach band and dark Impact title as on Civic Education Content (matched to CDC Form 1-4).",
@@ -161,6 +183,102 @@
     {
       "_why": "split by the page, the Written Final Examinations label stayed at the foot with its paragraph overleaf",
       "find": "ASSESSMENT"
+    }
+  ],
+  "subtext": [
+    {
+      "_why": "round 2: delete 'at the school level', full stop after 'place'",
+      "from": "taken place at the school level.",
+      "to": "taken place."
+    },
+    {
+      "_why": "round 2: sentence deleted",
+      "from": "The syllabus focuses on imparting knowledge, skills and values that enable learners to become responsible and productive citizens. ",
+      "to": ""
+    },
+    {
+      "_why": "round 2: trainee -> student",
+      "from": "integrated to equip trainee teachers",
+      "to": "integrated to equip student teachers"
+    },
+    {
+      "_why": "round 2: 'It is hoped' -> 'I am confident', trainee -> student",
+      "from": "It is hoped that trainee teachers",
+      "to": "I am confident that student teachers"
+    },
+    {
+      "_why": "round 2 follow-up: third trainee -> student",
+      "from": "The content/topic equips trainee teachers",
+      "to": "The content/topic equips student teachers"
+    },
+    {
+      "_why": "round 2 follow-up (user, 4 Dec): last trainee -> student, Teaching and Learning",
+      "from": "so that trainee teachers are",
+      "to": "so that student teachers are"
+    }
+  ],
+  "cellSubtext": [
+    {
+      "_why": "round 2 p18",
+      "from": "Phenomenological approach to the study of Religion demonstrated appropriately",
+      "to": "Understanding of phenomenological approach to the study of Religion demonstrated appropriately"
+    },
+    {
+      "_why": "round 2 p19",
+      "from": "Explore Judaism as a Major Religion",
+      "to": "Explore Judaism as a Major World Religion"
+    },
+    {
+      "_why": "round 2 p19",
+      "from": "Buddhism as a Religion examined",
+      "to": "Buddhism as a major Religion examined"
+    },
+    {
+      "_why": "round 2 p21",
+      "from": "ATR as a major World Religion justified",
+      "to": "African Traditional Religion as a major World Religion justified"
+    },
+    {
+      "_why": "round 2 p26",
+      "from": "The concept of development demonstrated appropriately",
+      "to": "Understanding of the concept of development demonstrated appropriately"
+    },
+    {
+      "_why": "round 2 p27",
+      "from": "Understanding the concept of self-esteem demonstrated adequately",
+      "to": "Understanding of the concept of self-esteem demonstrated adequately"
+    },
+    {
+      "_why": "round 2 p27 (the matrix competence only)",
+      "from": "1.9.1.1 Demonstrate understanding of the concept self-esteem",
+      "to": "1.9.1.1 Demonstrate understanding of the concept of self-esteem"
+    },
+    {
+      "_why": "round 2 p27 (the 1.9.2.1 competence only)",
+      "from": "1.9.1.1 Exhibit Social and emotional learning skills",
+      "to": "1.9.1.1 Exhibit Social and emotional learning skills/competences"
+    },
+    {
+      "_why": "round 2 p30",
+      "from": "HIVand AIDS",
+      "to": "HIV and AIDS"
+    },
+    {
+      "_why": "round 2 follow-up: Key Competences copy of the 1.9.1.1 competence",
+      "from": "Demonstrate understanding of the concept self-esteem",
+      "to": "Demonstrate understanding of the concept of self-esteem"
+    },
+    {
+      "_why": "round 2 follow-up: as Judaism (Key Competences + 1.3.6.1)",
+      "from": "Examine Buddhism as a Major Religion",
+      "to": "Examine Buddhism as a Major World Religion",
+      "all": true
+    }
+  ],
+  "removeRow": [
+    {
+      "_why": "round 2 p32: its activity and standard now sit in the row above",
+      "find": "• Examining sources of wealth"
     }
   ]
 }

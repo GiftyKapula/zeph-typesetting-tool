@@ -1,4 +1,6 @@
 {
+  "headRuleWidth": "fit",
+  "headRuleColour": "000000",
   "_comment": [
     "Mathematics -- Secondary Teachers' Diploma syllabus (content). First typeset 2026-11-26.",
     "SOURCE: 'Mathematics Syllabus Secondary Teachers Diploma_REVISED Final.docx' (Downloads, 26 Nov 2026).",
@@ -9,6 +11,7 @@
     "SIGNATORY: the Acknowledgement is signed 'Charles Ndakala, (Dr.)' in the manuscript; the engine sets the house Director (Petronella M. Samutete (Ms)).",
     "TEACHING METHODOLOGY: 'Project-based learning' is typed twice (identical, but for one capital M); the second is removed.",
     "PERMUTATIONS 2.3.2.1: a LaTeX leftover (backslash-comma) typed after two formulas is removed. The i./ii./iii. items keep their typed bullets: without them they run on into the line above.",
+    "REFERENCES (8 Dec 2026): supplied separately as 'REFERENCES for content.docx'; set as the back-matter section after the Year 2 matrix, wording and italics as supplied.",
     ""
   ],
   "coverColour": "d35400",
@@ -329,6 +332,26 @@
       "to": "",
       "all": true,
       "every": true
+    }
+  ],
+  "insertText": [
+    {
+      "_why": "its heading (first, so it lands above the list)",
+      "as": "h1",
+      "text": "REFERENCES",
+      "end": true
+    },
+    {
+      "_why": "the references list supplied 8 Dec 2026 (REFERENCES for content.docx), italic titles as typed",
+      "text": [
+        "Lay, D. C., Lay, S. R., & McDonald, J. J. (2021). *Linear Algebra and its Applications* (6th ed.). Pearson.",
+        "Neill, H., Quadling, D., & Gilbey, J. (2016). *Cambridge International AS and A Level Mathematics: Pure Mathematics 2 and 3* (Rev. ed.). Cambridge University Press.",
+        "Pemberton, S. (2018). *Cambridge International AS and A Level Mathematics: Pure Mathematics 1 Coursebook*. Cambridge University Press.",
+        "Rosen, K. H. (2019). *Discrete Mathematics and its Applications* (8th ed.). McGraw-Hill Education.",
+        "Stewart, J., Clegg, D. K., & Watson, S. (2021). *Calculus: Early Transcendentals* (9th ed.). Cengage Learning.",
+        "Strang, G., & Herman, E. J. (2016). *Calculus: Volume 1*. OpenStax. https://openstax.org/details/books/calculus-volume-1"
+      ],
+      "end": true
     }
   ]
 }

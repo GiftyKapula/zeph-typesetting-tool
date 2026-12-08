@@ -401,7 +401,7 @@ off, so a change only touches the books that opt in. Keys:
 | `moveBefore` | lift the block containing `find` and re-insert it before the block containing `before` |
 | `moveSectionBefore` | like `moveBefore` but moves a whole section (heading through to the next heading), not just one block |
 | `replaceBlocks` | replace a run of blocks between two anchors with freshly built ones — blockspecs: `para`/`head`/`h1`/`listitem`/`label`/`vspace`/`raw`/`numbond`; `raw` inserts a pre-built block object verbatim (e.g. grafting a table or list from elsewhere in the same book) |
-| `insertText` | insert a new paragraph/heading before an anchor (lighter-weight than `replaceBlocks` when you're only adding, not replacing) |
+| `insertText` | insert a new paragraph/heading before an anchor (lighter-weight than `replaceBlocks` when you're only adding, not replacing). `as: "h1"` adds a contents-listed section heading; `end: true` instead of an anchor appends at the end of the body, ahead of the back cover (back matter supplied separately) |
 | `mergePara` | glue a paragraph to the one before/after it (`glue: true`) — a sentence Word split across two paragraphs |
 | `splitBefore` | force a paragraph break right before a matched substring (the inverse of `mergePara`) |
 | `boldFind` | bold every run whose exact text matches `find` (e.g. math symbols like `∈`, `≠` that the importer left plain) |
@@ -437,7 +437,8 @@ off, so a change only touches the books that opt in. Keys:
 | `fixExercise` | repair a mis-parsed exercise/assessment heading: `renumber: true` renumbers it in place, `heading: "EXERCISE 9"` overwrites a wrong/missing title (matched via `match` + `near`), `parentBefore` fixes a lettered sub-part that lost its parent number |
 | `tocDepth` | how many heading levels the table of contents lists (default 2: top-level + one sub-level) |
 | `tocGap` | space above each top-level contents entry (default `"10pt"`) — close it up (`"6pt"`) when the contents runs one line onto a page of its own |
-| `headRuleWidth` | syllabus family: width of the accent rule under a top-level head (PREFACE, ACKNOWLEDGEMENT, INTRODUCTION…), default `"50pt"`; `"100%"` runs it the full text width. For a reviewer who marks the line "too short" (Mathematics Methods, ECE Maths & Science) |
+| `headRuleWidth` | syllabus family: width of the accent rule under a top-level head (PREFACE, ACKNOWLEDGEMENT, INTRODUCTION…), default `"50pt"`; `"100%"` runs it the full text width; `"fit"` makes it exactly as long as the heading's own words (also the contents title). The maths syllabuses use `"fit"` (reviewer, 8 Dec: the line should just cover the heading's name) |
+| `headRuleColour` | syllabus family: colour of that rule (and the contents-title rule), hex like `"000000"`; default the theme accent (grey on the generic syllabus theme). The maths syllabuses use black (8 Dec: "lines are not very black") |
 | `tocUnitsOnly` | `false` also lists front/back matter (Authors, Foreword, References, …) in the TOC, not just units/topics |
 
 **Lists / questions / tables**

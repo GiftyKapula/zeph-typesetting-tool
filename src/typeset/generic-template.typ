@@ -1299,21 +1299,34 @@
 }
 
 // width of the accent rule under a top-level section head (overrides `headRuleWidth`:
-// "120pt", or "100%" for the text width); 50pt by default. The contents title's rule
-// (60pt by default) follows it when it is set, so the front-matter heads match.
+// "120pt", "100%" for the text width, or "fit" for exactly the width of the head's own
+// words); 50pt by default. The contents title's rule (60pt by default) follows it when
+// it is set, so the front-matter heads match.
 #let headRuleSet = T.at("headRuleWidth", default: none)
+#let headRuleFit = headRuleSet == "fit"
 #let headRuleWidth = {
   let w = headRuleSet
-  if w == none { 50pt } else if w.ends-with("%") { float(w.slice(0, -1)) * 1% } else { float(w.slice(0, -2)) * 1pt }
+  if w == none or headRuleFit { 50pt } else if w.ends-with("%") { float(w.slice(0, -1)) * 1% } else { float(w.slice(0, -2)) * 1pt }
+}
+// a head over its accent rule (coloured `headRuleColour` when set); with "fit" the rule is as long as the head's widest line
+#let headWithRule(title, rule, w, h) = {
+  if headRuleFit {
+    layout(size => {
+      let tw = calc.min(measure(title).width, size.width)
+      stack(spacing: 3pt, title, box(fill: rule, width: tw, height: h, radius: 1.5pt))
+    })
+  } else {
+    title
+    v(3pt)
+    box(fill: rule, width: w, height: h, radius: 1.5pt)
+  }
 }
 
 // ---- table of contents (real outline; correct page numbers + leaders) ----
 #let tableofcontents() = {
   pagebreak(weak: true)
   block(breakable: false)[
-    #text(fill: T.primary, size: 20pt, weight: "bold")[#T.toctitle]
-    #v(3pt)
-    #box(fill: iaccent, width: if headRuleSet == none { 60pt } else { headRuleWidth }, height: 3pt, radius: 1.5pt)]
+    #headWithRule(text(fill: T.primary, size: 20pt, weight: "bold")[#T.toctitle], T.at("headRuleColour", default: iaccent), if headRuleSet == none { 60pt } else { headRuleWidth }, 3pt)]
   v(8pt)
   set par(leading: 0.9em)
   let tgap = T.at("tocGap", default: 10pt)
@@ -1846,9 +1859,7 @@
   } else {
     v(9pt, weak: true)
     block(breakable: false)[
-      #text(fill: T.primary, size: hm(16pt), weight: "bold")[#t]
-      #v(3pt)
-      #box(fill: T.accent, width: headRuleWidth, height: 2.5pt, radius: 1.5pt)]
+      #headWithRule(text(fill: T.primary, size: hm(16pt), weight: "bold")[#t], T.at("headRuleColour", default: T.accent), headRuleWidth, 2.5pt)]
     v(6pt)
   }
 }
@@ -2048,6 +2059,13 @@
       #content]
   }
   v(4pt)
+}
+// A manuscript's own back cover supplied as one picture: a full page, edge to edge,
+// no running header or footer (same page size as the book).
+#let backpage(pathstr) = {
+  page(margin: 0pt, header: none, footer: none, background: none, foreground: none)[
+    #image(pathstr, width: 100%, height: 100%, fit: "cover")
+  ]
 }
 // ---- figures (defined early; the boxes reuse them) -----------------------
 // Single image. Landscape: width scaled from natural px (small stay small).
@@ -2419,7 +2437,9 @@
   }
   // (a sidecar `splitRow` continuation row joins the row above in every column: no rule)
   let isCont(y) = y >= 1 and y < rows.len() and rows.at(y).len() > 0 and rows.at(y).at(0).at("cont", default: false)
-  let mergeTop(x, y) = (x <= tc + 1 and y >= 1 and isEmptyCell(x, y)) or isCont(y)
+  // (an empty cell Word merged into the one above, `vm`, joins it in any column)
+  let isVm(x, y) = y >= 1 and y < rows.len() and x < rows.at(y).len() and rows.at(y).at(x).at("vm", default: false)
+  let mergeTop(x, y) = (y >= 1 and isEmptyCell(x, y) and (x <= tc + 1 or isVm(x, y))) or isCont(y)
   let sylStroke = (x, y) => {
     let lastr = rows.len() - 1
     let lastc = rows.at(0).len() - 1

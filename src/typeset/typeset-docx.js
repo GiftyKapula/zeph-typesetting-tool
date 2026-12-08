@@ -54,7 +54,7 @@ const EMPTY_CELL = { text: "", imgs: [] };
 const cellImgs = (imgs) => arr(imgs || [], (im) => `(file: ${S("_media/" + im.file)}, w: ${im.w || 0})`);
 // Rich table cell: text plus any images it contains (and rich segments with
 // math when the cell holds an equation).
-const cellArr = (c) => `(text: ${S(c.text || "")}, imgs: ${cellImgs(c.imgs)}${c.segs ? `, seg: ${segArr(c.segs)}` : ""}${c.colsum ? `, colsum: (rows: ${strArr(c.colsum.rows)}, answer: ${strArr(c.colsum.answer)})` : ""}${c.subs && c.subs.length ? `, subs: (${c.subs.map(rowArr).join(", ")},)` : ""}${c.keep ? ", keep: true" : ""}${c.cont ? ", cont: true" : ""}${c.tight ? ", tight: true" : ""}${c.bul ? ", bul: true" : ""})`;
+const cellArr = (c) => `(text: ${S(c.text || "")}, imgs: ${cellImgs(c.imgs)}${c.segs ? `, seg: ${segArr(c.segs)}` : ""}${c.colsum ? `, colsum: (rows: ${strArr(c.colsum.rows)}, answer: ${strArr(c.colsum.answer)})` : ""}${c.subs && c.subs.length ? `, subs: (${c.subs.map(rowArr).join(", ")},)` : ""}${c.keep ? ", keep: true" : ""}${c.cont ? ", cont: true" : ""}${c.tight ? ", tight: true" : ""}${c.bul ? ", bul: true" : ""}${c.vm ? ", vm: true" : ""})`;
 const normRows = (rows) => { const n = Math.max(0, ...rows.map((r) => r.length)); return rows.map((r) => r.concat(Array(n - r.length).fill(EMPTY_CELL))); };
 const rowArr = (rows) => arr(normRows(rows), (r) => arr(r, cellArr));
 const imgArr = (imgs) => arr(imgs, (im) => `(file: ${S("_media/" + im.file)}, w: ${im.w || 0}, tall: ${im.tall ? "true" : "false"}, cap: ${im.caption ? S(im.caption) : "none"}, hmm: ${im.hmm || 0})`);
@@ -231,6 +231,12 @@ function emit(blocks) {
       case "figcaption": out += `#figcaption(${S(b.text)})\n`; break;
       case "loentry": out += `#loentry(${S(b.num)}, ${S(b.title)}, ${S(b.page)})\n`; break;
       case "image": {
+        // A manuscript's own back cover saved as one page-wide picture (a book round-
+        // tripped from an earlier PDF) closes the book: set it as a full page with no
+        // header or footer, not as a figure inside the text area.
+        if (bi === blocks.length - 1 && !b.caption && (b.w || 0) >= 1000) {
+          out += `#backpage(${S("_media/" + b.file)})\n`; break;
+        }
         // Keep a picture with the heading that titles it. Only a SUB-heading (h3/head)
         // counts: sticking an image to the next lesson/unit heading (h1/h2) dragged the
         // image and that heading onto the following page together, leaving the unit
@@ -2187,6 +2193,11 @@ function applyOverrides(blocks, ov) {
   // or BEFORE the first block containing `before`. Used to add author-requested lines (e.g.
   // extra acronym rows, or a heading the manuscript never supplied, like a missing "LIST OF
   // TABLES" separating a Figures list from a headerless run of table captions).
+  // `as: "h1"` inserts a top-level section heading (own page, contents entry) — e.g. a
+  // back-matter REFERENCES the manuscript never had, supplied later as a separate list.
+  // `end: true` (instead of after/before) appends at the end of the body (before the back cover) — for back
+  // matter with nothing to anchor to (a syllabus ends in its matrix, whose cell text isn't
+  // searchable here). Rules apply in order, so list the heading first.
   for (const it of ov.insertText || []) {
     const needle = it.after != null ? it.after : it.before;
     const hay = (b) => `${blockPlain(b)} ${b.heading || ""} ${b.title || ""}`;
@@ -2196,14 +2207,23 @@ function applyOverrides(blocks, ov) {
     // `it.bold`/`it.italic` (the whole-block flags this took before markdown support was
     // added) still force every seg, so existing plain-string callers render unchanged.
     const segsFor = (tx) => mkSegs(tx).map((s) => ({ ...s, ...(it.bold ? { b: true } : {}), ...(it.italic ? { it: true } : {}) }));
-    const mkBlks = () => texts.map((tx, idx) => it.as === "section"
+    const mkBlks = () => texts.map((tx, idx) => it.as === "h1"
+      ? { t: "h1", text: tx }
+      : it.as === "section"
       ? { t: "head", text: tx, styleSection: true, noPromote: true }
       : it.as === "head"
       ? { t: "head", text: tx, black: true, noPromote: true }
       : it.as === "list"
       ? { t: "listitem", isList: true, marker: it.startNum != null ? `${it.startNum + idx}.` : "•", segs: segsFor(tx) }
       : { t: "para", segs: segsFor(tx), ...(it.align ? { align: it.align } : {}) });
-    if (it.all) {
+    if (it.end) {
+      // ...but ahead of the back cover: the synthesised one (already the last block) or a
+      // manuscript's own back-cover picture (a closing, uncaptioned page-wide image)
+      let at = blocks.length;
+      const isBack = (b) => b.t === "backcover" || (b.t === "image" && !b.caption && (b.w || 0) >= 400);
+      while (at > 0 && isBack(blocks[at - 1])) at--;
+      blocks.splice(at, 0, ...mkBlks());
+    } else if (it.all) {
       let n = 0;
       for (let i = 0; i < blocks.length; i++) {
         if (hay(blocks[i]).includes(needle)) {
@@ -7273,6 +7293,7 @@ function normaliseQuestionMarkBold(blocks) {
   // …and the accent rule under a syllabus's top-level heads (PREFACE, ACKNOWLEDGEMENT…),
   // 50pt by default: a reviewer who reads it as too short gets it longer ("100%" = text width).
   if (ov.headRuleWidth !== undefined) themeOverrides.headRuleWidth = String(ov.headRuleWidth);
+  if (ov.headRuleColour) themeOverrides.headRuleColour = String(ov.headRuleColour).replace(/^#/, "");
   // A syllabus over 112 pages gets a cover spine sized from its page count; a printer's
   // exact width (in mm) replaces that figure.
   if (typeof ov.spineWidth === "number") themeOverrides.spineWidth = ov.spineWidth;
