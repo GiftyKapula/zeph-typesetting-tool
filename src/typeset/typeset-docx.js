@@ -2185,6 +2185,11 @@ function applyOverrides(blocks, ov) {
   // or BEFORE the first block containing `before`. Used to add author-requested lines (e.g.
   // extra acronym rows, or a heading the manuscript never supplied, like a missing "LIST OF
   // TABLES" separating a Figures list from a headerless run of table captions).
+  // `as: "h1"` inserts a top-level section heading (own page, contents entry) — e.g. a
+  // back-matter REFERENCES the manuscript never had, supplied later as a separate list.
+  // `end: true` (instead of after/before) appends at the end of the body (before the back cover) — for back
+  // matter with nothing to anchor to (a syllabus ends in its matrix, whose cell text isn't
+  // searchable here). Rules apply in order, so list the heading first.
   for (const it of ov.insertText || []) {
     const needle = it.after != null ? it.after : it.before;
     const hay = (b) => `${blockPlain(b)} ${b.heading || ""} ${b.title || ""}`;
@@ -2194,14 +2199,23 @@ function applyOverrides(blocks, ov) {
     // `it.bold`/`it.italic` (the whole-block flags this took before markdown support was
     // added) still force every seg, so existing plain-string callers render unchanged.
     const segsFor = (tx) => mkSegs(tx).map((s) => ({ ...s, ...(it.bold ? { b: true } : {}), ...(it.italic ? { it: true } : {}) }));
-    const mkBlks = () => texts.map((tx, idx) => it.as === "section"
+    const mkBlks = () => texts.map((tx, idx) => it.as === "h1"
+      ? { t: "h1", text: tx }
+      : it.as === "section"
       ? { t: "head", text: tx, styleSection: true, noPromote: true }
       : it.as === "head"
       ? { t: "head", text: tx, black: true, noPromote: true }
       : it.as === "list"
       ? { t: "listitem", isList: true, marker: it.startNum != null ? `${it.startNum + idx}.` : "•", segs: segsFor(tx) }
       : { t: "para", segs: segsFor(tx), ...(it.align ? { align: it.align } : {}) });
-    if (it.all) {
+    if (it.end) {
+      // ...but ahead of the back cover: the synthesised one (already the last block) or a
+      // manuscript's own back-cover picture (a closing, uncaptioned page-wide image)
+      let at = blocks.length;
+      const isBack = (b) => b.t === "backcover" || (b.t === "image" && !b.caption && (b.w || 0) >= 400);
+      while (at > 0 && isBack(blocks[at - 1])) at--;
+      blocks.splice(at, 0, ...mkBlks());
+    } else if (it.all) {
       let n = 0;
       for (let i = 0; i < blocks.length; i++) {
         if (hay(blocks[i]).includes(needle)) {

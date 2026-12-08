@@ -401,7 +401,7 @@ off, so a change only touches the books that opt in. Keys:
 | `moveBefore` | lift the block containing `find` and re-insert it before the block containing `before` |
 | `moveSectionBefore` | like `moveBefore` but moves a whole section (heading through to the next heading), not just one block |
 | `replaceBlocks` | replace a run of blocks between two anchors with freshly built ones — blockspecs: `para`/`head`/`h1`/`listitem`/`label`/`vspace`/`raw`/`numbond`; `raw` inserts a pre-built block object verbatim (e.g. grafting a table or list from elsewhere in the same book) |
-| `insertText` | insert a new paragraph/heading before an anchor (lighter-weight than `replaceBlocks` when you're only adding, not replacing) |
+| `insertText` | insert a new paragraph/heading before an anchor (lighter-weight than `replaceBlocks` when you're only adding, not replacing). `as: "h1"` adds a contents-listed section heading; `end: true` instead of an anchor appends at the end of the body, ahead of the back cover (back matter supplied separately) |
 | `mergePara` | glue a paragraph to the one before/after it (`glue: true`) — a sentence Word split across two paragraphs |
 | `splitBefore` | force a paragraph break right before a matched substring (the inverse of `mergePara`) |
 | `boldFind` | bold every run whose exact text matches `find` (e.g. math symbols like `∈`, `≠` that the importer left plain) |
