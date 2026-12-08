@@ -714,7 +714,8 @@ async function typesetOne(docxPath, themeName) {
   if (ov.joinBrokenLines) console.log(`   joinCompetenceTails: ${joinCompetenceTails(blocks)} broken competence line(s) joined`);
   if (ov.reboxExercises) console.log(`   exerciseBarBack: ${exerciseBarBack(blocks)} exercise bar(s) put back over their questions`);
   // a book's own box corrections, now the boxes exist (boxRange / unboxRange / splitTable)
-  if (ov.boxRange || ov.unboxRange || ov.unglueTail || ov.splitTable || ov.keepWhole || ov.newPage || ov.boldLead || ov.codeBlocks || ov.splitBefore || ov.codeConsole || ov.dropTable || ov.codeSql || ov.runOn || ov.mergeTables) {
+  // (a late `edit` alone must trigger it too, or it is silently skipped)
+  if (ov.boxRange || ov.unboxRange || ov.unglueTail || ov.splitTable || ov.keepWhole || ov.newPage || ov.boldLead || ov.codeBlocks || ov.splitBefore || ov.codeConsole || ov.dropTable || ov.codeSql || ov.runOn || ov.mergeTables || (ov.edit || []).some((e) => e && e.late)) {
     blocks = reshapeBoxes(blocks, ov);
     // (again: lines a split table gave back can be the rest of the paragraph before)
     if (ov.joinBrokenLines) joinCompetenceTails(blocks);

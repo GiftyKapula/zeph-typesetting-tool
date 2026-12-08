@@ -276,7 +276,11 @@ function normaliseCompetenceLabels(blocks) {
       delete b.text; delete b.labelColor;
     } else if ((b.t === "para" || b.t === "listitem") && b.segs && b.segs.length) {
       const full = b.segs.map((s) => s.t).join("");
-      const fixed = fixCase(full);
+      // (an ALL-CAPS heading that runs on past the label stays as it is: "GENERAL
+      // COMPETENCES TO BE DEVELOPED" came out "General Competences TO BE DEVELOPED";
+      // a bare "SPECIFIC COMPETENCE" label is still recased)
+      const capsHeading = full === full.toUpperCase() && /^\s*(GENERAL|SPECIFIC)\s+COMPETENCES?\s+[A-Z]/.test(full);
+      const fixed = capsHeading ? full : fixCase(full);
       if (fixed !== full) {
         let pos = 0;
         b.segs = b.segs.map((s) => { const nt = fixed.slice(pos, pos + s.t.length); pos += s.t.length; return { ...s, t: nt }; });
