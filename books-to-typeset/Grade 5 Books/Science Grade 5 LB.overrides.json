@@ -168,7 +168,7 @@
     },
     {
       "after": "meaningfully to addressing challenges such as climate change",
-      "text": "KEY COMPETENCES TO BE DEVELOPED"
+      "text": "GENERAL COMPETENCES TO BE DEVELOPED"
     },
     {
       "before": "AC Alternating current",
@@ -1093,6 +1093,477 @@
           "marker": "1."
         }
       ]
+    },
+    {
+      "find": "Identify the main parts that make up the human skeletal system.",
+      "with": [
+        {
+          "para": "*During a community football match on Saturday afternoon, 15-year-old Thandiwe sprints down the pitch, kicks the ball hard with her right leg and then lands awkwardly on her left foot after jumping for a header. She feels a sharp twinge near her knee joint, though she can still stand upright. Later that evening, her coach reminds the team how their bones, joints and connective tissues work together during running, kicking and landing, and explains why a twisted knee feels very different from a pulled muscle.*"
+        },
+        {
+          "listitem": "*Looking at Thandiwe sprinting, kicking and landing, identify three main parts of the human skeletal system involved in her movement and give one example of each.*",
+          "marker": "1."
+        },
+        {
+          "listitem": "*When Thandiwe kicks the ball hard, her thigh muscle pulls on the lower leg bone to swing the foot forward, while twisting her knee on landing stretches the tough band holding the bones of the knee joint together. Explain the difference between a tendon and a ligament using these actions from the match.*",
+          "marker": "2."
+        },
+        {
+          "listitem": "*As Thandiwe runs, jumps and lands on her left foot, her pelvic girdle supports her upper body and connects to her leg bones. State one function of the pelvic girdle shown in her movement.*",
+          "marker": "3."
+        }
+      ]
+    },
+    {
+      "find": "Explain the difference between a tendon and a ligament.",
+      "with": []
+    },
+    {
+      "find": "State one function of the pelvic girdle.",
+      "with": []
+    },
+    {
+      "find": "Mention the diseases that affect the human skeletal system",
+      "with": [
+        {
+          "para": "*During a school holiday visit to a local health clinic, 14-year-old Chanda accompanies his grandmother, Mrs Banda, who has been experiencing stiff, painful knees when climbing stairs and recently fractured her wrist after a minor slip on the veranda. While waiting in the clinic, Chanda notices a health education poster showing a toddler with bowed legs alongside advice about sunlight exposure and eating foods like kapenta, eggs and fortified milk. The community nurse explains that different conditions affect bones and joints across different stages of life and that nutrition and sunlight play a major role in keeping bones strong as children grow.*"
+        },
+        {
+          "listitem": "*Based on the situations seen at the clinic (Mrs Banda’s stiff knees and fragile wrist, and the toddler with bowed legs on the health poster), mention four diseases or disorders that affect the human skeletal system.*",
+          "marker": "1."
+        },
+        {
+          "listitem": "*Choose two of the skeletal system diseases you mentioned in question (1) and explain how each affects the bones or joints.*",
+          "marker": "2."
+        },
+        {
+          "listitem": "*The clinic poster advises parents to ensure children get enough morning sunlight and nutritious foods so their bones harden and grow properly. Identify the vitamin essential for the growth and strengthening of the skeleton and state how it helps growing bones.*",
+          "marker": "3."
+        }
+      ]
+    },
+    {
+      "find": "Explain some of the diseases mentioned in question (1) above.",
+      "with": []
+    },
+    {
+      "find": "Which vitamin is essential for growth of the skeleton?",
+      "with": []
+    },
+    {
+      "find": "Explain what puberty is.",
+      "with": [
+        {
+          "listitem": "*Analyse what puberty is as a developmental stage in human growth.*",
+          "marker": "1."
+        },
+        {
+          "listitem": "*Two 12-year-old boys in the same Grade 7 class notice that one has already started experiencing a growth spurt and voice changes, while the other has not yet shown visible signs of development. Identify the typical age range at which puberty begins in boys and explain why natural difference in this starting age is normal rather than a sign of a medical problem.*",
+          "marker": "2."
+        },
+        {
+          "listitem": "*During upper primary and early junior secondary school, girls are frequently taller and appear more physically mature than boys of the exact same chronological age. Identify the gender that typically begins puberty earlier and evaluate how this earlier onset affects classroom dynamics, self-consciousness and peer interactions between boys and girls in early adolescence.*",
+          "marker": "3."
+        }
+      ]
+    },
+    {
+      "find": "At which age does puberty begin in boys?",
+      "with": []
+    },
+    {
+      "find": "Name the gender that starts puberty early.",
+      "with": []
+    },
+    {
+      "find": "Mention social changes that occur in boys and girls during puberty?",
+      "with": [
+        {
+          "para": "*At Chilenje Secondary School, 13-year-old Mwila (a boy) and his classmate Bupe (a girl) are preparing for an inter-school debate and weekend youth club meetup. Over the past term, their teacher has noticed clear shifts in how both learners interact with others. Bupe has become very concerned about how her friends view her appearance, prefers spending long hours chatting privately with a close circle of girlfriends and sometimes bursts into tears or feels suddenly overwhelmed when criticised during debate practice. Meanwhile, Mwila has started pulling away from his parents’ advice, wants to be seen as independent and “tough” among his male peers, gets easily irritated when teased and struggles to talk openly about feeling anxious before speaking in front of the school. Both Mwila and Bupe are also becoming more self-conscious around the opposite sex during group activities.*"
+        },
+        {
+          "listitem": "*Examine how Mwila and Bupe interact with their peers, parents and the opposite sex during the debate preparations and youth club activities. Identify four social changes occurring in boys and girls during puberty as reflected in their behaviour and explain how peer influence shapes their daily choices.*",
+          "marker": "1."
+        },
+        {
+          "listitem": "*Both Mwila (sudden irritation and hidden anxiety before speaking) and Bupe (feeling overwhelmed and crying after criticism) experience strong emotional reactions. Explain three emotional changes that occur in boys and girls during puberty and evaluate why adolescents often find it difficult to regulate these feelings in school or social settings.*",
+          "marker": "2."
+        },
+        {
+          "listitem": "*Contrast how Mwila and Bupe express their feelings and seek belonging within their peer groups in the scenario. State three key differences in social and emotional development between boys and girls during puberty, explaining how social expectations (such as pressure on boys to appear “tough” versus girls forming close emotional friendships) influence these differences.*",
+          "marker": "3."
+        }
+      ]
+    },
+    {
+      "find": "Explain emotional changes that occur in boys and girls during puberty.",
+      "with": []
+    },
+    {
+      "find": "State the differences in social and emotional development between boys and girls during puberty.",
+      "with": []
+    },
+    {
+      "find": "In your own words, what is personal hygiene?",
+      "with": [
+        {
+          "para": "*At Chunga Primary School, 13-year-old Chomba and his classmates have just finished a dusty afternoon netball and football training session ahead of Friday’s inter-school tournament. Back at the washrooms, some learners rush straight home without washing their hands or showering, sharing towels and sports jerseys, while Chomba takes time to bathe with soap, put on clean dry socks and underwear, brush his teeth after supper and trim his fingernails. The next morning, two learners who skipped washing up complain of itchy skin rashes and body odour and one develops stomach cramps after eating supper with unwashed hands. Their science teacher uses the incident to lead a discussion on daily self-care habits and disease prevention.*"
+        },
+        {
+          "listitem": "*Based on how Chomba cares for his body and clothing after sports practice compared to his classmates who rushed to supper, construct a definition of personal hygiene in your own words.*",
+          "marker": "1."
+        },
+        {
+          "listitem": "*Identify three distinct practices that promote personal hygiene and evaluate what specific health problem each practice prevents in a shared school or home environment.*",
+          "marker": "2."
+        },
+        {
+          "listitem": "*Using evidence from what happened to the learners who skipped washing up after sports practice, explain two major reasons why maintaining personal hygiene is important, particularly during puberty when sweat and oil glands become more active.*",
+          "marker": "3."
+        }
+      ]
+    },
+    {
+      "find": "Mention three practices that promote personal hygiene.",
+      "with": []
+    },
+    {
+      "find": "Explain two reasons why personal hygiene is important.",
+      "with": []
+    },
+    {
+      "find": "Mention ways of keeping hands clean.",
+      "with": [
+        {
+          "para": "*During a busy Saturday morning at Soweto Market in Lusaka, 12-year-old Mutale helps her aunt handle coins, sort fresh vegetables and pack groceries before heading to a school fundraising lunch. At the lunch area, Mutale notices a handwashing station with clean running water, liquid soap and paper towels, as well as a bottle of alcohol-based hand sanitiser for when taps are unavailable. Before eating nshima and chicken, Mutale washes her hands thoroughly, while her younger cousin skips washing his hands after counting money and petting a stray puppy. Later that evening, her cousin develops stomach pain and diarrhoea, prompting their aunt to remind the family how everyday hand care and overall cleanliness protect everyone at home and school.*"
+        },
+        {
+          "listitem": "*Looking at Mutale’s actions at the market and lunch area, and contrasting them with her cousin’s habits after handling money and animals, mention four effective ways of keeping hands clean in daily life and identify two critical times when handwashing is essential.*",
+          "marker": "1."
+        },
+        {
+          "listitem": "*Using what happened to Mutale’s younger cousin after skipping handwashing before lunch, explain why it is important to practise personal hygiene consistently at home, in public markets and at school.*",
+          "marker": "2."
+        },
+        {
+          "listitem": "*Beyond preventing stomach illnesses, mention four key points showing the importance of practising personal hygiene for growing learners and their wider community.*",
+          "marker": "3."
+        }
+      ]
+    },
+    {
+      "find": "Why is it important to practice personal hygiene?",
+      "with": []
+    },
+    {
+      "find": "Mention the importance of practising personal hygiene.",
+      "with": []
+    },
+    {
+      "find": "Name any two sources of the following nutrients",
+      "with": [
+        {
+          "listitem": "*During a family trip to a local market in Lusaka, a mother buys kapenta (small dried fish), dark green pumpkin leaves (chibwabwa), unrefined roller meal (mugaiwa) and fresh mangoes to prepare balanced meals for the week. From everyday foods available at home or the market, name any two sources of:*",
+          "marker": "1."
+        }
+      ]
+    },
+    {
+      "find": "What is the use of water in the human body",
+      "with": [
+        {
+          "listitem": "*After playing a full afternoon of netball in hot weather, a learner feels dizzy, thirsty and tired until she drinks clean water from her bottle. Based on everyday bodily functions during exercise and rest, explain two uses of water in the human body.*",
+          "marker": "2."
+        }
+      ]
+    },
+    {
+      "find": "State the functions of proteins and carbohydrates in the body.",
+      "with": [
+        {
+          "listitem": "*A construction worker eats a breakfast of nshima and beans before lifting heavy bricks all morning, while his 10-year-old son eats eggs and groundnuts after recovering from a scraped knee. Using their daily activities and growth needs, state the functions of proteins and carbohydrates in the body.*",
+          "marker": "3."
+        }
+      ]
+    },
+    {
+      "find": "Why is it important to look for packaged food labels before buying a product?",
+      "with": [
+        {
+          "listitem": "*While shopping at a supermarket, a customer picks up two tins of canned fish and checks the packaging before placing one in the basket, noticing details about ingredients, allergens, storage instructions and manufacturing dates. Explain why it is important to look at packaged food labels before buying a product.*",
+          "marker": "4."
+        }
+      ]
+    },
+    {
+      "find": "Explain why children require few calories and more nutrient-dense portions.",
+      "with": [
+        {
+          "listitem": "*At dinner time, a 6-year-old child gets full after eating only a small portion of food compared to her teenage brother who plays football, yet her body is rapidly building bones, teeth and brain tissue. Explain why young children require fewer calories overall but more nutrient-⁠dense portions.*",
+          "marker": "5."
+        }
+      ]
+    },
+    {
+      "find": "Why is it important to carry out food tests.",
+      "with": [
+        {
+          "listitem": "*A school feeding programme receives a new supply of fortified porridge flour and milk powder and asks the science department and health inspector to verify the nutrients present before serving learners. Explain why it is important to carry out food tests in schools, clinics and food industries.*",
+          "marker": "6."
+        }
+      ]
+    },
+    {
+      "find": "Give examples of health problems that can happen when a person has too little food, lacks nutrients or eats too much unhealthy food",
+      "with": [
+        {
+          "listitem": "*In a community health survey, a nurse records three cases: a toddler who rarely gets protein-rich foods; a teenager who lacks iron and vitamin D; and an office worker who eats fried fast foods and sugary drinks daily with little exercise. Give one example of a health problem that can happen in each situation when a person:*",
+          "marker": "7."
+        },
+        {
+          "listitem": "*has too little food or lacks essential nutrients*",
+          "marker": "a)"
+        },
+        {
+          "listitem": "*eats too much unhealthy food.*",
+          "marker": "b)"
+        }
+      ]
+    },
+    {
+      "find": "What are the commonly used terms which indicate expiry dates on food labels?",
+      "with": [
+        {
+          "listitem": "*While clearing out a kitchen pantry, a learner finds a carton of milk marked “Use By 10 Dec 2026” and a packet of biscuits stamped “Best Before Jan 2027”. State the commonly used terms that indicate expiry or shelf-life dates on food labels and briefly note what they tell the consumer.*",
+          "marker": "8."
+        }
+      ]
+    },
+    {
+      "find": "In your own words state what malnutrition is.",
+      "with": [
+        {
+          "listitem": "*A nutritionist visits a school assembly and explains that both an underweight child who skips meals and an overweight child who eats only chips and sweets suffer from poor nutrition. In your own words, state what malnutrition is.*",
+          "marker": "9."
+        }
+      ]
+    },
+    {
+      "find": "Mention any two practices that help reduce the risk of HIV/Aids and STIs",
+      "with": [
+        {
+          "listitem": "*During a youth club health talk, older adolescents discuss how peer pressure, early sexual activity and unsafe practices can expose young people to sexually transmitted infections. Mention any two practices that help reduce the risk of HIV/AIDS and STIs.*",
+          "marker": "10."
+        }
+      ]
+    },
+    {
+      "find": "Describe ways climate change affects animals.",
+      "with": [
+        {
+          "listitem": "*During an extended dry season in Kafue National Park, wildlife rangers observe watering holes drying up early, pasture grasses turning brown and herds of elephants and antelopes wandering closer to nearby villages in search of food and water. Using this situation, describe three ways climate change affects animals in the wild.*",
+          "marker": "1."
+        }
+      ]
+    },
+    {
+      "find": "Why is it important for people to understand the effects of climate change?",
+      "with": [
+        {
+          "listitem": "*In a farming community in Southern Province, some residents continue cutting down indigenous trees for charcoal and burning crop residues despite worsening heatwaves and unpredictable rainfall. Explain why it is important for people to understand the effects of climate change when making daily decisions at home, on farms and in local councils.*",
+          "marker": "2."
+        }
+      ]
+    },
+    {
+      "find": "State effects of climate change on people?",
+      "with": [
+        {
+          "listitem": "*Following a season marked by severe mid-season drought followed by sudden flash floods in low-lying compounds of Lusaka, local clinics report rising cases of waterborne diseases while families struggle with higher mealie-meal prices. State three effects of climate change on people shown in this situation.*",
+          "marker": "3."
+        }
+      ]
+    },
+    {
+      "find": "How does climate change affect the environment?",
+      "with": [
+        {
+          "listitem": "*Along a river valley where heavy storms wash away loose topsoil and prolonged heat dries out wetlands, local fishermen notice fewer fish breeding grounds and sparse riverbank vegetation. Explain how climate change affects the physical environment (land, water bodies and ecosystems).*",
+          "marker": "4."
+        }
+      ]
+    },
+    {
+      "find": "Describe what would happen if there was no rain for a long time.",
+      "with": [
+        {
+          "listitem": "*Imagine a rural district in Zambia where the rainy season fails completely for eight consecutive months, leaving boreholes low and dam levels dropping rapidly. Describe four things that would happen to crops, livestock, electricity supply and daily household life if there were no rain for a long time.*",
+          "marker": "5."
+        }
+      ]
+    },
+    {
+      "find": "How does the water cycle help farmers?",
+      "with": [
+        {
+          "listitem": "*A smallholder farmer in Mkushi relies on seasonal clouds forming from warm ocean and lake evaporation to bring steady rain for planting maize, while underground water supplies keep her vegetable garden irrigated during drier months. Explain how the water cycle helps farmers grow crops and rear animals throughout the year.*",
+          "marker": "6."
+        }
+      ]
+    },
+    {
+      "find": "Explain why it is important to protect water sources?",
+      "with": [
+        {
+          "listitem": "*In a growing township, residents notice people washing vehicles directly inside a stream, dumping plastic waste near a community borehole and clearing trees along a river catchment area. Explain why it is important to protect water sources such as rivers, dams, wetlands and underground aquifers.*",
+          "marker": "7."
+        }
+      ]
+    },
+    {
+      "find": "Explain how the water cycle supports life on Earth.",
+      "with": [
+        {
+          "listitem": "*From high mountain forests to coastal plains, continuous evaporation, condensation and precipitation circulate fresh water across the planet rather than leaving all water locked salty in the oceans. Explain how the water cycle supports life on Earth for plants, animals and ecosystems.*",
+          "marker": "8."
+        }
+      ]
+    },
+    {
+      "find": "How does the water cycle support both humans and animals?",
+      "with": [
+        {
+          "listitem": "*At a rural dam surrounded by grazing land, villagers fetch water for cooking and washing while cattle, birds and wild animals drink at the water’s edge and feed on lush grass watered by recent rains. Explain how the water cycle supports both humans and animals in their daily survival.*",
+          "marker": "9."
+        }
+      ]
+    },
+    {
+      "find": "Explain how the water cycle can influence the climate in a region.",
+      "with": [
+        {
+          "listitem": "*Communities living near large water bodies such as Lake Bangweulu or thick forested areas often experience cooler breezes, higher humidity and more frequent rainfall than dry, treeless inland plains. Explain how the water cycle can influence the climate in a region.*",
+          "marker": "10."
+        }
+      ]
+    },
+    {
+      "find": "In groups, discuss how to manage nutrition, health and poultry house conditions for the birds. Present your work to the class.",
+      "with": [
+        {
+          "para": "**Materials required:**"
+        },
+        {
+          "listitem": "*Poultry feeds (starter, grower and layer feeds)*",
+          "marker": "•"
+        },
+        {
+          "listitem": "*Clean drinking water*",
+          "marker": "•"
+        },
+        {
+          "listitem": "*Feeders and drinkers*",
+          "marker": "•"
+        },
+        {
+          "listitem": "*Poultry vaccination records or charts*",
+          "marker": "•"
+        },
+        {
+          "listitem": "*Thermometer*",
+          "marker": "•"
+        },
+        {
+          "listitem": "*Pictures of poultry houses*",
+          "marker": "•"
+        },
+        {
+          "listitem": "*Protective clothing*",
+          "marker": "•"
+        },
+        {
+          "listitem": "*Poultry health management checklist*",
+          "marker": "•"
+        },
+        {
+          "para": "**Procedure:**"
+        },
+        {
+          "listitem": "*Visit a poultry farm or observe pictures and videos showing different poultry management practices.*",
+          "marker": "1."
+        },
+        {
+          "listitem": "*Observe the types of feeds given to birds at different stages of growth, including starter, grower and layer feeds.*",
+          "marker": "2."
+        },
+        {
+          "listitem": "*Examine how feeders and drinkers are positioned and maintained to ensure that all birds have access to adequate feed and clean water.*",
+          "marker": "3."
+        },
+        {
+          "listitem": "*Discuss the importance of providing balanced diets containing carbohydrates, proteins, fats, vitamins, minerals and water.*",
+          "marker": "4."
+        },
+        {
+          "listitem": "*Observe how poultry farmers maintain suitable temperatures, especially for young chicks, using appropriate heating and brooding methods.*",
+          "marker": "5."
+        },
+        {
+          "listitem": "*Examine the ventilation system in the poultry house and explain how fresh air circulation helps remove excess moisture, heat and harmful gases.*",
+          "marker": "6."
+        },
+        {
+          "listitem": "*Study poultry vaccination schedules and discuss how vaccination protects birds against common poultry diseases.*",
+          "marker": "7."
+        },
+        {
+          "listitem": "*Identify signs of unhealthy birds, such as loss of appetite, unusual behaviour, reduced activity and abnormal droppings.*",
+          "marker": "8."
+        },
+        {
+          "listitem": "*Discuss the importance of cleaning poultry houses, disinfecting equipment and controlling pests to prevent disease outbreaks.*",
+          "marker": "9."
+        },
+        {
+          "listitem": "*Develop a simple poultry management schedule covering feeding, watering, vaccination, temperature control and ventilation.*",
+          "marker": "10."
+        },
+        {
+          "para": "**Follow-up questions:**"
+        },
+        {
+          "listitem": "*Explain how poor feeding, inadequate watering and unsuitable temperatures can affect the growth, health and productivity of poultry.*",
+          "marker": "1."
+        },
+        {
+          "listitem": "*A poultry farmer experiences frequent deaths among chicks and reduced egg production among mature birds. Analyse the possible management problems and recommend appropriate measures to improve poultry health and productivity.*",
+          "marker": "2."
+        }
+      ]
+    },
+    {
+      "find": "The use of energy has significant effects on the environment, including pollution, greenhouse effects, global warming, and damage to ecosystems.",
+      "with": [
+        {
+          "para": "A simple electric circuit needs a closed loop of conductive material plus four core elements: a power source, conductors, a load and a control or protection device. Electric current flows when the path is complete and a potential difference (voltage) pushes charge through it."
+        }
+      ]
+    },
+    {
+      "find": "A series circuit is the type of connection where the electrical components are joined to each other in the form of a closed loop starting from the battery and ending on the battery.",
+      "with": [
+        {
+          "para": "A series circuit connects components end-to-end along a single path so the same current flows through every part. Series circuits are useful when you want a single switch or safety cut-off to control the entire chain, or when adding battery cells in series to increase total voltage (for example, four 1.5 V cells in series give 6 V). Their main drawback is interdependence: a broken filament or open connection stops all current."
+        }
+      ]
+    },
+    {
+      "find": "A parallel circuit is a connection by a wire from the battery and has a junction after which the bulbs are connected. The wires from the bulb join another junction which connects to the battery again.",
+      "with": [
+        {
+          "para": "A parallel circuit connects components across common points so each branch forms its own current path and receives the full source voltage. Parallel circuits are standard in home electrical outlets and lighting because every appliance gets full line voltage and can run or switch off independently without dimming or shutting down the rest of the room. Adding parallel branches increases the total current drawn from the source and lowers the equivalent resistance."
+        }
+      ]
     }
   ],
   "renumberFigures": true,
@@ -1113,7 +1584,8 @@
       "src": "media/sci5-lb/fig51-turning-litter.jpeg"
     },
     "image130.jpeg": {
-      "src": "media/sci5-lb/fig53-marketing-poultry.jpeg"
+      "src": "media/sci5-lb/fig53-marketing-poultry.jpeg",
+      "w": 264
     },
     "image74.png": {
       "src": "media/sci5-lb/fig2-skeleton-labels.png"
@@ -1122,7 +1594,7 @@
       "src": "media/sci5-lb/fig3-vertebrate-skeletons-labelled.png"
     },
     "image77.jpeg": {
-      "src": "media/sci5-lb/fig5-skeleton-model-labels.jpeg"
+      "src": "media/sci5-lb/r4-fig4-skeleton-model.jpeg"
     },
     "grp_rId305.png": {
       "src": "media/sci5-lb/fig68-evaporation.jpeg"
@@ -1145,7 +1617,7 @@
       "w": 439
     },
     "image129.jpeg": {
-      "src": "media/sci5-lb/chicks-brooder.jpeg",
+      "src": "media/sci5-lb/r4-chicks-labelled.jpeg",
       "w": 393
     },
     "image87.jpeg": {
@@ -1158,6 +1630,28 @@
     "image84.jpeg": {
       "src": "media/sci5-lb/fig10-menstrual-hygiene.jpeg",
       "w": 321
+    },
+    "image78.jpeg": {
+      "src": "media/sci5-lb/r4-fig5-puberty-changes.jpeg"
+    },
+    "image79.jpeg": {
+      "src": "media/sci5-lb/r4-fig6-changes-girls.jpeg",
+      "w": 350
+    },
+    "image80.jpeg": {
+      "src": "media/sci5-lb/r4-fig7-changes-boys.jpeg"
+    },
+    "image83.jpeg": {
+      "src": "media/sci5-lb/r4-fig9-personal-hygiene.jpeg"
+    },
+    "image108.jpeg": {
+      "src": "media/sci5-lb/r4-fig32-causes-climate-change.jpeg"
+    },
+    "image159.jpeg": {
+      "src": "media/sci5-lb/r4-agricultural-machinery.jpeg"
+    },
+    "image131.jpeg": {
+      "w": 264
     }
   },
   "setCaption": [
@@ -1168,6 +1662,14 @@
     {
       "file": "image140",
       "text": "Fig 61: Opened DC motor"
+    },
+    {
+      "file": "r4-fig11-puberty-risks",
+      "text": "Fig 11: Risks associated with puberty"
+    },
+    {
+      "file": "r4-bamboo-chicken-house",
+      "text": "Fig 50: Simple bamboo chicken house"
     }
   ],
   "keepActivityWording": true,
@@ -1356,6 +1858,150 @@
     {
       "find": "(clouds forming), and precipitation",
       "with": "(clouds forming) and precipitation"
+    },
+    {
+      "find": "Why is soil testing important before planting crops?",
+      "with": "Before buying fertilizer for his two-hectare field in Chongwe, a farmer collects small samples of topsoil from different corners of his land and takes them to an agricultural extension officer to check nutrient levels and soil acidity. Explain why soil testing is important before planting crops."
+    },
+    {
+      "find": "Name two ways of improving soil fertility naturally.",
+      "with": "A school garden club wants to grow healthy rape, tomatoes and maize without spending money on expensive chemical fertilizers. Name two ways of improving soil fertility naturally that the learners can practise in their school garden."
+    },
+    {
+      "find": "State the advantages of applying organic matter to soil.",
+      "with": "Every season, Mrs Phiri mixes decomposed kitchen scraps, dry leaves and well-rotted cattle manure into her vegetable beds, noticing that her soil stays dark, crumbly and moist even during sunny weeks. State three advantages of applying organic matter to soil."
+    },
+    {
+      "find": "Name classes of vertebrates that have common characteristics.",
+      "with": "During a nature walk near a dam and woodland, Grade 5 learners spot tilapia swimming in the water, frogs jumping along the muddy bank, lizards basking on rocks, eagles soaring overhead and goats grazing nearby, all animals with backbones grouped according to shared features like body covering and breathing organs. Name the five main classes of vertebrates that share common characteristics within each group."
+    },
+    {
+      "find": "State one role of vertebrates in tourism and recreation.",
+      "with": "Thousands of local and international visitors travel to South Luangwa National Park and Victoria Falls every year to go on game drives, birdwatching tours and sport fishing trips. State one role of vertebrates in tourism and recreation shown by these visits."
+    },
+    {
+      "find": "How do birds and bats help farmers reduce costs?",
+      "with": "At dusk over a maize and mango farm, insect-eating bats swoop through the orchard while owls and cattle egrets patrol the fields during the day and night, feeding on grasshoppers, caterpillars and rodents. Explain how birds and bats help farmers reduce farming costs."
+    },
+    {
+      "find": "State what poultry production is.",
+      "with": "In many Zambian households and small farms, families raise village chickens, broilers, layers, ducks or guinea fowls to obtain eggs and meat for home meals and local markets. State what poultry production is."
+    },
+    {
+      "find": "Explain why poultry birds need housing.",
+      "with": "A Grade 5 learner starting a small backyard chicken project builds a well-ventilated coop with a dry roof, strong wire mesh and clean litter on the floor before bringing in day-old chicks. Explain three reasons why poultry birds need proper housing."
+    },
+    {
+      "find": "State ways of keeping the poultry environment healthy.",
+      "with": "To prevent diseases like Newcastle disease or coccidiosis from wiping out his flock, a poultry farmer cleans feeders and drinkers every morning and replaces damp bedding regularly. State four ways of keeping the poultry environment healthy."
+    },
+    {
+      "find": "Give examples of adding value to chicken meat.",
+      "with": "Instead of selling only whole raw dressed chickens at a low price, a women’s cooperative in Lusaka processes and packages their chicken meat in different ways to attract busy supermarket shoppers and earn higher profits. Give three examples of adding value to chicken meat."
+    },
+    {
+      "find": "In your own words describe what electrical energy is.",
+      "with": "When Mutale flips a wall switch in her living room at night, a bulb lights up immediately, the television turns on and her mother’s mobile phone begins charging from the wall socket. In your own words, describe what electrical energy is using what happens inside the wires and appliances in this home."
+    },
+    {
+      "find": "Mention any two sources of electrical energy and explain how each produces electricity.",
+      "with": "In a town powered by hydroelectricity from a large river dam alongside a community solar mini-grid with sunlight panels, learners study where household power comes from before it reaches their homes. Mention any two sources of electrical energy and explain how each produces electricity."
+    },
+    {
+      "find": "How does tilting a solar panel toward the Sun increases the amount of electricity produced?",
+      "with": "A technician installing solar panels on a school roof angles them facing north toward the Sun rather than laying them flat at an awkward angle against shaded eaves. Explain how tilting a solar panel toward the Sun increases the amount of electricity produced."
+    },
+    {
+      "find": "Describe what an electric circuit is and explain which components are needed to make it a complete circuit.",
+      "with": "During a classroom science practical, a learner connects a dry cell (battery), insulated copper wires, a small bulb and a switch, and notices the bulb only glows when the switch is closed and every wire is tightly connected. Describe what an electric circuit is and explain which components are needed to make it a complete circuit."
+    },
+    {
+      "find": "Explain what good conductors and bad conductors are stating why they are named as such.",
+      "with": "While repairing a table lamp, a technician uses copper wire inside the cord to carry current to the bulb, while covering the outer wire and screwdriver handle with rubber and plastic. Explain what good conductors and bad conductors (insulators) are, stating why they are named as such."
+    },
+    {
+      "find": "State at least two safety precautions you should take when using electrical appliances or working with electrical lines.",
+      "with": "After a heavy rainstorm in Lusaka, a fallen power cable lies near a puddle outside a shop while children use a damp cloth near a plugged-in kettle inside. State at least two safety precautions you should take when using electrical appliances or working near electrical lines."
+    },
+    {
+      "find": "What is a simple DC motor? How does it work?",
+      "with": "In a school science fair, a learner builds a small toy fan using a dry cell, a coil of wire, a magnet and a simple DC motor that spins smoothly when connected to the battery. State what a simple DC motor is and explain how it works."
+    },
+    {
+      "find": "Explain what you understand by energy storage. Why is it important?",
+      "with": "At a clinic that relies on solar panels and a rechargeable battery bank, medical fridges keep vaccines cold through cloudy afternoons and evening power cuts. Explain what you understand by energy storage and why it is important."
+    },
+    {
+      "find": "State what an inclined plane is. Give examples.",
+      "with": "At a market loading bay, workers roll heavy sacks of maize and drums of cooking oil up a sloping wooden ramp onto a truck bed instead of lifting them straight up. State what an inclined plane is and give two everyday examples from work or home."
+    },
+    {
+      "find": "Why should farmers should make simple tools?",
+      "with": "In a rural farming area where imported implements are costly or hard to reach, a farmer and local blacksmith make simple hand hoes, wooden rakes, handles and levelling boards for clearing and planting fields. Explain why farmers should make simple tools."
+    },
+    {
+      "find": "Identify the main parts of the human skeletal system.",
+      "with": "During a school netball match, 14-year-old Chisomo jumps to catch a high pass, lands firmly on both feet and twists her torso to throw the ball across the court. Using her movements during the game, identify the main parts of the human skeletal system (axial and appendicular divisions, or key components such as bones, joints and cartilage) that enable her to run, throw and keep her upper body upright.",
+      "late": true,
+      "after": "END OF TOPIC ASSESSMENT"
+    },
+    {
+      "find": "Name two minerals stored in bones.",
+      "with": "At a community nutrition clinic, a health worker advises growing teenagers to regularly eat foods such as kapenta (small dried fish), milk, eggs and dark green vegetables so their bones harden properly and do not fracture easily during sports. Name two essential minerals stored in bones that these foods supply to build bone strength.",
+      "late": true,
+      "after": "END OF TOPIC ASSESSMENT"
+    },
+    {
+      "find": "Explain the difference between a tendon and a ligament.",
+      "with": "While sprinting on the athletics track, Mwila’s calf muscle pulls upward on his heel bone to push him off the ground, whereas his friend slips on loose gravel and stretches the tough tissue holding the bones of his ankle joint together. Using these two track incidents, explain the difference between a tendon and a ligament.",
+      "late": true,
+      "after": "END OF TOPIC ASSESSMENT"
+    },
+    {
+      "find": "Using an example, explain how long bones help in movement.",
+      "with": "When a learner lifts a bucket of water from a tap or swings a bat during physical education, the bones in their arms and legs act like rigid levers pulled by muscles across joints. Using a specific example from everyday movement, explain how long bones help in movement.",
+      "late": true,
+      "after": "END OF TOPIC ASSESSMENT"
+    },
+    {
+      "find": "State two similarities between the human skeletal system and that of other vertebrates.",
+      "with": "In a biology practical lesson, learners examine a chicken wing and a fish backbone alongside a model of the human skeleton. State two structural or functional similarities between the human skeletal system and that of other vertebrates that learners would observe.",
+      "late": true,
+      "after": "END OF TOPIC ASSESSMENT"
+    },
+    {
+      "find": "State two physical changes in boys and two physical changes in girls during puberty.",
+      "with": "Grade 5 learners returning after a long school holiday notice clear physical differences among classmates: some girls have grown taller and developed wider hips and breasts, while several boys have broader shoulders, deeper voices and early facial hair. State two physical changes in boys and two physical changes in girls during puberty as reflected in these observations.",
+      "late": true,
+      "after": "END OF TOPIC ASSESSMENT"
+    },
+    {
+      "find": "Describe two social and two emotional changes that happen in boys and girls separately during puberty.",
+      "with": "During a school youth club retreat, girls in the group spend long hours confiding in small circles of close friends and feel sensitive about comments regarding their appearance, whereas boys try to appear independent and “tough” around peers while easily getting frustrated when corrected by prefects. Describe two social changes and two emotional changes that happen in boys and girls separately during puberty.",
+      "late": true,
+      "after": "END OF TOPIC ASSESSMENT"
+    },
+    {
+      "find": "What is the importance of good personal hygiene?",
+      "with": "After afternoon football practice in hot weather, learners who bathe with soap, wear clean socks and wash their hands before supper remain healthy and comfortable in class, while those who skip washing develop strong body odour and skin rashes. Based on this situation, explain the importance of good personal hygiene during adolescence.",
+      "late": true,
+      "after": "END OF TOPIC ASSESSMENT"
+    },
+    {
+      "find": "Mention menstrual hygiene practices that should be followed during puberty by girls.",
+      "with": "A 13-year-old girl experiences her menstrual period while at school and visits the girls’ washroom equipped with clean water, soap, sanitary pads and a covered disposal bin. Mention four menstrual hygiene practices that should be followed during puberty by girls to stay clean, comfortable and protected from infection.",
+      "late": true,
+      "after": "END OF TOPIC ASSESSMENT"
+    },
+    {
+      "find": "Suggest two ways of reducing the challenges associated with puberty.",
+      "with": "Many junior secondary learners feel anxious, confused or pressured by peers as their bodies and emotions change rapidly during puberty. Drawing on support systems available at home, school and local clinics, suggest two practical ways of reducing the challenges associated with puberty.",
+      "late": true,
+      "after": "END OF TOPIC ASSESSMENT"
+    },
+    {
+      "find": "Managing the nutrition, health and conditions for the birds",
+      "with": "Practising proper management of poultry nutrition, health and environmental conditions"
     }
   ],
   "tables": [
@@ -1529,6 +2175,18 @@
       "file": "media/sci5-lb/fig69-sublimation.jpeg",
       "before": true,
       "w": 300
+    },
+    {
+      "find": "During puberty, young people may face some challenges.",
+      "file": "media/sci5-lb/r4-fig11-puberty-risks.jpeg",
+      "before": true,
+      "w": 450
+    },
+    {
+      "find": "Basic poultry house",
+      "file": "media/sci5-lb/r4-bamboo-chicken-house.jpeg",
+      "after": true,
+      "w": 400
     }
   ],
   "unsideFigure": [
@@ -1566,6 +2224,11 @@
     {
       "find": "Name one vertebrate animal that has hollow bones.",
       "marker": "4."
+    }
+  ],
+  "keepWhole": [
+    {
+      "find": "During a community football match on Saturday afternoon"
     }
   ]
 }
