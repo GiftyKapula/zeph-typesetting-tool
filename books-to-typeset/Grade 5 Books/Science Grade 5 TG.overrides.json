@@ -319,7 +319,7 @@
     },
     {
       "after": "Above all, this Teacher",
-      "text": "KEY COMPETENCES TO BE DEVELOPED"
+      "text": "GENERAL COMPETENCES TO BE DEVELOPED"
     }
   ],
   "insertHead": [
@@ -995,6 +995,487 @@
         },
         {
           "para": "**Expected Responses**"
+        }
+      ]
+    },
+    {
+      "find": "Diseases that affect the human skeletal system - Low bone density, Arthritis, Rickets, Gout, Bone cancer etc.",
+      "with": [
+        {
+          "listitem": "**Skeletal system diseases:** Osteoporosis (Mrs. Banda's fragile wrist), osteoarthritis (stiff, painful knees), rickets (toddler's bowed legs) and rheumatoid arthritis or scoliosis.",
+          "marker": "1."
+        },
+        {
+          "listitem": "**Explanations:**",
+          "marker": "2."
+        },
+        {
+          "para": "**Osteoporosis:** Loss of bone mineral density makes bones porous, weak and likely to fracture even from minor falls."
+        },
+        {
+          "para": "**Rickets:** Lack of vitamin D or calcium in growing children prevents bones from hardening properly, causing soft bones that bend under body weight (bowed legs)."
+        },
+        {
+          "para": "**Osteoarthritis:** Gradual breakdown of protective cartilage at the ends of bones causes joint pain, stiffness and reduced movement."
+        },
+        {
+          "listitem": "**Essential vitamin:** Vitamin D. It enables the body to absorb calcium and phosphorus from food so that growing bones harden and develop properly.",
+          "marker": "3."
+        }
+      ]
+    },
+    {
+      "find": "Puberty is- a natural part of development when the body go through physical and hormonal changes.Puberty can also be defined as the stage of human development when a child's body undergoes physical and hormonal changes to become capable of sexual reproduction.",
+      "with": [
+        {
+          "listitem": "**What puberty is:** Puberty is the transitional stage of human development during which a child's body matures into an adult body capable of sexual reproduction. Driven by hormones (such as testosterone in boys and oestrogen and progesterone in girls), it brings rapid physical growth, secondary sexual characteristics and psychological and social shifts.",
+          "marker": "1."
+        },
+        {
+          "listitem": "**Age puberty begins in boys:** Typically between 9 and 14 years old (most commonly around 11 to 12 years). Variations depend on genetics, nutrition and overall health.",
+          "marker": "2."
+        },
+        {
+          "listitem": "**Gender that starts puberty earlier:** Girls generally start puberty earlier than boys, typically between 8 and 13 years old, roughly 1 to 2 years ahead of boys on average.",
+          "marker": "3."
+        }
+      ]
+    },
+    {
+      "find": "Social changes occurring among boys and girls during puberty-boys are more likely to exhibit external behaviours such as anger and open resistance. Girls on the other hand exhibit internal behaviours such as anxiety and depression. Both boys and girls start to have sexual feelings, get concerned about their body image, identity, develop acne and need to be seen as socially acceptable.",
+      "with": [
+        {
+          "listitem": "**Social changes:**",
+          "marker": "1."
+        },
+        {
+          "listitem": "Stronger desire for peer acceptance and belonging (Bupe's concern with friends' opinions; Mwila wanting respect from male peers).",
+          "marker": "•"
+        },
+        {
+          "listitem": "Striving for independence and distancing from parents or authority figures (Mwila pulling away from parental advice).",
+          "marker": "•"
+        },
+        {
+          "listitem": "Increased self-consciousness and interest in the opposite sex (awkwardness or heightened awareness during mixed group activities).",
+          "marker": "•"
+        },
+        {
+          "listitem": "Shift towards closer peer relationships (Bupe confiding closely in a small group of friends).",
+          "marker": "•"
+        },
+        {
+          "listitem": "**Emotional changes:**",
+          "marker": "2."
+        },
+        {
+          "listitem": "Frequent mood swings and heightened sensitivity (Bupe feeling overwhelmed or crying after mild criticism; Mwila becoming quickly irritated).",
+          "marker": "•"
+        },
+        {
+          "listitem": "Increased self-consciousness and anxiety about performance or appearance (worry over public speaking and body image).",
+          "marker": "•"
+        },
+        {
+          "listitem": "Need for autonomy and identity formation, which can cause frustration when adolescents feel misunderstood or controlled by adults.",
+          "marker": "•"
+        },
+        {
+          "listitem": "**Differences between boys and girls:**",
+          "marker": "3."
+        },
+        {
+          "para": "**Emotional expression:** Girls often express emotions openly through talking with close friends or crying, whereas boys are frequently socialised to hide vulnerability and may express stress through anger, irritation or withdrawal."
+        },
+        {
+          "para": "**Friendship structure:** Girls tend to form smaller, emotionally intimate peer groups focused on sharing feelings, while boys often bond through shared activities, competition and status within larger groups."
+        },
+        {
+          "para": "**Timing and triggers of self-consciousness:** Girls commonly experience earlier emotional and social shifts tied to earlier physical maturation and appearance concerns, while boys often experience heightened sensitivity around physical strength, status and independence slightly later."
+        }
+      ]
+    },
+    {
+      "find": "Personal hygiene- the daily routines and practices performed to keep the body clean and healthy.",
+      "with": [
+        {
+          "listitem": "**Definition of personal hygiene:** Personal hygiene refers to the daily self-care practices a person performs to keep their body, clothing and immediate personal items clean in order to maintain good health, prevent illness and stay comfortable around others.",
+          "marker": "1."
+        },
+        {
+          "listitem": "**Three practices promoting personal hygiene:**",
+          "marker": "2."
+        },
+        {
+          "para": "**Bathing or showering regularly with clean water and soap:** Removes sweat, dirt and bacteria, preventing body odour and fungal or bacterial skin infections."
+        },
+        {
+          "para": "**Washing hands with soap and clean water before eating and after using the toilet:** Removes harmful pathogens that cause diarrhoeal diseases and stomach infections."
+        },
+        {
+          "para": "**Brushing teeth at least twice daily (and wearing clean, dry clothes and avoiding sharing towels):** Prevents tooth decay and gum disease, while clean dry clothing and personal towels stop the spread of ringworm and skin rashes."
+        },
+        {
+          "listitem": "**Two reasons personal hygiene is important:**",
+          "marker": "3."
+        },
+        {
+          "para": "**Prevents communicable diseases and skin infections:** Washing away germs stops bacteria, fungi and viruses from entering the body or spreading between classmates through shared items or unwashed hands."
+        },
+        {
+          "para": "**Supports confidence, comfort and positive social interactions:** During puberty, increased sweat and sebum production can cause strong body odour and acne; regular hygiene keeps learners feeling fresh, confident and accepted by peers."
+        }
+      ]
+    },
+    {
+      "find": "Ways of keeping hands clean - washing hands with soap before meals and after using the toilet.",
+      "with": [
+        {
+          "listitem": "**Ways of keeping hands clean:**",
+          "marker": "1."
+        },
+        {
+          "listitem": "Washing hands thoroughly with clean running water and soap for at least 20 seconds (scrubbing palms, backs of hands, between fingers and under nails).",
+          "marker": "•"
+        },
+        {
+          "listitem": "Using an alcohol-based hand sanitiser (at least 60% alcohol) when clean water and soap are not immediately available.",
+          "marker": "•"
+        },
+        {
+          "listitem": "Keeping fingernails short and clean so dirt and germs do not collect underneath.",
+          "marker": "•"
+        },
+        {
+          "listitem": "Drying hands with a clean towel or paper towel (or air-drying) rather than wiping them on dirty clothing.",
+          "marker": "•"
+        },
+        {
+          "listitem": "Critical times from the scenario: before eating food and after handling money or touching animals.",
+          "marker": "•"
+        },
+        {
+          "listitem": "**Why it is important to practise personal hygiene:** Harmful germs (bacteria, viruses and parasites) easily transfer from surfaces like money, market goods and animals onto hands and into the mouth during eating. Practising personal hygiene breaks this chain of infection, keeping individuals healthy and preventing avoidable illnesses.",
+          "marker": "2."
+        },
+        {
+          "listitem": "**Importance of practising personal hygiene:**",
+          "marker": "3."
+        },
+        {
+          "listitem": "Prevents infectious diseases such as diarrhoea, cholera, typhoid, skin rashes and eye infections.",
+          "marker": "•"
+        },
+        {
+          "listitem": "Protects family members and classmates by reducing the spread of contagious germs in shared spaces.",
+          "marker": "•"
+        },
+        {
+          "listitem": "Promotes self-confidence and comfort by preventing body odour, bad breath and unkempt appearance.",
+          "marker": "•"
+        },
+        {
+          "listitem": "Supports regular school attendance and productivity because healthy learners miss fewer lessons due to preventable illnesses.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "The main parts of the human skeletal system.",
+      "with": [
+        {
+          "listitem": "**Main parts of the skeletal system:** Comprises the axial skeleton (skull, vertebral column or backbone, ribs, sternum) and the appendicular skeleton (pectoral girdle, pelvic girdle, upper and lower limb bones), supported by joints, cartilage, tendons and ligaments.",
+          "marker": "1."
+        },
+        {
+          "listitem": "**Two minerals stored in bones:** Calcium and phosphorus (also magnesium).",
+          "marker": "2."
+        },
+        {
+          "listitem": "**Tendon vs. ligament:** A tendon connects muscle to bone (allowing muscles to pull bones to produce movement, e.g., Achilles tendon on the heel bone), whereas a ligament connects bone to bone across a joint to stabilise and guide joint movement.",
+          "marker": "3."
+        },
+        {
+          "listitem": "**How long bones help in movement:** Long bones (such as the femur in the thigh or humerus in the upper arm) act as levers; when skeletal muscles contract and pull on them across a hinge or ball-and-socket joint (like bending the elbow to lift a bucket), they amplify movement and force.",
+          "marker": "4."
+        },
+        {
+          "listitem": "**Similarities with other vertebrates:** Both have an internal skeleton (endoskeleton) made of bone and cartilage, a vertebral column (backbone) protecting the spinal cord, a skull protecting the brain and paired limbs attached to girdles.",
+          "marker": "5."
+        },
+        {
+          "listitem": "**Physical changes during puberty:**",
+          "marker": "6."
+        },
+        {
+          "para": "**Boys:** Deepening or breaking of the voice, growth of facial, pubic and underarm hair, broadening of shoulders and increased muscle mass, enlargement of testes and penis."
+        },
+        {
+          "para": "**Girls:** Development of breasts, widening of hips (pelvis), onset of menstruation (menarche), growth of pubic and underarm hair."
+        },
+        {
+          "listitem": "**Social and emotional changes (separately):**",
+          "marker": "7."
+        },
+        {
+          "para": "**Girls:** *Social:* Form smaller, emotionally close peer groups; heightened interest in appearance and peer approval. *Emotional:* Heightened sensitivity to criticism, frequent mood swings, self-consciousness about body changes."
+        },
+        {
+          "para": "**Boys:** *Social:* Bond through larger activity and competitive peer groups; pull away from parental authority to assert independence. *Emotional:* Tendency to hide vulnerability behind anger or irritation, anxiety over physical strength and status, sudden frustration."
+        },
+        {
+          "listitem": "**Importance of good personal hygiene:** Prevents skin infections, body odour, dental decay and communicable diseases (such as diarrhoea), while boosting self-confidence and positive peer relationships as sweat and oil glands become more active.",
+          "marker": "8."
+        },
+        {
+          "listitem": "**Menstrual hygiene practices:** Changing sanitary pads or clean cloths regularly (every 4 to 6 hours), washing the genital area daily with clean water (and mild soap externally), washing hands with soap before and after changing pads, wrapping and disposing of used pads properly in a bin (or washing and drying reusable cloths thoroughly in sunlight) and wearing clean cotton underwear.",
+          "marker": "9."
+        },
+        {
+          "listitem": "**Reducing challenges of puberty:** Seeking accurate guidance and counselling from trusted adults (parents, guidance teachers, school health nurses) and joining supportive peer education or youth clubs to share experiences and resist negative peer pressure.",
+          "marker": "10."
+        }
+      ]
+    },
+    {
+      "find": "Sources of Mineral salts and fibre",
+      "with": [
+        {
+          "listitem": "**Nutrient sources:**",
+          "marker": "1."
+        },
+        {
+          "para": "a) **Mineral salts:** Kapenta or fish, milk or cheese, dark green leafy vegetables (rape, chibwabwa), liver, iodised salt, beans."
+        },
+        {
+          "para": "b) **Fibre:** Whole grains (unrefined maize meal or mugaiwa, brown bread, oats), fruits (mangoes, guavas, apples with skin), vegetables, beans and other legumes."
+        },
+        {
+          "listitem": "**Use of water in the body:** Regulates body temperature through sweating, transports dissolved nutrients and oxygen in blood, aids digestion and prevents constipation and removes metabolic wastes through urine.",
+          "marker": "2."
+        },
+        {
+          "listitem": "**Functions of proteins and carbohydrates:**",
+          "marker": "3."
+        },
+        {
+          "para": "**Proteins:** Build and repair worn-out body tissues, support growth and produce enzymes, hormones and antibodies."
+        },
+        {
+          "para": "**Carbohydrates:** Provide the body's main and quickest source of energy for daily physical activity and brain function."
+        },
+        {
+          "listitem": "**Importance of checking food labels:** Helps consumers check expiry dates for food safety, identify allergens or harmful additives, compare nutritional value (sugar, salt, fat content) and follow proper storage and preparation instructions.",
+          "marker": "4."
+        },
+        {
+          "listitem": "**Children's calorie vs. nutrient density needs:** Children have smaller stomachs and smaller body mass (requiring fewer total calories than active teenagers or adults), so every bite must pack high levels of vitamins, minerals and proteins to support rapid physical and brain growth without filling them up on empty calories.",
+          "marker": "5."
+        },
+        {
+          "listitem": "**Importance of food tests:** Verifies the nutritional content of foods, detects food adulteration or mislabelling, helps diagnose dietary deficiencies and ensures balanced meals are provided in institutions like schools and hospitals.",
+          "marker": "6."
+        },
+        {
+          "listitem": "**Health problems from poor diet:**",
+          "marker": "7."
+        },
+        {
+          "para": "**Too little food or nutrient deficiency:** Kwashiorkor (protein deficiency), marasmus (severe calorie and protein shortage), anaemia (iron deficiency), rickets (vitamin D or calcium deficiency), goitre (iodine deficiency)."
+        },
+        {
+          "para": "**Too much unhealthy food:** Obesity, type 2 diabetes, high blood pressure (hypertension), heart disease, tooth decay."
+        },
+        {
+          "listitem": "**Expiry date terms:** \"Use by\" (safety deadline: do not eat after this date), \"Best before\" (quality or freshness date), \"Sell by\" (stock rotation guide for shops) and \"Expiry date\" (EXP).",
+          "marker": "8."
+        },
+        {
+          "listitem": "**Malnutrition (in own words):** Malnutrition is a health condition caused by eating an unbalanced diet: either getting too little food and essential nutrients (undernutrition) or consuming excessive calories and unhealthy fats and sugars (overnutrition).",
+          "marker": "9."
+        },
+        {
+          "listitem": "**Practices reducing risk of HIV/AIDS and STIs:** Practising sexual abstinence, being mutually faithful to one uninfected partner, using condoms correctly and consistently, avoiding sharing sharp or piercing instruments (razors, needles) and getting regular testing and counselling.",
+          "marker": "10."
+        }
+      ]
+    },
+    {
+      "find": "Describing ways in which climate change affects animals Destroying habitats, reducing food sources, and altering migration patterns.",
+      "with": [
+        {
+          "listitem": "**Ways climate change affects animals:** Loss of habitats (drying wetlands, melting ice, wildfires), scarcity of food and drinking water forcing migration or human-wildlife conflict, disrupted breeding and migration timing and increased heat stress or disease.",
+          "marker": "1."
+        },
+        {
+          "listitem": "**Importance of understanding climate change effects:** Helps people adopt sustainable habits (such as planting trees, conserving water and reducing pollution), prepare early for droughts or floods (disaster preparedness) and adapt farming and building practices to protect livelihoods.",
+          "marker": "2."
+        },
+        {
+          "listitem": "**Effects of climate change on people:** Crop failure and food shortages or high food prices, displacement and property damage from floods or storms, increased spread of diseases (cholera, malaria, heatstroke) and loss of income for farmers and fishers.",
+          "marker": "3."
+        },
+        {
+          "listitem": "**How climate change affects the environment:** Causes prolonged droughts and desertification, severe flooding and soil erosion, drying up of rivers and wetlands, loss of biodiversity and warming and acidification of oceans and lakes.",
+          "marker": "4."
+        },
+        {
+          "listitem": "**If there was no rain for a long time:** Crops would wither and fail leading to famine; livestock and wildlife would die from thirst and lack of pasture; rivers, boreholes and hydropower dams would dry up causing water rationing and power outages (load shedding); and dusty conditions would increase respiratory illnesses.",
+          "marker": "5."
+        },
+        {
+          "listitem": "**How the water cycle helps farmers:** Precipitation supplies natural rainwater needed for seed germination and crop growth; infiltration replenishes groundwater for wells and irrigation; and surface runoff fills dams and rivers for watering livestock.",
+          "marker": "6."
+        },
+        {
+          "listitem": "**Importance of protecting water sources:** Prevents water pollution and waterborne diseases (like cholera and typhoid), ensures a continuous supply of clean drinking water, preserves aquatic habitats for fish and wildlife and prevents rivers and springs from drying up.",
+          "marker": "7."
+        },
+        {
+          "listitem": "**How the water cycle supports life on Earth:** Continuously purifies and recycles salt water into fresh water, distributes water across land masses where terrestrial organisms live, enables plant photosynthesis and regulates Earth's surface temperatures.",
+          "marker": "8."
+        },
+        {
+          "listitem": "**How the water cycle supports humans and animals:** Provides clean drinking water essential for body functions, supports plant growth that supplies food and pasture for both humans and animals, maintains aquatic habitats and sustains agriculture and hygiene for people.",
+          "marker": "9."
+        },
+        {
+          "listitem": "**How the water cycle influences regional climate:** High evaporation from lakes, oceans and forests increases atmospheric humidity and cloud formation, bringing higher rainfall to nearby areas, while moisture and cloud cover moderate extreme daytime heat and night-time cooling.",
+          "marker": "10."
+        }
+      ]
+    },
+    {
+      "find": "Soil testing - shows nutrient levels and suitability before planting.",
+      "with": [
+        {
+          "listitem": "**Why soil testing is important:** It shows which nutrients are missing or abundant in the soil, checks soil pH (acidity or alkalinity), helps farmers choose the right crops and prevents wasting money on unnecessary or wrong fertilizers.",
+          "marker": "1."
+        },
+        {
+          "listitem": "**Natural ways to improve soil fertility:** Adding compost manure, applying animal manure (cow dung or chicken droppings), crop rotation (including legumes like beans or groundnuts), mulching and green manuring.",
+          "marker": "2."
+        },
+        {
+          "listitem": "**Advantages of applying organic matter:** Supplies essential plant nutrients slowly, improves soil structure and aeration, increases water-holding capacity and encourages helpful soil organisms like earthworms.",
+          "marker": "3."
+        },
+        {
+          "listitem": "**Five classes of vertebrates:** Fish, Amphibians, Reptiles, Birds and Mammals.",
+          "marker": "4."
+        },
+        {
+          "listitem": "**Role of vertebrates in tourism and recreation:** Wild vertebrates (such as elephants, lions, birds and fish) attract tourists for wildlife viewing or safaris, birdwatching and sport fishing, which creates jobs and brings income to communities and the country.",
+          "marker": "5."
+        },
+        {
+          "listitem": "**How birds and bats help farmers reduce costs:** They act as natural pest controllers by eating crop-destroying insects (caterpillars, beetles, grasshoppers) and rodents, reducing the money farmers need to spend on chemical pesticides and traps.",
+          "marker": "6."
+        },
+        {
+          "listitem": "**What poultry production is:** Poultry production is the rearing or keeping of domesticated birds (such as chickens, ducks, turkeys, geese and guinea fowls) for meat, eggs, feathers and income.",
+          "marker": "7."
+        },
+        {
+          "listitem": "**Why poultry birds need housing:** Protects birds from predators (hawks, snakes, dogs), shelters them from harsh weather (rain, extreme heat, cold winds), prevents theft, makes feeding and egg collection easier and helps control diseases.",
+          "marker": "8."
+        },
+        {
+          "listitem": "**Ways of keeping the poultry environment healthy:** Cleaning and disinfecting feeders and drinkers daily, keeping litter or bedding dry and replacing it when wet, ensuring good ventilation, removing sick or dead birds promptly and avoiding overcrowding.",
+          "marker": "9."
+        },
+        {
+          "listitem": "**Examples of adding value to chicken meat:** Cutting and packaging chicken into specific portions (wings, drumsticks, breasts), smoking or drying chicken meat, making chicken sausages, burgers, nuggets or spiced and marinated ready-to-cook cuts and proper hygienic packaging and labelling.",
+          "marker": "10."
+        }
+      ]
+    },
+    {
+      "find": "Electrical energy: is the energy carried by electricity when charged particles move through a conductor such as a wire. It flows from a source like a battery to a device, enabling it to operate by converting the energy into other forms such as light or heat.",
+      "with": [
+        {
+          "listitem": "**Electrical energy:** Electrical energy is a form of energy caused by the movement of electric charges (electrons) through a conductor, which can be converted into light, heat, sound or mechanical movement in appliances.",
+          "marker": "1."
+        },
+        {
+          "listitem": "**Two sources of electrical energy:**",
+          "marker": "2."
+        },
+        {
+          "para": "**Hydroelectric power (moving water):** Falling or flowing water from a dam spins turbines connected to a generator, converting kinetic (mechanical) energy into electrical energy."
+        },
+        {
+          "para": "**Solar power (sunlight):** Photovoltaic (solar) cells absorb sunlight and convert light energy directly into electrical energy."
+        },
+        {
+          "para": "(Other valid examples: wind turbines, thermal, coal or diesel generators, batteries or chemical cells.)"
+        },
+        {
+          "listitem": "**Tilting a solar panel towards the Sun:** Tilting the panel directly towards the Sun allows sunlight to strike the surface more directly (closer to perpendicular), increasing the amount of light energy absorbed by the solar cells and boosting electricity output.",
+          "marker": "3."
+        },
+        {
+          "listitem": "**Electric circuit and components:** An electric circuit is a continuous closed path along which electric current flows. A complete circuit needs an energy source such as a cell or battery (pushes charge), conducting wires (path for current), a load or appliance such as a bulb or buzzer (uses electrical energy) and a switch (opens or closes the path to control current).",
+          "marker": "4."
+        },
+        {
+          "listitem": "**Good vs. bad conductors:** Good conductors (such as copper, aluminium and iron) allow electric current to pass through them easily because they have freely moving charges; bad conductors or insulators (such as rubber, plastic, dry wood and glass) resist or block the flow of electric current. They are named after how easily or poorly they conduct electricity.",
+          "marker": "5."
+        },
+        {
+          "listitem": "**Electrical safety precautions:** Never touch fallen or exposed electrical lines; keep appliances and hands away from water and wet surfaces; do not overload sockets or use damaged or frayed cords; unplug appliances before cleaning or repairing them.",
+          "marker": "6."
+        },
+        {
+          "listitem": "**Simple DC motor:** A simple DC (direct current) motor is a device that converts electrical energy from a direct-current source (like a battery) into mechanical rotational motion. When current flows through a coil placed in a magnetic field, magnetic forces push opposite sides of the coil in opposite directions, making it spin continuously.",
+          "marker": "7."
+        },
+        {
+          "listitem": "**Energy storage and its importance:** Energy storage is capturing energy produced at one time (such as solar power or grid electricity) in devices like batteries or rechargeable cells so it can be used later when needed. It is important because it ensures a steady power supply when sunlight is unavailable, during power outages and in portable devices.",
+          "marker": "8."
+        },
+        {
+          "listitem": "**Inclined plane and examples:** An inclined plane is a flat surface tilted at an angle (a slope) that helps raise heavy loads using less effort over a longer distance. Everyday examples include ramps, wheelchair and loading slopes, stairs, hills or sloping paths and wedges.",
+          "marker": "9."
+        },
+        {
+          "listitem": "**Why farmers make simple tools:** Making simple tools reduces farming expenses, ensures tools are readily available when needed, allows designs to suit local crops and soil conditions, encourages creativity and practical skills and supports self-reliance in rural communities.",
+          "marker": "10."
+        }
+      ]
+    },
+    {
+      "find": "Allow learners to form pairs, let learners discuss problems which bring illness and suggest how such problems can be prevented of avoided. Let them present their work to the class.",
+      "with": [
+        {
+          "para": "*Allow learners to form pairs, let learners discuss problems which bring illness and suggest how such problems can be prevented or avoided. Let them present their work to the class.*"
+        },
+        {
+          "para": "**Guidance for the teacher**"
+        },
+        {
+          "listitem": "**Vaccination:** *Explain that vaccination protects birds against infectious diseases. Farmers should follow veterinary-approved vaccination schedules.*",
+          "marker": "•"
+        },
+        {
+          "listitem": "**Feeding:** *Emphasise age-appropriate, balanced feeds to support growth, development and egg production.*",
+          "marker": "•"
+        },
+        {
+          "listitem": "**Temperature:** *Explain the importance of maintaining suitable temperatures, particularly for young chicks during brooding.*",
+          "marker": "•"
+        },
+        {
+          "listitem": "**Ventilation:** *Teach learners that good ventilation supplies fresh air and removes excess heat, moisture and harmful gases.*",
+          "marker": "•"
+        },
+        {
+          "listitem": "**Nutrition:** *Explain the functions of proteins, carbohydrates, fats and vitamins in poultry diets.*",
+          "marker": "•"
+        },
+        {
+          "listitem": "**Water:** *Emphasise the provision of clean, fresh water at all times and regular cleaning of drinkers.*",
+          "marker": "•"
         }
       ]
     }
@@ -1689,6 +2170,14 @@
     {
       "find": "in straight lines, and move at a steady speed",
       "with": "in straight lines and move at a steady speed"
+    },
+    {
+      "find": "improved digestion, enhanced nutrient absorption",
+      "with": "improved digestion, improved nutrient absorption"
+    },
+    {
+      "find": "critical thinking, communication analytical thinking,collaboration.",
+      "with": "Critical thinking, communication, analytical thinking and collaboration."
     }
   ],
   "replaceExact": [],
@@ -1812,5 +2301,63 @@
       "count": 4
     }
   ],
-  "hyphenate": false
+  "hyphenate": false,
+  "deleteRun": [
+    {
+      "from": "Explanation on diseases - Low bone density where bones lose mass and easily break. Joint inflammation (arthritis) due to wearing out of cartilage affects joints in the hands, knees and hips. Weak and enlarged bone as a result of abnormal bone remodelling. Brittle bone disease which results in weak bones that break easily, Rickets that results from softening of the bones due to vitamin D deficiency. Death of bone tissue because of lack of blood supply. Bone cancer which starts in bone forming cells. Gout, a form of inflammatory arthritis that is caused by uric acid crystals accumulating in joints.",
+      "to": "Vitamins necessary for growth of the skeleton - vitamin D",
+      "maxSpan": 40
+    },
+    {
+      "from": "Puberty in boys starts -14 to 16 years",
+      "to": "The gender that starts puberty early - Girls",
+      "maxSpan": 40
+    },
+    {
+      "from": "Emotional changes that occur in boys and girls during puberty - aggressiveness among boys, calmness and shyness in girls, anxiety and depression in both.",
+      "to": "Differences in social and emotional development between boys and girls during puberty - boys often show social changes such as becoming more independent, seeking leadership roles, and showing increased interest in relationships, while girls may focus more on building close friendships and nurturing social bonds. Emotionally, boys may experience mood swings and sometimes display aggression or risk-taking behaviour, whereas girls are more likely to experience heightened sensitivity, frequent mood changes, and emotional insecurity",
+      "maxSpan": 40
+    },
+    {
+      "from": "practices that promote personal hygiene - Bathing, cleaning the teeth, cutting of nails, cutting hair for boys and combing for girls.",
+      "to": "Importance of personal hygiene - For good health living.",
+      "maxSpan": 40
+    },
+    {
+      "from": "Importance of practising personal hygiene - In order keep health.",
+      "to": "Ways of practising personal hygiene - Bathing, cutting nails, shaving , brushing teeth at least twice a day or every after a meal. It also includes key practices like wearing clean clothes, cutting nails to avoid germs and covering the mouth when sneezing or coughing to prevent transmission of illnesses. Wash hair regularly and comb it daily and wash the face upon waking up and before going to bed.",
+      "maxSpan": 40
+    },
+    {
+      "from": "Skull, spine, rib cage, limbs.",
+      "to": "Eating healthy, being physically active, having enough sleep, maintaining personal hygiene and sharing feelings with their parents or guardians.",
+      "maxSpan": 40
+    },
+    {
+      "from": "Mineral salts: milk, green vegetables; Fibre: fruits, whole grains.",
+      "to": "Practices that help reduce the risk of HIV/Aids and STIs - abstaining from sexual activities, staying faithful to one sexual partner after marriage, using condoms correctly in relationships for sexually active people, avoiding drug abuse",
+      "maxSpan": 40
+    },
+    {
+      "from": "Importance of understanding effects of climate change",
+      "to": "The water cycle influences climate by controlling rainfall and humidity in a region.",
+      "maxSpan": 40
+    },
+    {
+      "from": "Improving soil fertility naturally - composting and crop rotation.",
+      "to": "Value addition to chicken meat - by processing into sausages, canned chicken, or smoked meat.",
+      "maxSpan": 40
+    },
+    {
+      "from": "Sources of electrical energy and how each produces electricity.",
+      "to": "Why farmers should make simple tools - They help farmers save money, use locally available materials, work more easily and efficiently.",
+      "maxSpan": 40
+    }
+  ],
+  "pageBreakBefore": [
+    {
+      "find": "EXERCISE 12",
+      "near": "Ways of keeping hands clean:"
+    }
+  ]
 }
