@@ -535,5 +535,30 @@
       "_why": "the row broke after two lines at the foot of the page",
       "startsWith": "1.5.2 ICT"
     }
+  ],
+  "insertText": [
+    {
+      "_why": "its heading (first, so it lands above the list)",
+      "as": "h1",
+      "text": "REFERENCES",
+      "end": true
+    },
+    {
+      "_why": "the references list supplied 8 Dec 2026 (REFERENCES For teaching Methodology.docx), italic titles as typed; full stop added to the last entry",
+      "text": [
+        "Anderson, L. W., & Krathwohl, D. R. (Eds.). (2001). *A taxonomy for Learning, Teaching, and Assessing: A revision of Bloom’s Taxonomy of Educational Objectives*. Longman.",
+        "Burton, D. M. (2011). *The History of Mathematics: An Introduction* (7th ed.). McGraw-Hill.",
+        "Ernest, P. (1991). *The philosophy of Mathematics Education*. Falmer Press.",
+        "Goos, M., Stillman, G., Vale, C., & Makar, K. (2016). *Teaching Secondary School Mathematics: Research and Practice for the 21st Century* (2nd ed.). Allen & Unwin.",
+        "Ministry of Education. (2023). *2023 Zambia Education Curriculum Framework*. Curriculum Development Centre.",
+        "Ministry of Education. (2024a). *Mathematics I syllabus: Secondary Education Ordinary Level, Forms 1–4*. Curriculum Development Centre.",
+        "Ministry of Education. (2024b). *Mathematics II syllabus: Ordinary Secondary Level Education, Forms 1–4*. Curriculum Development Centre.",
+        "National Council of Teachers of Mathematics. (2014). *Principles to Actions: Ensuring Mathematical Success for All*.",
+        "Rock, D., Brumbaugh, D. K., & Brady, T. J. (2024). *Teaching Secondary Mathematics* (5th ed.). Routledge.",
+        "Schunk, D. H. (2020). *Learning Theories: An Educational Perspective* (8th ed.). Pearson.",
+        "Wiliam, D. (2018). *Embedded Formative Assessment* (2nd ed.). Solution Tree Press."
+      ],
+      "end": true
+    }
   ]
 }
