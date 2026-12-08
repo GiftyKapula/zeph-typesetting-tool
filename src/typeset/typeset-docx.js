@@ -231,6 +231,12 @@ function emit(blocks) {
       case "figcaption": out += `#figcaption(${S(b.text)})\n`; break;
       case "loentry": out += `#loentry(${S(b.num)}, ${S(b.title)}, ${S(b.page)})\n`; break;
       case "image": {
+        // A manuscript's own back cover saved as one page-wide picture (a book round-
+        // tripped from an earlier PDF) closes the book: set it as a full page with no
+        // header or footer, not as a figure inside the text area.
+        if (bi === blocks.length - 1 && !b.caption && (b.w || 0) >= 1000) {
+          out += `#backpage(${S("_media/" + b.file)})\n`; break;
+        }
         // Keep a picture with the heading that titles it. Only a SUB-heading (h3/head)
         // counts: sticking an image to the next lesson/unit heading (h1/h2) dragged the
         // image and that heading onto the following page together, leaving the unit

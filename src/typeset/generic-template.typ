@@ -2040,6 +2040,13 @@
   }
   v(4pt)
 }
+// A manuscript's own back cover supplied as one picture: a full page, edge to edge,
+// no running header or footer (same page size as the book).
+#let backpage(pathstr) = {
+  page(margin: 0pt, header: none, footer: none, background: none, foreground: none)[
+    #image(pathstr, width: 100%, height: 100%, fit: "cover")
+  ]
+}
 // ---- figures (defined early; the boxes reuse them) -----------------------
 // Single image. Landscape: width scaled from natural px (small stay small).
 // Tall/portrait (detected from the real image aspect): capped by HEIGHT so one
