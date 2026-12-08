@@ -496,6 +496,38 @@
   place(dx: r * 0.5, dy: r * 1.7, circle(radius: r * 0.65, fill: c3))
 })
 
+// `coverLab: true` (opt-in per book, earth-motif science covers): small flat icons
+// for the book's topics, scattered in the open field around the masthead — a bone
+// (human body), a water drop (environment), a leaf and a seedling (plants), a light
+// bulb and a lightning bolt (energy). Solid tints, not transparent strokes, so
+// overlapping parts don't darken; each sits in a ~14mm box at (x, y), rotated by `r`.
+#let labicon(kind, x, y, c, ink, r: 0deg, s: 1) = place(top + left, dx: x, dy: y, rotate(r, box(width: 14mm * s, height: 14mm * s, {
+  let u = 1mm * s
+  if kind == "bone" {
+    place(dx: 2.5 * u, dy: 5.8 * u, box(width: 9 * u, height: 2.4 * u, fill: c, radius: 1 * u))
+    for (bx, by) in ((2.2, 5.6), (2.2, 8.4), (11.8, 5.6), (11.8, 8.4)) { place(dx: (bx - 1.7) * u, dy: (by - 1.7) * u, circle(radius: 1.7 * u, fill: c)) }
+  } else if kind == "drop" {
+    place(dx: 3 * u, dy: 5 * u, circle(radius: 4 * u, fill: c))
+    place(polygon(fill: c, (7 * u, 0.5 * u), (3.3 * u, 7 * u), (10.7 * u, 7 * u)))
+    place(dx: 4.6 * u, dy: 8.2 * u, circle(radius: 0.9 * u, fill: ink))
+  } else if kind == "leaf" {
+    place(polygon(fill: c, (1 * u, 13 * u), (2.6 * u, 8.2 * u), (5.6 * u, 4.4 * u), (9.6 * u, 1.9 * u), (13 * u, 1 * u), (12.1 * u, 4.4 * u), (9.6 * u, 8.4 * u), (5.8 * u, 11.4 * u)))
+    place(line(start: (1.6 * u, 12.4 * u), end: (11.6 * u, 2.4 * u), stroke: 0.8pt * s + ink))
+  } else if kind == "sprout" {
+    place(line(start: (7 * u, 13 * u), end: (7 * u, 5.5 * u), stroke: 1.2pt * s + c))
+    place(dx: 0.5 * u, dy: 3 * u, rotate(25deg, ellipse(width: 7 * u, height: 3.4 * u, fill: c)))
+    place(dx: 6.5 * u, dy: 1.5 * u, rotate(-25deg, ellipse(width: 7 * u, height: 3.4 * u, fill: c)))
+    place(dx: 3.5 * u, dy: 12.4 * u, box(width: 7 * u, height: 1.2 * u, fill: c, radius: 0.6 * u))
+  } else if kind == "bulb" {
+    place(dx: 2.5 * u, dy: 0.5 * u, circle(radius: 4.5 * u, fill: c))
+    place(dx: 4.8 * u, dy: 8.6 * u, box(width: 4.4 * u, height: 3.4 * u, fill: c, radius: 0.6 * u))
+    place(line(start: (5 * u, 10 * u), end: (9.2 * u, 10 * u), stroke: 0.6pt * s + ink))
+    place(dx: 5.6 * u, dy: 12.3 * u, box(width: 2.8 * u, height: 1.2 * u, fill: c, radius: 0.5 * u))
+  } else if kind == "bolt" {
+    place(polygon(fill: c, (8.5 * u, 0.5 * u), (3 * u, 7.8 * u), (6.6 * u, 7.8 * u), (5 * u, 13.5 * u), (11 * u, 5.6 * u), (7.4 * u, 5.6 * u)))
+  }
+})))
+
 #let cover(lines, byline, hero, logo, isbn, finished: false) = {
   // The cover keeps its OWN palette even when the interior is printed black-and-white:
   // shadow T with the cover colours so every T.primary/accent/… below draws in colour.
@@ -605,6 +637,22 @@
     let amber = T.accent
     page(margin: 0pt, header: none, footer: none, fill: T.signature, width: 176mm, height: 250mm)[
       #set text(font: T.displayFont)
+      // coverLab (opt-in, earth motif): a soft light glow behind the masthead that fades
+      // back to the flat field colour well before every edge (so the spine and back,
+      // which stay flat, still meet it seamlessly), plus the topic icons in the open
+      // field either side of the title.
+      #let lab = T.motif == "earth" and T.at("coverLab", default: false)
+      #if lab [
+        #place(top + left, rect(width: 176mm, height: 250mm, stroke: none,
+          fill: gradient.radial(T.signature.lighten(16%), T.signature, center: (50%, 30%), radius: 50%)))
+        #let tint = color.mix((white, 45%), (T.signature, 55%))
+        #labicon("bone", 9mm, 27mm, tint, T.signature, r: -25deg, s: 1.1)
+        #labicon("drop", 15mm, 57mm, tint, T.signature, s: 1.0)
+        #labicon("sprout", 8mm, 84mm, tint, T.signature, s: 1.1)
+        #labicon("bolt", 148mm, 40mm, tint, T.signature, r: 10deg, s: 1.0)
+        #labicon("leaf", 153mm, 62mm, tint, T.signature, r: 8deg, s: 1.05)
+        #labicon("bulb", 151mm, 87mm, tint, T.signature, r: 12deg, s: 1.05)
+      ]
       // top-right motif: chemistry (flask) keeps the field clean — a single slim
       // amber accent bar under the masthead is drawn later; Grade 6 Science
       // (earth) gets its own pebble/sunburst design below; physics (and every
@@ -811,6 +859,12 @@
           place(top + center, dy: heroDy, box(width: 148mm, height: 78mm, clip: true, radius: 3pt, stroke: 4pt + white)[
             #image("_media/" + hero.file, width: 100%, height: 78mm, fit: "cover")])
           place(top + center, dy: heroDy - 6mm, box(fill: amber, width: 148mm, height: 3pt, radius: 1.5pt))
+        } else if hero != none and lab {
+          // coverLab: a wider picture with rounded corners on a soft drop shadow, so
+          // a full illustrated scene carries the cover instead of a small framed photo.
+          place(top + center, dx: 1.6mm, dy: heroDy + 2.2mm, box(width: 156mm, height: 83mm, radius: 5mm, fill: T.signature.darken(30%).transparentize(45%)))
+          place(top + center, dy: heroDy, box(width: 156mm, height: 83mm, clip: true, radius: 5mm, stroke: 2.5pt + white)[
+            #image("_media/" + hero.file, width: 100%, height: 83mm, fit: "cover")])
         } else if hero != none {
           place(top + center, dy: heroDy, box(width: 144mm, height: 78mm, clip: true, radius: 2pt, stroke: 3pt + white)[
             #image("_media/" + hero.file, width: 100%, height: 78mm, fit: "cover")])
@@ -886,11 +940,23 @@
           // kept deliberately tight — a generous padding budget (that reads fine
           // on a full A4 page) pushed the logo/publisher line off the bottom
           // edge of this shorter page entirely.
-          let bylineH = measure(bylineBlock).height
-          let cardTop = heroDy + 78mm + 5mm
+          // coverLab: the credit becomes a deep-green plate tucked over the foot of the
+          // (taller) picture — overlapping it saves the height the bigger picture took.
+          // names are joined by no-break spaces and each bullet is bound to the name before
+          // it, so a line never splits a name ("Vistah / J. Mudenda") or starts with a bullet
+          let bb = if lab and hero != none { block(width: 142mm)[#set par(justify: false); #align(center)[
+            #text(size: 9pt, weight: "bold", fill: amber, tracking: 3pt)[#authlabel(byline)]
+            #v(2mm)
+            #text(size: 10.5pt, weight: "semibold", fill: white)[#byline.map(n => n.replace(" ", "\u{a0}")).join("\u{a0}\u{a0}•\u{a0}  ")]]] } else { bylineBlock }
+          let bylineH = measure(bb).height
+          let cardTop = if lab and hero != none { heroDy + 83mm - 4mm } else { heroDy + 78mm + 5mm }
           let cardH = bylineH + 8mm
-          place(top + center, dy: cardTop, box(width: 164mm, height: cardH, radius: 6mm, fill: white.transparentize(88%), stroke: 1pt + white.transparentize(75%)))
-          place(top + center, dy: cardTop + 4mm, bylineBlock)
+          if lab and hero != none {
+            place(top + center, dy: cardTop, box(width: 150mm, height: cardH, radius: 5mm, fill: T.signature.darken(42%), stroke: 1.5pt + white))
+          } else {
+            place(top + center, dy: cardTop, box(width: 164mm, height: cardH, radius: 6mm, fill: white.transparentize(88%), stroke: 1pt + white.transparentize(75%)))
+          }
+          place(top + center, dy: cardTop + 4mm, bb)
           place(top + center, dy: cardTop + cardH + 5mm, align(center)[
             #if logo != none [ #image("_media/" + logo.file, height: 11mm) #v(2mm) ]
             #text(size: 10.5pt, weight: "bold", fill: white)[Zambia Educational Publishing House]

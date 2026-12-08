@@ -1018,6 +1018,8 @@ async function typesetOne(docxPath, themeName) {
   if (ov.coverStyle) themeOverrides.coverStyle = ov.coverStyle;
   // coverTech: true — extra computing texture on a circuit-motif cover (code lines, node network, globe)
   if (ov.coverTech) themeOverrides.coverTech = true;
+  // coverLab: true — earth-motif science cover with a glow, topic icons, a bigger rounded picture and a credit plate
+  if (ov.coverLab) themeOverrides.coverLab = true;
   // keepBoxMm: boxes shorter than this stay whole on one page (default 180 mm); a lower value lets
   // mid-size activity boxes split rather than leave half a page empty before them
   if (ov.keepBoxMm) themeOverrides.keepBoxMm = Number(ov.keepBoxMm);

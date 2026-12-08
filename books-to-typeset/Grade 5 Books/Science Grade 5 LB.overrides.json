@@ -1673,7 +1673,7 @@
     }
   ],
   "keepActivityWording": true,
-  "coverImage": "media/sci5-lb/cover-photo.jpeg",
+  "coverImage": "Science Grade 5 LB-art/cover.png",
   "edit": [
     {
       "find": "In groups, discuss the skeletal system of the human body and how it supports ",
@@ -2230,5 +2230,9 @@
     {
       "find": "During a community football match on Saturday afternoon"
     }
-  ]
+  ],
+  "coverLab": true,
+  "coverWords": {
+    "printedBy": "Published by"
+  }
 }
