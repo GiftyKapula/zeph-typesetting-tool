@@ -545,7 +545,7 @@
     "grp_rId22.png"
   ],
   "keepActivityWording": true,
-  "coverImage": "media/sci5-tg/cover-photo.jpeg",
+  "coverImage": "Science Grade 5 TG-art/cover.png",
   "replaceBlocks": [
     {
       "find": "Classify vertebrate animals based on their characteristics.",
@@ -2359,5 +2359,9 @@
       "find": "EXERCISE 12",
       "near": "Ways of keeping hands clean:"
     }
-  ]
+  ],
+  "coverLab": true,
+  "coverWords": {
+    "printedBy": "Published by"
+  }
 }
