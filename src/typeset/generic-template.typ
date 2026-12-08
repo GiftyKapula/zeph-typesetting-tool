@@ -1299,21 +1299,34 @@
 }
 
 // width of the accent rule under a top-level section head (overrides `headRuleWidth`:
-// "120pt", or "100%" for the text width); 50pt by default. The contents title's rule
-// (60pt by default) follows it when it is set, so the front-matter heads match.
+// "120pt", "100%" for the text width, or "fit" for exactly the width of the head's own
+// words); 50pt by default. The contents title's rule (60pt by default) follows it when
+// it is set, so the front-matter heads match.
 #let headRuleSet = T.at("headRuleWidth", default: none)
+#let headRuleFit = headRuleSet == "fit"
 #let headRuleWidth = {
   let w = headRuleSet
-  if w == none { 50pt } else if w.ends-with("%") { float(w.slice(0, -1)) * 1% } else { float(w.slice(0, -2)) * 1pt }
+  if w == none or headRuleFit { 50pt } else if w.ends-with("%") { float(w.slice(0, -1)) * 1% } else { float(w.slice(0, -2)) * 1pt }
+}
+// a head over its accent rule; with "fit" the rule is as long as the head's widest line
+#let headWithRule(title, rule, w, h) = {
+  if headRuleFit {
+    layout(size => {
+      let tw = calc.min(measure(title).width, size.width)
+      stack(spacing: 3pt, title, box(fill: rule, width: tw, height: h, radius: 1.5pt))
+    })
+  } else {
+    title
+    v(3pt)
+    box(fill: rule, width: w, height: h, radius: 1.5pt)
+  }
 }
 
 // ---- table of contents (real outline; correct page numbers + leaders) ----
 #let tableofcontents() = {
   pagebreak(weak: true)
   block(breakable: false)[
-    #text(fill: T.primary, size: 20pt, weight: "bold")[#T.toctitle]
-    #v(3pt)
-    #box(fill: iaccent, width: if headRuleSet == none { 60pt } else { headRuleWidth }, height: 3pt, radius: 1.5pt)]
+    #headWithRule(text(fill: T.primary, size: 20pt, weight: "bold")[#T.toctitle], iaccent, if headRuleSet == none { 60pt } else { headRuleWidth }, 3pt)]
   v(8pt)
   set par(leading: 0.9em)
   let tgap = T.at("tocGap", default: 10pt)
@@ -1846,9 +1859,7 @@
   } else {
     v(9pt, weak: true)
     block(breakable: false)[
-      #text(fill: T.primary, size: hm(16pt), weight: "bold")[#t]
-      #v(3pt)
-      #box(fill: T.accent, width: headRuleWidth, height: 2.5pt, radius: 1.5pt)]
+      #headWithRule(text(fill: T.primary, size: hm(16pt), weight: "bold")[#t], T.accent, headRuleWidth, 2.5pt)]
     v(6pt)
   }
 }

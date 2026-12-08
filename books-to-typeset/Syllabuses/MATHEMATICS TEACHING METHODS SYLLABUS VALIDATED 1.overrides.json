@@ -10,7 +10,7 @@
     "ROUND 1 (reviewer highlights on the 27 Nov print, 'with corrections', received 3 Dec 2026): 4 comments, all the same -- the rule under PREFACE (p7), ACKNOWLEDGEMENT (p8), INTRODUCTION (p9) and STRUCTURE OF THE SYLLABUS (p11) 'is short, make it long' -> headRuleWidth 100%.",
     ""
   ],
-  "headRuleWidth": "100%",
+  "headRuleWidth": "fit",
   "_headRuleWidthWhy": "ROUND 1: reviewer marked the 50pt rule under each top-level head as too short; run it the full text width",
   "tocGap": "5pt",
   "_tocGapWhy": "ROUND 1: the contents ran two lines (2.5, 2.6) onto a page of their own; closed up.",
