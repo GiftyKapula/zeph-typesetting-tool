@@ -31,7 +31,7 @@
       {
         "label": "Cover and Book Layout:",
         "lines": [
-          "Ng`ambi Teddy (B.Sc)"
+          "Teddy Ng`ambi"
         ]
       },
       {
@@ -386,6 +386,10 @@
     {
       "find": "Fig 52: Healthy and unhealthy chicks",
       "before": "Good poultry health requires proper feeding"
+    },
+    {
+      "find": "Commonly abused substances",
+      "before": "Drug and substance abuse is a growing public health"
     }
   ],
   "keepScaffold": true,
@@ -1604,7 +1608,7 @@
     },
     "image97.jpeg": {
       "src": "media/sci5-lb/fig22-bmi-test.jpeg",
-      "w": 371
+      "w": 300
     },
     "image93.jpeg": {
       "src": "media/sci5-lb/fig18-child-muac.jpeg"
@@ -1652,6 +1656,9 @@
     },
     "image131.jpeg": {
       "w": 264
+    },
+    "image101.jpeg": {
+      "w": 340
     }
   },
   "setCaption": [
@@ -1670,6 +1677,14 @@
     {
       "file": "r4-bamboo-chicken-house",
       "text": "Fig 50: Simple bamboo chicken house"
+    },
+    {
+      "near": "The water cycle edits arrow heads",
+      "text": "Fig 35: The water cycle"
+    },
+    {
+      "near": "Design and installation of a",
+      "text": "Fig 58: Design and installation of a solar panel"
     }
   ],
   "keepActivityWording": true,
@@ -2229,6 +2244,9 @@
   "keepWhole": [
     {
       "find": "During a community football match on Saturday afternoon"
+    },
+    {
+      "find": "During a family trip to a local market in Lusaka"
     }
   ],
   "coverLab": true,
