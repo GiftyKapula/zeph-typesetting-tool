@@ -1,0 +1,256 @@
+{
+  "//authors": "Title page byline order: \"Francis Siakumena and Mirriam Mhone-Muzona\" (the engine otherwise takes the AUTHORS bios' order, Mhone-Muzona first).",
+  "authors": [
+    "Francis Siakumena",
+    "Mirriam Mhone-Muzona"
+  ],
+  "//subtext": "Topic 2.1's banner table misspells its own title (the contents and body spell it Entrepreneurship). Money figures typed with a space after the thousands comma (\"K2, 000.00\"; most of the book writes K2,000.00) are closed up.",
+  "subtext": [
+    {
+      "from": "ENTREPRENUERSHIP",
+      "to": "ENTREPRENEURSHIP"
+    },
+    {
+      "from": "K1, 000",
+      "to": "K1,000"
+    },
+    {
+      "from": "K1, 100",
+      "to": "K1,100"
+    },
+    {
+      "from": "K1, 200",
+      "to": "K1,200"
+    },
+    {
+      "from": "K1, 350",
+      "to": "K1,350"
+    },
+    {
+      "from": "K1, 450",
+      "to": "K1,450"
+    },
+    {
+      "from": "K1, 800",
+      "to": "K1,800"
+    },
+    {
+      "from": "K10, 000",
+      "to": "K10,000"
+    },
+    {
+      "from": "K2, 000",
+      "to": "K2,000"
+    },
+    {
+      "from": "K2, 400",
+      "to": "K2,400"
+    },
+    {
+      "from": "K25, 000",
+      "to": "K25,000"
+    },
+    {
+      "from": "K27, 000",
+      "to": "K27,000"
+    },
+    {
+      "from": "K5, 000",
+      "to": "K5,000"
+    },
+    {
+      "from": "K5, 760",
+      "to": "K5,760"
+    },
+    {
+      "from": "K6, 000",
+      "to": "K6,000"
+    },
+    {
+      "from": "K6, 960",
+      "to": "K6,960"
+    },
+    {
+      "from": "K8, 000",
+      "to": "K8,000"
+    },
+    {
+      "from": "K9, 000",
+      "to": "K9,000"
+    }
+  ],
+  "//moveBefore": "Fig. 2's caption is typed below Exercise 1, which sits between it and its picture (image4, the bread queue and broken water tap); moved up under the picture.",
+  "moveBefore": [
+    {
+      "find": "Fig. 2. Identifying needs that can become business ideas",
+      "before": "From your interaction with this topic"
+    }
+  ],
+  "//insertBlocks": "Topic 2.6 Table 1 (Consumer rights): the manuscript typed an empty row and the Mazabuka Example box as rows of the table itself. The table keeps its seven rows; the Example follows it as the book's other Example boxes do.",
+  "insertBlocks": [
+    {
+      "after": "Table 1: Consumer rights",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "table",
+            "rows": [
+              [
+                {
+                  "text": "Right",
+                  "imgs": [],
+                  "segs": [
+                    {
+                      "t": "Right",
+                      "b": true,
+                      "it": false,
+                      "c": "FFFFFF"
+                    }
+                  ]
+                },
+                {
+                  "text": "Meaning",
+                  "imgs": [],
+                  "segs": [
+                    {
+                      "t": "Meaning",
+                      "b": true,
+                      "it": false,
+                      "c": "FFFFFF"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "Right to safety",
+                  "imgs": [],
+                  "segs": null
+                },
+                {
+                  "text": "To be protected from goods and services that are dangerous to health or life",
+                  "imgs": [],
+                  "segs": null
+                }
+              ],
+              [
+                {
+                  "text": "Right to information",
+                  "imgs": [],
+                  "segs": null
+                },
+                {
+                  "text": "To be given correct information about the price, quantity, ingredients and expiry date of goods",
+                  "imgs": [],
+                  "segs": null
+                }
+              ],
+              [
+                {
+                  "text": "Right to choose",
+                  "imgs": [],
+                  "segs": null
+                },
+                {
+                  "text": "To choose from a variety of goods and services at fair prices",
+                  "imgs": [],
+                  "segs": null
+                }
+              ],
+              [
+                {
+                  "text": "Right to be heard",
+                  "imgs": [],
+                  "segs": null
+                },
+                {
+                  "text": "To have complaints listened to and considered by sellers and the government",
+                  "imgs": [],
+                  "segs": null
+                }
+              ],
+              [
+                {
+                  "text": "Right to redress",
+                  "imgs": [],
+                  "segs": null
+                },
+                {
+                  "text": "To receive a repair, replacement or refund for faulty goods or poor services",
+                  "imgs": [],
+                  "segs": null
+                }
+              ],
+              [
+                {
+                  "text": "Right to consumer education",
+                  "imgs": [],
+                  "segs": null
+                },
+                {
+                  "text": "To learn the knowledge and skills needed to make good buying decisions",
+                  "imgs": [],
+                  "segs": null
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "raw": {
+            "t": "box",
+            "body": [
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Example",
+                    "b": true,
+                    "it": false,
+                    "c": "00B050"
+                  }
+                ],
+                "plain": "Example",
+                "isList": false,
+                "numId": null,
+                "lvl": null,
+                "marker": null
+              },
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "A family in Mazabuka buys a carton of fruit juice from a local shop. Later, everyone who drinks it suffers from stomach pains because the juice had expired. Consumer protection rules require shops to remove expired goods from their shelves so that families are not harmed.",
+                    "b": false,
+                    "it": false,
+                    "c": null
+                  }
+                ],
+                "plain": "A family in Mazabuka buys a carton of fruit juice from a local shop. Later, everyone who drinks it suffers from stomach pains because the juice had expired. Consumer protection rules require shops to remove expired goods from their shelves so that families are not harmed.",
+                "isList": false,
+                "numId": null,
+                "lvl": null,
+                "marker": null
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "//pageBreaks": "House page-break standard: no exercise split for one or two questions, no front-matter or glossary page carrying two or three lines. The Foreword and Preface each run a few lines past a page: their last paragraph goes over with the signatory rather than leaving the signature alone.",
+  "keepExercisesWhole": "185mm",
+  "fmSpacing": "1.2em",
+  "sigGap": "6mm",
+  "backmatterSpacing": {
+    "leading": "0.6em",
+    "spacing": "0.7em"
+  },
+  "pageBreakBefore": [
+    "The Ministry of Education appreciates all those who have contributed",
+    "By using this book, you will acquire the knowledge",
+    "adopts a competence-based approach"
+  ]
+}

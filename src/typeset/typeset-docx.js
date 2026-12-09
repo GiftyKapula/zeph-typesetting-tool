@@ -1877,6 +1877,21 @@ function standardiseRuns(blocks, ov) {
   // "kidded​ ×100" or "died                x 100%" (Agricultural Science Form 5 TG) looks
   // like the text the override names but never equalled it.
   const partKey = (s) => String(s || "").replace(/[​-‍﻿]/g, "").replace(/\s+/g, " ").trim();
+  // A rubric line typed twice — once as the assessment's lead and again as numbered
+  // question 1 (the Commerce Form 2 LB's Topic 2.1 assessment: "Instructions: Answer all
+  // the questions. 1. Instructions: Answer all the questions. 1. Using an example…").
+  // The repeat goes, and the questions after it move up a number so they start at 1.
+  for (const b of blocks) if (Array.isArray(b.parts)) {
+    const at = b.parts.findIndex((p, k) => k > 0 && p.kind === "q" && b.parts[k - 1].kind === "lead"
+      && partKey(p.q) && partKey(p.q) === partKey(b.parts[k - 1].q));
+    if (at < 0) continue;
+    const depth = b.parts[at].depth;
+    b.parts.splice(at, 1);
+    for (const p of b.parts.slice(at)) {
+      const m = p.kind === "q" && p.depth === depth && String(p.marker || "").match(/^(\d+)(\D*)$/);
+      if (m) p.marker = `${+m[1] - 1}${m[2]}`;
+    }
+  }
   for (const find of ov.dropParts || []) {
     let n = 0;
     for (const b of blocks) if (Array.isArray(b.parts)) {

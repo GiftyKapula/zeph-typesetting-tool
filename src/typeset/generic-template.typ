@@ -3792,10 +3792,24 @@
     // straight back on the line below, so a box with room to spare sits exactly where it
     // always did and no existing page changes. Only the box's START is guarded; once
     // open it still breaks and flows as before, so a long box is unaffected.
-    let openkeep = 32mm
-    block(breakable: false, sticky: true)[#v(openkeep)]
-    v(-openkeep)
-    titledbox(title, T.at(kind), content, breakable: true)
+    //
+    // A book's `keepExercisesWhole` holds here too, exactly as in framedsection: the
+    // boxed ("science") themes set their exercises through this path, so the key did
+    // nothing for them, and the Commerce Form 2 LB still split Exercise 50 to leave its
+    // last question alone at the top of a page.
+    let lim = T.at("keepExercisesWhole", default: none)
+    if lim != none and (kind == "ex" or kind == "asmt") {
+      layout(sz => exfits.update(measure(box(width: sz.width, content)).height < lim))
+      let openkeep = 70mm
+      block(breakable: false, sticky: true)[#v(openkeep)]
+      v(-openkeep)
+      context titledbox(title, T.at(kind), content, breakable: not exfits.get())
+    } else {
+      let openkeep = 32mm
+      block(breakable: false, sticky: true)[#v(openkeep)]
+      v(-openkeep)
+      titledbox(title, T.at(kind), content, breakable: true)
+    }
   }
 }
 #let activity(title, body, force: false) = keepwhole("act", title, renderbody(body), force: force)
