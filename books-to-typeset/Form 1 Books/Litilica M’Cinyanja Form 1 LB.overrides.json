@@ -1,0 +1,165 @@
+{
+  "_comment": [
+    "Litilica M’Cinyanja Form 1 Learner's Book (Literature in Cinyanja). No Word manuscript exists: the book was laid out in InDesign",
+    "elsewhere and came back from proofreading as 'LITILICHA M'CHINYANJA FOMU 1 L BOOK-1.pdf' (199 pp, 1819 highlight comments, 30 Nov 2026).",
+    "The .docx beside this file is rebuilt from that PDF (text, boxes, tables, the 7 chapter pictures; the front-matter signatures left out on request, 30 Nov) with the",
+    "reviewer's round 1 already applied; recipe in C:/z/lnf1 (extract -> parse -> resolve/rules/apply -> tables -> final -> build)."
+  ],
+  "_comment_cover": [
+    "Cover/title words are the book's own: LITILICA M’CINYANJA, FOMU 1, BUKU LA MPHUNZI; author as on its title page.",
+    "Cover photo = the book's own cover picture (classroom), from page 1 of the reviewed PDF, Real-ESRGAN x4 then 2816 px wide."
+  ],
+  "subject": "LITILICA M’CINYANJA",
+  "localLabels": {
+    "learners_book": "BUKU LA MPHUNZI",
+    "authors_label": "MLEMBI"
+  },
+  "authors": [
+    "Emmanuel Phiri"
+  ],
+  "coverImage": "Litilica Cinyanja F1 LB-art/cover-photo-hires.jpg",
+  "coversInBook": true,
+  "coverWords": {
+    "printedBy": "Yopulintiwa ndi"
+  },
+  "tocTitle": "ZAM’MKATIMU",
+  "_comment_imprint": [
+    "Imprint in the book's own Cinyanja labels (its page ii); layout credit as on every book; ISBN and the two names the book leaves dotted stay dotted."
+  ],
+  "imprint": {
+    "copyright": "© Zambia Educational Publishing House, 2026",
+    "rights": "Ufulu wonse wasungidwa. Palibe gawo lililonse la buku ili lomwe lingabwezedwe, kusungidwa mu dongosolo la mabuku, kapena kutumizidwa m’njila iliyonse — ya pa intaneti, ya makina, ya kujambula, ya kujambula mau, kapena ina iliyonse — popanda cilolezo colembedwa kucokela kwa mwini ufulu kapena wofalitsa buku ili.",
+    "groups": [
+      {
+        "label": "Yosindikizidwa ndi:",
+        "lines": [
+          "……………………"
+        ]
+      },
+      {
+        "label": "Yojambulidwa ndi:",
+        "lines": [
+          "……………………"
+        ]
+      },
+      {
+        "label": "Cikuto ndi Makonzedwe a Buku:",
+        "lines": [
+          "Teddy Ng`ambi"
+        ]
+      },
+      {
+        "label": "Yoyamba Kufalitsidwa ndi:",
+        "lines": [
+          "Zambia Educational Publishing House",
+          "Light Industrial Area",
+          "Chishango Road",
+          "P.O. Box 32708",
+          "Lusaka, Zambia"
+        ]
+      },
+      {
+        "label": "ISBN:",
+        "lines": [
+          "……………………………"
+        ]
+      },
+      {
+        "label": "Yopulintiwa ndi a:",
+        "lines": [
+          "Zambia Educational Publishing House"
+        ]
+      }
+    ]
+  },
+  "_comment_topSections": [
+    "The seven chapters are 'MUTU 1.1: …' to 'MUTU 1.7: …'; with topSections set the Cinyanja word list no longer promotes its unit word (a play's 'Gawo 1', a test's 'GAWO B')."
+  ],
+  "topSections": "^MUTU 1\\.[0-9]",
+  "topSectionsMatchCase": true,
+  "tocDepth": 2,
+  "asPara": [
+    {
+      "find": "ZAMBIA EDUCATIONAL PUBLISHING HOUSE",
+      "bold": true
+    },
+    {
+      "find": "MINISTRY OF EDUCATION",
+      "bold": true
+    }
+  ],
+  "tidySpacing": true,
+  "hyphenate": false,
+  "_comment_labels": [
+    "Book type and author label in the book's own words: BUKU LA MPHUNZI (its cover, title page and footers; the word list leads with BUKU LA M'PHUNZI) and MLEMBI (one author - its own heading over the author page)."
+  ],
+  "_comment_tight": [
+    "Front matter: each foreword on one page with its name (no signatures), all three at the same paragraph spacing and gap above the name."
+  ],
+  "dropBreaks": [
+    3,
+    6,
+    8,
+    10,
+    11,
+    13,
+    14,
+    15,
+    17,
+    22,
+    23,
+    24,
+    26,
+    27,
+    28
+  ],
+  "_comment_breaks": [
+    "Every Mutu Waung'ono opens a fresh page; where that left the previous page part-empty the break is dropped (numbers from _breaks.json)."
+  ],
+  "tightSection": [
+    {
+      "title": "MAU OYAMBA",
+      "spacing": "0.9em",
+      "sig": "8mm"
+    },
+    {
+      "title": "MAU A WA KUMPANDO",
+      "spacing": "0.9em",
+      "sig": "8mm"
+    },
+    {
+      "title": "MAU A OYANG’ANILA KAMPANI",
+      "spacing": "0.9em",
+      "sig": "8mm"
+    }
+  ],
+  "_comment_marker": [
+    "The test part B (\"B. Ikani Yankho Loyenela\") keeps its letter - on its own it was relettered A."
+  ],
+  "setMarker": [
+    {
+      "find": "Ikani Yankho Loyenela",
+      "marker": "B."
+    }
+  ],
+  "_comment_tables": [
+    "The four-column table (p119-121 of the reviewed PDF): first column a little wider; long words in the manuscript carry soft hyphens at syllable ends so they break inside their cells."
+  ],
+  "tableWidths": [
+    {
+      "find": "Imape",
+      "widths": [
+        1.15,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "pageBreakBefore": [
+    "Mitundu ya litilica ya zolembedwa imasiyana motele"
+  ],
+  "_comment_pageBreak": [
+    "The four-column table's lead-in line goes over with the table (it was left alone at a page foot)."
+  ]
+}

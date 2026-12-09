@@ -1321,6 +1321,10 @@ function buildQAParts(blocks) {
     }
     if (!structured) {
       const qm = b.plain.match(/^\(?\d+[.)]\s*([\s\S]+)/);
+      // a "1." the author typed right after an unnumbered lead line ("Gawo B", "B. Ikani
+      // yankho loyenela") starts that part's questions again at 1 — the box's running
+      // count had printed them 6-11 in a Literature in Cinyanja test
+      if (auto > 0 && /^\(?1[.)]\s/.test(b.plain) && parts.length && parts[parts.length - 1].kind === "lead") auto = 0;
       auto += 1;
       const an = grabAnswer();
       parts.push({ kind: "q", q: qm ? qm[1].trim() : b.plain, qseg: qsegOf(qm ? qm[1] : b.plain), a: an.a, aseg: an.aseg, marker: auto + ".", depth: 0 });
@@ -1363,6 +1367,18 @@ function buildQAParts(blocks) {
     // Let TOP win for this one ambiguous case so all the points read as one
     // consistent run, like the rest of the exercise's lettered items.
     if (hasRomanTop && tm && /^\(?i[.)]/i.test(plainTrim)) sm = null;
+    // A capital-letter PART label ("A. Yankhani Mafunso", "B. Ikani Yankho Loyenela")
+    // with a numbered question straight after it heads that part of a test — it is not
+    // a lettered sub-part (read as one, it got an empty "1." question invented above it
+    // and pushed every real question one number on, in a Literature in Cinyanja test).
+    // (never the last option of a multiple-choice run, "D. …" before "2. …": a label does
+    // not follow another lettered item)
+    const prevPart = parts[parts.length - 1];
+    const afterLetter = prevPart && prevPart.kind === "q" && /^\(?[A-Za-z][.)]$/.test(String(prevPart.marker || "").trim());
+    if (sm && !afterLetter && /^[A-H][.)]\s+\S/.test(plainTrim) && /^\(?\d{1,2}[.)]\s/.test(((blocks[i + 1] || {}).plain || "").trim())) {
+      parts.push({ kind: "lead", q: b.plain, qseg: b.segs });
+      continue;
+    }
     // LIT_SUB matches case-insensitively so a genuine standalone "A. Option text"
     // MCQ option (its own paragraph, part of a real run — see isUpperRun below)
     // still counts as a sub-marker. But glued onto the SAME line as a decimal top
@@ -1502,6 +1518,10 @@ function buildQAParts(blocks) {
       parts.push({ kind: "q", q: tmSub[2].trim(), qseg: qsegOf(tmSub[2]), a: an.a, aseg: an.aseg,
         marker: markerFor(topN, topTpl) + " " + markerFor(subN, subTpl), depth: 0 });
     } else if (tm) {                     // a literal top item "1." (text may be empty)
+      // a "1." typed right after an unnumbered lead line ("Gawo B", "B. Ikani yankho
+      // loyenela") starts that part's questions again at 1 — the running count had
+      // printed them 6-11 in a Literature in Cinyanja test
+      if (topN > 0 && /^\(?1[.)]?$/.test(String(tm[1]).trim()) && parts.length && parts[parts.length - 1].kind === "lead") topN = 0;
       topN += 1; subN = 0;
       const an = grabAnswer();
       parts.push({ kind: "q", q: tm[2].trim(), qseg: qsegOf(tm[2]), a: an.a, aseg: an.aseg, marker: markerFor(topN, topTpl), depth: 0 });
