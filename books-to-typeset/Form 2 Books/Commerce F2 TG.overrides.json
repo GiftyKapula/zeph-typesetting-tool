@@ -1,0 +1,21 @@
+{
+  "//coverImage": "The cover hero REMADE 9 Dec 2026. The manuscript's own collage (word/media/image2.png) is nearly square (1.11:1), and the cover frame is 144x78mm (1.85:1), so fit:cover cut off the top and bottom: the teacher's head and the faces in the bottom strip were lost. The user asked for the pictures to be remade to fit without cutting any head. gpt-image-2 (images/edits, the collage as reference) re-composed the same scenes and people as a 2048x1104 banner at the frame's own shape: the classroom scene (teacher, the learner in the wheelchair and three more learners) on the left two-thirds, with the shopkeeper, customs officer and supermarket shopper stacked on the right. Every head sits inside its panel with room above it. A second edits pass added the inclusion markers: the gesturing girl is a learner with albinism (glasses) and the boy writing on the right wears a hearing aid, beside the wheelchair user. No lettering. Real-ESRGAN realesrgan-x4plus -s 4 -g 0 (iGPU; the laptop was on battery), resampled to 2800x1509 (494 DPI at 144mm).",
+  "coverImage": "commerce-form2-tg-cover.png",
+  "//authors": "The cover byline is taken from the AUTHORS bios' bold opening names, and the hyphenated surname came through cut at the hyphen ('Mirriam Mhone'). The manuscript writes her name 'Mirriam Mhone-Muzona' everywhere: the cover-page line, the imprint's 'Illustrated by', the AUTHORS bio and the references. Order as the AUTHORS section gives it.",
+  "authors": [
+    "Mirriam Mhone-Muzona",
+    "Francis Siakumena"
+  ],
+  "//fmSpacing": "At the default 1.9em between front-matter paragraphs, AUTHORS ran two lines onto a page of its own, and the Foreword, Preface and Acknowledgement each left their signatory alone on the next page, which breaks the page-break standard (no 1-2 line carry-overs).",
+  "fmSpacing": "1em",
+  "//backmatterSpacing": "The glossary ran its last two entries (Value Added Tax, Wage) onto a page of their own. The tighter setting applies to the glossary and the references together.",
+  "backmatterSpacing": {
+    "leading": "0.6em",
+    "spacing": "0.7em"
+  },
+  "//pageBreakBefore": "The Foreword and the Preface fill their page to the last line, so the signatory block (12 mm signing space + name, title, organisation) went over alone onto an otherwise empty page. Each section's closing paragraph now starts the next page and carries its signatory with it, so neither is left on its own.",
+  "pageBreakBefore": [
+    "The Ministry of Education appreciates all those who contributed",
+    "Use this guide as a companion rather than a script"
+  ]
+}
