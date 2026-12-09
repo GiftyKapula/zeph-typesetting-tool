@@ -567,7 +567,7 @@ function emit(blocks) {
         // that heading moved as one and left half a page empty (ICT Form 3 TG, the model
         // answer above each "Marking guide: Section B").
         const sticky = !big && !b.caption && nb && (nb.t === "head" || nb.t === "h3" || nb.t === "para");
-        out += `#figimg(${S("_media/" + b.file)}, ${b.w || 0}, ${b.tall ? "true" : "false"}, ${b.caption ? S(b.caption.replace(/ {2,}/g, " ")) : "none"}, sticky: ${sticky ? "true" : "false"}, hmm: ${b.hmm || 0})\n`; break;
+        out += `#figimg(${S("_media/" + b.file)}, ${b.w || 0}, ${b.tall ? "true" : "false"}, ${b.caption ? S(b.caption.replace(/ {2,}/g, " ")) : "none"}, sticky: ${sticky ? "true" : "false"}, hmm: ${b.hmm || 0}${b.land ? ", land: true" : ""})\n`; break;
       }
       case "imagerow": out += `#imagerow(${imgArr(b.images)})\n`; break;
       case "sidefig": out += `#sidefig(${S(b.side)}, ${b.frac || 0.4}, ${imgArr(b.images)}, ${bodyArr(b.body)})\n`; break;
@@ -2440,7 +2440,9 @@ function applyOverrides(blocks, ov) {
               if (Array.isArray(cell.segs) && cell.segs.length) cell.segs = [{ ...cell.segs.find((s) => !s.m) || cell.segs[0], t: ec.with, m: false }];
               n++; continue;
             }
-            if (cell.text.includes(ec.find)) {
+            // `exact: true`: whole cells only — for a short word ("low", "output") whose
+            // substring fallback would also rewrite "Yellow" or "low-current" elsewhere.
+            if (!ec.exact && cell.text.includes(ec.find)) {
               cell.text = cell.text.split(ec.find).join(ec.with);
               // The cell's RUNS are what gets drawn, and an edit rarely sits inside one
               // of them: a cell holds a run per styling change and another per line
