@@ -1,0 +1,370 @@
+{
+  "//subject": "The manuscript title page, Foreword and Preface say RELIGIOUS STUDIES (the Advanced Level subject); the religious theme default is the Form 1-4 name Religious Education.",
+  "subject": "Religious Studies",
+  "//insertBlocks": "Learning Activity 5.8.5.1 is pasted into the manuscript as a picture of text (word/media/image67.emf, vector, no bitmap inside). Retyped word for word as a real boxed activity, built like 5.8.3.1 (italic numbered items).",
+  "insertBlocks": [
+    {
+      "before": "imp_image67",
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "activity",
+            "title": "LEARNING ACTIVITY 5.8.5.1: Violation of Human Rights as a social problem",
+            "body": [
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Group Discussion: In groups, learners discuss common forms of human rights violations in Africa and Zambia, such as discrimination, gender-based violence, child abuse, political violence, torture and denial of access to basic services. Each group presents its findings to the class. ",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "plain": "Group Discussion: In groups, learners discuss common forms of human rights violations in Africa and Zambia, such as discrimination, gender-based violence, child abuse, political violence, torture and denial of access to basic services. Each group presents its findings to the class.",
+                "isList": true,
+                "numId": "ins_5851",
+                "lvl": 0,
+                "marker": "1."
+              },
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Case Study Analysis: Groups analyse a case involving violation of human rights in Zambia and identify the rights violated, causes, effects on victims and possible solutions. ",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "plain": "Case Study Analysis: Groups analyse a case involving violation of human rights in Zambia and identify the rights violated, causes, effects on victims and possible solutions.",
+                "isList": true,
+                "numId": "ins_5851",
+                "lvl": 0,
+                "marker": "2."
+              },
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Role Play: Learners act out a situation involving a human rights violation, such as discrimination or gender-based violence. After the presentation, the class discusses how the situation could be resolved while protecting the rights of those involved. ",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "plain": "Role Play: Learners act out a situation involving a human rights violation, such as discrimination or gender-based violence. After the presentation, the class discusses how the situation could be resolved while protecting the rights of those involved.",
+                "isList": true,
+                "numId": "ins_5851",
+                "lvl": 0,
+                "marker": "3."
+              },
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Research and Presentation: Groups research the role of institutions such as the Human Rights Commission, courts, religious organisations and civil society organisations in protecting human rights in Zambia. Each group presents its findings. ",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "plain": "Research and Presentation: Groups research the role of institutions such as the Human Rights Commission, courts, religious organisations and civil society organisations in protecting human rights in Zambia. Each group presents its findings.",
+                "isList": true,
+                "numId": "ins_5851",
+                "lvl": 0,
+                "marker": "4."
+              },
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Short Essay: Each learner writes a short essay explaining three major causes of human rights violations in Africa and Zambia and suggests ways of addressing them. ",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "plain": "Short Essay: Each learner writes a short essay explaining three major causes of human rights violations in Africa and Zambia and suggests ways of addressing them.",
+                "isList": true,
+                "numId": "ins_5851",
+                "lvl": 0,
+                "marker": "5."
+              },
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Rights Identification Exercise: Learners identify five human rights that are commonly violated in their communities and explain the possible effects of each violation on individuals, families and communities. ",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "plain": "Rights Identification Exercise: Learners identify five human rights that are commonly violated in their communities and explain the possible effects of each violation on individuals, families and communities.",
+                "isList": true,
+                "numId": "ins_5851",
+                "lvl": 0,
+                "marker": "6."
+              },
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Reflection Activity: Each learner reflects on the question: “What can I personally do to promote and protect human rights in my school and community?” Learners write down at least five practical actions. ",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "plain": "Reflection Activity: Each learner reflects on the question: “What can I personally do to promote and protect human rights in my school and community?” Learners write down at least five practical actions.",
+                "isList": true,
+                "numId": "ins_5851",
+                "lvl": 0,
+                "marker": "7."
+              },
+              {
+                "t": "para",
+                "segs": [
+                  {
+                    "t": "Poster or Awareness Message: Each learner prepares a poster, slogan or short awareness message encouraging people to respect human rights and report violations through appropriate authorities and institutions. ",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "plain": "Poster or Awareness Message: Each learner prepares a poster, slogan or short awareness message encouraging people to respect human rights and report violations through appropriate authorities and institutions.",
+                "isList": true,
+                "numId": "ins_5851",
+                "lvl": 0,
+                "marker": "8."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "images": {
+    "image53.jpeg": {
+      "src": "Religious Studies F5 LB-art/image53.png"
+    },
+    "image3.jpeg": {
+      "src": "Religious Studies F5 LB-art/image3.png"
+    },
+    "image4.jpeg": {
+      "src": "Religious Studies F5 LB-art/image4.png"
+    },
+    "image34.jpeg": {
+      "src": "Religious Studies F5 LB-art/image34.png"
+    },
+    "image36.jpeg": {
+      "src": "Religious Studies F5 LB-art/image36.png"
+    },
+    "image39.jpeg": {
+      "src": "Religious Studies F5 LB-art/image39.png"
+    },
+    "image48.jpeg": {
+      "src": "Religious Studies F5 LB-art/image48.png"
+    },
+    "image49.jpeg": {
+      "src": "Religious Studies F5 LB-art/image49.png"
+    },
+    "image62.jpeg": {
+      "src": "Religious Studies F5 LB-art/image62.png"
+    },
+    "image26.jpeg": {
+      "src": "Religious Studies F5 LB-art/image26.png"
+    },
+    "image27.jpeg": {
+      "src": "Religious Studies F5 LB-art/image27.png"
+    },
+    "image7.jpeg": {
+      "src": "Religious Studies F5 LB-art/image7.png"
+    },
+    "image10.jpeg": {
+      "src": "Religious Studies F5 LB-art/image10.png"
+    },
+    "image16.jpeg": {
+      "src": "Religious Studies F5 LB-art/image16.png"
+    },
+    "image17.jpeg": {
+      "src": "Religious Studies F5 LB-art/image17.png"
+    },
+    "image20.jpeg": {
+      "src": "Religious Studies F5 LB-art/image20.png"
+    },
+    "image22.jpeg": {
+      "src": "Religious Studies F5 LB-art/image22.png"
+    },
+    "image29.jpeg": {
+      "src": "Religious Studies F5 LB-art/image29.png"
+    },
+    "image31.jpeg": {
+      "src": "Religious Studies F5 LB-art/image31.png"
+    },
+    "image35.jpeg": {
+      "src": "Religious Studies F5 LB-art/image35.png"
+    },
+    "image43.jpeg": {
+      "src": "Religious Studies F5 LB-art/image43.png"
+    },
+    "image58.jpeg": {
+      "src": "Religious Studies F5 LB-art/image58.png"
+    },
+    "image59.jpeg": {
+      "src": "Religious Studies F5 LB-art/image59.png"
+    },
+    "image60.jpeg": {
+      "src": "Religious Studies F5 LB-art/image60.png"
+    },
+    "image61.jpeg": {
+      "src": "Religious Studies F5 LB-art/image61.png"
+    },
+    "image57.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image57.png"
+    },
+    "image5.jpeg": {
+      "src": "Religious Studies F5 LB-art/image5.png"
+    },
+    "image68.jpeg": {
+      "src": "Religious Studies F5 LB-art/image68.png"
+    },
+    "image18.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image18.png"
+    },
+    "image72.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image72.png"
+    },
+    "image40.png": {
+      "src": "Religious Studies F5 LB-hires/image40.png"
+    },
+    "image21.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image21.png"
+    },
+    "image52.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image52.png"
+    },
+    "image24.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image24.png"
+    },
+    "image19.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image19.png"
+    },
+    "image13.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image13.png"
+    },
+    "image14.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image14.png"
+    },
+    "image38.png": {
+      "src": "Religious Studies F5 LB-hires/image38.png"
+    },
+    "image9.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image9.png"
+    },
+    "image33.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image33.png"
+    },
+    "image37.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image37.png"
+    },
+    "image45.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image45.png"
+    },
+    "image46.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image46.png"
+    },
+    "image51.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image51.png"
+    },
+    "image55.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image55.png"
+    },
+    "image56.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image56.png"
+    },
+    "image65.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image65.png"
+    },
+    "image66.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image66.png"
+    },
+    "image69.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image69.png"
+    },
+    "image70.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image70.png"
+    },
+    "image71.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image71.png"
+    },
+    "image23.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image23.png"
+    },
+    "image15.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image15.png"
+    },
+    "image41.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image41.png"
+    },
+    "image42.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image42.png"
+    },
+    "image6.png": {
+      "src": "Religious Studies F5 LB-hires/image6.png"
+    },
+    "image50.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image50.png"
+    },
+    "image28.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image28.png"
+    },
+    "image32.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image32.png"
+    },
+    "image25.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image25.png"
+    },
+    "image12.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image12.png"
+    },
+    "image11.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image11.png"
+    },
+    "image54.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image54.png"
+    },
+    "image30.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image30.png"
+    },
+    "image64.png": {
+      "src": "Religious Studies F5 LB-hires/image64.png"
+    },
+    "image63.png": {
+      "src": "Religious Studies F5 LB-hires/image63.png"
+    },
+    "image44.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image44.png"
+    },
+    "image8.jpeg": {
+      "src": "Religious Studies F5 LB-hires/image8.png"
+    }
+  },
+  "//remove": "The manuscript APPENDICES heading holds only the List of Figures/Tables, which the engine sets as their own sections; the heading was left on an empty page.",
+  "remove": [
+    "APPENDICES"
+  ],
+  "//backmatterSpacing": "REFERENCES ran one entry (2 lines) onto a page of its own, and the GLOSSARY left two entries alone on its last page.",
+  "backmatterSpacing": {
+    "leading": "0.55em",
+    "spacing": "0.6em"
+  },
+  "//coverImage": "Same cover picture as the Form 5 TG (C:/z/re-f5-tg, commit e48a863): the user asked on 7 Dec for the TG cover and picture on this book too.",
+  "coverImage": "Religious Studies F5 LB-art/cover-hero.png",
+  "coverArt": "faith",
+  "//images": "Remade (genimage, see .artprompts.json): too small to upscale or stock-watermarked. Redrawn as clean graphics: image5 (summary steps), image68 (religious freedom figures). image57: Shutterstock strip cropped off. Group photos (>3 people) edited with gpt-image-2 to show a person with albinism, a wheelchair user and a hearing aid (user, 7 Dec 2026), then Real-ESRGAN to 1800 px.",
+  "//cdc1": "CDC evaluation return 9 Dec 2026 (2 PDF highlights): p3 \"Add ISBN Number\" (no number supplied - still blank); p4 \"Table of Contents\" -> \"delete s\".",
+  "tocTitle": "Table of Content"
+}

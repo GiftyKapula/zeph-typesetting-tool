@@ -84,13 +84,34 @@ function parseArgs(argv) {
   return out;
 }
 
-async function generate(prompt, size, quality, key) {
-  const res = await fetch(API, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", Authorization: "Bearer " + key },
-    body: JSON.stringify({ model: "gpt-image-2", prompt, size, quality, n: 1 }),
+// Plain https rather than fetch(): a high-quality render can take longer than the
+// five minutes Node's fetch waits for response headers, which surfaced only as a
+// bare "fetch failed" (Religious Studies Form 5 LB, Dec 2026).
+function postJson(url, payload, key) {
+  const https = require("https");
+  const data = JSON.stringify(payload);
+  return new Promise((resolve, reject) => {
+    const req = https.request(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Content-Length": Buffer.byteLength(data), Authorization: "Bearer " + key },
+    }, (res) => {
+      const chunks = [];
+      res.on("data", (c) => chunks.push(c));
+      res.on("end", () => {
+        let body = null;
+        try { body = JSON.parse(Buffer.concat(chunks).toString("utf8")); } catch (_) { /* not JSON */ }
+        resolve({ ok: res.statusCode >= 200 && res.statusCode < 300, status: res.statusCode, statusText: res.statusMessage, body });
+      });
+    });
+    req.setTimeout(15 * 60 * 1000, () => req.destroy(new Error("no answer from the image API in 15 minutes")));
+    req.on("error", reject);
+    req.end(data);
   });
-  const body = await res.json().catch(() => null);
+}
+
+async function generate(prompt, size, quality, key) {
+  const res = await postJson(API, { model: "gpt-image-2", prompt, size, quality, n: 1 }, key);
+  const body = res.body;
   if (!res.ok) {
     const detail = body && body.error ? body.error.message : res.statusText;
     throw new Error(`image API ${res.status}: ${detail}`);
@@ -149,7 +170,16 @@ async function generate(prompt, size, quality, key) {
     const outPath = path.join(artDir, outName);
     const size = SIZES[fig.aspect || "landscape"] || SIZES.landscape;
     const targetW = fig.targetWidthPx || DEFAULT_TARGET_W;
-    const prompt = `${fig.prompt}\n\n${STYLE}`;
+    // `setting` replaces the Zambian setting line for a picture that is not set in
+    // Zambia (a Hindu ascetic in India, Zoroaster in ancient Persia) — the two lines
+    // otherwise contradict each other and the model splits the difference.
+    // `historical: true` drops the people line for a portrait of a historical founder
+    // (Zoroaster), where the gender split and an added disability would be invented.
+    let style = fig.setting
+      ? STYLE.replace(/Setting: Zambia\.[^.]*\./, `Setting: ${fig.setting}`)
+      : STYLE;
+    if (fig.historical) style = style.replace(/People: [\s\S]*?not set apart\. /, "");
+    const prompt = `${fig.prompt}\n\n${style}`;
 
     if (fs.existsSync(outPath) && !opt.force) { console.log(`=  ${name}: already generated, skipping (--force to redo)`); written.push([name, outName, isCover]); continue; }
     if (opt.dryRun) {

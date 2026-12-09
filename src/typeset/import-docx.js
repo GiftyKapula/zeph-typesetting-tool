@@ -4099,7 +4099,10 @@ async function importDocx(docxPath, opts = {}) {
           // Word's own paragraph STYLE says it outright, whatever the casing, so ask it
           // first and keep the ALL-CAPS test as a fallback for unstyled manuscripts.
           const styleIsHeading = /^heading\d*$/i.test(styleOf(parts[j]) || "");
-          const looksLikeHeading = bodyTxt === bodyTxt.toUpperCase() && /[A-Z]/.test(bodyTxt);
+          // The next list's own heading, typed as plain body text in sentence case ("List
+          // of tables" in the Religious Studies Form 5 LB) — neither test above sees it.
+          const looksLikeHeading = (bodyTxt === bodyTxt.toUpperCase() && /[A-Z]/.test(bodyTxt))
+            || /^LIST OF (FIGURES|TABLES)$/i.test(bodyTxt);
           // A line that opens "Figure N" / "Table N" is an ENTRY, never the tail of the
           // entry above — including one of the OTHER list, which is how this section ends.
           const isEntryLine = new RegExp(`^(Figure|Table)\\s+${LO_NUM}\\b`, "i").test(bodyTxt);
