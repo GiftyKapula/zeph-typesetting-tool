@@ -68,6 +68,8 @@
 // True once we are past the full-bleed cover (so the running header appears on
 // the title page and everything after it, but never on the cover).
 #let pastcover = state("pastcover", false)
+// True on the page carrying a `baretitlepage` (its <baretitle> marker): no header/footer.
+#let onbaretitle() = query(<baretitle>).any((m) => m.location().page() == here().page())
 // "series": lessons under each UNIT are numbered "1. …", "2. …" — the numbers
 // are baked into the heading text at build time (so they appear in the body AND
 // the generated table of contents), not via a render-time counter here.
@@ -213,7 +215,7 @@
     header: context {
       // A Dummy (`anon`) has no title page to switch the header on, so it starts with the
       // visible numbering (contents page) instead; otherwise the book printed bare pages.
-      let visible = if serieslike { pastcover.get() or (anon and pgvisible.get()) } else { counter(page).get().first() > 1 }
+      let visible = if serieslike { pastcover.get() or (anon and pgvisible.get()) } else { counter(page).get().first() > 1 and not onbaretitle() }
       if syllabus {
         // No running header on the matrix pages (the wide matrix uses the full width).
       } else if visible {
@@ -339,7 +341,7 @@
           // (roman in front matter, arabic in the body)
           align(center)[#text(font: T.bodyFont, size: 9.5pt, fill: T.ink)[#("~")#h(5pt)#counter(page).display()#h(5pt)#("~")]]
         }
-      } else {
+      } else if not onbaretitle() {
         set text(size: 8.5pt, fill: T.primary)
         line(length: 100%, stroke: 0.6pt + T.rulec)
         v(-2pt)
@@ -424,7 +426,8 @@
   let slice = if science { T.accent } else { T.primary }
   let brightcov = T.at("coverStyle", default: "") == "form2" or T.at("coverStyle", default: "") == "grade3" or T.at("coverStyle", default: "") == "grade2"
   let formfill = if science { T.primary } else if brightcov { T.accent } else { T.signature }
-  let formtext = if T.at("mono", default: false) { white } else if science { white } else if brightcov { T.primary.darken(12%) } else { deepteal }
+  // White on the literary themes' dark signature (deepteal on it read maroon-on-maroon).
+  let formtext = if T.at("mono", default: false) { white } else if science or not serieslike { white } else if brightcov { T.primary.darken(12%) } else { deepteal }
   if T.at("coverStyle", default: "") == "grade2" {
     // echo of the Grade 2 "Hero Wave" cover: a slim colour bar topped by an accent
     // stripe (the wave crest), plus a couple of playful dots. Width 184mm (not 176)
@@ -515,6 +518,16 @@
   // redundant masthead. The imprint page onward gets the header.
   pastcover.update(true)
   pagebreak(weak: true)
+}
+
+// The same title page for a layout without the series front matter (the literary
+// books, whose header and folio run from page 2): the series margins it was drawn for
+// (at the literary 23/20/21mm it ran "Lusaka" onto a page of its own), and a <baretitle>
+// marker so that layout's header and footer stay off this one page.
+#let baretitlepage(lines, byline, hero: none, logo: none) = {
+  set page(margin: (top: 19mm, bottom: 16mm, x: 17mm))
+  [#metadata("baretitle") <baretitle>]
+  titlepage(lines, byline, hero: hero, logo: logo)
 }
 
 // ---- cover page (a designed, layered cover, drawn in Typst) ---------------
