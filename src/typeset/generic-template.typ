@@ -648,7 +648,26 @@
       // own Materials and Energy topic) sitting just inside the rings where
       // it's actually on-page (the orbit dot's own dx/dy, reused as-is,
       // places a small shape almost entirely off the top edge).
-      #if T.motif == "earth" [
+      // `coverArt: "faith"` (opt-in, Religious Studies Form 5 TG): an eight-point
+      // rosette of two interlaced squares, a figure shared by many traditions rather
+      // than the emblem of one: a gold one and a pale twin either side of the form
+      // badge, faint halo rings in the corner the orbit rings use, and a large quiet
+      // echo bottom-left. Replaces the earth rings and sunburst.
+      #let faith = T.at("covArt", default: "") == "faith"
+      #let rosette(r, col, w) = box(width: 2 * r, height: 2 * r)[
+        #place(center + horizon, circle(radius: r, fill: none, stroke: w + col))
+        #place(center + horizon, rect(width: 1.3 * r, height: 1.3 * r, fill: none, stroke: w + col))
+        #place(center + horizon, rotate(45deg, rect(width: 1.3 * r, height: 1.3 * r, fill: none, stroke: w + col)))
+        #place(center + horizon, circle(radius: 0.42 * r, fill: none, stroke: w + col))
+        #place(center + horizon, circle(radius: 0.08 * r, fill: col))]
+      #if faith [
+        #place(top + right, dx: 32mm, dy: -30mm, circle(radius: 50mm, fill: none, stroke: 1pt + white.transparentize(80%)))
+        #place(top + right, dx: 32mm, dy: -30mm, circle(radius: 58mm, fill: none, stroke: 0.6pt + white.transparentize(86%)))
+        #place(top + left, dx: 136mm, dy: 47mm, rosette(15mm, amber.transparentize(20%), 1pt))
+        #place(top + left, dx: 10mm, dy: 47mm, rosette(15mm, white.transparentize(70%), 1pt))
+        #place(bottom + left, dx: -30mm, dy: 30mm, rosette(40mm, white.transparentize(86%), 1pt))
+      ]
+      #if T.motif == "earth" and not faith [
         #place(top + right, dx: 32mm, dy: -30mm, circle(radius: 50mm, fill: none, stroke: 1pt + white.transparentize(72%)))
         #place(top + right, dx: 32mm, dy: -30mm, circle(radius: 37mm, fill: none, stroke: 1pt + T.accent.transparentize(35%)))
         #place(top + right, dx: 6mm, dy: 10mm, circle(radius: 2.8mm, fill: amber))
@@ -769,7 +788,13 @@
         // shrink a long subject so it never hyphenates / overflows
         #text(size: if name.len() > 13 { 40pt } else { 54pt }, weight: "bold", fill: white, hyphenate: false)[#name]
         #v(4mm)
-        #box(fill: amber, width: 46mm, height: 3pt, radius: 1.5pt)
+        #if faith {
+          // the title rule with a diamond at its centre
+          box(width: 60mm, height: 7pt)[
+            #place(left + horizon, box(fill: amber, width: 26mm, height: 2pt, radius: 1pt))
+            #place(right + horizon, box(fill: amber, width: 26mm, height: 2pt, radius: 1pt))
+            #place(center + horizon, rotate(45deg, rect(width: 5pt, height: 5pt, fill: amber)))]
+        } else { box(fill: amber, width: 46mm, height: 3pt, radius: 1.5pt) }
         #if formtxt != "" [ #v(7mm)
           #box(fill: amber, inset: (x: 13pt, y: 6pt), radius: 4pt)[
             #text(size: 28pt, weight: "bold", fill: T.primary.darken(8%), tracking: 1pt)[#upper(formtxt)]] ]
@@ -801,6 +826,15 @@
           place(top + center, dy: heroDy, box(width: 148mm, height: 78mm, clip: true, radius: 3pt, stroke: 4pt + white)[
             #image("_media/" + hero.file, width: 100%, height: 78mm, fit: "cover")])
           place(top + center, dy: heroDy - 6mm, box(fill: amber, width: 148mm, height: 3pt, radius: 1.5pt))
+        } else if hero != none and faith {
+          // the picture in an arched window: round-topped, a white frame, a fine gold
+          // keyline 2.5mm outside it, and a small gold diamond at the apex
+          let arch = (top-left: 24mm, top-right: 24mm, bottom-left: 2pt, bottom-right: 2pt)
+          let archOut = (top-left: 26.5mm, top-right: 26.5mm, bottom-left: 3pt, bottom-right: 3pt)
+          place(top + center, dy: heroDy - 2.5mm, box(width: 149mm, height: 83mm, radius: archOut, stroke: 0.8pt + amber))
+          place(top + center, dy: heroDy, box(width: 144mm, height: 78mm, clip: true, radius: arch, stroke: 3pt + white)[
+            #image("_media/" + hero.file, width: 100%, height: 78mm, fit: "cover")])
+          place(top + center, dy: heroDy - 5.3mm, rotate(45deg, rect(width: 4mm, height: 4mm, fill: amber, stroke: 1.2pt + T.signature)))
         } else if hero != none {
           place(top + center, dy: heroDy, box(width: 144mm, height: 78mm, clip: true, radius: 2pt, stroke: 3pt + white)[
             #image("_media/" + hero.file, width: 100%, height: 78mm, fit: "cover")])
@@ -3575,7 +3609,21 @@
         // (heading plus four items or more); a shorter run is a few lines deep, so it
         // is kept whole outright and costs almost nothing when it moves.
         let nb = items.len()
-        if nb < 5 { block(breakable: false, width: 100%)[#grp] }
+        // "A few lines deep" is measured, not assumed: three long answers under an
+        // "Expected response:" lead-in run to twenty lines, and kept whole they left more
+        // than half of a page blank (Agricultural Science Form 5 TG, Activity 6 on AMR).
+        // Past the same 240pt cap the other groups use, only the lead-in and its first
+        // item are held together.
+        if nb < 5 {
+          layout(size => {
+            let h = measure(box(width: size.width)[#grp]).height
+            if h < 240pt { block(breakable: false, width: 100%)[#grp] }
+            else {
+              block(breakable: false, width: 100%)[#items.slice(0, 2).map(g => one(g)).join()]
+              items.slice(2).map(g => one(g)).join()
+            }
+          })
+        }
         else {
           block(breakable: false, width: 100%)[#items.slice(0, 3).map(g => one(g)).join()]
           items.slice(3, nb - 2).map(g => one(g)).join()
