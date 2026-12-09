@@ -1134,6 +1134,21 @@ function topLevelEls(xml, tag) {
   return out;
 }
 
+// A topic opener set as a one-row table, the number in one cell and the title in the
+// next: the Commerce Form 2 LB opens all six topics "| TOPIC 2.1 | ENTREPRENEURSHIP |".
+// Read as a data table, the banner printed as a stray row under the competences table,
+// the contents lost five of the six topics and the folios stayed roman up to Topic 2.2.
+// Returns the banner as a heading line ("TOPIC 2.1: ENTREPRENEURSHIP"), or null.
+function tableBanner(cells) {
+  if (cells.length !== 1 || cells[0].length > 2) return null;
+  const parts = cells[0].map((c) => cellBlocks(c.xml).map((b) => b.plain || "").join(" ").replace(/\s+/g, " ").trim());
+  const ok = parts.length === 2
+    ? /^(TOPIC|UNIT|CHAPTER)\s*[\d.]+\s*:?$/i.test(parts[0]) && parts[1] && !/:$/.test(parts[1])
+    : /^(TOPIC|UNIT|CHAPTER)\s*[\d.]+\s*:\s*[^:]+$/i.test(parts[0]);
+  const banner = parts.length === 2 ? `${parts[0].replace(/\s*:$/, "")}: ${parts[1]}` : parts[0];
+  return ok && banner.length <= 90 ? banner : null;
+}
+
 // Rows of cells; each cell = { fill, xml }. Depth-aware.
 function cellsOf(tblXml) {
   const rows = [];
@@ -3486,8 +3501,7 @@ async function importDocx(docxPath, opts = {}) {
     // it, so it must not be restored.
     const banneredTitles = new Set();
     parts.forEach((x) => {
-      if (isTbl(x)) return;
-      const t = flatten(textOf(x));
+      const t = isTbl(x) ? tableBanner(cellsOf(tables[parseInt(x.match(/\d+/)[0], 10)])) || "" : flatten(textOf(x));
       if (!NUMTOPIC.test(t)) return;
       bannered.add(normTitle(t));
       const m = t.match(TOC_TOPIC_RE);
@@ -3855,6 +3869,8 @@ async function importDocx(docxPath, opts = {}) {
     if (isTbl(x)) {
       const cells = cellsOf(tables[parseInt(x.match(/\d+/)[0], 10)]);
       if (!cells.length) continue;
+      const tblBanner = tableBanner(cells);
+      if (tblBanner) { blocks.push({ t: "h1", text: tblBanner }); continue; }
       const firstFill = cells[0][0].fill;
       // The box label ("EXERCISE 1", "LEARNING ACTIVITY 2"…) is usually the first
       // paragraph, but a disorganised manuscript may glue it onto an image
