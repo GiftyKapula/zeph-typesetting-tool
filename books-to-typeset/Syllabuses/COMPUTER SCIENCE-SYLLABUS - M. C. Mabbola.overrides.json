@@ -27,7 +27,9 @@
     "",
     "PROOFREAD round 1 (Google Drive comments, 2026-10-22..25): 155 comments. 109 'Remove Boldface' -- Word's Strong style switched off by hand; the importer honours that now (engine, PR #98). 'C++' no longer breaks across a line (template show rule). The rest below.",
     "",
-    "ROUND 1, late comments (Drive, M. C. Mabbola, 26 Oct 2026): publication year 2025 -> 2026 (year key); Director signatory -> Samutete M. Petronella (Ms); 1.1 Introduction on a new page."
+    "ROUND 1, late comments (Drive, M. C. Mabbola, 26 Oct 2026): publication year 2025 -> 2026 (year key); Director signatory -> Samutete M. Petronella (Ms); 1.1 Introduction on a new page.",
+    "",
+    "ROUND 2 (reviewer edits + 1 note on the 13 Nov build, returned 3 Dec 2026): the reviewer typed the year into every term head on the PDF (YEAR ONE TERM 1/2/3, YEAR TWO TERM 3 over Mobile Application Development) -- engine courseOutline now sets \"YEAR ONE – TERM 1\"; Robotics TERM 3 -> YEAR TWO TERM 1; p145 note: YEAR TWO TERM 2 / TEACHING PRACTICE – SCHOOL EXPERIENCE under the 2.2 matrix. The manuscript typed \"YEAR 2 – TERM 3\" over all three Year 2 courses."
   ],
   "level": "Secondary Teachers' Diploma",
   "year": 2026,
@@ -505,6 +507,11 @@
       "_why": "ROUND 1, late comments (Drive, M. C. Mabbola, 26 Oct 2026): 'Change the publication year to 2026' (copyright line)",
       "find": "Curriculum Development Centre, 2025",
       "with": "Curriculum Development Centre, 2026"
+    },
+    {
+      "_why": "ROUND 2 (reviewer edits + 1 note on the 13 Nov build, returned 3 Dec 2026), p125: reviewer edited \"TERM 3\" to \"YEAR TWO TERM 1\" (Robotics)",
+      "find": "YEAR 2 – TERM 3",
+      "with": "YEAR 2 – TERM 1"
     }
   ],
   "pageBreakBefore": [
@@ -538,6 +545,29 @@
       "_why": "User, 13 Nov 2026 (consistency is key): the Foreword and Acknowledgement typed it without the apostrophe",
       "find": "Secondary School Teachers Diploma",
       "with": "Secondary Teachers’ Diploma"
+    }
+  ],
+  "insertText": [
+    {
+      "_why": "ROUND 2 (reviewer edits + 1 note on the 13 Nov build, returned 3 Dec 2026), p145: \"ADD this here YEAR TWO TERM 2 / TEACHING PRACTICE - SCHOOL EXPERIENCE\"",
+      "before": "COURSE 2.3: MOBILE APPLICATION DEVELOPMENT",
+      "as": "head",
+      "text": [
+        "YEAR 2 – TERM 2"
+      ]
+    },
+    {
+      "_why": "as above",
+      "before": "COURSE 2.3: MOBILE APPLICATION DEVELOPMENT",
+      "text": "TEACHING PRACTICE – SCHOOL EXPERIENCE"
+    },
+    {
+      "_why": "ROUND 2 (reviewer edits + 1 note on the 13 Nov build, returned 3 Dec 2026), p146: reviewer added \"YEAR TWO TERM 3\" over Course 2.3",
+      "before": "COURSE 2.3: MOBILE APPLICATION DEVELOPMENT",
+      "as": "head",
+      "text": [
+        "YEAR 2 – TERM 3"
+      ]
     }
   ]
 }

@@ -3781,7 +3781,7 @@ function dedupeLevelHeadings(blocks) {
 // style (Heading 1, 2, 3, a bold label) and either case ("Course 1.5: Database"), and
 // name the year only inside the term line, so no level page was set. Here:
 //   * the first term line of each year is preceded by that year's level page (YEAR ONE),
-//     and each term line becomes "TERM 1", a plain head under it;
+//     and each term line becomes "YEAR ONE – TERM 1", a plain head under it;
 //   * each course is a contents entry in capitals, opening a fresh page;
 //   * the "Course Outline" title over the first term and every "Course Content" line go
 //     (the year page and the course heading say both);
@@ -3803,16 +3803,24 @@ function courseOutline(blocks) {
     const tm = t.match(TERM_RE);
     if (tm) {
       const y = numOrWord(tm[1]), tn = numOrWord(tm[2]);
-      const head = { t: "head", text: `TERM ${tn}` };
+      // the term head names its year ("YEAR ONE – TERM 1"): CS and ICT reviewers, 3 Dec
+      // 2026, asked for every bare "TERM 1" under the year page to carry the year
+      const head = { t: "head", text: `YEAR ${NUMWORD[y - 1].toUpperCase()} – TERM ${tn}` };
       // the same term typed again over its next course ("YEAR ONE – TERM 2" over C++,
       // "YEAR 1 – TERM 2" over Database) is not a new term: the course just opens a page
       if (y === year && tn === term) { blocks.splice(i, 1); i--; dropped++; continue; }
       term = tn;
+      // a term with no course of its own (Year 2 Term 2: "TEACHING PRACTICE – SCHOOL
+      // EXPERIENCE") sits under the last course's matrix rather than opening a page
+      let k = i + 1;
+      while (k < blocks.length && !isHead(blocks[k])) k++;
+      const opensCourse = !!(blocks[k] && COURSE_RE.test(txt(blocks[k])));
       if (y !== year) {
         year = y;
         blocks.splice(i, 1, { t: "h2", text: `YEAR ${NUMWORD[y - 1].toUpperCase()}` }, head);
         i++;
-      } else blocks.splice(i, 1, { t: "pagebreak" }, head), i++;
+      } else if (opensCourse) blocks.splice(i, 1, { t: "pagebreak" }, head), i++;
+      else blocks[i] = head;
       terms++;
       continue;
     }
@@ -3820,7 +3828,7 @@ function courseOutline(blocks) {
     if (cm) {
       const out = { t: "h2", text: `COURSE ${cm[1]}.${cm[2]}: ${cm[3].trim().toUpperCase()}` };
       // a course opens a fresh page, unless its term heading has just done so
-      if (blocks[i - 1] && blocks[i - 1].t === "head" && /^TERM \d+$/.test(blocks[i - 1].text)) blocks[i] = out;
+      if (blocks[i - 1] && blocks[i - 1].t === "head" && /^YEAR \w+ – TERM \d+$/.test(blocks[i - 1].text)) blocks[i] = out;
       else { blocks.splice(i, 1, { t: "pagebreak" }, out); i++; }
       courses++;
     }

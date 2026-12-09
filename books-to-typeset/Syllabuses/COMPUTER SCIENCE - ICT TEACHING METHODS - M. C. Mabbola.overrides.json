@@ -19,7 +19,9 @@
     "",
     "PROOFREAD round 1 (Google Drive comments, 2026-10-22..23): 15 comments (M. C. Mabbola, Misheck Mutuzana). 'P.O. BOX' -> 'P.O. Box' is in the template (imprint, every syllabus); '1.6.4 General Competences and Descriptors' indented, plain in the contents is an engine rule (a numbered front-matter competences heading stays nested). The rest below.",
     "",
-    "ROUND 1, late comments (Drive, M. C. Mabbola, 26 Oct 2026): publication year 2025 -> 2026 (year key); Director signatory -> Samutete M. Petronella (Ms)."
+    "ROUND 1, late comments (Drive, M. C. Mabbola, 26 Oct 2026): publication year 2025 -> 2026 (year key); Director signatory -> Samutete M. Petronella (Ms).",
+    "",
+    "ROUND 2 (reviewer notes on the 13 Nov build, returned 3 Dec 2026): Year 2 terms named as in the CS and ICT syllabuses -- YEAR TWO – TERM 1 over the matrix (p38), Term 2 Teaching Practice – School Experience and Term 3 Teaching Methods Project under it (p40); 1.7 Method of Teaching and 1.8 Lecture Hours moved to the next page."
   ],
   "subject": "Computer Science and ICT Teaching Methods",
   "level": "Secondary Teachers' Diploma",
@@ -30,6 +32,18 @@
       "_why": "1.1 Introduction started at the foot of the Acknowledgement page with two lines under it",
       "find": "1.1 Introduction",
       "near": "teaching methods prepare pre-service secondary school teachers"
+    },
+    {
+      "_why": "ROUND 2 (reviewer notes on the 13 Nov build, returned 3 Dec 2026), p40: \"MOVE the highlighted text to the NEXT PAGE\" (1.7 Method of Teaching, 1.8 Lecture Hours)",
+      "find": "1.7 Method of Teaching"
+    },
+    {
+      "_why": "Page-break check after round 2: with 1.7 moved on, the 1.10 heading and its line were left alone at the foot of the page, the plan table on the next",
+      "find": "1.10 Teaching and Learning Plan"
+    },
+    {
+      "_why": "Page-break check after round 2: 1.10 on a fresh page left the last two recommended books alone on the final page; 1.12 opens that page whole instead",
+      "find": "1.12 Recommended Books"
     }
   ],
   "keepRowWhole": [
@@ -285,6 +299,43 @@
       "_why": "ROUND 1, late comments (Drive, M. C. Mabbola, 26 Oct 2026): 'Change the publication year to 2026' (copyright line)",
       "find": "Curriculum Development Centre, 2025",
       "with": "Curriculum Development Centre, 2026"
+    }
+  ],
+  "insertText": [
+    {
+      "_why": "ROUND 2 (reviewer notes on the 13 Nov build, returned 3 Dec 2026), p38: \"ADD this here YEAR TWO TERM 1\"",
+      "after": "Year 2",
+      "near": "1.7 Method of Teaching",
+      "as": "head",
+      "text": [
+        "YEAR TWO – TERM 1"
+      ]
+    },
+    {
+      "_why": "ROUND 2 (reviewer notes on the 13 Nov build, returned 3 Dec 2026), p40: \"ADD this here YEAR TWO – TERM 2 / TEACHING PRACTICE - SCHOOL EXPERIENCE / YEAR 2 – TERM 3 / TEACHING METHODS PROJECT\"",
+      "before": "1.7 Method of Teaching",
+      "as": "head",
+      "text": [
+        "YEAR TWO – TERM 2"
+      ]
+    },
+    {
+      "_why": "as above",
+      "before": "1.7 Method of Teaching",
+      "text": "TEACHING PRACTICE – SCHOOL EXPERIENCE"
+    },
+    {
+      "_why": "as above",
+      "before": "1.7 Method of Teaching",
+      "as": "head",
+      "text": [
+        "YEAR TWO – TERM 3"
+      ]
+    },
+    {
+      "_why": "as above",
+      "before": "1.7 Method of Teaching",
+      "text": "TEACHING METHODS PROJECT"
     }
   ]
 }
