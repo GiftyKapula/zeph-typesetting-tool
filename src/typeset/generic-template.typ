@@ -1298,13 +1298,22 @@
   ]
 }
 
+// width of the accent rule under a top-level section head (overrides `headRuleWidth`:
+// "120pt", or "100%" for the text width); 50pt by default. The contents title's rule
+// (60pt by default) follows it when it is set, so the front-matter heads match.
+#let headRuleSet = T.at("headRuleWidth", default: none)
+#let headRuleWidth = {
+  let w = headRuleSet
+  if w == none { 50pt } else if w.ends-with("%") { float(w.slice(0, -1)) * 1% } else { float(w.slice(0, -2)) * 1pt }
+}
+
 // ---- table of contents (real outline; correct page numbers + leaders) ----
 #let tableofcontents() = {
   pagebreak(weak: true)
   block(breakable: false)[
     #text(fill: T.primary, size: 20pt, weight: "bold")[#T.toctitle]
     #v(3pt)
-    #box(fill: iaccent, width: 60pt, height: 3pt, radius: 1.5pt)]
+    #box(fill: iaccent, width: if headRuleSet == none { 60pt } else { headRuleWidth }, height: 3pt, radius: 1.5pt)]
   v(8pt)
   set par(leading: 0.9em)
   let tgap = T.at("tocGap", default: 10pt)
@@ -1839,7 +1848,7 @@
     block(breakable: false)[
       #text(fill: T.primary, size: hm(16pt), weight: "bold")[#t]
       #v(3pt)
-      #box(fill: T.accent, width: 50pt, height: 2.5pt, radius: 1.5pt)]
+      #box(fill: T.accent, width: headRuleWidth, height: 2.5pt, radius: 1.5pt)]
     v(6pt)
   }
 }
@@ -2340,8 +2349,12 @@
     // text column, wrapped lines hanging behind its marker. It opens with a small letter,
     // so runsOn() alone would have run it into the activity above (Mathematics Primary
     // Diploma: "using: i. Graphical Method ii. Elimination Method. iii. …" as one line).
-    let isSub(l) = ltext(l).trim(at: start).match(regex("^\\(?(?:[ivx]+|[a-h])[.)]\\s")) != none
-    let subOut(x) = { set par(hanging-indent: 14pt); lineOut(trimL(x)) }
+    // A line opening on a TAB (written so by a sidecar edit) is an unmarked sub-item: the
+    // kinds listed under "Demonstrating addition as:" — no bullet, indented under the
+    // activity's text (ECE Mathematics and Science, a reviewer's "remove the dots and indent").
+    let isTab(l) = ltext(l).starts-with("\t")
+    let isSub(l) = isTab(l) or ltext(l).trim(at: start).match(regex("^\\(?(?:[ivx]+|[a-h])[.)]\\s")) != none
+    let subOut(x) = { set par(hanging-indent: 14pt); if isTab(x) { pad(left: 12pt, lineOut(trimL(x))) } else { lineOut(trimL(x)) } }
     // Lay out ("h", method) / ("b", activity) items: a method flush left across both
     // columns, an activity behind its bullet.
     // A method never stands alone at the foot of a page: it and its first activity are one

@@ -8,7 +8,8 @@
     "",
     "FRONT MATTER (user, 13 Nov 2026: front matter made standard for specialist verification): Duration of the Programme and Graduation Requirements (typed as list items 1, 2 under Admission Requirements) -> sub-headings like the others; the year-end '1. College-Based Assessment' / '2. Written Final Examinations' -> bold labels, out of the contents; 'Competences to be developed:' loses its colon; two missing full stops in the Acknowledgement.",
     "",
-    "ROUND 3 (reviewer highlights on the 13 Nov print, 3 Dec 2026): 3 comments. p3 bold the copyright line; p7 Acknowledgement \"DELETE ARTICLE\": \"Lastly, but not the least\" -> \"Lastly, but not least\"; p11 Time Allocation inserted above the course outline, as the reviewer typed it (\"in align with\" -> \"in line with\", \"by institution\" -> \"by the institution\")."
+    "ROUND 3 (reviewer highlights on the 13 Nov print, 3 Dec 2026): 3 comments. p3 bold the copyright line; p7 Acknowledgement \"DELETE ARTICLE\": \"Lastly, but not the least\" -> \"Lastly, but not least\"; p11 Time Allocation inserted above the course outline, as the reviewer typed it (\"in align with\" -> \"in line with\", \"by institution\" -> \"by the institution\").",
+    "ROUND 3b (the same three highlights re-marked, received 3 Dec 2026 afternoon): the Time Allocation sentence now ends as the reviewer retyped it, \"… in line with what has been provided for at school level.\" (the Geography Teaching Methods return uses the same wording). The bold copyright line and \"Lastly, but not least\" were already in."
   ],
   "subject": "Geography Content",
   "level": "Secondary Teachers' Diploma",
@@ -186,7 +187,7 @@
     {
       "_why": "ROUND 3: Time Allocation above the course outline",
       "before": "Geography Course Syllabus or Course Outline",
-      "text": "Time allocation to the subject area will be determined by institutions themselves. More time should be allowed to practical subjects in line with what has been provided for by the institution."
+      "text": "Time allocation to the subject area will be determined by institutions themselves. More time should be allowed to practical subjects in line with what has been provided for at school level."
     }
   ],
   "insertHead": [
