@@ -364,5 +364,7 @@
   "//coverImage": "Same cover picture as the Form 5 TG (C:/z/re-f5-tg, commit e48a863): the user asked on 7 Dec for the TG cover and picture on this book too.",
   "coverImage": "Religious Studies F5 LB-art/cover-hero.png",
   "coverArt": "faith",
-  "//images": "Remade (genimage, see .artprompts.json): too small to upscale or stock-watermarked. Redrawn as clean graphics: image5 (summary steps), image68 (religious freedom figures). image57: Shutterstock strip cropped off. Group photos (>3 people) edited with gpt-image-2 to show a person with albinism, a wheelchair user and a hearing aid (user, 7 Dec 2026), then Real-ESRGAN to 1800 px."
+  "//images": "Remade (genimage, see .artprompts.json): too small to upscale or stock-watermarked. Redrawn as clean graphics: image5 (summary steps), image68 (religious freedom figures). image57: Shutterstock strip cropped off. Group photos (>3 people) edited with gpt-image-2 to show a person with albinism, a wheelchair user and a hearing aid (user, 7 Dec 2026), then Real-ESRGAN to 1800 px.",
+  "//cdc1": "CDC evaluation return 9 Dec 2026 (2 PDF highlights): p3 \"Add ISBN Number\" (no number supplied - still blank); p4 \"Table of Contents\" -> \"delete s\".",
+  "tocTitle": "Table of Content"
 }
