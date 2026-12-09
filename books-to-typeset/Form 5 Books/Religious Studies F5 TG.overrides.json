@@ -6,5 +6,596 @@
   "//cellListsOnce": "The ADDITIONAL ACTIVITY in Topic 5.1 (a one-cell table the engine does not box) numbered its learning outcomes and both question lists 5-8: the cell was read twice and Word's list counters ran on. Word itself shows 1-4.",
   "cellListsOnce": true,
   "//coverArt": "User asked (7 Dec) for a better cover picture and a creatively tweaked cover: gold eight-point rosette instead of the planet rings, the picture in an arched window with a gold keyline, a diamond on the title rule.",
-  "coverArt": "faith"
+  "coverArt": "faith",
+  "//cdc1": "CDC evaluation return 9 Dec 2026 (37 PDF highlights): ISBN (no number supplied - left blank); 'Table of Contents' -> 'delete s'; every 'In this section, learners will:' -> sub-topic; every 'Success criteria' a plain 12 pt italic line with space above; two tables whose first column overflowed; 'Mok-sha' hyphen.",
+  "tocTitle": "Table of Content",
+  "competenceLeadIn": "In this sub-topic, learners will:",
+  "//insertBlocks": "CDC: 'Success criteria' must not run on from the expected standard above it ('create space'), and must be 12 pt, not bold, italic. Six units had it as a bold heading, the rest as an italic line flush under the bullet; all 20 are rebuilt the same way, the 6 unmarked ones too so the label has one form.",
+  "insertBlocks": [
+    {
+      "near": "Understanding of Religious Studies demonstrated adequately.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Religious Studies and Theology differentiated appropriately.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Origins and characteristics of religion analysed accordingly.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Skills in religion research demonstrated adequately.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Classifications of religions analysed accordingly.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Key beliefs in African Traditional Religions explored adequately.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Common beliefs and practices in ZTR explored accordingly.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "African Traditional Religion as a religion evaluated appropriately.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Understanding of the significance of ATR in Zambian cultural roots and African identity demonstrated adequately.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Origins and development of Hinduism established accordingly.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Understanding of Hindu scriptures, beliefs and teachings shown accordingly.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Impact of movements for reform in Hinduism analysed adequately.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Origins and development of Zoroastrianism explored accordingly",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Understanding of Zoroastrian Scriptures, beliefs and teachings shown accordingly.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Ways of collaborating with others to address the problem of GBV explained adequately.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "New possible solutions to the problem of corruption generated accordingly.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Use of social media and other approaches to address problem of HIV and AIDS explained adequately.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Solutions to the problem of Drug and Substance Abuse explored accordingly.",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Responsibility for personal and others’ rights demonstrated accordingly",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    },
+    {
+      "near": "Social skills related to mental health problems demonstrated appropriately",
+      "before": "Success criteria",
+      "exact": true,
+      "drop": 1,
+      "blocks": [
+        {
+          "raw": {
+            "t": "vspace",
+            "h": "3mm"
+          }
+        },
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Success criteria",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "stickyNext": true
+          }
+        }
+      ]
+    }
+  ],
+  "//tableWidths": "CDC pp. 56 and 245: the first column was too narrow, so 'Basis of comparison', 'Assessment', 'Dharma', 'Ahimsa' ran into the next column and 'Moksha' broke as 'Mok-sha'.",
+  "tableWidths": [
+    {
+      "match": "Treatment of beliefs",
+      "widths": [
+        2.7,
+        4,
+        4
+      ]
+    },
+    {
+      "match": "Teaching from scripture",
+      "widths": [
+        1.4,
+        4.5,
+        4.5
+      ]
+    }
+  ],
+  "editCell": [
+    {
+      "find": "Moksha",
+      "with": "M⁠o⁠k⁠s⁠h⁠a"
+    }
+  ]
 }
