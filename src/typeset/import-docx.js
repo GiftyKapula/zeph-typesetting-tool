@@ -2079,6 +2079,12 @@ function buildQAParts(blocks) {
         continue;
       }
       typedSubN = 0;
+      // A hand-typed question that continues the count an "Answers:" divider just reset
+      // picks it back up, as the Word-list branch does by numId: the typed number must be
+      // exactly the next one, so an answer key restarting at "1." still starts fresh. In
+      // the Commerce Form 2 TG, "Possible Answer:" over a question's (a)/(b) answers
+      // reset the count, and questions 16-20 of an assessment printed as 1-5.
+      if (topN === 0 && topNBeforeDivider > 0 && typedN === topNBeforeDivider + 1) topN = topNBeforeDivider;
       topN += 1; subN = 0; lastSubN = 0; topTyped = true;
       const an = grabAnswer();
       parts.push({ kind: "q", q: tm[2].trim(), qseg: qsegOf(tm[2]), a: an.a, aseg: an.aseg, marker: markerFor(topN, topTpl), depth: 0 });
@@ -2724,6 +2730,10 @@ function groupAssessments(blocks) {
         const y = blocks[j];
         const plain = y.segs ? plainOf(y.segs).trim() : (y.text || "").trim();
         if (SECTION_RE.test(plain)) break; // a new section ends the assessment
+        // ...and so does the book-end GLOSSARY / REFERENCES line, as in the box collector:
+        // no answer is ever a line reading just "GLOSSARY OF TERMS". Without it the Commerce
+        // Form 2 TG printed its whole glossary inside the last End-of-Topic assessment.
+        if (BOX_BACKMATTER_LINE.test(plain)) break;
         run.push(y);
         j++;
       }
@@ -3938,6 +3948,18 @@ async function importDocx(docxPath, opts = {}) {
       // Word's own TOC field uses dot leaders, but a hand-typed one is just as often
       // padded with tabs, and that form has to be recognised the same way.
       const spaceLeader = (s) => /\S[ \t ]{2,}\[?\d{1,3}\]?\s*$/.test(s);
+      // ...or by ONE tab against a right tab stop (Commerce Form 2 TG). The text path turns
+      // a tab into a single space, so "AUTHORS<tab>4" reads "AUTHORS 4" and no text test
+      // can tell it from prose; look at the paragraph XML: a run tab followed by nothing
+      // but the page number. Entries over 60 characters otherwise ended the scan and the
+      // rest of the list printed as empty topic banners.
+      const tabLeader = (x) => {
+        const m = [...x.matchAll(/<w:tab\s*\/>/g)].pop();
+        if (!m) return false;
+        const after = (x.slice(m.index).match(/<w:t\b[^>]*>[^<]*/g) || [])
+          .map((s) => s.replace(/<w:t\b[^>]*>/, "")).join("").trim();
+        return /^\[?\d{1,3}\]?$/.test(after) && /\S/.test(textOf(x).replace(/\d+\]?$/, ""));
+      };
       while (j < parts.length && !isTbl(parts[j])) {
         const raw = textOf(parts[j]);
         const t = flat(raw);
@@ -3977,7 +3999,7 @@ async function importDocx(docxPath, opts = {}) {
         }
         if (t === "") { j++; continue; }                                   // blank padding
         if (/[.…]{2,}\s*\[?\d+\]?\s*$/.test(t)) { j++; continue; }          // dot-leader entry
-        if (spaceLeader(raw)) { j++; continue; }                            // tab/space-leader entry
+        if (spaceLeader(raw) || tabLeader(parts[j])) { j++; continue; }     // tab/space-leader entry
         if (/^(CHIBALU|CIPATI)\s*\d+\b/i.test(t)) { j++; continue; }        // a unit entry (may be long)
         // The genuine first section heading ("UNIT 1: …") carries a real heading
         // STYLE (Heading1) or a large font — unlike its same-named contents entry,
@@ -3998,7 +4020,8 @@ async function importDocx(docxPath, opts = {}) {
           let n = j + 1;
           while (n < parts.length && !isTbl(parts[n]) && flat(textOf(parts[n])) === "") n++;
           const nt = n < parts.length && !isTbl(parts[n]) ? textOf(parts[n]) : "";
-          const entry = /[.…]{2,}\s*\[?\d+\]?\s*$/.test(flat(nt)) || spaceLeader(nt);
+          const entry = /[.…]{2,}\s*\[?\d+\]?\s*$/.test(flat(nt)) || spaceLeader(nt)
+            || (n < parts.length && !isTbl(parts[n]) && tabLeader(parts[n]));
           if (!entry) break;
           j++; continue;
         }
@@ -4013,7 +4036,7 @@ async function importDocx(docxPath, opts = {}) {
             || spaceLeader(s)
             || SECTION_RE.test(flat(s)) || /^(CHIBALU|CIPATI)\s+[\d.]/i.test(flat(s)) || /^GLOSSARY\b/i.test(flat(s));
           let n = j + 1;
-          while (n < parts.length && !isTbl(parts[n]) && isTocEntry(textOf(parts[n]))) n++;
+          while (n < parts.length && !isTbl(parts[n]) && (isTocEntry(textOf(parts[n])) || tabLeader(parts[n]))) n++;
           if (bodyLen(n) >= 90) break;     // real section header — keep it (stop dropping)
           j++; continue;                   // bare TOC entry — drop
         }

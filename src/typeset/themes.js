@@ -364,6 +364,12 @@ const THEMES = {
   // Economics (A-Level Form 5-6): a deep teal house theme, boxed activities/exercises
   // ("science" variant). Without it the books fell to `navy`, titled by their file name.
   economics: zeph({ subject: "Economics", variant: "science", signature: "0f5c6b", primary: "0f5c6b", primary2: "2f8a96", accent: "e0a32e", cyan: "2f9e8c" }),
+  // Commerce (Form 1-4): the royal blue of the books' own cover art (a blue-and-gold
+  // collage) with a gold accent, boxed Learning Activities and Exercises ("science"
+  // variant; the manuscripts put them in Word tables). The blue family is crowded, so
+  // the shade sits 15 dE from its nearest neighbours (pesport 1a4d8f, ict/compsci
+  // 13579f). Without it the books fell to `navy` and were titled by their file name.
+  commerce: zeph({ subject: "Commerce", variant: "science", signature: "0d47a1", primary: "0d47a1", primary2: "3a6fc4", accent: "e8a91c", cyan: "2f8fb0" }),
   // Agricultural Science (Form 5-6): an olive field-green with a harvest-gold accent,
   // boxed Learning Activities ("science" variant) and the plant-cell cover motif. The
   // green family is crowded, so the olive leans yellow: 13.5 dE from its nearest
@@ -471,6 +477,8 @@ function autoTheme(name) {
   if (/(?:^|[^a-z])account(?:ing|ancy|s)(?=\b|_)/i.test(name)) return "accounting";
   // Economics, but never Home Economics (its own primary theme, routed above).
   if (/(?<!home[\s_]*)economics/i.test(name)) return "economics";
+  // Commerce, but not the "E-commerce"/"Electronic Commerce" of some other subject's title.
+  if (/(?<![a-z-])commerce(?=\b|_)/i.test(name)) return "commerce";
   // Agricultural Science, spelled out or abbreviated ("Agric Science", "Agric").
   if (/agricultur|\bagric(?=\b|_)/i.test(name)) return "agriculture";
   if (/hospitality/i.test(name)) return "hospitality";
