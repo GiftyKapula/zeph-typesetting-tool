@@ -208,6 +208,28 @@
           "vspace": "5mm"
         },
         {
+          "para": "**Edited by:**",
+          "center": true
+        },
+        {
+          "para": "…………………………………",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Illustrated by:**",
+          "center": true
+        },
+        {
+          "para": "…………………………………",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
           "para": "**Cover and Book Layout:**",
           "center": true
         },
