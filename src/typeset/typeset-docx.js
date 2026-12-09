@@ -393,7 +393,8 @@ function emit(blocks) {
       case "titlepage": {
         const hero = b.hero ? `(file: ${S(b.hero.file)})` : "none";
         const logo = b.logo ? `(file: ${S(b.logo.file)})` : "none";
-        out += `#titlepage(${strArr(b.lines || [])}, ${strArr(b.byline || [])}, hero: ${hero}, logo: ${logo})\n`; break;
+        // `bare`: a layout without the series front-matter markers (see baretitlepage).
+        out += `#${b.bare ? "baretitlepage" : "titlepage"}(${strArr(b.lines || [])}, ${strArr(b.byline || [])}, hero: ${hero}, logo: ${logo})\n`; break;
       }
       case "imprint": out += `#imprint(${S(String(b.year || ""))}, ${b.isbn ? S(b.isbn) : "none"})\n`; break;
       case "divider": out += `#divider(${S(b.text || "")})\n`; break;
@@ -8529,6 +8530,12 @@ function normaliseQuestionMarkBold(blocks) {
   }, detectName);
   else if (variant === "literary") {
     blocks = groupSignatories(blocks);
+    // HOUSE STYLE s.3: cover -> title page -> imprint, as in every series book (the
+    // literary layout had none, so the cover-spread edition went cover -> imprint).
+    // Not in a Dummy, which drops the title page with the other identifying prelims.
+    const covAt = blocks.findIndex((b) => b.t === "cover");
+    if (covAt >= 0 && !ov.anonymous && !blocks.some((b) => b.t === "titlepage"))
+      blocks.splice(covAt + 1, 0, { t: "titlepage", lines: blocks[covAt].lines, byline: blocks[covAt].byline, bare: true });
     // The house front-matter paragraph gap (the series books' 1.9em) from the first
     // front-matter section to the first unit, then back to the body spacing (0.86em).
     const unitAt = blocks.findIndex((b) => b.t === "h1" && /^(UNIT|TOPIC|CHAPTER)\b/i.test(b.text || ""));
