@@ -23,7 +23,9 @@
     "   institutions of gender, development policies), not from this syllabus's Year 2 topics.",
     " - Financial Literacy ended in a cut-off line, 'Developing s'; it is dropped (the cell's first line",
     "   already begins 'Developing students' understanding of financial concepts').",
-    "No other descriptor is changed. CDC to confirm."
+    "No other descriptor is changed. CDC to confirm.",
+    "ROUND 1 (3 Dec 2026): the reviewer marked a CDC InDesign copy (53 pp), not our build; its 10 marks are applied here.",
+    "'LUSAKA 2023 / 2025 -> 2026' (p2) needs nothing: our cover and copyright already print 2026."
   ],
   "theme": "gensyl",
   "level": "Secondary Teachers' Diploma",
@@ -76,6 +78,53 @@
       "_why": "User, 13 Nov 2026: every syllabus ready for printing, consistent - year 2026 throughout",
       "find": "Curriculum Development Centre, 2025",
       "with": "Curriculum Development Centre, 2026"
+    },
+    {
+      "_why": "ROUND 1 (reviewer marks on a CDC InDesign copy of this syllabus, returned 3 Dec 2026), p8: competencies -> competences (Rationale, the second of the two, the one marked).",
+      "find": "student teachers will acquire competencies to teach",
+      "with": "student teachers will acquire competences to teach"
+    }
+  ],
+  "cellSubtext": [
+    {
+      "_why": "ROUND 1 (reviewer marks on a CDC InDesign copy of this syllabus, returned 3 Dec 2026), p19: 1.1.4.1 expected standard, as marked.",
+      "from": "Different learning styles and their applications in Civic Education demonstrated and applied accordingly",
+      "to": "The ability to identify different learning styles and their application in Civic Education demonstrated accordingly"
+    },
+    {
+      "_why": "ROUND 1 (reviewer marks on a CDC InDesign copy of this syllabus, returned 3 Dec 2026), p20: 1.5.1.1 expected standard; the reviewer's wording has no verb ('... classroom situations accordingly'), so 'applied' is supplied from the competence (Apply key learning processes).",
+      "from": "Apply key learning processes to facilitate effective Civic Education classroom situations explained accordingly",
+      "to": "Key learning processes to facilitate effective Civic Education classroom situations applied accordingly"
+    },
+    {
+      "_why": "ROUND 1 (reviewer marks on a CDC InDesign copy of this syllabus, returned 3 Dec 2026), p24: expected standard, as marked (reviewer's 'effectivetly' read as effectively).",
+      "from": "Effective teaching and learning resources to enhance Civic Education lessons identified and applied appropriately",
+      "to": "Teaching and learning resources to enhance Civic Education lessons identified and effectively applied appropriately"
+    },
+    {
+      "_why": "ROUND 1 (reviewer marks on a CDC InDesign copy of this syllabus, returned 3 Dec 2026), p25: expected standard, as marked.",
+      "from": "Effectively use of textbooks as essential teaching and learning resources",
+      "to": "Use textbooks effectively as essential teaching and learning resources"
+    },
+    {
+      "_why": "ROUND 1 (reviewer marks on a CDC InDesign copy of this syllabus, returned 3 Dec 2026), p26: 1.3.4.1 expected standard, as marked (reviewer's 'learnimg' read as learning); the bullet singles out the standard from the competence.",
+      "from": "• Analyse and apply primary documents as reliable sources of teaching and learning",
+      "to": "• Primary documents as reliable sources of teaching and learning analysed and applied appropriately"
+    },
+    {
+      "_why": "ROUND 1 (reviewer marks on a CDC InDesign copy of this syllabus, returned 3 Dec 2026), p27: expected standard, as marked (reviewer's 'descibed' read as described).",
+      "from": "Describe application of teacher-centreed methods in teaching and learning illustrated correctly",
+      "to": "The application of teacher-centred methods in teaching and learning described correctly"
+    },
+    {
+      "_why": "ROUND 1 (reviewer marks on a CDC InDesign copy of this syllabus, returned 3 Dec 2026), p34: 1.7.3.1 expected standard; the reviewer's wording has no verb and reads 'College of Educaction', so 'designed and implemented' is supplied from the competence.",
+      "from": "• Design and implement schemes of work to organise effective Civic Education teaching and learning in College of Education.",
+      "to": "• Schemes of work to organise effective Civic Education teaching and learning in College of Education designed and implemented appropriately"
+    },
+    {
+      "_why": "ROUND 1 (reviewer marks on a CDC InDesign copy of this syllabus, returned 3 Dec 2026), p38: 1.9.7.1 expected standard; the reviewer typed 'Micro- lesson delivevery correctly' (no verb), so 'enhanced' is supplied from the competence (Enhance Micro-Lesson Delivery).",
+      "from": "Enhanced Micro-Lesson Delivered correctly",
+      "to": "Micro-lesson delivery enhanced correctly"
     }
   ]
 }
