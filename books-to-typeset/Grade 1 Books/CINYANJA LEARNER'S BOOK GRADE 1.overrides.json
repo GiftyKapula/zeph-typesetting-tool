@@ -889,6 +889,7 @@
   "_note_imprintSpacing": "At the Grade 1 type size the copyright page ran four lines onto a second page; tighter line and group spacing (as on the Chitonga G1 LB) keeps it on one.",
   "tidySpacing": true,
   "_note_pageBreak": "At the Grade 1 type size MAU OYAMBA and MAU OTSOGOLELA run two lines plus the signature past one page even with tight gaps; the closing paragraph goes over with the signature instead, so the second page is not a two-line stub. Two end-of-unit stories (Mwana Wocita Sewelo; Mwana wosamala) start a fresh page so their title is not left at a page foot with the story picture overleaf. Unit 8's end-of-unit test opens a fresh page, so it is not split with two lines overleaf before Unit 9.",
+  "_note_pageBreak_justify": "11 Dec, body justified: justified lines hold a little more, so 144 headings from page 100 on moved up a page and some lists left a single item overleaf. The breaks from ZOCITA LOONJEZELA on put every heading back on the page the 2nd-proofreading copy (and the TG’s Buku la Mphunzi tsamba refs) give it; the list-item breaks keep a list’s last two lines together as in that copy. dropBreaks renumbered to match (each added break is a numbered break point).",
   "pageBreakBefore": [
     "Tikukhulupilila kuti bukuli lithandiza ana a Giredi 1 kukhala ndi maziko olimba a cinenelo",
     "Tikukhulupilila kuti bukuli lithandiza ana a Giredi 1 kukhala ndi maziko olimba a Cinyanja, cidwi",
@@ -903,30 +904,110 @@
     {
       "find": "MAYESO APAMAPETO AGAWO",
       "near": "Kodi Amina anali mwana wotani?"
+    },
+    {
+      "find": "ZOCITA LOONJEZELA",
+      "near": "Nchito 1: Kulemba maganizo"
+    },
+    {
+      "find": "Mutu Waung'ono: Zokambilana",
+      "near": "Kucita zokambilana pa mutu wina"
+    },
+    {
+      "find": "Nchito loonjezela 2: Kulemba Ziganizo",
+      "near": "Lemba ziganizo zosavuta pogwilitsa nchito mau"
+    },
+    {
+      "find": "KUBWELEZA",
+      "near": "fotokozani maganizo anu pa mutu uyu: \"Kusewela ndi kofunika"
+    },
+    {
+      "find": "ZOCITA ZOONJEZELA",
+      "near": "Nchito 1: Kulemba Maganizo"
+    },
+    {
+      "find": "NKHANI LOONJEZELA 2",
+      "near": "Nkhani: Gezani anali mwana wosamala"
+    },
+    {
+      "find": "MAYESO APAMAPETO AGAWO",
+      "near": "Nenani mvekelo loyambila mu liu \"nyumba\""
+    },
+    {
+      "find": "Nchito 3: Kubweleza Maina",
+      "near": "Zindikila maina eni"
+    },
+    {
+      "find": "Nchito 3: Kusewela masewela a",
+      "near": "Cithunzi: Ana ali pa bwalo, akusewela masewela"
+    },
+    {
+      "find": "Cithunzi 2: ________",
+      "near": "Onani cithunzi cili conse"
+    },
+    {
+      "find": "Lembo la ________",
+      "near": "Onani pa bolodi. Zindikilani"
+    },
+    {
+      "find": "Kodi maluwa ali otani",
+      "near": "Kodi maluwa ali otani"
+    },
+    {
+      "find": "Ine ndikuganiza kuti",
+      "near": "Ufulu wa ana.\" Gwilitsani"
+    },
+    {
+      "find": "juzi",
+      "near": "yunifomu"
+    },
+    {
+      "find": "Lusaka - ________",
+      "near": "Nchito loonjezela 3: Kusewela masewela a maina"
+    },
+    {
+      "find": "Mutu: Phunzilo ndi ofunika",
+      "near": "Maganizo a gulu 1"
+    },
+    {
+      "find": "ali ndi mvekelo \"n\"",
+      "near": "Nchito 3: Kusankha Malembo"
+    },
+    {
+      "find": "Lalifupi - ________",
+      "near": "Lozungulila"
+    },
+    {
+      "find": "mtengo - ________",
+      "near": "Nchito 3: Kubweleza Maina amodzi ndi ambili"
+    },
+    {
+      "find": "Zocita",
+      "near": "Ndimaganiza kuti malamulo a sukulu ndi ofunika cifukwa"
     }
   ],
   "_note_dropBreaks": "Each lesson (Mutu) opens a fresh page; where the lesson before ran only a few lines onto a page (under 30% full), that page break is dropped so the next lesson follows on the same page (Chitonga G1 TG method).",
   "dropBreaks": [
-    9,
-    10,
-    14,
+    12,
+    13,
     17,
-    18,
-    19,
-    24,
-    26,
-    27,
-    28,
-    29,
+    21,
+    22,
+    23,
     30,
-    37,
-    43,
-    45,
-    46,
-    47,
-    51,
-    52,
-    53
+    36,
+    38,
+    39,
+    40,
+    41,
+    56,
+    62,
+    64,
+    65,
+    66,
+    70,
+    71,
+    72
   ],
   "stickyBetweenHeads": true,
   "_note_sticky": "The Luso Lapadela skill line under each topic stack stays with the activity heading below it, so a stack is never stranded at a page foot.",
@@ -1008,8 +1089,8 @@
   ],
   "_note_midSentenceLower": "The authors' find-and-replace capitalised common words inside sentences (\"kuwelenga Mau ndi ziganizo\", \"Bwelezani Mvekelo\", \"ndi Kuwelenga masilabe\"). Lowercased in body text only; headings keep their title case.",
   "hyphenate": false,
-  "_note_hyphenate": "No word is broken across two lines with a hyphen (user, 18 Nov: \"it has hyphens at the end of the sentences\"). Grade 1 readers should see every word whole. With no hyphens, justified 18pt lines opened wide gaps between words, so the body is set flush left (raggedRight), as on the Chitonga ECE LB.",
-  "raggedRight": true,
+  "_note_hyphenate": "No word is broken across two lines with a hyphen (user, 18 Nov: \"it has hyphens at the end of the sentences\"). Grade 1 readers should see every word whole.",
+  "_note_justify_body": "Body text justified edge to edge (reviewer, 11 Dec: \"text is supposed to be justified covering the page end to end and not just aligned to the left\"); replaces the 18 Nov flush-left (raggedRight) setting.",
   "boxStripe": false,
   "_note_boxStripe": "House rule for every book (QA gate); this book has no striped boxes, so nothing on the page changes.",
   "jpegQuality": 90,
