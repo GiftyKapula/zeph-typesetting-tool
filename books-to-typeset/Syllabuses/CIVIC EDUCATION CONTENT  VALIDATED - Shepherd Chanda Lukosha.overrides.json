@@ -3,25 +3,17 @@
     "Civic Education Content -- Secondary Teachers' Diploma syllabus, Years 1-2.",
     "First typeset 2026-10-12.",
     "",
-    "MATRIX NUMBERS. The manuscript's numbers run on and slip: '1.3 1.4.' on Legal Systems,",
-    "topics 1.4-1.5 numbered one ahead of their sub-topics, a competence numbered 1.7.2,",
-    "Gender and Development's sub-topics running 1.13.3 after 1.12.3, and in Year 2 the",
-    "topics numbered 2.1, 2.3, 2.4 (no 2.2) with Globalisation's sub-topic as 3.4.1 and",
-    "competence 3.1.1.2. renumberMatrix counts them afresh from the table's structure:",
-    "Year 1 has 16 topics (1.1 Introduction to Civic Education ... 1.16 Trade), Year 2 three",
-    "(2.1 Regional and International Organizations, 2.2 Globalisation, 2.3 International",
-    "Relations). The manuscript's typed contents list agrees for Year 1; for Year 2 it",
-    "lists 2.1, 2.3, 2.4 -- the same slip as the matrix.",
+    "MANUSCRIPT REBUILT 2026-12-11 from CDC's revised copy (Civic-Education-Syllabus-Paginated.pdf,",
+    "80 pp, 10 Dec 2026): CDC took our 3 Nov build into Word and revised it (competences rewritten,",
+    "activities in -ing form, Concept of Peace and Conflict / Economic and Social Development / Trade",
+    "moved from the end of Year 1 into Year 2 ahead of Regional and International Organisations).",
+    "No revised Word file was available, so the .docx is rebuilt from that PDF's text (front matter,",
+    "both Key Competences tables, both matrices, readings); the Key Competences rows added in October",
+    "(Digital literacy, Entrepreneurship, Environmental sustainability, Year 2 EI) are now in CDC's text.",
     "",
-    "YEAR HEADINGS. 'YEAR ONE' is typed three times and 'YEAR TWO' twice; the engine keeps",
-    "the one over each matrix (one level page per year).",
-    "",
-    "KEY COMPETENCES (publisher's request, 2026-10-12, as for History Content). Year 1 had",
-    "no Digital Literacy, Entrepreneurship or Environmental Sustainability rows; each is",
-    "added in Year 2's order, drawn from the Year 1 matrix (see each _why). Year 2's",
-    "Emotional Intelligence repeated Financial Literacy's descriptor as its third line; it",
-    "is replaced from matrix 2.3.4. No competence, activity or expected standard in the",
-    "matrix is rewritten. The new wording should be confirmed by CDC.",
+    "MATRIX NUMBERS. CDC's copy kept the old topic numbers on the moved topics (2.1 Regional ... over",
+    "sub-topics 2.4.x); renumberMatrix counts them afresh: Year 1 has 13 topics (1.1-1.13), Year 2 six",
+    "(2.1 Concept of Peace and Conflict ... 2.6 International Relations).",
     "",
     "ISBN: none given; the imprint shows a blank ISBN line, as in the other syllabuses."
   ],
@@ -34,42 +26,57 @@
       "find": "YEAR TWO"
     }
   ],
-  "insertRow": [
-    {
-      "_why": "YEAR 1 KEY COMPETENCES (see _comment). From the digital campaign activities of 1.1.1 (Digital Civic Engagement Campaign) and 1.13.1 (Digital Campaign Project). The first match of each anchor is the Year 1 table.",
-      "find": "Problem solving",
-      "cells": [
-        "Digital literacy",
-        "• Use digital tools to design campaigns that promote civic engagement and raise awareness of civic issues."
-      ]
-    },
-    {
-      "_why": "From Trade, matrix 1.16.1-1.16.3.",
-      "find": "Financial literacy",
-      "cells": [
-        "Entrepreneurship",
-        "• Identify business opportunities in domestic, import and export trade."
-      ]
-    },
-    {
-      "_why": "From matrix 1.15.3.1 (types of development: economic, human, sustainable).",
-      "find": "Emotional intelligence",
-      "cells": [
-        "Environmental sustainability",
-        "• Describe sustainable development and its importance to national development."
-      ]
-    }
-  ],
-  "editCell": [
-    {
-      "_why": "YEAR 2 KEY COMPETENCES (see _comment): Emotional Intelligence's third line repeated Financial Literacy's descriptor. Only that cell has the sentence after a line break. From matrix 2.3.4.1 (UN peacekeeping).",
-      "pattern": "\\n•\\s*Understanding the financial implications of international relationships[^\\n]*$",
-      "with": "\n• Show empathy for people affected by conflict, valuing Zambia’s contribution to UN peacekeeping."
-    }
-  ],
   "keepRowWhole": [
     {
       "startsWith": "1.3.7.1"
+    },
+    {
+      "startsWith": "1.1.3.1"
+    },
+    {
+      "startsWith": "1.1.6.1"
+    },
+    {
+      "startsWith": "1.6.4.1"
+    },
+    {
+      "startsWith": "1.7.2.1"
+    },
+    {
+      "startsWith": "1.9.4.1"
+    },
+    {
+      "startsWith": "1.10.4.1"
+    },
+    {
+      "startsWith": "1.13.7.1"
+    },
+    {
+      "startsWith": "2.3.4.1"
+    },
+    {
+      "startsWith": "2.4.3.1"
+    },
+    {
+      "startsWith": "2.5.2.1"
+    },
+    {
+      "startsWith": "1.2.4.1"
+    },
+    {
+      "startsWith": "1.3.6.1"
+    },
+    {
+      "startsWith": "1.7.4.1"
+    },
+    {
+      "startsWith": "1.11.6.1"
+    },
+    {
+      "startsWith": "1.12.2.1"
+    },
+    {
+      "startsWith": "2.6.2.1"
     }
   ],
   "_coverRound1": "PROOFREAD round 1 (Google Drive, M. C. Mabbola, 2026-10-23) cover: 'Align this page cover to the page cover for the secondary school syllabus' (CDC Civic Education Syllabus Form 1-4, library.cdcrepository.info id=230): its green field #00ab4f, peach title band #ffd9c3, title in a condensed black face #2c2e35 (sampled from CDC's cover).",
@@ -83,6 +90,49 @@
       "_why": "User, 13 Nov 2026: every syllabus ready for printing, consistent - year 2026 throughout",
       "find": "Curriculum Development Centre, 2025",
       "with": "Curriculum Development Centre, 2026"
+    },
+    {
+      "_why": "CDC round 2026-12-10 (Civic-Education-Syllabus-Paginated.pdf, highlight + note), p. vi Preface: \"competencies\" -> \"competences\" (the marked line only).",
+      "find": "ensuring they acquire the expected competencies",
+      "with": "ensuring they acquire the expected competences"
     }
-  ]
+  ],
+  "cellSubtext": [
+    {
+      "_why": "CDC round 2026-12-10 (Civic-Education-Syllabus-Paginated.pdf, highlight + note), p. 6, 1.1.2.1 expected standard rewritten as marked.",
+      "from": "Understanding of civic values and principles and their role in daily life demonstrated adequately",
+      "to": "Civic values and principles to civic dilemmas and justify decisions using relevant ethical considerations applied adequately"
+    },
+    {
+      "_why": "CDC round 2026-12-10 (Civic-Education-Syllabus-Paginated.pdf, highlight + note), p. 14, 1.3.1.1 expected standard: note \"space\".",
+      "from": "interpretedadequately",
+      "to": "interpreted adequately"
+    },
+    {
+      "_why": "CDC round 2026-12-10 (Civic-Education-Syllabus-Paginated.pdf, highlight + note), p. 39, 1.11.1.1 expected standard rewritten as marked.",
+      "from": "Historical developments OF human rights appropriately",
+      "to": "Historical development of human rights analysed appropriately"
+    },
+    {
+      "_why": "CDC round 2026-12-10 (Civic-Education-Syllabus-Paginated.pdf, highlight + note), p. 51, 2.1.2.1 expected standard rewritten as marked (note typed \"conflict -mapping\"; closed up as in the competence).",
+      "from": "Conflict scenarios analysed appropriately",
+      "to": "Conflict scenarios using a conflict-mapping framework analysed appropriately"
+    },
+    {
+      "_why": "CDC round 2026-12-10 (Civic-Education-Syllabus-Paginated.pdf, highlight + note), p. 51, 2.1.3.1 expected standard rewritten as marked.",
+      "from": "Conflict resolution strategies for building peace described appropriately",
+      "to": "Suitable conflict resolution strategies for specified conflict situations selected and justified appropriately"
+    },
+    {
+      "_why": "CDC round 2026-12-10 (Civic-Education-Syllabus-Paginated.pdf, highlight + note), p. 52, 2.1.4.1 expected standard rewritten as marked (note typed \"peace - promoting\" and \"limitation\"; set \"peace-promoting\" and \"limitations\" as in the competence).",
+      "from": "Methods and techniques of promoting peace described and explained correctly",
+      "to": "Selected peace-promoting techniques in simulated conflict situations and assess their suitability and limitations applied accordingly"
+    },
+    {
+      "_why": "CDC round 2026-12-10 (Civic-Education-Syllabus-Paginated.pdf, highlight + note), p. 55, 2.2.3.1 expected standard rewritten as marked.",
+      "from": "Different types of development described adequately",
+      "to": "Different types of development and assess their interrelationships and implications for development priorities compared accordingly"
+    }
+  ],
+  "_round20261210": "CDC round 2026-12-10: 9 highlights with notes. 7 above; p. vii (Director's office line broken \"Director – / Curriculum Development MINISTRY OF / EDUCATION\") is set by the engine as Director – Curriculum Development / MINISTRY OF EDUCATION."
 }
