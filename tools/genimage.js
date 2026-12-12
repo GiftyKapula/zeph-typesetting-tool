@@ -13,6 +13,7 @@
 //   node tools/genimage.js "<book.docx>" --only image3,image9
 //   node tools/genimage.js "<book.docx>" --force         # regenerate even if the file exists
 //   node tools/genimage.js "<book.docx>" --no-upscale    # skip the Real-ESRGAN pass
+//   node tools/genimage.js "<book.docx>" --quality medium  # override the "low" default
 //
 // Needs OPENAI_API_KEY in the environment. Every prompt is sent with the house
 // style appended (see STYLE below and docs/HOUSE-STYLE.md §5), so a spec file
@@ -68,7 +69,10 @@ function parseArgs(argv) {
   // tile 128: Real-ESRGAN's per-pass working set. Bigger tiles mean fewer passes
   // and a faster run; the ceiling is what the GPU will allocate (the note in
   // lib/esrgan.js records 256 and above refusing to allocate on this machine).
-  const out = { docx: null, only: null, dryRun: false, force: false, quality: "high", upscale: true, tile: 128 };
+  // quality "low" (user, 2026-12-12: "always use low effort when generating"): the
+  // Real-ESRGAN pass below brings the picture up to print resolution anyway, and the
+  // API credits have run out before at the higher settings. --quality overrides it.
+  const out = { docx: null, only: null, dryRun: false, force: false, quality: "low", upscale: true, tile: 128 };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--dry-run") out.dryRun = true;
