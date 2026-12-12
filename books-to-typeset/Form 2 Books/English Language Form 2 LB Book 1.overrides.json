@@ -161,5 +161,7 @@
   "keepUnmarked": [
     "D. Was a young girl at school.",
     "Was a young girl at school."
-  ]
+  ],
+  "bylineRows": true,
+  "_note_byline": "Byline = the eight authors as the original title page lists them (B. Haangala ... A.M. Zulu); bylineRows keeps each name whole (free wrapping split F.L. / Mwape)."
 }
