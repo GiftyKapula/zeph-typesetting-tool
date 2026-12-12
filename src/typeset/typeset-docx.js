@@ -1165,7 +1165,13 @@ const REF_HEADING = new RegExp(
 //    occurrence and remove the repeats.
 // Anything else (no exact match either way) is demoted to h2 rather than removed, so
 // its text is kept but it stops polluting the TOC / forcing a page break.
-function fixStrayBodyH1s(blocks) {
+// `keepH1` (sidecar): exact heading texts that ARE top-level sections of the book although
+// they are not units — the English Language Form 2 LB runs "REVIEW EXERCISES" (three
+// times), "SUMMARY AND NOTE-MAKING", "STRUCTURES" and an appendix after/between its
+// units. Those stay h1 (repeats too) and are marked `keepH1` so lesson numbering stops
+// at them (applySeriesFront) instead of carrying the last unit's count on.
+function fixStrayBodyH1s(blocks, keepH1 = []) {
+  const keep = new Set((keepH1 || []).map((s) => s.trim().toLowerCase()));
   const UNIT = /^(TOPIC|UNIT|CHAPTER|CHIBALU|CIPATI)\b/i;
   // "AUTHOR'S BIOGRAPHY" / "ABOUT THE AUTHOR" are the same section as "AUTHORS" under
   // another name (Hospitality Management Form 3 LB); unlisted, the heading was demoted
@@ -1194,6 +1200,7 @@ function fixStrayBodyH1s(blocks) {
     const b = blocks[i];
     if (!isStray(b)) continue;
     const t = (b.text || "").trim().toLowerCase();
+    if (keep.has(t)) { b.keepH1 = true; continue; }
     let nextH = null;
     for (let j = i + 1; j < blocks.length; j++) {
       if (blocks[j].t === "h1" || blocks[j].t === "h2" || blocks[j].t === "h3") { nextH = blocks[j]; break; }
@@ -1676,6 +1683,7 @@ function applySeriesFront(blocks, { numberLessons = true, fmSpacing = "1.9em", i
     for (const x of b) {
       if (isUnit(x)) { inUnit = true; n = 0; }
       else if (inUnit && (x.t === "h1" || x.t === "head" || x.t === "label") && BACKMATTER.test((x.text || "").trim())) { inUnit = false; }
+      else if (x.t === "h1" && x.keepH1) { inUnit = false; }
       // Skip sub-topics the manuscript already numbers ("SUB-TOPIC 3.1.1: …" or a
       // bare "3.1.1 …") — only auto-number named lessons (the English gospel).
       // No \b after TOPIC here: a manuscript sometimes glues the number straight onto the
@@ -8191,7 +8199,7 @@ function normaliseQuestionMarkBold(blocks) {
   liftRunOnBoxSections(blocks);   // a hand-drawn box that swallowed the sections after it
   normaliseLessonBanners(blocks);
   blocks = dedupeAdjacentHeadings(blocks);
-  fixStrayBodyH1s(blocks);
+  fixStrayBodyH1s(blocks, ov.keepH1);
   stripEditorialComments(blocks);
   clearStrayRed(blocks);
   // Every Teacher's Guide is black-and-white inside by default (see the fuller note

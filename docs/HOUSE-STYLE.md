@@ -265,6 +265,7 @@ off, so a change only touches the books that opt in. Keys:
 |---|---|
 | `asHead` | reclassify a coloured section heading (h1/h2) to plain **bold-black** `head` |
 | `asSection` | inverse of `asHead`: promote an inline heading to a **styled section head** (own page, accent title + rule, listed in TOC) — for back-matter GLOSSARY/REFERENCES |
+| `keepH1` | `["exact heading text", …]`: top-level sections that are not units. The engine treats a Heading 1 that is not UNIT/TOPIC/CHAPTER or a known front/back-matter name as a stray — demoted to a sub-heading, and a repeat removed outright — so a book whose own structure runs sections between and after its units lost them: the English Language Form 2 LB has REVIEW EXERCISES three times, SUMMARY AND NOTE-MAKING, STRUCTURES and a phrasal-verb appendix, and they printed as sections 5–21 of Unit 8 with two of the three reviews gone. Listed headings stay top-level (repeats too), and lesson numbering stops at them instead of carrying the last unit's count on. A matched heading also serves for a front-matter section the engine does not know by name ("Book Development Note (1992)"). No effect on a book that does not set it |
 | `insertHead` | insert a heading before an anchor; `as:"h2"` makes it a sub-topic (flows into TOC), `near` disambiguates a repeated anchor |
 | `centre` | centre a heading matched by exact text (passage / picture / story titles) |
 | `recolorHead` | give a heading (by prefix) a specific fill colour |
