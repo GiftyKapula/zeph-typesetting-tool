@@ -104,6 +104,10 @@ function block(b, warn) {
       return imgs.map((im) => (im.file ? `<p class="fig"><img src="images/${esc(im.file)}" alt=""/></p>` : "")).join("");
     }
     case "figcaption": return `<p class="cap">${runs(b.segs) || esc(b.text)}</p>`;
+    // A List of Figures / Tables line: label and title only. A reflowable book has no
+    // pages to point at, and the default branch printed nothing for these (they carry
+    // num/title, not segs/text), leaving the Civic Education Form 1 LB's two lists empty.
+    case "loentry": return `<p>${b.num ? `<strong>${esc(b.num)}:</strong> ` : ""}${esc(b.title)}</p>`;
     // layout-only in print
     case "vspace": case "pagebreak": case "titlestart": case "showpage": case "bodystart":
     case "sigspace": case "toc": case "backcover": case "imprint": case "divider":
