@@ -8083,9 +8083,14 @@ function reconcileCaptionLists(blocks) {
     if (!plain) continue;
     // "Fig 3:" is the same caption as "Figure 3:" — the Geography Form 1 LB labels every
     // figure that way, and its list was left with the manuscript's stale numbers.
-    const cm = plain.trim().match(/^(Figure|Fig\.?|Table)\s+(\d+)\s*:\s*(.+)$/i);
-    if (!cm) continue;
-    caps[/^fig/i.test(cm[1]) ? "FIGURE" : "TABLE"].push({ num: cm[2], title: cm[3].trim() });
+    if (!/^(Figure|Fig\.?|Table)\s+\d+\s*:/i.test(plain.trim())) continue;
+    // Pictures set side by side share ONE caption line naming each of them ("Figure 3:
+    // Kenneth Kaunda Figure 4: Harry Mwaanga Nkumbula" — Civic Education Form 1 LB), so
+    // split it at every label: reading only the first dropped Figures 4 and 6 from its list.
+    for (const part of plain.trim().split(/\s+(?=(?:Figure|Fig\.?|Table)\s+\d+\s*:)/i)) {
+      const cm = part.match(/^(Figure|Fig\.?|Table)\s+(\d+)\s*:\s*(.+)$/i);
+      if (cm) caps[/^fig/i.test(cm[1]) ? "FIGURE" : "TABLE"].push({ num: cm[2], title: cm[3].trim() });
+    }
   }
   for (const r of runs) {
     const list = caps[r.kind];
