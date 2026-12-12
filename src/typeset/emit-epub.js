@@ -100,8 +100,12 @@ function block(b, warn) {
     case "assessment": return `<div class="exercise"><p class="boxtitle">${esc(b.title)}</p>${body(b.intro, warn)}${parts(b.parts)}${body(b.extra, warn)}</div>`;
     case "signature": return `<p class="sig">${(b.lines || []).map((l) => (l.bold ? `<strong>${esc(l.text)}</strong>` : esc(l.text))).join("<br/>")}</p>`;
     case "image": case "imagerow": case "img": {
+      // A caption the importer attached to the picture itself (`im.caption`, which the
+      // print template sets under it) goes under it here too — the EPUB printed none of
+      // them (Civic Education Form 1 LB: all 32 "Figure N:" captions were missing).
       const imgs = b.images || (b.file ? [b] : []);
-      return imgs.map((im) => (im.file ? `<p class="fig"><img src="images/${esc(im.file)}" alt=""/></p>` : "")).join("");
+      const cap = (c) => { const t = String(c || "").replace(/ {2,}/g, " ").trim(); if (!t) return ""; const m = t.match(/^(Figure\s*\d+[.:])\s*(.*)$/i); return `<p class="cap">${m ? `<strong>${esc(m[1])}</strong> ${esc(m[2])}` : esc(t)}</p>`; };
+      return imgs.map((im) => (im.file ? `<p class="fig"><img src="images/${esc(im.file)}" alt="${esc(String(im.caption || "").trim())}"/></p>${cap(im.caption)}` : "")).join("");
     }
     case "figcaption": return `<p class="cap">${runs(b.segs) || esc(b.text)}</p>`;
     // layout-only in print
@@ -151,6 +155,7 @@ th, td { border: 1px solid #777; padding: .25em .4em; vertical-align: top; text-
 th { background: #222; color: #fff; }
 p.sig { margin-top: 1em; }
 p.fig { text-align: center; } p.fig img { max-width: 100%; }
+p.cap { text-align: center; font-size: .85em; font-style: italic; margin-top: .2em; } p.cap strong { font-style: normal; }
 div.cover { text-align: center; margin: 0; padding: 0; } div.cover img { max-width: 100%; max-height: 100%; }
 div.titlepage { text-align: center; margin-top: 2em; } div.titlepage p { text-align: center; }
 div.titlepage .big { font-size: 1.8em; font-weight: bold; font-family: sans-serif; }
