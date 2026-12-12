@@ -2830,6 +2830,14 @@
 #let capmark(t) = {
   let k = capnum(t)
   if k != none [#metadata(none)#label(k.at(0) + "-" + k.at(1))]
+  // A caption shared by pictures set side by side names each one ("Figure 3: … Figure 4:
+  // …"): mark every later label too, or its List of Figures line has no page to find.
+  if k != none {
+    for m in str(t).matches(regex("\\s(Figure|Fig\\.?|Table)\\s+([0-9]+(?:\\.[0-9]+)*)\\s*:")) {
+      let kind = if lower(m.captures.at(0)).starts-with("fig") { "figure" } else { "table" }
+      [#metadata(none)#label(kind + "-" + m.captures.at(1))]
+    }
+  }
 }
 // capmark for a TABLE caption met as a box paragraph or an exercise lead-in: only a real
 // caption — "Table N:" with its colon straight after the number — never prose that
