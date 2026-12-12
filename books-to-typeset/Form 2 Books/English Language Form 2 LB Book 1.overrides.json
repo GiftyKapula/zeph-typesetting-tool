@@ -1,0 +1,165 @@
+{
+  "_note": "English Language Form 2 Learner's Book 1. No Word manuscript exists: the .docx beside this file was REBUILT from ZEPH's Word-export PDF \"ENGLISH FORM TWO BOOK 1 Final.pdf\" (316 pp, received 12 Dec 2026). That PDF has no text layer (every glyph drawn as an outline), so the text was read by OCR (Windows.Media.Ocr, 300 dpi) and the structure from the page renders: heading bands, pills, shaded/framed boxes, ruled tables, fill-in blanks (drawn rules), bullets, two-column passages, the phrasal-verb appendix, and the pictures cropped at 300 dpi. Margin line numbers in the passages are dropped (no question refers to them; questions cite paragraph numbers, which are kept).",
+  "coverImage": "english-f2-lb1-cover.jpg",
+  "_note_cover": "Cover picture = the classroom photo from ZEPH's own InDesign cover (ZEPH English Language Form 2 Book 1 Cover.pdf, 1408x768 embedded): left 1200 px kept (the card shape, 1.5625:1), which also leaves out a Gemini sparkle mark in the bottom-right corner; Real-ESRGAN x4, saved 2600 px wide. Nothing painted.",
+  "_note_imprint": "Copyright page in the house model (Silozi G4 LB / Civic F1 LB): the rebuilt manuscript's placeholder lines are removed (removeRange) and the page is set from insertText. Credits as the PDF gives them; the layout credit is ours. ISBN as on ZEPH's cover (978- prefix of the PDF's 9982-00-086-1).",
+  "removeRange": [
+    {
+      "from": "© Zambia Educational Publishing House (2025)",
+      "to": "© Zambia Educational Publishing House 2025"
+    }
+  ],
+  "insertText": [
+    {
+      "before": "Authors",
+      "blocks": [
+        {
+          "para": "All rights reserved. No part of this publication may be reproduced, stored in a retrieval system or transmitted in any form or by any means, electronic, mechanical, photocopying, recording, or otherwise, without the prior written permission of the copyright owner or publisher.",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Edited by:**",
+          "center": true
+        },
+        {
+          "para": "Bridget Moya and Agness Mumba Wilkins",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Illustrated by:**",
+          "center": true
+        },
+        {
+          "para": "Les Eliphas, Hughes Mwansa and Mwape Muyembe (1992)",
+          "center": true
+        },
+        {
+          "para": "Steve Sitali Chababe (2025)",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Cover and Book Layout:**",
+          "center": true
+        },
+        {
+          "para": "Teddy Ng`ambi",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**First Published by:**",
+          "center": true
+        },
+        {
+          "para": "Curriculum Development Centre, Lusaka (1992)",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Revised by:**",
+          "center": true
+        },
+        {
+          "para": "Zambia Educational Publishing House (2025)",
+          "center": true
+        },
+        {
+          "para": "P.O. Box 32664",
+          "center": true
+        },
+        {
+          "para": "Lusaka, Zambia",
+          "center": true
+        },
+        {
+          "vspace": "8mm"
+        },
+        {
+          "para": "**ISBN:**",
+          "center": true
+        },
+        {
+          "para": "978-9982-00-086-1",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Printed by:**",
+          "center": true
+        },
+        {
+          "para": "Zambia Educational Publishing House",
+          "center": true
+        }
+      ]
+    }
+  ],
+  "_note_sections": "The book runs top-level sections that are not units: REVIEW EXERCISES (after Unit 4, after Unit 8 and before the Appendix), SUMMARY AND NOTE-MAKING, STRUCTURES, the general introduction and the appendix. keepH1 keeps them top-level (the engine otherwise demotes a non-unit h1 and drops repeats). The two \"How to Use this Book\" pills inside the general introduction are sub-heads (asHead), not the front-matter section of that name.",
+  "keepH1": [
+    "GENERAL INTRODUCTIONS TO COMPONENTS",
+    "Book Development Note (1992)",
+    "REVIEW EXERCISES",
+    "SUMMARY AND NOTE-MAKING",
+    "STRUCTURES",
+    "APPENDIX: SOME USEFUL PHRASAL VERBS"
+  ],
+  "asHead": [
+    "How to Use This Book",
+    "How to Use this Book",
+    "To get the most from this book:"
+  ],
+  "edit": [
+    {
+      "find": "What are you looking",
+      "with": "What are you looking for?"
+    },
+    {
+      "find": "Extencive Reading",
+      "with": "Extensive Reading"
+    },
+    {
+      "find": "Kweggir",
+      "with": "Kwegyir"
+    },
+    {
+      "find": "Crotcheting",
+      "with": "Crocheting"
+    },
+    {
+      "find": "Alexander Flemming",
+      "with": "Alexander Fleming"
+    },
+    {
+      "find": "things to you won",
+      "with": "things to you you won"
+    },
+    {
+      "find": "But. bu but,",
+      "with": "But. bu bu but,"
+    },
+    {
+      "find": "an action which take place",
+      "with": "an action which takes place"
+    }
+  ],
+  "_note_edits": "Manuscript slips fixed here (the PDF is the source): the p39 dialogue line stops at \"What are you looking\" (its \"for?\" is missing); Extencive -> Extensive (Unit 6 heading); Kweggir -> Kwegyir (Dr Aggrey's name, spelt Kwegyir in the passage itself); Crotcheting -> Crocheting; the Fleming portrait caption reads Flemming. keepUnmarked: option D of a multiple-choice question is a sentence completion, not a question. The engine's typed-twice fix took a word out of two lines that repeat on purpose (\"do things to you you won't like\", the stutter \"But. bu bu but\"): restored here. Grammar: \"an action which take place\" -> \"takes place\" (Unit 6 Put on and Wear).",
+  "keepUnmarked": [
+    "D. Was a young girl at school.",
+    "Was a young girl at school."
+  ]
+}
