@@ -1,0 +1,160 @@
+{
+  "_note": "Civic Education Form 1 Learner's Book. No Word manuscript exists: the .docx beside this file was REBUILT from ZEPH's InDesign PDF \"CIVIC EDUCATION FORM 1 LEARNERS BOOK 1 07.07.26.pdf\" (148 pp, received 12 Dec 2026) - text, headings, Learning Activity / Exercise / End of Topic Assessment boxes, ruled tables (cells read off the grid), glossary and the 39 pictures cropped from a 300 dpi render. The p82 structure-of-councils chart was drawn in vectors and is a cropped picture here.",
+  "coverImage": "civic-f1-lb-cover.jpg",
+  "_note_cover": "The original cover is text only. Cover picture = Figure 2 (learners keeping their school clean), centre-cropped to the card shape, Real-ESRGAN x4 then 2662 px wide. No lettering in it.",
+  "glossaryTitle": "GLOSSARY",
+  "_note_imprint": "Copyright page in the house model (Silozi G4 LB / Lit in English F5 LB): the rebuilt manuscript's lines are removed (removeRange) and the page is set from insertText - bold label on its own line, plain name under it, 5 mm between groups, 8 mm before the ISBN. Credits as the PDF gives them; the layout credit is ours.",
+  "removeRange": [
+    {
+      "from": "© Zambia Educational Publishing House (2026)",
+      "to": "© Zambia Educational Publishing House 2026"
+    }
+  ],
+  "insertText": [
+    {
+      "before": "AUTHORS",
+      "blocks": [
+        {
+          "para": "© Zambia Educational Publishing House 2026",
+          "center": true
+        },
+        {
+          "para": "All rights reserved. No part of this publication may be reproduced, stored in a retrieval system or transmitted in any form or by any means, electronic, mechanical, photocopying, recording, or otherwise, without the prior written permission of the copyright owner or publisher.",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Edited by:**",
+          "center": true
+        },
+        {
+          "para": "Simon Kalolo Kabanda and Agness Mumba Wilkins",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Illustrated by:**",
+          "center": true
+        },
+        {
+          "para": "Adrian Mudenda and Eustace Panga Museka",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Cover and Book Layout:**",
+          "center": true
+        },
+        {
+          "para": "Teddy Ng`ambi",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**First Published by:**",
+          "center": true
+        },
+        {
+          "para": "Zambia Educational Publishing House",
+          "center": true
+        },
+        {
+          "para": "Light Industrial Area",
+          "center": true
+        },
+        {
+          "para": "Chishango Road",
+          "center": true
+        },
+        {
+          "para": "P.O. Box 32708",
+          "center": true
+        },
+        {
+          "para": "Lusaka, Zambia",
+          "center": true
+        },
+        {
+          "vspace": "8mm"
+        },
+        {
+          "para": "**ISBN:**",
+          "center": true
+        },
+        {
+          "para": "9982-01-631-8",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Printed by:**",
+          "center": true
+        },
+        {
+          "para": "Zambia Educational Publishing House",
+          "center": true
+        }
+      ]
+    }
+  ],
+  "_note_tables": "The PDF numbers two tables \"Table 8\" (Types of Spending; Key characteristics of an entrepreneur): the second is 9 and the last one 10. No text refers to Tables 8-10.",
+  "edit": [
+    {
+      "find": "Table 9: Types of business organisations",
+      "with": "Table 10: Types of business organisations"
+    },
+    {
+      "find": "Table 8: Key characteristics of an entrepreneur",
+      "with": "Table 9: Key characteristics of an entrepreneur"
+    }
+  ],
+  "_note_images": "Portrait-shaped pictures (the presidents, the Coat of Arms ...) at the height they have in the PDF (hmm, mm); the default 95 mm left a half-empty page under each president. Keys are the rebuilt .docx media names (sha1 of the picture).",
+  "images": {
+    "fffaa64519a32896ece378f0664389e64d98aecc.jpg": {
+      "hmm": 53
+    },
+    "12ba48bf3bcccd9ae481ea4555dd58752b2d6f64.jpg": {
+      "hmm": 53
+    },
+    "fe92c74b9b38822a7b335ab8e756aa327de31584.jpg": {
+      "hmm": 51
+    },
+    "ddb0284ac5dc19a47c2840d4ae4b8c9e7bcb7988.jpg": {
+      "hmm": 51
+    },
+    "484ffce6aa8e4734d8e225f67533087fccff74cc.jpg": {
+      "hmm": 55
+    },
+    "cb2dfb855438f3fae07584c943ca3927e061d367.jpg": {
+      "hmm": 61
+    },
+    "8466f5da70b0dcabbc3667af6c85d3df51bb8054.jpg": {
+      "hmm": 64
+    },
+    "0c6b15933f1b24306088e94903bbda30d55f7cce.jpg": {
+      "hmm": 60
+    },
+    "fef1a89664a224233c24004272db2082c5546b48.jpg": {
+      "hmm": 61
+    },
+    "bf3245e22d2f1ce6d2d53c7bc2112bec6cbcbb90.jpg": {
+      "hmm": 59
+    },
+    "7cdbf56ff0c870c123c1318de6af2e3a73be2c91.jpg": {
+      "hmm": 46
+    },
+    "fe959651cd2d992f5fbac16f54f6e9ae503cc304.jpg": {
+      "hmm": 126
+    }
+  }
+}
