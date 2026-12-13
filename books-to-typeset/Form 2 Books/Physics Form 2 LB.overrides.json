@@ -1,0 +1,454 @@
+{
+  "_note": "Physics Form 2 Learner's Book (ZEPH edition, Dr Derrick Kafuli). No Word manuscript was supplied: the .docx beside this file was REBUILT from ZEPH's InDesign PDF \"ZEPH Physics form 2 LB Text.pdf\" (189 pp, received 12 Dec 2026) - text, headings, Learning Activity / exercise boxes, ruled tables (cells read off the grid), pictures cropped from a 300 dpi render; equations re-set as Word math; the four Specific Competences panels (pictures of text in the PDF) retyped. NOT the same book as 'PHYSICS.FORM2.ZEPH.LB 16 SEPT...' (Kasaila Kashanda), typeset Oct 2026.",
+  "coverImage": "physics-f2-lb-zeph-cover.jpg",
+  "authors": [
+    "Dr. Derrick Kafuli"
+  ],
+  "_note_cover": "Cover picture = the glass-molecule photo from ZEPH's cover \"Physics 2 Cover LB.pdf\" (no lettering in it), Real-ESRGAN x4 then 2400 px wide.",
+  "removeRange": [
+    {
+      "from": "© Zambia Educational Publishing House (2026)",
+      "to": "© Zambia Educational Publishing House 2026"
+    }
+  ],
+  "insertText": [
+    {
+      "before": "ABOUT THE AUTHOR",
+      "blocks": [
+        {
+          "para": "© Zambia Educational Publishing House 2026",
+          "center": true
+        },
+        {
+          "para": "All rights reserved. No part of this publication may be reproduced, stored in a retrieval system or transmitted in any form or by any means, electronic, mechanical, photocopying, recording, or otherwise, without the prior written permission of the copyright owner or publisher.",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Edited by:**",
+          "center": true
+        },
+        {
+          "para": "Derrick Kafuli",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Cover and Book Layout:**",
+          "center": true
+        },
+        {
+          "para": "Teddy Ng`ambi",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**First Published by:**",
+          "center": true
+        },
+        {
+          "para": "Zambia Educational Publishing House",
+          "center": true
+        },
+        {
+          "para": "Light Industrial Area",
+          "center": true
+        },
+        {
+          "para": "Chishango Road",
+          "center": true
+        },
+        {
+          "para": "P.O. Box 32708",
+          "center": true
+        },
+        {
+          "para": "Lusaka, Zambia",
+          "center": true
+        },
+        {
+          "vspace": "8mm"
+        },
+        {
+          "para": "**ISBN:**",
+          "center": true
+        },
+        {
+          "para": "978-9982-01-652-0",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Printed by:**",
+          "center": true
+        },
+        {
+          "para": "Zambia Educational Publishing House",
+          "center": true
+        }
+      ]
+    }
+  ],
+  "_note_images": "Every picture at 90% of the height it has in ZEPH's PDF (at most 72 mm); the engine default left half-empty pages. Keys are the rebuilt .docx media names (sha1 of the picture). Written by the recipe (C:/z/pf2/sizes.js).",
+  "images": {
+    "af59459ed8953d3e3566505b019314ad7bbfe50e.jpg": {
+      "hmm": 60
+    },
+    "e96c894e48ded984e0cbfa42683218ee0a616f98.jpg": {
+      "hmm": 39
+    },
+    "41989b38395c51ae34662423dc81f4a647c47ff5.jpg": {
+      "hmm": 43
+    },
+    "d5d5d61c40cdf96502acb00433e4757fed89a06a.jpg": {
+      "hmm": 29
+    },
+    "306e2014b446f980d1fb32a936ae5f93638e8def.jpg": {
+      "hmm": 54
+    },
+    "55314e8ee0cf84769b9f5f96185360c8341c6ee9.jpg": {
+      "hmm": 60
+    },
+    "6c81b0806d221d9b95885599a71392223112bd2d.jpg": {
+      "hmm": 60
+    },
+    "5a4bc293e8ba73d639bf7d9e669b5cba44aca0b8.jpg": {
+      "hmm": 40
+    },
+    "e102c7a72c5cbe9e5f64f8ad1f378a6de6932f06.jpg": {
+      "hmm": 60
+    },
+    "fe23b86a443ee4fc87185fee452672dd60512a79.jpg": {
+      "hmm": 31
+    },
+    "d70bc4de6e875715038ebfdf18e8214b62890f87.jpg": {
+      "hmm": 55
+    },
+    "5d2911a38b5b725dc739d87e4bd1d4ccba586895.jpg": {
+      "hmm": 60
+    },
+    "2d0301c8f38cd8e4f946a455e84c99bc1020f9f2.jpg": {
+      "hmm": 60
+    },
+    "9320ae167b8e022b27f2094e2c551e1b4320ee7c.jpg": {
+      "hmm": 44
+    },
+    "8614c7f548fc55074af6a516cdd6968fe6042950.jpg": {
+      "hmm": 45
+    },
+    "fefd7e49ea67e8dd72cf5a4ff842b2ca059897a7.jpg": {
+      "hmm": 60
+    },
+    "c45f770a7094a1ac212afb3bea681c90719a8b89.jpg": {
+      "hmm": 60
+    },
+    "211ef446e390ac7bf3ed7d4ba8f4216b32321933.jpg": {
+      "hmm": 47
+    },
+    "682e010979eec3e030b5930c4f567be8ba4d2f49.jpg": {
+      "hmm": 41
+    },
+    "f458b252329464c7c1c3d9baab6e47b18d02811d.jpg": {
+      "hmm": 59
+    },
+    "fb965c09e998d41db07147ca89dd3c8be6ae0984.jpg": {
+      "hmm": 46
+    },
+    "ff6415cffe9ad271297e7c93dc984ef512c78db2.jpg": {
+      "hmm": 51
+    },
+    "e958b0b8d5191bafa61391be3001c96b9c3d6f67.jpg": {
+      "hmm": 40
+    },
+    "0b104c00a613476df26e4856dadbd41db9243ce6.jpg": {
+      "hmm": 52
+    },
+    "eae98456cda2c6468a0f27c82382c582cf76bb8c.jpg": {
+      "hmm": 60
+    },
+    "cd5053bd3b25d0a22e1b3e96f27ad284218fb6a1.jpg": {
+      "hmm": 58
+    },
+    "4587681146b18e6ecf01f582aba2d7a765024441.jpg": {
+      "hmm": 60
+    },
+    "070cfa6434b4b4ebe736559532c5057f4a81f929.jpg": {
+      "hmm": 47
+    },
+    "d932976a07bda9fb879b1c991c235365cfe9c8fe.jpg": {
+      "hmm": 45
+    },
+    "6b41f9f5f308fd288918ea73ebf60d725ae7f56a.jpg": {
+      "hmm": 41
+    },
+    "9737a08d07792d000899f71928637980ea26b0e6.jpg": {
+      "hmm": 40
+    },
+    "6e69daaaaec04e50f85e000267034f4f4609d93c.jpg": {
+      "hmm": 53
+    },
+    "1f53daf0b9a53d9508974e26fbfc774e92c06958.jpg": {
+      "hmm": 44
+    },
+    "5e3c3b95ad4c6d07bc248ab9cb5230fb03f9b4eb.jpg": {
+      "hmm": 43
+    },
+    "5e2fe223a1c23e21f94f2694492626bed1ef3ff6.jpg": {
+      "hmm": 60
+    },
+    "a5aa9ebfb54e6c98f486096c7799cae6c4819dd5.jpg": {
+      "hmm": 53
+    },
+    "e1b0edf811854104a275d679d8efe1eb84d4a91f.jpg": {
+      "hmm": 59
+    },
+    "7b6cf7a502f1ca1e748b65b7fd2e9c9ab9dc70d1.jpg": {
+      "hmm": 60
+    },
+    "1264cc1b48f7b6a0f7f70928e778ff80104d3f38.jpg": {
+      "hmm": 50
+    },
+    "6102ddf66d0baa3118730cc5c7386e9227a4bec3.jpg": {
+      "hmm": 58
+    },
+    "59882c2947403fdb203f04dfbc7f0fcd4b668070.jpg": {
+      "hmm": 60
+    },
+    "fbc7699f307d926319bbf579bbce4fb3f2740304.jpg": {
+      "hmm": 51
+    },
+    "dee3f4065770a582fa00c7bfb88bb4b2ce382377.jpg": {
+      "hmm": 54
+    },
+    "1711baecb0db67a607bfa675417d7ab119611914.jpg": {
+      "hmm": 45
+    },
+    "76bf7b8d1977b40ac563a9388e0cc4f2967819fd.jpg": {
+      "hmm": 41
+    },
+    "1c2a2a58745671142030715fa0a5c88c4582615c.jpg": {
+      "hmm": 46
+    },
+    "af32df2efb84ebb5a66b4d35f1416e93a08b945d.jpg": {
+      "hmm": 60
+    },
+    "4ac30ca65bf963cf6d4824bde85a1bbf080be7d0.jpg": {
+      "hmm": 7
+    },
+    "0e37a23ac54b0ad8573a281429b9b84474da4ad7.jpg": {
+      "hmm": 37
+    },
+    "0ac15d8effdd04b5b8b0b17f88d309fee8bf0bb0.jpg": {
+      "hmm": 40
+    },
+    "cd2cddc620637634c24f6bbe2bf9586f7c81f3ae.jpg": {
+      "hmm": 60
+    },
+    "7ff832560fb0c3b8d45ab0249830ea48be317093.jpg": {
+      "hmm": 18
+    },
+    "151e0ba0b552445d610643643543cba270ecc9d5.jpg": {
+      "hmm": 60
+    },
+    "e5283b910e82f614da9432e838b6ea68ce50c117.jpg": {
+      "hmm": 45
+    },
+    "255c54b839bb58bcb06385b273d9a7f16968a8c4.jpg": {
+      "hmm": 60
+    },
+    "2c7138fe8c8748d1f259e147e76567d3dd49db90.jpg": {
+      "hmm": 60
+    },
+    "8421c253055454df193313347fb3194907a61216.jpg": {
+      "hmm": 60
+    },
+    "17fc36b169b823cb9a1158488c18a19a0ce1ee99.jpg": {
+      "hmm": 34
+    },
+    "3e95c46d60c7d8008ee7ea3dadbe8dc9665b2fd4.jpg": {
+      "hmm": 30
+    },
+    "b0905c55f25282a224d84c26bcfa76d61a098e71.jpg": {
+      "hmm": 52
+    },
+    "b9d7198e17c7c318fd5c6a3b91e27ef78f96d6b8.jpg": {
+      "hmm": 50
+    },
+    "9eaa4c5bb329831e0964f8f5114fb0bdb5f5851d.jpg": {
+      "hmm": 58
+    },
+    "edf992947dcaeb9aa2ef8cb4ba3432ff97b702af.jpg": {
+      "hmm": 51
+    },
+    "8d7e62ca495da600b7a31b1be8f734ee051c542f.jpg": {
+      "hmm": 60
+    },
+    "15101c87b307b3b6f2d929351b0323b09c500960.jpg": {
+      "hmm": 60
+    },
+    "9446356ce8709513dfd5b1946f2ce4329fdbc82e.jpg": {
+      "hmm": 59
+    },
+    "a9a8b1c2e290ebb30e1ddf02ce9389d279eb208a.jpg": {
+      "hmm": 60
+    },
+    "c0a36975f9b1aedfb42720569c52ea8c23f5b79e.jpg": {
+      "hmm": 54
+    },
+    "92726a691e40abee62796996da3b5532541249d3.jpg": {
+      "hmm": 60
+    },
+    "c67ee0946cc5dd6c375f21f5a8ede58c74d1a606.jpg": {
+      "hmm": 57
+    },
+    "4f2b9a83d405f774032614f2b54a56be6381ad07.jpg": {
+      "hmm": 50
+    },
+    "6863cb36593cdff1ce2b3aba1171e08d3196ae27.jpg": {
+      "hmm": 60
+    },
+    "62404267d4000373062494860256f9f4845da0af.jpg": {
+      "hmm": 60
+    },
+    "bd2e702703d28b2b30dd6d88229230ae4dba2b38.jpg": {
+      "hmm": 53
+    },
+    "4cf4c383fd62ba699555e02397f2bc65cf54edbe.jpg": {
+      "hmm": 60
+    },
+    "04b5f88ea75ee6093b725d62bfed286c43b92961.jpg": {
+      "hmm": 60
+    },
+    "1fe11d2043244e0ac74f0eadbbfd5c6ff30a2cee.jpg": {
+      "hmm": 58
+    },
+    "7ee87f6a5f97482ae4d2f8ec3f5b6a243651a354.jpg": {
+      "hmm": 60
+    },
+    "41d02e68768bab8f7b42b3c00c130d260763ca28.jpg": {
+      "hmm": 42
+    },
+    "b4bacd3439ecc88d1218c4682fcddd8e28e14b56.jpg": {
+      "hmm": 40
+    },
+    "6d10e0c920f8e2e136759da54bf6c87137899c56.jpg": {
+      "hmm": 41
+    },
+    "d2dd50c467148baf6d750d5fe3a710d2708a7ffe.jpg": {
+      "hmm": 60
+    },
+    "214919f167548949237af10368bd2c261d27fd23.jpg": {
+      "hmm": 60
+    },
+    "eda48d0412a07ff3e3f57abbc5ecb7acd53e7e06.jpg": {
+      "hmm": 60
+    },
+    "2c3825327156fa0ae2cc9ca11cc865edf18da586.jpg": {
+      "hmm": 60
+    },
+    "dc7cdc24a13ae27b4f725968bf18fcf5e7d9d72e.jpg": {
+      "hmm": 57
+    },
+    "6344e36d79dbe5ae8274a6bb5e4b59938834dc77.jpg": {
+      "hmm": 31
+    },
+    "538122af901e122282df6651cb574334841b1b1f.jpg": {
+      "hmm": 43
+    },
+    "bac50c812612d81f445d53b104330a20ff1098a9.jpg": {
+      "hmm": 30
+    },
+    "2de6cfec70fc733f94c199acf99486a90e8bcc41.jpg": {
+      "hmm": 23
+    },
+    "f476c587e8979f8adccdfa1697f1487f4bb137ef.jpg": {
+      "hmm": 41
+    },
+    "1e50e50cb86f32229bcddd89db6abda82fd6370c.jpg": {
+      "hmm": 47
+    },
+    "56635e95c46190ed341e1fb172e9c7b4928ead17.jpg": {
+      "hmm": 47
+    },
+    "27fb48d978fef9d851f422f1d87a6d48631b788f.jpg": {
+      "hmm": 32
+    },
+    "b4fd83b46ee86c3d3e333f05835b197255eb1047.jpg": {
+      "hmm": 50
+    },
+    "701bb968d093be42bdfed5770b5f22b5eee8c5a9.jpg": {
+      "hmm": 43
+    },
+    "03b0dcc43ccc2cc60e9e222596dbc7ebb0a600ab.jpg": {
+      "hmm": 54
+    },
+    "bf9458926ff719817c7e1d813fd34deb5ef47630.jpg": {
+      "hmm": 38
+    },
+    "bbef52d17e8c57132d5d428ef2038e0ec7d7738a.jpg": {
+      "hmm": 60
+    },
+    "d6066039755f173f1396e359a4746728674b3f85.jpg": {
+      "hmm": 55
+    },
+    "4371f3b84d798633e1183b9357435eb7a6515bd9.jpg": {
+      "hmm": 49
+    },
+    "3be83b74856091af259a9391b22ccee6bc7f8a4a.jpg": {
+      "hmm": 37
+    },
+    "9d630d292de0ef86eafa3cd36392bb4d5ecd37db.jpg": {
+      "hmm": 31
+    },
+    "74bd40d1c674fee44c55d022a16a4065c59b2f63.jpg": {
+      "hmm": 60
+    },
+    "7fd2a672859cdda335e47f939531dd453d8caf82.jpg": {
+      "hmm": 60
+    },
+    "8a3a49a982bfb2df8f688cf77e5f2eb674317b9e.jpg": {
+      "hmm": 37
+    },
+    "12fd5b81f8afd1d8add10d2447dfb7d13d4e3621.jpg": {
+      "hmm": 60
+    },
+    "87d170d346ff4e850855aa9e52f2f81645004a2b.jpg": {
+      "hmm": 60
+    }
+  },
+  "tableWidths": [
+    {
+      "match": "Force from momentum change",
+      "widths": [
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "match": "Upthrust=Weight of fluid displaced",
+      "widths": [
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "match": "Time for one complete vibration",
+      "widths": [
+        3,
+        2,
+        5
+      ]
+    }
+  ],
+  "isbn": "978-9982-01-652-0"
+}
