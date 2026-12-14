@@ -99,328 +99,328 @@
   ],
   "_note_images": "Every picture at 90% of the height it has in ZEPH's PDF (at most 72 mm); the engine default left half-empty pages. Keys are the rebuilt .docx media names (sha1 of the picture). Written by the recipe (C:/z/pf2/sizes.js).",
   "images": {
-    "af59459ed8953d3e3566505b019314ad7bbfe50e.jpg": {
+    "cc637302f6ce8f1996b8a1e2fb4c4d85245cf782.jpg": {
       "hmm": 60
     },
-    "e96c894e48ded984e0cbfa42683218ee0a616f98.jpg": {
+    "7cdcc5e3c65c839b623d2a1019d44718d5264901.jpg": {
       "hmm": 39
     },
-    "41989b38395c51ae34662423dc81f4a647c47ff5.jpg": {
+    "7dfe2a1942f31fe74885383b32a60f6f784b8b26.jpg": {
       "hmm": 43
     },
-    "d5d5d61c40cdf96502acb00433e4757fed89a06a.jpg": {
+    "3db870a5d14b9c6082dc4ad004fd499dc5cb615e.jpg": {
       "hmm": 29
     },
-    "306e2014b446f980d1fb32a936ae5f93638e8def.jpg": {
+    "3c92301efc04452d49a99589749077c397901315.jpg": {
       "hmm": 54
     },
-    "55314e8ee0cf84769b9f5f96185360c8341c6ee9.jpg": {
+    "2b343b5d322de640877b63c78cb75f4eb33bdbd7.jpg": {
       "hmm": 60
     },
-    "6c81b0806d221d9b95885599a71392223112bd2d.jpg": {
+    "fe3bcb095d98d2f78847813de28c7cb2a02578cf.jpg": {
       "hmm": 60
     },
-    "5a4bc293e8ba73d639bf7d9e669b5cba44aca0b8.jpg": {
+    "fb90e1179b0f11c4d433bd540fe28707468a7703.jpg": {
       "hmm": 40
     },
-    "e102c7a72c5cbe9e5f64f8ad1f378a6de6932f06.jpg": {
+    "8719d51d0cfca94dfb8c4fdcee6ff9f7acfdec1d.jpg": {
       "hmm": 60
     },
-    "fe23b86a443ee4fc87185fee452672dd60512a79.jpg": {
+    "95438abfff4bf5a797c348b3430d5e4e07a03b7d.jpg": {
       "hmm": 31
     },
-    "d70bc4de6e875715038ebfdf18e8214b62890f87.jpg": {
+    "0060ac8fae61332cbda5f40e7675f569acd829de.jpg": {
       "hmm": 55
     },
-    "5d2911a38b5b725dc739d87e4bd1d4ccba586895.jpg": {
+    "5c6efd13e0b2f0624023d2d7396d1dddf1739823.jpg": {
       "hmm": 60
     },
-    "2d0301c8f38cd8e4f946a455e84c99bc1020f9f2.jpg": {
+    "f62be651c2283b2c2a0f53805c9887687914a6f3.jpg": {
       "hmm": 60
     },
-    "9320ae167b8e022b27f2094e2c551e1b4320ee7c.jpg": {
+    "a01eb7a18241f4fcd2f967a8a59d4c75fae27b44.jpg": {
       "hmm": 44
     },
-    "8614c7f548fc55074af6a516cdd6968fe6042950.jpg": {
+    "d82c65184724ad3ea64e942837b77199ff50f2a2.jpg": {
       "hmm": 45
     },
-    "fefd7e49ea67e8dd72cf5a4ff842b2ca059897a7.jpg": {
+    "b846d731372dedbd8d84fe3181a386b5ed15293a.jpg": {
       "hmm": 60
     },
-    "c45f770a7094a1ac212afb3bea681c90719a8b89.jpg": {
+    "4011856c24f8f3ea0973fc6d4e69d8198c0c4a86.jpg": {
       "hmm": 60
     },
-    "211ef446e390ac7bf3ed7d4ba8f4216b32321933.jpg": {
+    "73595bf5c621c7edfbb961a0b72e010aa58911c6.jpg": {
       "hmm": 47
     },
-    "682e010979eec3e030b5930c4f567be8ba4d2f49.jpg": {
+    "5fe80248d44b5c6699423d31e2f52783ac25cf24.jpg": {
       "hmm": 41
     },
-    "f458b252329464c7c1c3d9baab6e47b18d02811d.jpg": {
+    "09143150f997a22b7075091ad9b21c4882476bd4.jpg": {
       "hmm": 59
     },
-    "fb965c09e998d41db07147ca89dd3c8be6ae0984.jpg": {
+    "38e50b041f569a7c41e703aa16d0794d98e6ebde.jpg": {
       "hmm": 46
     },
-    "ff6415cffe9ad271297e7c93dc984ef512c78db2.jpg": {
+    "fdf14c292b0902eab32545db12fb5a48bb7f6926.jpg": {
       "hmm": 51
     },
-    "e958b0b8d5191bafa61391be3001c96b9c3d6f67.jpg": {
+    "f13cd77483a2c46e1a9f88ec0601c3b0e8790b0a.jpg": {
       "hmm": 40
     },
-    "0b104c00a613476df26e4856dadbd41db9243ce6.jpg": {
+    "f8d14a1431064b10e2999079345b65f829e72ff8.jpg": {
       "hmm": 52
     },
-    "eae98456cda2c6468a0f27c82382c582cf76bb8c.jpg": {
+    "aae15a82827906bccc837c1319b5ffe4c6807a59.jpg": {
       "hmm": 60
     },
-    "cd5053bd3b25d0a22e1b3e96f27ad284218fb6a1.jpg": {
+    "b8705f1f1df01b600e799af4815d45c0a248200b.jpg": {
       "hmm": 58
     },
-    "4587681146b18e6ecf01f582aba2d7a765024441.jpg": {
+    "2e71ea8e9c84c73d62d5802c9e8a84c47c79ff35.jpg": {
       "hmm": 60
     },
-    "070cfa6434b4b4ebe736559532c5057f4a81f929.jpg": {
+    "1460df5be73a6cc600f79bea6c096900bf572db5.jpg": {
       "hmm": 47
     },
-    "d932976a07bda9fb879b1c991c235365cfe9c8fe.jpg": {
+    "437e4964d5f935cc178b7c3e5842bcc7ae58eabd.jpg": {
       "hmm": 45
     },
-    "6b41f9f5f308fd288918ea73ebf60d725ae7f56a.jpg": {
+    "516a6c03df879d5ee8fa4254115b18cde95860f2.jpg": {
       "hmm": 41
     },
-    "9737a08d07792d000899f71928637980ea26b0e6.jpg": {
+    "fa3f7c138dbc7b5978d8e29b82e96df3f84d61a5.jpg": {
       "hmm": 40
     },
-    "6e69daaaaec04e50f85e000267034f4f4609d93c.jpg": {
+    "694a03ce789701687eaa0e68fb1d70564d381430.jpg": {
       "hmm": 53
     },
-    "1f53daf0b9a53d9508974e26fbfc774e92c06958.jpg": {
+    "954ead65b1b86910c65bce8c98ab02552267a1c2.jpg": {
       "hmm": 44
     },
-    "5e3c3b95ad4c6d07bc248ab9cb5230fb03f9b4eb.jpg": {
+    "406894cfd8c1e29bf9f4ba1c93d2529468776a78.jpg": {
       "hmm": 43
     },
-    "5e2fe223a1c23e21f94f2694492626bed1ef3ff6.jpg": {
+    "7d2a9128eaf40792e08113adcca0f42710bb23c3.jpg": {
       "hmm": 60
     },
-    "a5aa9ebfb54e6c98f486096c7799cae6c4819dd5.jpg": {
+    "f68bc2a3c5661b5faa303c955e6b01a301e9e3bf.jpg": {
       "hmm": 53
     },
-    "e1b0edf811854104a275d679d8efe1eb84d4a91f.jpg": {
+    "1332bfd9a3a256dcd628b570550dfac413607b7c.jpg": {
       "hmm": 59
     },
-    "7b6cf7a502f1ca1e748b65b7fd2e9c9ab9dc70d1.jpg": {
+    "876a0fac41708421bbb2ba07446c0e72acbbcdd4.jpg": {
       "hmm": 60
     },
-    "1264cc1b48f7b6a0f7f70928e778ff80104d3f38.jpg": {
+    "9c67aa8d78390ef1ef4f17bff79505a5beb1267d.jpg": {
       "hmm": 50
     },
-    "6102ddf66d0baa3118730cc5c7386e9227a4bec3.jpg": {
+    "b377f7f0e229f27681bbfa065275f2f6f6c0d7a1.jpg": {
       "hmm": 58
     },
-    "59882c2947403fdb203f04dfbc7f0fcd4b668070.jpg": {
+    "be38138804b97a1cffed3bec2404edd19d15da59.jpg": {
       "hmm": 60
     },
-    "fbc7699f307d926319bbf579bbce4fb3f2740304.jpg": {
+    "014e2f60b6335a69e73a4cb286a94fa47abbf17d.jpg": {
       "hmm": 51
     },
-    "dee3f4065770a582fa00c7bfb88bb4b2ce382377.jpg": {
+    "04ee3d282f8aa583d80f1db9870c008ad941459f.jpg": {
       "hmm": 54
     },
-    "1711baecb0db67a607bfa675417d7ab119611914.jpg": {
+    "ce66cf073b244892f751ca9b19c8205dc78f0281.jpg": {
       "hmm": 45
     },
-    "76bf7b8d1977b40ac563a9388e0cc4f2967819fd.jpg": {
+    "10500b0f464de7c987c8b6d393363ae45a554456.jpg": {
       "hmm": 41
     },
-    "1c2a2a58745671142030715fa0a5c88c4582615c.jpg": {
+    "d80aa613a24e86c64841cf153a38e5648aec7511.jpg": {
       "hmm": 46
     },
-    "af32df2efb84ebb5a66b4d35f1416e93a08b945d.jpg": {
+    "c367a73a804e3253a302bd3d85a7793af741ef22.jpg": {
       "hmm": 60
     },
-    "4ac30ca65bf963cf6d4824bde85a1bbf080be7d0.jpg": {
+    "13377da0307791d653c90fd3bb85d2a0ab4782d7.jpg": {
       "hmm": 7
     },
-    "0e37a23ac54b0ad8573a281429b9b84474da4ad7.jpg": {
+    "e73bebb67f6e4bbd207f21e2a2d9824d4dd6a030.jpg": {
       "hmm": 37
     },
-    "0ac15d8effdd04b5b8b0b17f88d309fee8bf0bb0.jpg": {
+    "e680ad179f201ef71102109396e96f8663a8b1b6.jpg": {
       "hmm": 40
     },
-    "cd2cddc620637634c24f6bbe2bf9586f7c81f3ae.jpg": {
+    "c8ac64a65dbb638f4ef3e177f0003a414ff6da68.jpg": {
       "hmm": 60
     },
-    "7ff832560fb0c3b8d45ab0249830ea48be317093.jpg": {
+    "1fdeef16ce78bbbe748025abf35e79e25c569ba9.jpg": {
       "hmm": 18
     },
-    "151e0ba0b552445d610643643543cba270ecc9d5.jpg": {
+    "db3f253f9e8a7afadc9ab70abcce071e76bd0761.jpg": {
       "hmm": 60
     },
-    "e5283b910e82f614da9432e838b6ea68ce50c117.jpg": {
+    "d6fce38cb417aa6ad2c595de9743b9ca54012ddf.jpg": {
       "hmm": 45
     },
-    "255c54b839bb58bcb06385b273d9a7f16968a8c4.jpg": {
+    "cfee002fe9bad8dc2c6621527274067e17c717b4.jpg": {
       "hmm": 60
     },
-    "2c7138fe8c8748d1f259e147e76567d3dd49db90.jpg": {
+    "21e7523f25afb2be4811fb41e3905c90c9939793.jpg": {
       "hmm": 60
     },
-    "8421c253055454df193313347fb3194907a61216.jpg": {
+    "4587906270fb4fc3d3e957a1e35fe764ebd38c1f.jpg": {
       "hmm": 60
     },
-    "17fc36b169b823cb9a1158488c18a19a0ce1ee99.jpg": {
+    "8e367921350ea40cff54c0b51868b7cff3a27399.jpg": {
       "hmm": 34
     },
-    "3e95c46d60c7d8008ee7ea3dadbe8dc9665b2fd4.jpg": {
+    "a762b088939a2eff5177eab1071010f71e513b35.jpg": {
       "hmm": 30
     },
-    "b0905c55f25282a224d84c26bcfa76d61a098e71.jpg": {
+    "c9b733d758b811e3581ea05b010fe3daf3a94d1d.jpg": {
       "hmm": 52
     },
-    "b9d7198e17c7c318fd5c6a3b91e27ef78f96d6b8.jpg": {
+    "fb2b1d01816faa951edd21df1e196de2c3e9c935.jpg": {
       "hmm": 50
     },
-    "9eaa4c5bb329831e0964f8f5114fb0bdb5f5851d.jpg": {
+    "a4c4e1ea4fb9eb11c082264555339174d9e4b41f.jpg": {
       "hmm": 58
     },
-    "edf992947dcaeb9aa2ef8cb4ba3432ff97b702af.jpg": {
+    "39ab4aad8cbe57882004b8d5e4b25323b11bc7fd.jpg": {
       "hmm": 51
     },
-    "8d7e62ca495da600b7a31b1be8f734ee051c542f.jpg": {
+    "19786e4df12c46f5a6f7e043897060b50c212c88.jpg": {
       "hmm": 60
     },
-    "15101c87b307b3b6f2d929351b0323b09c500960.jpg": {
+    "1ea8ec1c948f0e74ba1062d6bdd0bd7a39183de1.jpg": {
       "hmm": 60
     },
-    "9446356ce8709513dfd5b1946f2ce4329fdbc82e.jpg": {
+    "1ca8f8086d009dccf598afccc3e59ca983677908.jpg": {
       "hmm": 59
     },
-    "a9a8b1c2e290ebb30e1ddf02ce9389d279eb208a.jpg": {
+    "c7e0c7eb6607789ba71a511265c88c0fa788749b.jpg": {
       "hmm": 60
     },
-    "c0a36975f9b1aedfb42720569c52ea8c23f5b79e.jpg": {
+    "f5a44960e8bae0e2bf785e8f17e74bf5b11e3688.jpg": {
       "hmm": 54
     },
-    "92726a691e40abee62796996da3b5532541249d3.jpg": {
+    "800fdb7e2903661fffccac54bf09733a3a93538c.jpg": {
       "hmm": 60
     },
-    "c67ee0946cc5dd6c375f21f5a8ede58c74d1a606.jpg": {
+    "3f555ddcf099b908a96b703b1b46c622d40dd92a.jpg": {
       "hmm": 57
     },
-    "4f2b9a83d405f774032614f2b54a56be6381ad07.jpg": {
+    "7cb381659851ea4a5e01b11f109645a2d0ff95d0.jpg": {
       "hmm": 50
     },
-    "6863cb36593cdff1ce2b3aba1171e08d3196ae27.jpg": {
+    "c12ed1d64c9c8c5712e9022bd01f55fbe67d7fbf.jpg": {
       "hmm": 60
     },
-    "62404267d4000373062494860256f9f4845da0af.jpg": {
+    "2dbbf9cfe33f6cec7f36a66347a2cfad33b21762.jpg": {
       "hmm": 60
     },
-    "bd2e702703d28b2b30dd6d88229230ae4dba2b38.jpg": {
+    "4b7118caa6dbbcfcdcf242cf8c7821a1d427b667.jpg": {
       "hmm": 53
     },
-    "4cf4c383fd62ba699555e02397f2bc65cf54edbe.jpg": {
+    "7e21b218550eff376c93ef4adddd417e0f60a08a.jpg": {
       "hmm": 60
     },
-    "04b5f88ea75ee6093b725d62bfed286c43b92961.jpg": {
+    "e747b8140aa0c6a27dc1e9397cb7845afb5413c0.jpg": {
       "hmm": 60
     },
-    "1fe11d2043244e0ac74f0eadbbfd5c6ff30a2cee.jpg": {
+    "fc6d322ae5f9f8944d6fea930e2a0530332f3232.jpg": {
       "hmm": 58
     },
-    "7ee87f6a5f97482ae4d2f8ec3f5b6a243651a354.jpg": {
+    "4f327c23334468ec5e6310d498853df365d1b895.jpg": {
       "hmm": 60
     },
-    "41d02e68768bab8f7b42b3c00c130d260763ca28.jpg": {
+    "cb9efe37790ed0247acb6e13bf923f78d00234f9.jpg": {
       "hmm": 42
     },
-    "b4bacd3439ecc88d1218c4682fcddd8e28e14b56.jpg": {
+    "9475f054fa62fc4c34a6556d6bfcaa1772c9917e.jpg": {
       "hmm": 40
     },
-    "6d10e0c920f8e2e136759da54bf6c87137899c56.jpg": {
+    "23659fdc835cb9afe16d7b387ccc5d30e1c773e6.jpg": {
       "hmm": 41
     },
-    "d2dd50c467148baf6d750d5fe3a710d2708a7ffe.jpg": {
+    "8a2d8499e9391d3f055fb11df69b8f6a1d6317f9.jpg": {
       "hmm": 60
     },
-    "214919f167548949237af10368bd2c261d27fd23.jpg": {
+    "63ce2abb22e51e70326e951b0de71d2c59e69814.jpg": {
       "hmm": 60
     },
-    "eda48d0412a07ff3e3f57abbc5ecb7acd53e7e06.jpg": {
+    "ca75a8c911f84390539bab810bcfdc0db77f930a.jpg": {
       "hmm": 60
     },
-    "2c3825327156fa0ae2cc9ca11cc865edf18da586.jpg": {
+    "2e85c0f98e7d6696a54188935195effea0180906.jpg": {
       "hmm": 60
     },
-    "dc7cdc24a13ae27b4f725968bf18fcf5e7d9d72e.jpg": {
+    "b929134649e8e846d2d36a907fd3c73d8e73fcec.jpg": {
       "hmm": 57
     },
-    "6344e36d79dbe5ae8274a6bb5e4b59938834dc77.jpg": {
+    "d124e137c25a869a0bf075a9f373008f64b24fdd.jpg": {
       "hmm": 31
     },
-    "538122af901e122282df6651cb574334841b1b1f.jpg": {
+    "2bfdb5f4fb98f7b8d33cd02645b44c28eba425e4.jpg": {
       "hmm": 43
     },
-    "bac50c812612d81f445d53b104330a20ff1098a9.jpg": {
+    "64be5371ba00548dd61929ab771805c4819d12c3.jpg": {
       "hmm": 30
     },
-    "2de6cfec70fc733f94c199acf99486a90e8bcc41.jpg": {
+    "ee99a11fe75ed8f79835a16f8269e23751611352.jpg": {
       "hmm": 23
     },
-    "f476c587e8979f8adccdfa1697f1487f4bb137ef.jpg": {
+    "04ee17eea27de28f3d54ab2668b17a9ec87df926.jpg": {
       "hmm": 41
     },
-    "1e50e50cb86f32229bcddd89db6abda82fd6370c.jpg": {
+    "579bf7b4e49e2963dd5bf4d1af5e98ef10846995.jpg": {
       "hmm": 47
     },
-    "56635e95c46190ed341e1fb172e9c7b4928ead17.jpg": {
+    "e7903241670ee40eb10d1e5504645f11407173f3.jpg": {
       "hmm": 47
     },
-    "27fb48d978fef9d851f422f1d87a6d48631b788f.jpg": {
+    "ce2d4d3fce4d6c02708588cd5a9174d6850f56e4.jpg": {
       "hmm": 32
     },
-    "b4fd83b46ee86c3d3e333f05835b197255eb1047.jpg": {
+    "3f232dcb05c9979de564eaddc3fe8ea712876331.jpg": {
       "hmm": 50
     },
-    "701bb968d093be42bdfed5770b5f22b5eee8c5a9.jpg": {
+    "fa472a0184ceddaf37acad4e19de9d8ea327f6d0.jpg": {
       "hmm": 43
     },
-    "03b0dcc43ccc2cc60e9e222596dbc7ebb0a600ab.jpg": {
+    "d24f49e6c1185ef0d5ef2ac359d17900113f4fa6.jpg": {
       "hmm": 54
     },
-    "bf9458926ff719817c7e1d813fd34deb5ef47630.jpg": {
+    "3761a80419b710f58bc7c614b1b90a67540ddecb.jpg": {
       "hmm": 38
     },
-    "bbef52d17e8c57132d5d428ef2038e0ec7d7738a.jpg": {
+    "b3c0256fc95c2895ed747b97a184076c690b2d7b.jpg": {
       "hmm": 60
     },
-    "d6066039755f173f1396e359a4746728674b3f85.jpg": {
+    "5db26ca850bee531c53ac267a93e410e6151cef5.jpg": {
       "hmm": 55
     },
-    "4371f3b84d798633e1183b9357435eb7a6515bd9.jpg": {
+    "33d5f308dd38d1e5b0783d61969539af5c2022f7.jpg": {
       "hmm": 49
     },
-    "3be83b74856091af259a9391b22ccee6bc7f8a4a.jpg": {
+    "abce1ac094b8d7806c74bfafa81f6e3c422c740f.jpg": {
       "hmm": 37
     },
-    "9d630d292de0ef86eafa3cd36392bb4d5ecd37db.jpg": {
+    "e68c41f1bb10c7dd3d8455f37b747d7759dbe7a4.jpg": {
       "hmm": 31
     },
-    "74bd40d1c674fee44c55d022a16a4065c59b2f63.jpg": {
+    "fcd12adbcc776e2a0ad9365f1fe9a7cdbb1edb13.jpg": {
       "hmm": 60
     },
-    "7fd2a672859cdda335e47f939531dd453d8caf82.jpg": {
+    "7b7bcb4dc4185abe1b972ff6ffba9a3dd3e6e018.jpg": {
       "hmm": 60
     },
-    "8a3a49a982bfb2df8f688cf77e5f2eb674317b9e.jpg": {
+    "ffbdcc0ad8d777206718156fb34ab41a95555813.jpg": {
       "hmm": 37
     },
-    "12fd5b81f8afd1d8add10d2447dfb7d13d4e3621.jpg": {
+    "d254cd90f996af6287c6727d161b0f4a400e5713.jpg": {
       "hmm": 60
     },
-    "87d170d346ff4e850855aa9e52f2f81645004a2b.jpg": {
+    "ae6e05d894534197c05d86b89364d7d913edb183.jpg": {
       "hmm": 60
     }
   },
