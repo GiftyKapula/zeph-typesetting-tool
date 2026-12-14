@@ -8188,7 +8188,10 @@ function normaliseQuestionMarkBold(blocks) {
   mergeContinuationActivities(blocks);
   splitActivityTables(blocks);
   convertTableActivities(blocks);
-  liftRunOnBoxSections(blocks);   // a hand-drawn box that swallowed the sections after it
+  // a hand-drawn box that swallowed the sections after it. `keepBoxSections: true` (per book)
+  // skips this: for a manuscript whose boxes are already exact (rebuilt from a typeset PDF),
+  // where a label such as "Conclusion:" printed loose ONCE would otherwise cut every box there
+  if (!ov.keepBoxSections) liftRunOnBoxSections(blocks);
   normaliseLessonBanners(blocks);
   blocks = dedupeAdjacentHeadings(blocks);
   fixStrayBodyH1s(blocks);
