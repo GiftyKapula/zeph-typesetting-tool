@@ -95,6 +95,46 @@
       "_why": "CDC round 2026-12-10 (Civic-Education-Syllabus-Paginated.pdf, highlight + note), p. vi Preface: \"competencies\" -> \"competences\" (the marked line only).",
       "find": "ensuring they acquire the expected competencies",
       "with": "ensuring they acquire the expected competences"
+    },
+    {
+      "_why": "User 2026-12-14: \"everything has to be uniform\" - one form, competences (as CDC marked p. vi and as the Key Competences tables), book-wide; competency-based kept as the CBC term.",
+      "find": "integrate 21st-century competencies such as",
+      "with": "integrate 21st-century competences such as"
+    },
+    {
+      "_why": "User 2026-12-14: \"everything has to be uniform\" - one form, competences (as CDC marked p. vi and as the Key Competences tables), book-wide; competency-based kept as the CBC term.",
+      "find": "the sub-topic, specific competencies, learning activities",
+      "with": "the sub-topic, specific competences, learning activities"
+    },
+    {
+      "_why": "User 2026-12-14: \"everything has to be uniform\" - one form, competences (as CDC marked p. vi and as the Key Competences tables), book-wide; competency-based kept as the CBC term.",
+      "find": "KEY COMPETENCIES OF CIVIC EDUCATION",
+      "with": "KEY COMPETENCES OF CIVIC EDUCATION"
+    },
+    {
+      "_why": "User 2026-12-14: \"everything has to be uniform\" - one form, competences (as CDC marked p. vi and as the Key Competences tables), book-wide; competency-based kept as the CBC term.",
+      "find": "attitudes, and competencies that enable learners",
+      "with": "attitudes, and competences that enable learners"
+    },
+    {
+      "_why": "House wording (HOUSE-STYLE §3): Competency-Based Curriculum in capitals.",
+      "find": "to a competency-based curriculum (CBC)",
+      "with": "to a Competency-Based Curriculum (CBC)"
+    },
+    {
+      "_why": "User 2026-12-14: \"everything has to be uniform\" - the adjective is competency- throughout (house wording: Competency-Based Curriculum).",
+      "find": "in line with the Competence-Based Curriculum",
+      "with": "in line with the Competency-Based Curriculum"
+    },
+    {
+      "_why": "User 2026-12-14: \"everything has to be uniform\" - the adjective is competency- throughout (house wording: Competency-Based Curriculum).",
+      "find": "to deliver competence-based learning",
+      "with": "to deliver competency-based learning"
+    },
+    {
+      "_why": "User 2026-12-14: \"everything has to be uniform\" - the adjective is competency- throughout (house wording: Competency-Based Curriculum).",
+      "find": "deliver competence-oriented lessons",
+      "with": "deliver competency-oriented lessons"
     }
   ],
   "cellSubtext": [
