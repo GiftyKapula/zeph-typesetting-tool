@@ -1,290 +1,65 @@
 {
   "_comment": [
     "Musical Arts Education: Content -- Secondary Teachers' Diploma syllabus, Years 1-2.",
-    "First typeset 2026-10-12. Layout, numbering and spelling repairs only: NONE of these",
-    "rewrites a competence, an activity or an expected standard.",
+    "First typeset 2026-10-12 (PR #56); rounds 1-2 in PRs #87 and later.",
+    "14 Dec 2026: REBUILT from CDC's final copy ('MUSIC CONTENT - FINAL.docx', dropped in Downloads 14 Dec),",
+    "which already carries the earlier corrections (Preface/Acknowledgement headings, 2026, Aims wording,",
+    "Entrepreneurship descriptor, 2.3.3 title, DAW capitals ...). The old sidecar's text patches were dropped",
+    "with it; only layout keys and the fixes below remain.",
     "",
-    "THE FILE NAME ('MUSIC CONTENT VALIDATED SYLLABUS TED (1)') names neither the level nor",
-    "the year. The cover is set from the manuscript's own cover page instead: 'MUSICAL ARTS",
-    "EDUCATION SYLLABUS / CONTENT / SECONDARY TEACHERS' DIPLOMA', matching the sister book",
-    "(Music Methods, set as 'Musical Arts Education Teaching Methods').",
-    "",
-    "MATRIX NUMBERING put right where the slip is plain from the rows around it (each is",
-    "listed under editCell below). The topic, sub-topic and competence WORDING is untouched.",
-    "",
-    "STILL OUTSTANDING -- needs the author, not the typesetter:",
-    "  * ISBN. The manuscript prints 978-9982-54-066-7, the template number also printed in",
-    "    the Music Methods and the Physical Education and Sport syllabuses. Left off; the",
-    "    imprint shows a blank ISBN line.",
-    "  * Year. The copyright line says 2024; the sister Music Methods syllabus says 2025.",
-    "    Set as written (2024).",
-    "  * Year 2 had no topic 2.1 and no 2.15 (YEAR TWO -> 2.2, and 2.14 -> 2.16; the scope chart has",
-    "    School Experience 1 and 2 there, with no rows in the matrix). Publisher decided 2026-10-13: renumber",
-    "    (renumberMatrix) -- Year 2 now runs 2.1-2.19. The scope chart is left as typed, so its Year 2",
-    "    numbers no longer match the matrix.",
-    "  * The scope and sequence chart's numbers and titles do not match the matrix in Year 1",
-    "    (chart 1.15 Conducting / 1.16 Harmony 1 / 1.21 Harmony 2 ...; matrix 1.14 CONDUCTING,",
-    "    1.15 HARMONY, 1.21 HARMONY 2 ...). Both set as written.",
-    "  * The chart's title was 'SCOPE AND SEQUENCE CHART - MUSICAL ARTS EDUCATION TEACHING",
-    "    METHODS' (the Methods book's title); its topics are this book's. Set as 'SCOPE AND",
-    "    SEQUENCE CHART' only.",
-    "  * Topic titles repeat: 1.4, 1.5 and 1.6 are all 'PITCH AND SCALES'; 1.18 and 2.18 are",
-    "    both 'WORLD MUSIC 2'. Set as written.",
-    "",
-    "2026-10-13 clean-up (user: 'correct all the issues'): ENTREPRENEURSHIP descriptor written (CDC to confirm);",
-    "  '[name the genres]' -> 'selected genres'; 2.3.3 titled 'Modal and Whole-Tone Scales'; reviewer's note in 2.19.3.1",
-    "  resolved; Outcomes unbolded (as Music Methods); 'Kelvin Mambwe, (PhD)' comma dropped.",
-    "",
-    "2026-10-20 proofread round 1 (reviewer's PDF '... - Shepher_261020_102400.pdf', 3 comments):",
-    "  * p9 Aims: 'Musical Arts' -> 'Musical Arts Education'; 'trainee' deleted ('reflective teachers').",
-    "  * p48 scope chart: School Experience unnumbered, School Experience 2 moved to Term 2, so the chart's",
-    "    Year 2 numbers now match the matrix (2.1-2.19). Same rule carried to Year 1 to harmonise it too:",
-    "    Education Foundation 1 and 3 (no matrix topic) unnumbered; World Music 2 (matrix 1.18) added; Year 1",
-    "    now runs 1.1-1.26 as the matrix does. Chart titles otherwise as typed.",
-    "ROUND 2 (Google Drive, Owen Mutema, 12 Nov 2026), scope chart Year 2: 2.7-2.10 -> Term 1; 2.11-2.13 -> Term 3; School Experience deleted from Term 1; 'School Experience 2' number deleted (the only lone '2' left in Year 2 once the moves are made; placed from context)."
+    "STILL OUTSTANDING -- for CDC:",
+    "  * The FINAL copy has NO scope and sequence chart (its own contents list names one on p37). Not restored.",
+    "  * Aims paragraph 2 still says 'empowers trainee teachers' (round 1 deleted 'trainee' only in paragraph 1). Set as written."
   ],
   "subject": "Musical Arts Education Content",
   "level": "Secondary Teachers' Diploma",
   "year": 2026,
   "renumberMatrix": true,
-  "remove": [
-    "ISBN: 978-9982-54-066-7"
-  ],
-  "_remove_why": "The template's ISBN line (see _comment).",
-  "setHeading": [
-    {
-      "_why": "The front-matter section titles are plain paragraphs in the manuscript, so they set as body text and reached neither a page of their own nor the contents. '(CONTENT)' is the author's note telling this Preface from the Methods book's.",
-      "find": "PREFACE (CONTENT)",
-      "text": "PREFACE",
-      "as": "label"
-    },
-    {
-      "_why": "SPELLING. Letter missing.",
-      "find": "ACKNOWLEDMENT",
-      "text": "ACKNOWLEDGEMENT",
-      "as": "label"
-    },
-    {
-      "find": "BACKGROUND",
-      "as": "label"
-    },
-    {
-      "find": "RATIONALE",
-      "as": "label"
-    },
-    {
-      "_why": "Sections typed as numbered list items (1. Outcomes, 2. Admission Requirements), not as headings like their siblings Aims / Duration / Graduation Requirements.",
-      "find": "Outcomes of the programme",
-      "as": "label"
-    },
-    {
-      "find": "Admission Requirements",
-      "as": "label"
-    }
-  ],
-  "deleteExact": [
-    "Duration of the Programme"
-  ],
-  "_deleteExact_why": "List item '3. Duration of the Programme' sits directly above the section's own heading 'DURATION OF THE PROGRAMME' -- the same title twice.",
-  "replaceBlocks": [
-    {
-      "_why": "The year heading above the matrix, in the family's wording, so it sets the YEAR divider page and files a top-level contents entry.",
-      "find": "YEAR ONE (1)",
-      "with": [
-        {
-          "label": "YEAR 1"
-        }
-      ]
-    },
-    {
-      "find": "YEAR TWO (2)",
-      "with": [
-        {
-          "label": "YEAR 2"
-        }
-      ]
-    },
-    {
-      "_why": "See _comment: the title named the Methods book.",
-      "find": "SCOPE AND SEQUENCE CHART - MUSICAL ARTS EDUCATION TEACHING METHODS",
-      "with": [
-        {
-          "h1": "SCOPE AND SEQUENCE CHART"
-        }
-      ]
-    },
-    {
-      "_why": "A sentence typed as a bold line, not a section: it introduces the qualification below it.",
-      "find": "The programme is for the Secondary School Teaching",
-      "with": [
-        {
-          "para": "The programme is for Secondary School teaching."
-        }
-      ]
-    }
-  ],
-  "pageBreakBefore": [
-    {
-      "_why": "The heading '2. Written Final Examinations' was left alone at the foot of a page, its paragraph overleaf.",
-      "find": "2. Written Final Examinations"
-    }
-  ],
-  "edit": [
-    {
-      "_why": "Dash as in the Acknowledgement's 'Director – Curriculum Development'.",
-      "find": "Permanent Secretary- Educational Services",
-      "with": "Permanent Secretary – Educational Services"
-    },
-    {
-      "_why": "Comma before the degree, as no other syllabus signs it (\"Kelvin Mambwe (PhD)\").",
-      "find": "Kelvin Mambwe, (PhD)",
-      "with": "Kelvin Mambwe (PhD)"
-    },
-    {
-      "_why": "PROOFREAD 2026-10-20, p9: 'Change from Musical Arts to Musical Arts Education.'",
-      "find": "This course in Musical Arts aims",
-      "with": "This course in Musical Arts Education aims"
-    },
-    {
-      "_why": "PROOFREAD 2026-10-20, p9: 'trainee' marked 'Delete'.",
-      "find": "creative, and reflective trainee teachers equipped",
-      "with": "creative, and reflective teachers equipped"
-    },
-    {
-      "_why": "User, 13 Nov 2026: every syllabus ready for printing, consistent - year 2026 throughout",
-      "find": "Curriculum Development Centre, 2024",
-      "with": "Curriculum Development Centre, 2026"
-    }
-  ],
-  "editCell": [
-    {
-      "_why": "NUMBERING (found by the numbering check, 2026-10-12). Second competence of 1.15.1 Triads, under 1.15.1.1 in the same cell, typed 1.1.5.1.2.",
-      "pattern": "1\\.1\\.5\\.1\\.2(?=\\s*Differentiate)",
-      "with": "1.15.1.2"
-    },
-    {
-      "_why": "NUMBERING. Stray full stop after the topic number.",
-      "pattern": "^1\\.12\\.(?=\\s*HISTORICAL)",
-      "with": "1.12"
-    },
-    {
-      "_why": "Sub-topic of 1.9 (its competence is 1.9.1.1), numbered 9.1.",
-      "pattern": "^9\\.1(?=\\s*Singing)",
-      "with": "1.9.1"
-    },
-    {
-      "_why": "Competence of sub-topic 1.12.1, numbered 2.14.1.2.",
-      "pattern": "^2\\.14\\.1\\.2(?=\\s*Identify\\s)",
-      "with": "1.12.1.1"
-    },
-    {
-      "_why": "A space typed inside the number.",
-      "pattern": "^2\\. 7\\.1\\.2",
-      "with": "2.7.1.2"
-    },
-    {
-      "_why": "A stray comma after the sub-topic title.",
-      "pattern": "^(2\\.5\\.2 Percussion),$",
-      "with": "$1"
-    },
-    {
-      "_why": "SPELLING.",
-      "pattern": "accodingly",
-      "with": "accordingly"
-    },
-    {
-      "_why": "KEY COMPETENCES table: five descriptors end in a closing quotation mark that nothing opens.",
-      "pattern": "education\\.[\"”]$",
-      "with": "education."
-    },
-    {
-      "pattern": "development\\.[\"”]$",
-      "with": "development."
-    },
-    {
-      "_why": "KEY COMPETENCES: the manuscript's ENTREPRENEURSHIP descriptor is about emotional intelligence (it repeats the EMOTIONAL INTELLIGENCE row). Written for entrepreneurship in the same form as the other descriptors (2026-10-13). CDC to confirm.",
-      "row": "Entrepreneurship",
-      "col": 1,
-      "with": "Ability to apply project-based and experiential teaching methods to develop learners' capacity to identify opportunities in the music industry, create and market musical products and services, and manage resources, enabling educators to foster innovation, self-reliance, and income-generating ventures that contribute to national development."
-    },
-    {
-      "_why": "A placeholder left in the competence; its activities say 'a chosen genre'.",
-      "pattern": "\\[name the genres\\]",
-      "with": "selected genres"
-    },
-    {
-      "_why": "Sub-topic lost its opening words ('whole-tone scale fragments)'); titled from its competence (modal scales and whole-tone scale fragments) and standard (modal and whole-tone melodies).",
-      "pattern": "^(\\d+(?:\\.\\d+)+\\s+)?whole-tone scale fragments\\)$",
-      "with": "$1Modal and Whole-Tone Scales"
-    },
-    {
-      "_why": "A reviewer's note left in the standard ('… assessed as satisfactory changed to a complete professional portfolio …'): the replacement is kept.",
-      "pattern": "^Portfolio submitted complete and assessed as satisfactory changed to\\s+a complete",
-      "with": "A complete"
-    },
-    {
-      "_why": "CAPITAL LETTER. 2.11.1 DAW standard: three standards one per line, the second and third typed with a small first letter.",
-      "pattern": "(?<=demonstrated correctlys*\ns*)advanced MIDI",
-      "with": "Advanced MIDI"
-    },
-    {
-      "_why": "CAPITAL LETTER. As above.",
-      "pattern": "(?<=applied appropriatelys*\ns*)mixing and mastering",
-      "with": "Mixing and mastering"
-    },
-    {
-      "_why": "PROOFREAD 2026-10-20, p48: scope chart harmonised with the matrix numbering (see _comment). Year 1 Term 1: Education Foundation 1 has no matrix topic, so unnumbered.",
-      "row": "Term 1",
-      "col": 1,
-      "with": "• 1.1 Foundations of Music Theory 1\n• 1.2 Foundations of Music Theory 2\n• 1.3 Foundations of Music Theory 3\n• 1.4 Pitch and Scales\n• 1.5 Pitch and Scales\n• 1.6 Pitch and Scales\n• 1.7 Intervals\n• 1.8 Voice Training 1\n• 1.9 Voice Training 2\n• 1.10 Zambian Musical Arts\n• 1.11 Solfege and Notation 1\n• Education Foundation 1"
-    },
-    {
-      "_why": "Year 2 Term 1: ROUND 2 (Owen Mutema, 12 Nov 2026) School Experience 1 deleted; 2.7-2.10 moved here from Term 2.",
-      "row": "Term 1",
-      "col": 2,
-      "with": "• 2.1 Harmony 3\n• 2.2 Form and Analysis 2\n• 2.3 Melody and Composition 2\n• 2.4 Instrumental Techniques 2\n• 2.5 Climate Change\n• 2.6 Musician Wellness\n• 2.7 Advanced Music History\n• 2.8 Harmony 4\n• 2.9 Counterpoint\n• 2.10 Fugue"
-    },
-    {
-      "_why": "Year 1 Term 2: numbered as the matrix (1.12 Historical Sources ... 1.20 Education Foundation 2); World Music 2 is matrix topic 1.18 and was missing from the chart.",
-      "row": "Term 2",
-      "col": 1,
-      "with": "• 1.12 Historical Sources\n• 1.13 Advanced Rhythm\n• 1.14 Conducting\n• 1.15 Harmony 1\n• 1.16 Musical Appreciation\n• 1.17 World Music 1\n• 1.18 World Music 2\n• 1.19 Dance and Movement\n• 1.20 Education Foundation 2"
-    },
-    {
-      "_why": "Year 2 Term 2: ROUND 2 (12 Nov) 2.7-2.10 to Term 1, 2.11-2.13 to Term 3; 'School Experience 2' -> number deleted.",
-      "row": "Term 2",
-      "col": 2,
-      "with": "• School Experience"
-    },
-    {
-      "_why": "Year 1 Term 3: Education Foundation 3 has no matrix topic, so unnumbered.",
-      "row": "Term 3",
-      "col": 1,
-      "with": "• 1.21 Harmony 2\n• 1.22 Form and Analysis 1\n• 1.23 Melody and Composition 1\n• 1.24 Instrumental Techniques 1\n• 1.25 Climate Change\n• 1.26 Musician Wellness\n• Education Foundation 3"
-    },
-    {
-      "_why": "Year 2 Term 3: ROUND 2 (12 Nov) 2.11-2.13 moved here from Term 2, ahead of 2.14.",
-      "row": "Term 3",
-      "col": 2,
-      "with": "• 2.11 Music Technology 2\n• 2.12 Orchestration\n• 2.13 Research Methods in Music\n• 2.14 Music Entrepreneurship\n• 2.15 Music Therapy\n• 2.16 World Music 2\n• 2.17 Civic Education\n• 2.18 Advanced Pedagogy\n• 2.19 Graduation Recital and Portfolio"
-    }
-  ],
-  "unbold": [
-    "Demonstrate knowledge, practical skills, values, and positive attitudes in Musical Arts.",
-    "Plan, prepare, and effectively deliver competence-based Musical Arts lessons.",
-    "Design and develop appropriate teaching and learning materials for Musical Arts.",
-    "Apply entrepreneurial knowledge and skills in music-related activities and ventures.",
-    "Demonstrate performance, creativity, coordination, observation, and self-expression through vocal, instrumental, and other musical activities."
-  ],
-  "tightTable": [
-    {
-      "_why": "The scope chart gained a line in round 1 (World Music 2) and its Term 3 row went overleaf alone; lines set 4pt apart (not 5pt) keep the chart on one page.",
-      "find": "Foundations of Music Theory 1"
-    }
-  ],
   "_coverSocialSciences": "CDC Social Sciences colour code is green (Mr. Musonda, CDC, 2026-11-11); one green for all of them (#0f6b3a, History Content's; user 2026-11-11), peach band and dark Impact title as on Civic Education Content (matched to CDC Form 1-4).",
   "coverColour": "0f6b3a",
   "coverBand": "ffd9c3",
   "coverTitleColour": "2c2e35",
-  "coverTitleFont": "Impact"
+  "coverTitleFont": "Impact",
+  "remove": [
+    "ISBN: ....",
+    "First Published 2026 by Zambia Educational Publishing House",
+    "Light Industrial Area Chishango Road",
+    "P.O. BOX 32708",
+    "Lusaka Zambia",
+    "Printed by:",
+    "Zambia Educational Publishing House (ZEPH)"
+  ],
+  "_remove_why": "The manuscript's own imprint lines, which land after the contents; the engine sets the imprint on the copyright page.",
+  "removeImages": [
+    "image6.png",
+    "image7.png"
+  ],
+  "_removeImages_why": "The manuscript's own signature pictures (Permanent Secretary, Director), floated into the last paragraph of the Preface and Acknowledgement; the engine sets the signatures under the names, so they printed twice.",
+  "deleteExact": [
+    "SECONDARY",
+    "TEACHERS' DIPLOMA"
+  ],
+  "_deleteExact_why": "The level typed as two lines above KEY COMPETENCES; the engine already sets the level page.",
+  "editCell": [
+    {
+      "_why": "Topic 2.2 title broken over two lines in its cell ('FORM AND ANALYSIS' / '2: EXTENDED FORMS'), read as a stray number.",
+      "pattern": "FORM AND ANALYSIS\\s*\\n\\s*2: EXTENDED FORMS",
+      "with": "FORM AND ANALYSIS 2: EXTENDED FORMS"
+    },
+    {
+      "_why": "Line hand-wrapped inside the bracket (\"(e.g.,\" / \"Mozart's ...\"): set as two bullets, the first ending \"e.g..\".",
+      "pattern": "\\(e\\.g\\.,\\s*\\n\\s*Mozart",
+      "with": "(e.g., Mozart"
+    },
+    {
+      "_why": "Word typed twice.",
+      "pattern": "augmented augmented",
+      "with": "augmented"
+    },
+    {
+      "_why": "SPELLING.",
+      "pattern": "its origine from",
+      "with": "its origin from"
+    }
+  ]
 }
