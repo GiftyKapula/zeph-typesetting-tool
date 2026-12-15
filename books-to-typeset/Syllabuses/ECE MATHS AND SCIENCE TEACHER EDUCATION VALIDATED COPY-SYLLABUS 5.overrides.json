@@ -1,127 +1,337 @@
 {
   "_comment": [
-    "Mathematics and Science -- Early Childhood Teacher Education Diploma syllabus, Years 1-2. First typeset 2026-11-27.",
-    "SOURCE: 'ECE MATHS AND SCIENCE TEACHER EDUCATION VALIDATED COPY-SYLLABUS 5.docx' (Downloads, 27 Nov 2026).",
-    "TITLE / LEVEL as the manuscript's own title page ('MATHEMATICS AND SCIENCE SYLLABUS', 'EARLY CHILDHOOD TEACHER EDUCATION DIPLOMA'); the file name is not the title.",
-    "YEAR 2026 like every other syllabus (the manuscript's copyright line says 2025).",
-    "ROUND 1 (reviewer highlights on the 27 Nov print, received 3 Dec 2026): 29 comments. p6-p8 heading rules extended (headRuleWidth 100%); p10 weightings: Assignment -> Assignments, Year 1 and Year 2 1 Assignment -> 2 Assignments, Year 2 1 Test -> 2 Tests (percentages unchanged, none given); p20-p22 the kinds of addition/subtraction/multiplication/division indented without bullets, part-part whole + number track/line strategies, two new number-track activities; p24, p29, p31 (x2) activities replaced with the reviewer's enhanced lists; p26 frameworks/guidelines added; p35 Basic dropped x3 + to; p36 new sub-topic 2.5.2 row.",
-    "ROUND 2 (reviewer highlights on the round-1 print, received 8 Dec 2026): 4 comments. p3 copyright year 2025 -> 2026; p26 1.10.5 activities, p28 1.12.1 and 1.12.2 activities replaced with the reviewer lists."
+    "Mathematics and Science -- Early Childhood Teacher Education Diploma syllabus, Years 1-2. First typeset 2026-11-27 (rounds 1-2 on PRs #265/#272).",
+    "SOURCE since 2026-12-15: CDC revised copy \"ECE  MATH and SCIENCE REVISED SYLLABUS TRS Education.docx\" (Downloads 15 Dec 15:29), saved under this file name so the book keeps its id. CDC restructured Year 2 (Planning to Teach, Measurements, Assessment, School Experience, Light and Shadows, Reflection, Statistics) and rewrote several activity lists themselves, so the round-1/2 editCell/insertRow patches were dropped: the CDC copy is the text now.",
+    "TITLE / LEVEL as the manuscript own title page. YEAR 2026 like every other syllabus (the manuscript says 2025)."
   ],
   "subject": "Mathematics and Science",
   "level": "Early Childhood Education Teachers' Diploma",
   "year": 2026,
   "headRuleWidth": "fit",
   "headRuleColour": "000000",
-  "_headRuleWidthWhy": "ROUND 1 p6-p8: Extend the line (the rule under PREFACE, ACKNOWLEDGEMENT, INTRODUCTION)",
   "coverColour": "d35400",
   "_coverColourWhy": "User, 27 Nov 2026: 'cover page should be orange'. The same orange as the two Mathematics syllabuses (d35400) so the maths family reads as one.",
   "renumberMatrix": true,
   "editCell": [
     {
-      "_why": "Competence typed \"1.8.2 1\" (a space for the last dot).",
-      "pattern": "1.8.2 1 Classify",
-      "with": "1.8.2.1 Classify"
+      "_why": "Year 2 header said SUGGESTED ACTIVITIES, Year 1 SUGGESTED LEARNING ACTIVITIES (the Structure section names 'suggested learning activities'): one header for both matrices.",
+      "find": "SUGGESTED ACTIVITIES",
+      "with": "SUGGESTED LEARNING ACTIVITIES"
     },
     {
-      "_why": "Typo in sub-topic 2.1.1: \"T8eaching\".",
-      "pattern": "T8eaching",
-      "with": "Teaching"
+      "_why": "Sub-topic typed '2,2.1 Introduction to Measurements' (comma for a dot); renumberMatrix numbers it.",
+      "pattern": "^2,2\\.1\\s*",
+      "with": ""
     },
     {
-      "_why": "ROUND 1 p20 (1.5.1 Addition): 'remove the dots and indent the types of addition'; strategies + 'part-part whole' and 'number track and number [line]'; a new activity before 'Analysing common errors'.",
-      "pattern": "Demonstrating addition as:\\n• Putting together\\n• Increase \\(counting on\\)\\n• Sum \\(Total\\)\\n• Demonstrating how to add by regrouping\\n• Demonstrating how to add using strategies such as ten frame, friends of ten, play money, bundles and sticks\\n• Analysing",
-      "with": "Demonstrating addition as:\n\tPutting together\n\tIncrease (counting on)\n\tSum (Total)\n• Demonstrating how to add by regrouping\n• Demonstrating how to add using strategies such as ten frame, friends of ten, part-part whole, play money, bundles, sticks, number track and number line\n• Demonstrating addition using number track, number line and number chart\n• Analysing"
+      "_why": "Introduction, Year 1 topics (first row, so `row`/`col`): names as the matrix topics (1.2 is NUMBER AND NUMERATION); no serial comma.",
+      "row": "YEAR 1",
+      "col": 1,
+      "with": "Foundation of Pre-Mathematics and Science Education, Number and Numeration, Living and Non-Living Things, The Environment, Four Operations, Mixtures, Financial Arithmetic, Understanding Materials, Shapes and Patterns and The Human Body."
     },
     {
-      "_why": "ROUND 1 p21 (1.5.2 Subtraction): types of subtraction indented without bullets; strategies + 'Part-part whole'; 'before this activity add … demonstrating subtraction using number track, numberline and number chart'.",
-      "pattern": "Demonstrating subtraction as:\\n• Taking away\\n• Reducing\\n• Difference\\n• Minus\\n• Reverse of addition\\n• Demonstrating how to subtract by regrouping\\n• Demonstrating how to subtract using strategies such as ten frame, friends of ten, play money, bundles and sticks\\n• Analysing",
-      "with": "Demonstrating subtraction as:\n\tTaking away\n\tReducing\n\tDifference\n\tMinus\n\tReverse of addition\n• Demonstrating how to subtract by regrouping\n• Demonstrating how to subtract using strategies such as ten frame, friends of ten, part-part whole, play money, bundles and sticks\n• Demonstrating subtraction using number track, number line and number chart\n• Analysing"
+      "_why": "Introduction, Year 2 topics: the list ended ', and, Statistics, .' and named a 'Teaching Experience' topic; set as the Year 2 matrix topics 2.1-2.7 in order.",
+      "pattern": "^Planning to Teach, Measurements[\\s\\S]*$",
+      "with": "Planning to Teach, Measurements, Assessment, School Experience, Light and Shadows, Reflection, Sharing and Report Presentation and Statistics."
     },
     {
-      "_why": "ROUND 1 p21 (1.5.3 Multiplication): 'remove the bullets and indent these'.",
-      "pattern": "Demonstrating multiplication as:\\n• Repeated addition\\n• Rectangular array\\n• Cross product",
-      "with": "Demonstrating multiplication as:\n\tRepeated addition\n\tRectangular array\n\tCross product"
+      "_why": "Topic 1.1: stray space in 'PRE- MATHEMATICS' (also in the contents).",
+      "pattern": "PRE- MATHEMATICS",
+      "with": "PRE-MATHEMATICS"
     },
     {
-      "_why": "ROUND 1 p22 (1.5.4 Division): 'remove the bullets here and indent'. The highlight ran on into 'Demonstrating division using strategies…', an activity of its own, which keeps its bullet.",
-      "pattern": "Demonstrating division as:\\n• Equal sharing\\n• Repeated subtraction\\n• Reverse of multiplication",
-      "with": "Demonstrating division as:\n\tEqual sharing\n\tRepeated subtraction\n\tReverse of multiplication"
+      "_why": "Hands-on is a compound adjective (1.3.1 and the 1.5.1-1.5.4 competences, standards).",
+      "pattern": "\\b([Hh])ands on\\b",
+      "with": "$1ands-on",
+      "flags": "g"
     },
     {
-      "_why": "ROUND 1 p24 (1.7.2 Profit and Loss): 'replace these with the enhanced ones', as the reviewer typed them (full stops dropped, as every other activity).",
-      "pattern": "^• Identifying business opportunities\\n[\\s\\S]*[.,]?$",
-      "with": "• Exploring entrepreneurship opportunities relevant to Early Childhood Education (ECE) and local community needs\n• Identifying viable business opportunities such as producing learning materials, educational toys, children's storybooks and providing childcare services\n• Conducting simple market surveys to establish customer needs, demand, competition and pricing\n• Developing a business plan outlining business objectives, target customers, required resources, start-up capital and projected income and expenditure\n• Mobilising locally available resources and materials to establish a small-scale business\n• Establishing and managing a small-scale business project individually or collaboratively\n• Developing creative marketing strategies using posters, flyers, social media and other communication platforms\n• Practising appropriate customer care, financial management and ethical business practices\n• Maintaining simple business records of sales, purchases, income and expenditure\n• Calculating cost price, selling price, profit, loss, profit percentage and loss percentage\n• Analysing factors contributing to business profitability or losses, including pricing, production costs, competition and customer demand\n• Using ICT tools to manage business records, market products and monitor financial performance\n• Evaluating the performance and sustainability of the business and proposing strategies for improvement and growth"
+      "_why": "1.1.1 standard: subject name capitalised as in its competence.",
+      "pattern": "Concepts of mathematics Education",
+      "with": "Concepts of Mathematics Education"
     },
     {
-      "_why": "ROUND 1 p26 (1.9.1): 'add national numeracy framework, assessment guidelines and remedial guidelines'.",
-      "pattern": "Interpreting the curriculum framework and ECE school syllabus",
-      "with": "Interpreting the curriculum framework, ECE school syllabus, national numeracy framework, assessment guidelines and remedial guidelines"
+      "_why": "1.1.1 activity: subject name capitalised.",
+      "pattern": "teaching Mathematics education",
+      "with": "teaching Mathematics Education"
     },
     {
-      "_why": "ROUND 1 p29 (1.11.3 Weight and Mass): 'replace this with these enhanced ones'.",
-      "pattern": "^• Practicing weighing using simple balances[.,]?$",
-      "with": "• Exploring and distinguishing between weight and mass using locally available materials and appropriate units of measurement\n• Designing and constructing simple balances using locally available materials\n• Estimating, measuring, comparing and recording masses and weights of objects using appropriate balances\n• Investigating the relationship between size and mass of objects to identify and address common misconceptions\n• Designing and demonstrating age-appropriate, play-based learning and assessment activities for teaching weight and mass in ECE using real-life situations"
+      "_why": "1.1.2 activity: plural subject.",
+      "pattern": "what science and science education is",
+      "with": "what science and science education are"
     },
     {
-      "_why": "ROUND 1 p31 (1.12.4 Data Presentation): 'replace this with these ones shared'.",
-      "pattern": "^• Making graphs using pictures, objects, a and digital tools[.,]?$",
-      "with": "• Exploring pictographs, object graphs and simple bar charts using real-life situations\n• Collecting, sorting and organising data using locally available objects, pictures and everyday experiences\n• Constructing and interpreting object graphs, pictographs and simple bar charts using appropriate scales, symbols and labels\n• Using locally available materials and digital tools to develop appropriate resources for teaching data presentation\n• Designing and demonstrating age-appropriate, play-based learning and assessment activities for developing data presentation and interpretation competences in ECE learners"
+      "_why": "1.1.2 activity: 'investigating on'.",
+      "pattern": "Investigating on nature of science",
+      "with": "Investigating the nature of science"
     },
     {
-      "_why": "ROUND 1 p31 (1.12.6 Teaching Statistics): 'replace these with these'.",
-      "pattern": "^• Teaching peers,?\\n• Preparing lessons and classroom simulations[.,]?$",
-      "with": "• Exploring child-friendly approaches for introducing data handling concepts through play, storytelling, games and real-life experiences\n• Developing age-appropriate teaching and learning materials using locally available resources and digital tools\n• Preparing activity-based lessons involving collecting, sorting, classifying, presenting and interpreting data\n• Demonstrating appropriate pedagogical strategies for teaching data handling through peer teaching, microteaching and classroom simulations\n• Designing formative assessment activities to identify learners’ misconceptions, assess competences and provide appropriate support in data handling"
+      "_why": "1.1.3 activity: subject name capitalised.",
+      "pattern": "concepts of mathematics and science Education",
+      "with": "concepts of Mathematics and Science Education"
     },
     {
-      "_why": "ROUND 1 p35 (2.3.1): 'delete the word Basic' (sub-topic, competence, expected standard); 'add the word to' in the competence.",
-      "pattern": "Basic Scientific Inquiry",
-      "with": "Scientific Inquiry"
+      "_why": "1.2.1 activity: the list of number systems lacked a comma.",
+      "pattern": "Egyptians Hindu-Arabic",
+      "with": "Egyptian, Hindu-Arabic"
     },
     {
-      "_why": "ROUND 1 p35 (2.3.1.1): 'delete the word basic'; 'add the word to so that it can read to the immediate'.",
-      "pattern": "Apply basic scientific inquiry skills the immediate environment",
-      "with": "Apply scientific inquiry skills to the immediate environment"
+      "_why": "1.2.1 activity: missing 'and'.",
+      "pattern": "sorting, matching ordering",
+      "with": "sorting, matching and ordering"
     },
     {
-      "_why": "ROUND 1 p35 (2.3.1 expected standard): 'delete the word basic'.",
-      "pattern": "^Basic scientific inquiry skills applied",
-      "with": "Scientific inquiry skills applied"
+      "_why": "1.3.1 activity: every activity is an -ing form.",
+      "pattern": "^• Distinguish living",
+      "with": "• Distinguishing living",
+      "flags": "m"
     },
     {
-      "_why": "ROUND 2 p26 (1.10.5 Teaching Shapes and Patterns): replace with these (the reviewer numbered list, set as bullets like every other activity; full stops dropped).",
-      "pattern": "^• Micro-teachings*\n• Planning lessons\n• Demonstrating lessons\n• Teaching peers[.,]?$",
-      "with": "• Exploring play-based and child-centred pedagogical approaches for teaching shapes and patterns\n• Designing and developing age-appropriate teaching and learning materials using locally available resources\n• Designing and demonstrating activities for teaching shapes and patterns through games, songs, rhymes, storytelling, movement and environmental exploration\n• Preparing and delivering inclusive lessons on shapes and patterns through microteaching and classroom simulations\n• Assessing children’s understanding of shapes and patterns, identifying misconceptions and devising appropriate intervention strategies"
+      "_why": "1.3.1 activity: stray capital.",
+      "pattern": "on Sorting living things",
+      "with": "on sorting living things"
     },
     {
-      "_why": "ROUND 2 p28 (1.12.1 Introduction to Statistics): replace this with these.",
-      "pattern": "^• Generating life applications of statistics[.,]?$",
-      "with": "• Discussing the concept and importance of statistics in everyday life and Early Childhood Education\n• Exploring real-life applications of statistics in areas such as health, education, business and the community\n• Conducting simple surveys, organising data and using findings to make informed decisions in real-life situations"
+      "_why": "1.4.2 activity: every activity is an -ing form.",
+      "pattern": "^• Use play-based activities to promote",
+      "with": "• Using play-based activities to promote",
+      "flags": "m"
     },
     {
-      "_why": "ROUND 2 p28 (1.12.2 Data Collection): replace this with these.",
-      "pattern": "^• Carrying out class surveys by observing records, counting activities[.,]?$",
-      "with": "• Exploring data collection methods and developing simple observation checklists, interview guides and questionnaires\n• Collecting simple data from the school and surrounding environment through observation, interviews and surveys\n• Recording, organising and comparing data collected using different methods in real-life situations"
+      "_why": "1.6.1 activity: one word.",
+      "pattern": "sand paper",
+      "with": "sandpaper"
+    },
+    {
+      "_why": "1.7.4 / 1.7.5 activities: compound.",
+      "pattern": "Role playing",
+      "with": "Role-playing",
+      "flags": "g"
+    },
+    {
+      "_why": "1.7.5 activity: no serial comma.",
+      "pattern": "boxes, tins, or plastic bottles",
+      "with": "boxes, tins or plastic bottles"
+    },
+    {
+      "_why": "Sub-topic title case like its siblings.",
+      "pattern": "Hard and soft Materials",
+      "with": "Hard and Soft Materials"
+    },
+    {
+      "_why": "Sub-topic title case like its siblings.",
+      "pattern": "Simple interest$",
+      "with": "Simple Interest"
+    },
+    {
+      "_why": "Sub-topic title case like its siblings.",
+      "pattern": "Introduction to shapes",
+      "with": "Introduction to Shapes"
+    },
+    {
+      "_why": "Sub-topic title case like its siblings.",
+      "pattern": "ECE Syllabus and teaching tools",
+      "with": "ECE Syllabus and Teaching Tools"
+    },
+    {
+      "_why": "Sub-topic title case like its siblings.",
+      "pattern": "Data collection and presentation",
+      "with": "Data Collection and Presentation"
+    },
+    {
+      "_why": "1.8.2 Rough and Smooth: the activity was copied from 1.8.1 (hard and soft).",
+      "pattern": "^• Using hard and soft materials in our everyday lives(?=\\n• Taking a nature walk)",
+      "with": "• Using rough and smooth materials in our everyday lives",
+      "flags": "m"
+    },
+    {
+      "_why": "1.9.1 competence/standard: compound adjective.",
+      "pattern": "real life objects",
+      "with": "real-life objects",
+      "flags": "g"
+    },
+    {
+      "_why": "1.9.1 standard: stray space.",
+      "pattern": "two- dimensional",
+      "with": "two-dimensional",
+      "flags": "g"
+    },
+    {
+      "_why": "1.9.1 activity: 'such as for shapes and hunts' garbled.",
+      "pattern": "sorting activities such as for shapes and hunts",
+      "with": "sorting activities such as shape sorting and shape hunts"
+    },
+    {
+      "_why": "1.9.2 competence: no serial comma.",
+      "pattern": "sides, corners, and other",
+      "with": "sides, corners and other"
+    },
+    {
+      "_why": "1.9.3 standard: one sentence split over two paragraphs, a capital in the middle.",
+      "pattern": "patterns in\\s+Early\\s+childhood\\s+learning",
+      "with": "patterns in early childhood learning"
+    },
+    {
+      "_why": "1.9.3 activity: 'Observing of'.",
+      "pattern": "Observing of environmental patterns",
+      "with": "Observing environmental patterns"
+    },
+    {
+      "_why": "1.10.1 activity: body systems in lower case.",
+      "pattern": "the Circulatory, Nervous, Lymphatic and Respiratory systems",
+      "with": "the circulatory, nervous, lymphatic and respiratory systems"
+    },
+    {
+      "_why": "2.1.1 activity: British verb spelling and compound.",
+      "pattern": "Practicing peer and micro teaching",
+      "with": "Practising peer and micro-teaching"
+    },
+    {
+      "_why": "2.1.1 activity: compound.",
+      "pattern": "record\\s+keeping tools",
+      "with": "record-keeping tools"
+    },
+    {
+      "_why": "2.2.1 activity: stray capital.",
+      "pattern": "Telling Time through",
+      "with": "Telling time through"
+    },
+    {
+      "_why": "2.2.2 competence: stray spaces.",
+      "pattern": "non\\s*-\\s*standard",
+      "with": "non-standard",
+      "flags": "g"
+    },
+    {
+      "_why": "2.2.2 activity: no serial comma.",
+      "pattern": "rulers, and other",
+      "with": "rulers and other"
+    },
+    {
+      "_why": "2.2.3 activity: compound adjective.",
+      "pattern": "age appropriate",
+      "with": "age-appropriate"
+    },
+    {
+      "_why": "2.2.4 activity: missing comma between m² and cm³; superscripts set as characters (an edited cell is one run).",
+      "pattern": "\\(mm, cm, m, km, ml, l, cm[\\s\\S]*?g and kg\\)",
+      "with": "(mm, cm, m, km, ml, l, cm², m², cm³, m³, g and kg)"
+    },
+    {
+      "_why": "2.2.4 activity: dash for a hyphen.",
+      "pattern": "non – standard",
+      "with": "non-standard"
+    },
+    {
+      "_why": "2.3.1 sub-topic: capital like 'Mathematics' elsewhere.",
+      "pattern": "Pre-mathematics",
+      "with": "Pre-Mathematics"
+    },
+    {
+      "_why": "2.4.1 competence: 'a classroom situations'.",
+      "pattern": "in a classroom situations",
+      "with": "in classroom situations"
+    },
+    {
+      "_why": "2.5.1 activity: plural.",
+      "pattern": "Identifying characteristic of",
+      "with": "Identifying characteristics of"
+    },
+    {
+      "_why": "2.6.1 activity: stray space.",
+      "pattern": "areas/ topics",
+      "with": "areas/topics"
+    },
+    {
+      "_why": "2.7.1 activity: no serial comma.",
+      "pattern": "observation, interviews, and surveys",
+      "with": "observation, interviews and surveys"
+    },
+    {
+      "_why": "2.7.1 activity: every activity is an -ing form.",
+      "pattern": "^• Organise data",
+      "with": "• Organising data",
+      "flags": "m"
+    },
+    {
+      "_why": "2.7.1 activity: missing comma.",
+      "pattern": "simple bar charts tally charts",
+      "with": "simple bar charts, tally charts"
+    },
+    {
+      "_why": "2.7.1 activity: plural.",
+      "pattern": "pictures, object and digital",
+      "with": "pictures, objects and digital"
+    },
+    {
+      "_why": "2.7.1 standard: ended without an adverb, unlike every other standard.",
+      "pattern": "^Data from various life contexts interpreted$",
+      "with": "Data from various life contexts interpreted correctly"
+    },
+    {
+      "_why": "1.5.1 (round 1 layout, kept): kinds of addition indented under their activity without bullets.",
+      "pattern": "\\n• Putting together\\n• Increase \\(counting on\\)\\n• Sum \\(Total\\)",
+      "with": "\n\tPutting together\n\tIncrease (counting on)\n\tSum (Total)"
+    },
+    {
+      "_why": "1.5.2 (round 1 layout, kept): kinds of subtraction indented without bullets.",
+      "pattern": "\\n• Taking away\\n• Reducing\\n• Difference\\n• Minus\\n• Reverse of addition",
+      "with": "\n\tTaking away\n\tReducing\n\tDifference\n\tMinus\n\tReverse of addition"
+    },
+    {
+      "_why": "1.5.3 (round 1 layout, kept): kinds of multiplication indented without bullets.",
+      "pattern": "\\n• Repeated addition\\n• Rectangular array\\n• Cross product",
+      "with": "\n\tRepeated addition\n\tRectangular array\n\tCross product"
+    },
+    {
+      "_why": "1.5.4 (round 1 layout, kept): kinds of division indented without bullets.",
+      "pattern": "\\n• Equal sharing\\n• Repeated subtraction\\n• Reverse of multiplication",
+      "with": "\n\tEqual sharing\n\tRepeated subtraction\n\tReverse of multiplication"
+    },
+    {
+      "_why": "Key Competences: plural.",
+      "pattern": "Make evidence-based decision(?!s)",
+      "with": "Make evidence-based decisions",
+      "flags": "m"
+    },
+    {
+      "_why": "Key Competences: body systems in lower case.",
+      "pattern": "the Human body systems",
+      "with": "the human body systems"
+    },
+    {
+      "_why": "Key Competences: plural.",
+      "pattern": "Make presentation(?!s)",
+      "with": "Make presentations",
+      "flags": "m"
+    },
+    {
+      "_why": "Key Competences: descriptors are verbs in the base form; plural.",
+      "pattern": "Solving puzzle in groups",
+      "with": "Solve puzzles in groups",
+      "flags": "m"
+    },
+    {
+      "_why": "Key Competences: interest is calculated, not solved (1.7.4 'Calculating simple interest').",
+      "pattern": "Solve simple interest",
+      "with": "Calculate simple interest",
+      "flags": "m"
+    },
+    {
+      "_why": "Key Competences: missing 'to'.",
+      "pattern": "according attributes",
+      "with": "according to attributes"
+    },
+    {
+      "_why": "Key Competences: descriptors are verbs in the base form.",
+      "pattern": "Using ICT tools to play",
+      "with": "Use ICT tools to play",
+      "flags": "m"
     }
   ],
-  "insertRow": [
-    {
-      "_why": "ROUND 1 p36: 'Add 2.5.2 Analysis of mathematics syllabus and textbooks', competence '2.5.2.1 Analyse the school textbooks', the activities and expected standard as the reviewer typed them ('School text books analysed approprietely' spelt right). (The competence is typed 2.3.1.1 in the manuscript; renumberMatrix makes it 2.5.1.1.)",
-      "startsWith": "2.3.1.1 Analyse School",
-      "after": true,
-      "cells": [
-        "",
-        "2.5.2 Analysis of Mathematics Syllabus and Textbooks",
-        "2.5.2.1 Analyse the school textbooks",
-        "• Exploring the qualities of a good textbook, including accuracy, relevance, age-appropriateness, inclusivity, organisation and curriculum alignment\n• Distinguishing between different types of resource books, including course books, prescribed textbooks, recommended textbooks and reference books\n• Evaluating textbooks and supplementary materials for their suitability in teaching Mathematics and Science at ECE level\n• Selecting appropriate resource books that support play-based, inquiry-based and competence-based learning\n• Demonstrating effective use of textbooks and other resource books in lesson planning, classroom instruction and assessment",
-        "School textbooks analysed appropriately"
-      ]
-    }
-  ],
-  "_tocGapWhy": "The contents ran three lines (2.4, 2.5, References) onto a page of its own; closed up.",
-  "tocGap": "3pt",
   "replaceBlocks": [
     {
-      "_why": "The weightings are dot-leader lines in the manuscript, half of them Word list items, so they set as a run of loose lines with a. and b. markers and the percentages in different places. Rebuilt as three two-column grids (overall, Year 1, Year 2) with the manuscript own wording, order and figures; only the first letters capitalised alike (2 tests -> 2 Tests, Final examination -> Final Examination). The last line is a marker for removeRange, which takes out the manuscript own copy. Year labels carry a colon: a bare \"Year 1\" line is taken for a level heading and dropped.",
+      "_why": "The weightings are dot-leader lines in the manuscript, half of them Word list items, so they set as loose lines with a stray a. marker and the percentages in different places. Rebuilt as three two-column grids (overall, Year 1, Year 2) with the CDC copy own wording, order and figures; only first letters capitalised alike. The last line is a marker for removeRange. Year labels carry a colon: a bare \"Year 1\" line is taken for a level heading and dropped.",
       "find": "ASSESSMENT CRITERIA AND WEIGHTINGS",
       "with": [
         {
@@ -143,7 +353,7 @@
               {
                 "marker": "",
                 "cells": [
-                  "Assignments",
+                  "Assignment",
                   "5%"
                 ]
               },
@@ -189,7 +399,7 @@
               {
                 "marker": "",
                 "cells": [
-                  "2 Assignments",
+                  "1 Assignment",
                   "5%"
                 ]
               },
@@ -232,14 +442,14 @@
               {
                 "marker": "",
                 "cells": [
-                  "2 Assignments",
+                  "1 Assignment",
                   "5%"
                 ]
               },
               {
                 "marker": "",
                 "cells": [
-                  "2 Tests",
+                  "1 Test",
                   "20%"
                 ]
               },
@@ -273,58 +483,127 @@
       "to": "TIME ALLOCATION"
     }
   ],
+  "subtext": [
+    {
+      "_why": "CDC copy p3 says 2025; every syllabus is 2026 (round 2 p3).",
+      "from": "Curriculum Development Centre 2025",
+      "to": "Curriculum Development Centre 2026"
+    },
+    {
+      "_why": "Vision: stray space; 'lifelong' as in the other syllabuses.",
+      "from": "life- long",
+      "to": "lifelong"
+    },
+    {
+      "_why": "Preface: typo.",
+      "from": "help leaners",
+      "to": "help learners"
+    },
+    {
+      "_why": "Introduction: British spelling; no serial comma (house wording).",
+      "from": "foundational skills, and instill love",
+      "to": "foundational skills and instil love"
+    },
+    {
+      "_why": "Introduction: the sentence had no subject for 'strive'.",
+      "from": "there is recognition of the immense potential within each student teacher and strive to create",
+      "to": "the immense potential within each student teacher is recognised and the course strives to create"
+    },
+    {
+      "_why": "Introduction: 'Scientific' is not a proper noun.",
+      "from": "with a Scientific mind",
+      "to": "with a scientific mind"
+    },
+    {
+      "_why": "Structure: British spelling.",
+      "from": "areas endeavor to provide",
+      "to": "areas endeavour to provide"
+    },
+    {
+      "_why": "Structure: idiom.",
+      "from": "should strive at building on",
+      "to": "should strive to build on"
+    },
+    {
+      "_why": "Acknowledgement: no serial comma (house wording).",
+      "from": "dedication, expertise, and contributions",
+      "to": "dedication, expertise and contributions"
+    },
+    {
+      "_why": "Acknowledgement: no serial comma.",
+      "from": "commitment, hard work, and coordination",
+      "to": "commitment, hard work and coordination"
+    },
+    {
+      "_why": "Acknowledgement: no serial comma.",
+      "from": "practical, innovative, and responsive",
+      "to": "practical, innovative and responsive"
+    },
+    {
+      "_why": "Teaching Methodology: no serial comma.",
+      "from": "collaboration, and practical application of knowledge, skills, and values",
+      "to": "collaboration and practical application of knowledge, skills and values"
+    },
+    {
+      "_why": "References: title case of the book title.",
+      "from": "Biology: The living Science",
+      "to": "Biology: The Living Science"
+    },
+    {
+      "_why": "References: title case of the book title.",
+      "from": "Pedagogical Content knowledge (PCK)",
+      "to": "Pedagogical Content Knowledge (PCK)"
+    }
+  ],
+  "editAll": [
+    {
+      "_why": "Heading typo (also in the contents).",
+      "find": "SYLLABU,S",
+      "with": "SYLLABUS"
+    }
+  ],
   "keepRowWhole": [
     {
-      "_why": "Split at the page foot, row 1.2.2 (Number Concept Development) left one line behind and carried the rest overleaf. Kept whole.",
-      "startsWith": "1.2.2 Number"
+      "_why": "Split at the page foot, 1.4.3 Pollution left one line of each cell behind.",
+      "startsWith": "1.4.3.1"
     },
     {
-      "_why": "Split at the page foot, row 1.4.2 (Water) left one line of each cell behind. Kept whole.",
-      "startsWith": "1.4.2.1"
+      "_why": "Split at the page foot, 1.5.2 Subtraction broke inside its list of the kinds of subtraction. Kept whole.",
+      "startsWith": "1.5.2.1"
     },
     {
-      "_why": "Split at the page foot, row 1.6.2 (Separating Mixtures) carried its last bullets overleaf. Kept whole.",
-      "startsWith": "1.6.2.1"
+      "_why": "Split at the page foot, 1.5.4 Division broke inside its list of the kinds of division. Kept whole.",
+      "startsWith": "1.5.4.1"
     },
     {
-      "_why": "Split at the page foot, row 1.7.3 (Discount) carried two lines overleaf. Kept whole.",
+      "_why": "Split at the page foot, 1.7.4 Simple Interest left one line behind.",
+      "startsWith": "1.7.4.1"
+    },
+    {
+      "_why": "Split at the page foot, 1.8.3 Floating and Sinking carried its last activities overleaf.",
+      "startsWith": "1.8.3.1"
+    },
+    {
+      "_why": "Split at the page foot, 1.7.3 Discount carried its last activity overleaf.",
       "startsWith": "1.7.3.1"
     },
     {
-      "_why": "Split at the page foot, row 1.11.4 (Area and Volume) carried the end of its activities overleaf. Kept whole.",
-      "startsWith": "1.11.4.1"
+      "_why": "Split at the page foot, 1.8.2 Rough and Smooth Materials carried its last activity overleaf.",
+      "startsWith": "1.8.2.1"
     },
     {
-      "_why": "ROUND 1 (wider Year 1 activities column): split at the page foot, row 1.11.2 (Length and Distance) left half its competence and one activity behind. Kept whole.",
-      "startsWith": "1.11.2.1"
+      "_why": "Split at the page foot, 1.9.3 Pattern Concepts left one activity behind.",
+      "startsWith": "1.9.3.1"
     },
     {
-      "_why": "ROUND 1: the replaced 1.12.6 activities carried two lines overleaf. Kept whole.",
-      "startsWith": "1.12.6.1"
-    },
-    {
-      "_why": "ROUND 1: the new 2.5.2 row left its last three activities on a page of their own. Kept whole.",
-      "startsWith": "2.5.2.1"
-    },
-    {
-      "_why": "ROUND 1: row 1.7.5 Savings carried its last two activities overleaf. Kept whole.",
-      "startsWith": "1.7.5.1"
+      "_why": "Split at the page foot, 2.2.3 Weight and Mass carried its last activity overleaf.",
+      "startsWith": "2.2.3.1"
     }
   ],
+  "splitRow": [],
   "tableWidths": [
     {
-      "_why": "Row 2.1.1 (Pedagogical Content Knowledge) is nearly a page tall: split, it carried two lines overleaf; kept whole, it left an empty page after YEAR TWO. The Year 2 matrix gives its activities column more room so the row fits on one page.",
-      "startsWith": "2.1.1.1",
-      "widths": [
-        40,
-        40,
-        40,
-        62,
-        45
-      ]
-    },
-    {
-      "_why": "ROUND 1: the reviewer's longer activity lists (1.7.2 Profit and Loss runs to thirteen) ran a row over most of three pages in the narrow activities column; the Year 1 matrix takes the Year 2 widths, so the two matrices match.",
+      "_why": "As in rounds 1-2: the activities column gets more room in both matrices so the long activity lists do not run a row over pages; the two matrices match.",
       "startsWith": "1.1.1.1",
       "widths": [
         40,
@@ -333,30 +612,17 @@
         62,
         45
       ]
-    }
-  ],
-  "splitRow": [
-    {
-      "_why": "ROUND 1 (wider Year 1 activities column): row 1.5.2 Subtraction ran one activity (two lines) overleaf; kept whole, it left the Addition page half empty. Cut before the regrouping activity instead.",
-      "startsWith": "1.5.2.1",
-      "at": "Demonstrating how to subtract by regrouping"
     },
     {
-      "_why": "ROUND 1: kept whole, row 1.5.4 Division left page 9 a third empty; split freely it ran one activity overleaf. Cut before its last two activities.",
-      "startsWith": "1.5.4.1",
-      "at": "Demonstrating division using strategies"
-    },
-    {
-      "_why": "ROUND 1: the replaced 1.7.2 Profit and Loss list (thirteen activities) is taller than a page; cut before Maintaining simple business records so it fills page 11 and the rest heads page 12.",
-      "startsWith": "1.7.2.1",
-      "at": "Maintaining simple business records"
-    }
-  ],
-  "subtext": [
-    {
-      "_why": "ROUND 2 p3: © Curriculum Development Centre 2025. -> change to 2026.",
-      "from": "Curriculum Development Centre 2025",
-      "to": "Curriculum Development Centre 2026"
+      "_why": "Year 2 matrix, same widths as Year 1.",
+      "startsWith": "2.1.1.1",
+      "widths": [
+        40,
+        40,
+        40,
+        62,
+        45
+      ]
     }
   ]
 }
