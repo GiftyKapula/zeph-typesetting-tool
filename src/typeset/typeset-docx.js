@@ -42,6 +42,12 @@ const zwspBlanks = (t) => t.replace(/_+/g, (run) => {
   return run.length <= SAFE_ATOMIC_MAX ? run : Array.from(run).join("\u200B");
 });
 
+// A cross-reference is one unit: "Table 4", "Fig. 12", "Exercise 3" take a no-break
+// space, or a line ending on "Table" starts the next with "4." and reads as a
+// numbered item (Commerce Form 2 LB, Learning Activity 23). Applied only here, as
+// the text is written out, so every JS-side pattern still sees an ordinary space.
+const glueRefs = (t) => t.replace(/\b(Table|Tables|Fig\.|Figure|Figures|Exercise|Activity|Topic|Sub-topic|Unit|Chapter|Question|page)[ \t]+(?=\d)/g, "$1 ");
+
 // segments [{t,b,it,c}] -> Typst array of dicts. A math segment carries Typst
 // math source (m: true) rendered via eval(mode: "math"); display: true is a
 // block equation.
@@ -49,7 +55,7 @@ const segArr = (segs) => arr(segs, (s) =>
   s.fr ? `(fr: true)`
   : s.brk ? `(brk: true)`
   : s.m ? `(m: true, display: ${s.display ? "true" : "false"}, t: ${S(s.t)})`
-      : `(t: ${S(zwspBlanks(s.t))}, b: ${s.b ? "true" : "false"}, it: ${s.it ? "true" : "false"}, c: ${s.c ? S(s.c) : "none"}${s.u ? ", u: true" : ""}${s.hw ? ", hw: true" : ""}${s.mono ? ", mono: true" : ""})`);
+      : `(t: ${S(zwspBlanks(glueRefs(s.t)))}, b: ${s.b ? "true" : "false"}, it: ${s.it ? "true" : "false"}, c: ${s.c ? S(s.c) : "none"}${s.u ? ", u: true" : ""}${s.hw ? ", hw: true" : ""}${s.mono ? ", mono: true" : ""})`);
 
 const strArr = (a) => arr(a, S);
 // A box title/heading is USUALLY plain text (-> a Typst string literal via S()).
