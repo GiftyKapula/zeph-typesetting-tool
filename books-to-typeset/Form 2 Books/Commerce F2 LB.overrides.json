@@ -250,18 +250,19 @@
       ]
     }
   ],
-  "//pageBreaks": "House page-break standard: no exercise split for one or two questions, no front-matter or glossary page carrying two or three lines. The Foreword and Preface each run a few lines past a page: their last paragraph goes over with the signatory rather than leaving the signature alone.",
+  "//pageBreaks": "House page-break standard: no exercise split for one or two questions, no front-matter or glossary page carrying two or three lines. The Foreword, Preface and Acknowledgement each run a few lines past a page: their last paragraph goes over with the signatory rather than leaving the signature alone.",
   "keepExercisesWhole": "185mm",
   "fmSpacing": "1.2em",
   "sigGap": "6mm",
   "backmatterSpacing": {
-    "leading": "0.6em",
-    "spacing": "0.7em"
+    "leading": "0.5em",
+    "spacing": "0.45em"
   },
   "pageBreakBefore": [
     "The Ministry of Education appreciates all those who have contributed",
     "By using this book, you will acquire the knowledge",
-    "adopts a competency-based approach"
+    "adopts a competency-based approach",
+    "Finally, we thank everyone who contributed in one way or another"
   ],
   "//edit": "House wording (HOUSE-STYLE §3): no serial comma in a list (a comma closing a clause stays), and the curriculum is the Competency-Based Curriculum.",
   "edit": [
