@@ -6043,7 +6043,10 @@ function splitMarksToFr(segs) {
     while ((m = MARK_BRACKET_G.exec(s.t))) {
       const before = s.t.slice(last, m.index);
       if (before) pieces.push({ mark: false, seg: { ...s, t: before } });
-      pieces.push({ mark: true, seg: { ...s, t: m[0].replace(/^[ \t]+/, "") } });
+      // The bracket is one unit: its inner space is a no-break space, or a sub-part
+      // whose words fill the line wraps "[1" and "mark]" onto two lines (Commerce
+      // Form 2 LB, round 1, Topic 2.1 assessment Q15 (ii)).
+      pieces.push({ mark: true, seg: { ...s, t: m[0].replace(/^[ \t]+/, "").replace(/\s+/g, " ") } });
       last = m.index + m[0].length;
     }
     const rest = s.t.slice(last);
