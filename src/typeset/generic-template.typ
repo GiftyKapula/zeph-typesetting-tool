@@ -1735,7 +1735,9 @@
     // again. That block is also what applied outline()'s own `indent`, so the per-level
     // step is applied here instead, at the same 1.2em.
     let line = upper(it.inner())
-    if it.level > 1 { pad(left: 1.2em * (it.level - 1), line) } else { line }
+    // tocSubSize sets the sub-level entries a step smaller where a long sub-topic title
+    // would otherwise leave only ". . ." for its leader, or wrap.
+    if it.level > 1 { pad(left: 1.2em * (it.level - 1), text(size: T.at("tocSubSize", default: 1em), line)) } else { line }
   }
   let tgap = T.at("tocGap", default: 10pt)
   show outline.entry: it => { v(egap, weak: true); tocline(it) }

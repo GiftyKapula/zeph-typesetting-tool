@@ -1092,6 +1092,10 @@
     {
       "find": "the principles of the CBC.",
       "with": "the principles of the CBC. We also thank Ms Njira Mtonga, the editor, for her careful editing of the manuscript."
+    },
+    {
+      "find": "an officer from the CCPC or the local council",
+      "with": "an officer from the Zambia Weights and Measures Agency (ZWMA) or the CCPC"
     }
   ],
   "//asHead": "Table captions: 18 of the book's 20 are set as headings; these two arrived as ordinary bold paragraphs and printed a size smaller. Brought over to the majority.",
@@ -4166,5 +4170,7 @@
       "head": "Inclusion of Consumers with Disabilities"
     }
   ],
-  "//round1": "Proofreading round 1 (co-author Francis Siakumena, returned 17 Dec 2026: 145 comments on the PDF + replacement documents LB-01..LB-10). Text changes from LB-02..LB-07 are format-keeping edits; the six End-of-Topic Assessments are rebuilt from LB-08; acronyms, competences, glossary and references replaced from LB-01/LB-09; figures renumbered in one sequence from LB-10, with its two revised pictures."
+  "//round1": "Proofreading round 1 (co-author Francis Siakumena, returned 17 Dec 2026: 145 comments on the PDF + replacement documents LB-01..LB-10). Text changes from LB-02..LB-07 are format-keeping edits; the six End-of-Topic Assessments are rebuilt from LB-08; acronyms, competences, glossary and references replaced from LB-01/LB-09; figures renumbered in one sequence from LB-10, with its two revised pictures.",
+  "//tocSubSize": "Verification report 17 Dec (Siakumena) item 2: sub-topic contents entries one step smaller so 2.5.1 and 2.6.1 keep a full dot leader and 2.2.1 fits one line.",
+  "tocSubSize": "11pt"
 }

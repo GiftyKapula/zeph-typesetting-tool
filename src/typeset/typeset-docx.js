@@ -8926,6 +8926,9 @@ function normaliseQuestionMarkBold(blocks) {
   // …and the gap above each topic's contents entry (default 10pt), so a contents page
   // that runs a line or two onto a second page can be drawn back onto one.
   if (ov.tocGap) themeOverrides.tocGap = ov.tocGap;
+  // …and the text size of the sub-level entries (e.g. "10.5pt"), so a long sub-topic title
+  // still leaves a real dot leader and does not wrap (Commerce Form 2 LB).
+  if (ov.tocSubSize) themeOverrides.tocSubSize = ov.tocSubSize;
   // …and the contents page's own title, where a reviewer asks for other wording
   // (CDC: "Table of Content", Geography Form 4 Teacher's Guide).
   if (ov.tocTitle) themeOverrides.toctitle = ov.tocTitle;
