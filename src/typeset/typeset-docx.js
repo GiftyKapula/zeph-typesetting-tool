@@ -81,7 +81,7 @@ const partsArr = (parts) => arr(parts, (p) =>
   p.kind === "colsum" ? `(kind: "colsum", rows: ${strArr(p.rows || [])}, answer: ${strArr(p.answerRows || [])}, marker: ${S(p.marker || "")})`
   : p.kind === "table" ? `(kind: "table", r: ${rowArr(p.rows)}, marker: ${S(p.marker || "")}${p.sheet ? ", sheet: true" : ""}${p.header ? ", hdr: true" : ""})`
   : p.kind === "image" ? `(kind: "image", images: ${imgArr(p.images)}, marker: ${S(p.marker || "")})`
-  : p.kind === "lead" ? `(kind: "lead", q: ${S(p.q)}, qseg: ${segArr(p.qseg || [])}, indent: ${p.indent ? "true" : "false"}${p.align ? `, align: ${S(p.align)}` : ""}${p.whole ? ", whole: true" : ""}${p.keepNext ? ", keep: true" : ""})`
+  : p.kind === "lead" ? `(kind: "lead", q: ${S(p.q)}, qseg: ${segArr(p.qseg || [])}, indent: ${p.indent ? "true" : "false"}${p.align ? `, align: ${S(p.align)}` : ""}${p.whole ? ", whole: true" : ""}${p.keepNext ? ", keep: true" : ""}${p.small ? ", small: true" : ""})`
   // a run of space-separated columns inside an exercise (e.g. a place-value chart:
   // "352 ___ ___ ___") that columnizeLists turned into a grid — emit it as a colgrid
   // part so qaparts renders the aligned columns instead of dropping to an empty q.
@@ -5703,6 +5703,103 @@ function convertTableActivities(blocks) {
   walk(blocks);
 }
 
+// A Teacher's Guide activity, once convertTableActivities() has made it a box, reads:
+// mode label, guidance, then numbered questions with their responses. A reviewer may
+// ask for that box to be signposted and some of its guidance rewritten (Commerce
+// Form 2 TG, round 1):
+//   activityQuestionsLead: "Guiding questions (oral) – ask after the task:" — a bold
+//     line set in front of the first numbered question of every activity, so a teacher
+//     does not look for those questions in the Learner's Book;
+//   activityNotesHead: "Teacher's Background Notes" — a heading over the paragraph
+//     of notes that follows every activity box;
+//   activityGuide: [{ title, retitle?, mode?, guidance?: ["**Label:** text", …] }] — for
+//     the activity whose title starts with `title` (first match not already used, in
+//     book order): a new title, a new mode label, and/or new guidance replacing
+//     everything between the mode label and the first numbered question.
+function applyActivityGuide(blocks, ov) {
+  const lead = ov.activityQuestionsLead, notes = ov.activityNotesHead, guide = ov.activityGuide || [];
+  if (!lead && !notes && !guide.length && !ov.exerciseLeads) return;
+  const txt = (p) => (p && Array.isArray(p.segs) ? p.segs.map((s) => s.t || "").join("") : "");
+  const isQ1 = (p) => p && p.t === "para" && /^\s*1\.\s+\S/.test(txt(p));
+  const isMode = (p) => p && p.t === "para" && /^\s*\([^)]{3,40}\)\s*$/.test(txt(p));
+  const used = new Set();
+  let nLead = 0, nNotes = 0, nGuide = 0;
+  for (let i = 0; i < blocks.length; i++) {
+    const b = blocks[i];
+    if (!b || b.t !== "activity" || !Array.isArray(b.body)) continue;
+    const gi = guide.findIndex((g, k) => !used.has(k) && b.title && b.title.startsWith(g.title));
+    if (gi >= 0) {
+      used.add(gi);
+      const g = guide[gi];
+      if (g.retitle) b.title = g.retitle;
+      const mi = b.body.findIndex(isMode);
+      if (g.mode) {
+        const seg = mi >= 0 ? b.body[mi].segs[0] : { b: true, it: false, c: null };
+        const modePara = { t: "para", segs: [{ ...seg, t: g.mode }] };
+        if (mi >= 0) b.body[mi] = modePara; else b.body.unshift(modePara);
+      }
+      if (g.guidance) {
+        const from = b.body.findIndex(isMode) + 1;
+        let to = b.body.findIndex(isQ1);
+        if (to < 0) to = b.body.length;
+        b.body.splice(from, to - from, ...g.guidance.map((s) => ({ t: "para", segs: mkSegs(s) })));
+      }
+      nGuide++;
+    }
+    if (lead) {
+      const q = b.body.findIndex(isQ1);
+      if (q >= 0 && txt(b.body[q - 1]) !== lead) {
+        b.body.splice(q, 0, { t: "para", segs: [{ t: lead, b: true, it: false, c: null }] });
+        nLead++;
+      }
+    }
+    if (notes) {
+      const nx = blocks[i + 1];
+      if (nx && nx.t === "para" && !/^\s*❖/.test(txt(nx))) {
+        blocks.splice(i + 1, 0, { t: "head", text: notes, noPromote: true });
+        nNotes++;
+      }
+    }
+    // `ref`: the activity's "❖ (Refer to the Learner's Book, …)" line — replaced where the
+    // notes after the activity already end in one, added after those notes where not.
+    const g = gi >= 0 ? guide[gi] : null;
+    if (g && g.ref) {
+      const line = { t: "para", segs: [{ t: "❖ " + g.ref, b: true, it: false, c: null }] };
+      let j = i + 1, at = -1, lastNote = i;
+      while (j < blocks.length && j < i + 8) {
+        const x = blocks[j];
+        if (!x || x.t === "activity" || x.t === "exercise") break;
+        if (x.t === "head" && x.text !== notes) break;
+        if (x.t === "para" && /^\s*❖/.test(txt(x))) { at = j; break; }
+        if (x.t === "para") lastNote = j;
+        j++;
+      }
+      if (at >= 0) blocks[at] = line; else blocks.splice(lastNote + 1, 0, line);
+    }
+  }
+  // exerciseLeads: { "EXERCISE 3#2": "…" } — the lead-in (differentiation note) of the
+  // 2nd "EXERCISE 3" in the book, for a reviewer who wants each exercise's note to speak
+  // to its own questions instead of a few stock sentences (Commerce Form 2 TG, round 1).
+  const leads = ov.exerciseLeads || {};
+  if (Object.keys(leads).length) {
+    const seen = {}, hit = new Set();
+    for (const b of blocks) {
+      if (!b || b.t !== "exercise" || !Array.isArray(b.parts)) continue;
+      const key = `${b.heading}#${(seen[b.heading] = (seen[b.heading] || 0) + 1)}`;
+      if (leads[key] == null) continue;
+      const lp = b.parts.find((p) => p.kind === "lead");
+      const it = lp && lp.qseg && lp.qseg[0] ? !!lp.qseg[0].it : true;
+      const np = { kind: "lead", q: leads[key], qseg: [{ t: leads[key], b: false, it, c: null }], indent: false };
+      if (lp) Object.assign(lp, np); else b.parts.unshift(np);
+      hit.add(key);
+    }
+    for (const k of Object.keys(leads)) if (!hit.has(k)) console.warn("!  exerciseLeads not matched:", k);
+    console.log(`   exercise leads: ${hit.size} rewritten`);
+  }
+  guide.forEach((g, k) => { if (!used.has(k)) console.warn("!  activityGuide not matched:", g.title); });
+  console.log(`   activity guide: ${nGuide} rewritten, ${nLead} question lead(s), ${nNotes} notes head(s)`);
+}
+
 function ensureOrIndividually(blocks, keep = []) {
   const walk = (arr) => {
     if (!Array.isArray(arr)) return;
@@ -5744,7 +5841,9 @@ function ensureOrIndividually(blocks, keep = []) {
                 // sentence/segment, so skip the whole segment once it already contains
                 // the word anywhere, rather than checking only right after each trigger.
                 if (!/\bindividually\b/i.test(s.t) && !keep.some((k) => s.t.includes(k))) {
-                  s.t = s.t.replace(/\b(in\s+(?:small\s+)?groups|in\s+pairs|working\s+in\s+groups|work\s+in\s+groups|in\s+group)\b(?!\s*,?\s*or\s+individually)/gi, "$1 or individually");
+                  // A stated group size stays with its groups: "in groups of five or
+                  // individually", not "in groups or individually of five" (Commerce Form 2).
+                  s.t = s.t.replace(/\b((?:in\s+(?:small\s+)?groups|working\s+in\s+groups|work\s+in\s+groups|in\s+group)(?:\s+of\s+(?:\d+(?:\s*[–-]\s*\d+)?|two|three|four|five|six|seven|eight|nine|ten)(?:\s+(?:or|to)\s+(?:\d+|three|four|five|six|seven|eight|nine|ten))?(?:\s+learners)?)?|in\s+pairs)\b(?!\s*,?\s*or\s+individually)/gi, "$1 or individually");
                 }
                 // A word in the next run needs the space; punctuation does not. The
                 // Agricultural Science Form 5 TG types "Pupils will work in groups" with
@@ -8242,6 +8341,7 @@ function normaliseQuestionMarkBold(blocks) {
   applySplitBoxTitle(blocks, ov.splitBoxTitle);
   // House style: a heading that is only a box label ends without punctuation…
   stripBoxLabelPunct(blocks);
+  applyActivityGuide(blocks, ov);
   // …and every structural box label reads in one case across the book.
   uniformBoxLabelCase(blocks);
   // …no heading capitalises a function word in the middle of itself, asked for or not…
