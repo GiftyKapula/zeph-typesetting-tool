@@ -4058,6 +4058,9 @@
       // text (the 22pt marker gutter) instead of hugging the box's left edge.
       tblmark(it.q)
       let leadbody = richflow(it.at("qseg", default: ()), it.q)
+      // `small`: a note set a step down under its answer, such as a Teacher's Guide
+      // "✓ Marking guide: …" line (Commerce Form 2 TG, round 1).
+      if it.at("small", default: false) { leadbody = text(size: 0.88em)[#leadbody] }
       let al = it.at("align", default: none)
       let leadrow = if it.at("indent", default: false) {
         grid(columns: (22pt, 1fr), column-gutter: 6pt, align: (left + top, left + top),
