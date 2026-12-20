@@ -7984,5 +7984,33 @@
     "Tax awareness campaign: In groups, learn",
     "E-commerce plan: In groups, learners pla",
     "Consumer awareness campaign: In groups, "
-  ]
+  ],
+  "dummyOverrides": {
+    "replaceSection": [
+      {
+        "heading": "REFERENCES",
+        "items": [
+          "Bank of Zambia (2025) *Financial education resources*. Lusaka: Bank of Zambia.",
+          "Curriculum Development Centre (2023) *Commerce and Principles of Accounts syllabus: Forms 1–4*. Lusaka: Ministry of Education.",
+          "Government of the Republic of Zambia (1996) *The National Pension Scheme Act, No. 40 of 1996*. Lusaka: Government Printer.",
+          "Government of the Republic of Zambia (2006) *The Citizens Economic Empowerment Act, No. 9 of 2006*. Lusaka: Government Printer.",
+          "Government of the Republic of Zambia (2010) *The Competition and Consumer Protection Act, No. 24 of 2010*. Lusaka: Government Printer.",
+          "Government of the Republic of Zambia (2012) *The Anti-Corruption Act, No. 3 of 2012*. Lusaka: Government Printer.",
+          "Government of the Republic of Zambia (2017) *The Compulsory Standards Act, No. 3 of 2017*. Lusaka: Government Printer.",
+          "Government of the Republic of Zambia (2018) *The National Health Insurance Act, No. 2 of 2018*. Lusaka: Government Printer.",
+          "Government of the Republic of Zambia (2021) *The Data Protection Act, No. 3 of 2021*. Lusaka: Government Printer.",
+          "Government of the Republic of Zambia (2021) *The Electronic Communications and Transactions Act, No. 4 of 2021*. Lusaka: Government Printer.",
+          "Government of the Republic of Zambia (2025) *The Cyber Crimes Act, No. 4 of 2025*. Lusaka: Government Printer.",
+          "Government of the Republic of Zambia (2025) *The Cyber Security Act, No. 3 of 2025*. Lusaka: Government Printer.",
+          "Kotler, P. and Armstrong, G. (2018) *Principles of marketing*. 17th edn. Harlow: Pearson Education.",
+          "Ministry of Education (2023) *Zambia education curriculum framework*. Lusaka: Curriculum Development Centre.",
+          "Stimpson, P. and Farquharson, A. (2014) *Cambridge IGCSE and O Level business studies*. 4th edn. Cambridge: Cambridge University Press.",
+          "Trigwell-Jones, M. (2016) *Cambridge O Level commerce coursebook*. Cambridge: Cambridge University Press.",
+          "Whitcomb, A. (2016) *Cambridge O Level commerce*. London: Hodder Education.",
+          "Whitehead, G. (1992) *Commerce made simple*. Oxford: Butterworth-Heinemann.",
+          "Zambia Revenue Authority (2025) *Taxpayer guides*. Lusaka: Zambia Revenue Authority."
+        ]
+      }
+    ]
+  }
 }
