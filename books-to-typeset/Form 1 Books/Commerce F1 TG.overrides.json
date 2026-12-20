@@ -1,0 +1,320 @@
+{
+  "authors": [
+    "Francis Siakumena",
+    "Mirriam Mhone-Muzona"
+  ],
+  "//exercise9": "Topic 1.3, Exercise 9 (wholesale trade). The answer to question 2 is an inventory table, and in the manuscript the table, the balance line under it and question 3 follow the exercise as separate paragraphs. The box ends at the first table after its text (the house rule for every book), so the table, the balance and question 3 printed outside the grey box. The exercise is rebuilt here from the imported block tree with all three inside it, then the loose copies are removed.",
+  "replaceBlocks": [
+    {
+      "find": "Balance on 9 May = 450 exercise books.",
+      "with": [
+        {
+          "raw": {
+            "t": "exercise",
+            "heading": "EXERCISE 9",
+            "parts": [
+              {
+                "kind": "q",
+                "q": "Explain the purpose of an inventory list and the meaning of a reorder level. Possible Answer: An inventory list records goods received, sold and the balance so that the wholesaler can track stock and avoid overstocking or understocking. A reorder level is the stock level at which new goods should be ordered to avoid running out.",
+                "qseg": [
+                  {
+                    "t": "Explain the purpose of an inventory list and the meaning of a reorder level.\n",
+                    "b": false,
+                    "it": false,
+                    "c": null
+                  },
+                  {
+                    "t": "Possible Answer:",
+                    "b": true,
+                    "it": false,
+                    "c": null
+                  },
+                  {
+                    "t": " ",
+                    "b": false,
+                    "it": false,
+                    "c": null
+                  },
+                  {
+                    "t": "An inventory list records goods received, sold and the balance so that the wholesaler can track stock and avoid overstocking or understocking. A reorder level is the stock level at which new goods should be ordered to avoid running out.",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "a": "",
+                "marker": "1.",
+                "depth": 0
+              },
+              {
+                "kind": "q",
+                "q": "On 1 May, Chisomo Book Distributors had 500 exercise books. On 3 May, it received 1,000 more, on 6 May it sold 400 to Tiyende Bookshop and on 9 May it sold 650 to Mwaiseni Traders. Prepare an inventory list and find the balance on 9 May. Possible Answer:",
+                "qseg": [
+                  {
+                    "t": "On 1 May, Chisomo Book Distributors had 500 exercise books. On 3 May, it received 1,000 more, on 6 May it sold 400 to Tiyende Bookshop and on 9 May it sold 650 to Mwaiseni Traders. Prepare an inventory list and find the balance on 9 May.\n",
+                    "b": false,
+                    "it": false,
+                    "c": null
+                  },
+                  {
+                    "t": "Possible Answer:",
+                    "b": true,
+                    "it": false,
+                    "c": null
+                  }
+                ],
+                "a": "",
+                "marker": "2.",
+                "depth": 0
+              },
+              {
+                "kind": "table",
+                "header": true,
+                "rows": [
+                  [
+                    {
+                      "text": "Date",
+                      "imgs": [],
+                      "segs": [
+                        {
+                          "t": "Date",
+                          "b": true,
+                          "it": false,
+                          "c": null
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Details",
+                      "imgs": [],
+                      "segs": [
+                        {
+                          "t": "Details",
+                          "b": true,
+                          "it": false,
+                          "c": null
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Received",
+                      "imgs": [],
+                      "segs": [
+                        {
+                          "t": "Received",
+                          "b": true,
+                          "it": false,
+                          "c": null
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Sold",
+                      "imgs": [],
+                      "segs": [
+                        {
+                          "t": "Sold",
+                          "b": true,
+                          "it": false,
+                          "c": null
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Balance",
+                      "imgs": [],
+                      "segs": [
+                        {
+                          "t": "Balance",
+                          "b": true,
+                          "it": false,
+                          "c": null
+                        }
+                      ]
+                    }
+                  ],
+                  [
+                    {
+                      "text": "1 May",
+                      "imgs": [],
+                      "segs": null
+                    },
+                    {
+                      "text": "Opening stock",
+                      "imgs": [],
+                      "segs": null
+                    },
+                    {
+                      "text": "",
+                      "imgs": [],
+                      "segs": null
+                    },
+                    {
+                      "text": "",
+                      "imgs": [],
+                      "segs": null
+                    },
+                    {
+                      "text": "500",
+                      "imgs": [],
+                      "segs": null
+                    }
+                  ],
+                  [
+                    {
+                      "text": "3 May",
+                      "imgs": [],
+                      "segs": null
+                    },
+                    {
+                      "text": "Received stock",
+                      "imgs": [],
+                      "segs": null
+                    },
+                    {
+                      "text": "1,000",
+                      "imgs": [],
+                      "segs": null
+                    },
+                    {
+                      "text": "",
+                      "imgs": [],
+                      "segs": null
+                    },
+                    {
+                      "text": "1,500",
+                      "imgs": [],
+                      "segs": null
+                    }
+                  ],
+                  [
+                    {
+                      "text": "6 May",
+                      "imgs": [],
+                      "segs": null
+                    },
+                    {
+                      "text": "Sold to Tiyende Bookshop",
+                      "imgs": [],
+                      "segs": null
+                    },
+                    {
+                      "text": "",
+                      "imgs": [],
+                      "segs": null
+                    },
+                    {
+                      "text": "400",
+                      "imgs": [],
+                      "segs": null
+                    },
+                    {
+                      "text": "1,100",
+                      "imgs": [],
+                      "segs": null
+                    }
+                  ],
+                  [
+                    {
+                      "text": "9 May",
+                      "imgs": [],
+                      "segs": null
+                    },
+                    {
+                      "text": "Sold to Mwaiseni Traders",
+                      "imgs": [],
+                      "segs": null
+                    },
+                    {
+                      "text": "",
+                      "imgs": [],
+                      "segs": null
+                    },
+                    {
+                      "text": "650",
+                      "imgs": [],
+                      "segs": null
+                    },
+                    {
+                      "text": "450",
+                      "imgs": [],
+                      "segs": null
+                    }
+                  ]
+                ]
+              },
+              {
+                "kind": "lead",
+                "q": "Balance on 9 May = 450 exercise books.",
+                "qseg": [
+                  {
+                    "t": "Balance on 9 May = 450 exercise books.",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  }
+                ],
+                "indent": true
+              },
+              {
+                "kind": "q",
+                "q": "Lumbo General Dealers owes your wholesale business K850.00, and the payment is two weeks late. Write a short, polite reminder and explain why respect and patience are important when requesting payment.\nPossible Answer: Sample reminder: “Dear Sir or Madam, our records show that K850.00 for goods supplied on 2 March is now two weeks overdue. We kindly request payment at your earliest convenience. If there is any difficulty, please contact us so that we can agree on a payment date. Thank you for your continued business.” Respect and patience help keep a good business relationship and encourage the retailer to keep trading with the business, whereas harsh demands damage trust.\n(Other relevant and well-reasoned responses should be accepted.)",
+                "qseg": [
+                  {
+                    "t": "Lumbo General Dealers owes your wholesale business K850.00, and the payment is two weeks late. Write a short, polite reminder and explain why respect and patience are important when requesting payment.\n",
+                    "b": false,
+                    "it": false,
+                    "c": null
+                  },
+                  {
+                    "t": "Possible Answer:",
+                    "b": true,
+                    "it": false,
+                    "c": null
+                  },
+                  {
+                    "t": " ",
+                    "b": false,
+                    "it": false,
+                    "c": null
+                  },
+                  {
+                    "t": "Sample reminder: “Dear Sir or Madam, our records show that K850.00 for goods supplied on 2 March is now two weeks overdue. We kindly request payment at your earliest convenience. If there is any difficulty, please contact us so that we can agree on a payment date. Thank you for your continued business.” Respect and patience help keep a good business relationship and encourage the retailer to keep trading with the business, whereas harsh demands damage trust.",
+                    "b": false,
+                    "it": true,
+                    "c": null
+                  },
+                  {
+                    "t": "\n(Other relevant and well-reasoned responses should be accepted.)",
+                    "b": false,
+                    "it": false,
+                    "c": null
+                  }
+                ],
+                "a": "",
+                "marker": "3.",
+                "depth": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "removeRange": [
+    {
+      "after": "pages 89–91, for more details on running a wholesale business",
+      "from": "EXERCISE 9",
+      "to": "EXERCISE 9"
+    },
+    {
+      "from": "Lumbo General Dealers owes your wholesale business",
+      "to": "Remedial, Enrichment and Inclusion"
+    }
+  ],
+  "//backmatterSpacing": "At the default spacing the glossary ran its last two entries (Wants, Wholesaler) onto a page of their own. The tighter setting applies to the glossary and the references together (same values as the Form 2 TG).",
+  "backmatterSpacing": {
+    "leading": "0.6em",
+    "spacing": "0.7em"
+  }
+}

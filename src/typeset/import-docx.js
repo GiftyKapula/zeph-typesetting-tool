@@ -2752,6 +2752,17 @@ function groupAssessments(blocks) {
   const out = [];
   for (let i = 0; i < blocks.length; i++) {
     const b = blocks[i];
+    // A bold line naming an assessment TOOL straight above its table ("Peer-Assessment
+    // Form", "Assessment rubric for the school market day") is that table's caption, not
+    // a box of questions: boxed, the table fell into the intro (which keeps paragraphs
+    // only) and vanished, and the numbered notes after it were swallowed into the box and
+    // renumbered from 1. Commerce Form 1 TG lost nine forms and rubrics this way. It
+    // prints as a heading, the same as every other caption over a table.
+    if (b.t === "assessmentTitle" && blocks[i + 1] && blocks[i + 1].t === "table"
+        && !/^(end[\s-]*(of[\s-]*)?)?(topic|unit)\b/i.test(b.text)) {
+      out.push({ t: "head", text: b.text });
+      continue;
+    }
     if (b.t === "assessmentTitle") {
       const run = [];
       let j = i + 1;
