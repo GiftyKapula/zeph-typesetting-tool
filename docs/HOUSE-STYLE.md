@@ -222,6 +222,7 @@ off, so a change only touches the books that opt in. Keys:
 | `exerciseLeads` | `{ "EXERCISE 3#2": "…" }`: the lead-in (differentiation note) of the 2nd "EXERCISE 3" in the book, for a reviewer who wants each exercise's note to speak to its own questions |
 | `boxAllRows` | `true`: keep every row of an activity or exercise box typed as a one-column table. Word splits such a table at a page break, and without this only the first row prints |
 | `listKeepMarker` | `true`: keep the bullets on a list that leaves its activity box under a "Possible Responses" label; off by default because other books were reviewed with those lists bare |
+| `answerLabels` | `{ exercise: "Possible answer:", activity: "Possible response:" }`: put the manuscript's answer labels back, bold and upright, against the house rule that italic alone marks an answer — before every exercise/assessment answer, and before each answer to a learning activity's questions, which are then numbered 1, 2, 3 per box in the exercise list column. Opt-in, for a reviewer who asks for them (Commerce Form 1 TG, round 1) |
 | `asBullet` | `["start of line", …]`: make a plain top-level paragraph a bullet, for a line typed without one or split off by `splitBefore` |
 
 **Text (whole-block)**

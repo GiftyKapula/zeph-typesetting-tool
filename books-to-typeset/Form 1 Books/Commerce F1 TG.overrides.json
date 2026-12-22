@@ -7,7 +7,7 @@
     "Francis Siakumena",
     "Mirriam Mhone-Muzona"
   ],
-  "//exercise9": "Topic 1.3, Exercise 9 (wholesale trade). The answer to question 2 is an inventory table, and in the manuscript the table, the balance line under it and question 3 follow the exercise as separate paragraphs. The box ends at the first table after its text (the house rule for every book), so the table, the balance and question 3 printed outside the grey box. The exercise is rebuilt here from the imported block tree with all three inside it, then the loose copies are removed.",
+  "//exercise9": "Topic 1.3, Exercise 9 (wholesale trade). The answer to question 2 is an inventory table, and in the manuscript the table, the balance line under it and question 3 follow the exercise as separate paragraphs. The box ends at the first table after its text (the house rule for every book), so the table, the balance and question 3 printed outside the grey box. The exercise is rebuilt here from the imported block tree with all three inside it, then the loose copies are removed. Round 1: the second removeRange now ends at the inserted \"Checking the Expected Standard\" head, so the insert survives.",
   "replaceBlocks": [
     {
       "find": "Balance on 9 May = 450 exercise books.",
@@ -303,6 +303,209 @@
           }
         }
       ]
+    },
+    {
+      "find": "Specific Competence:",
+      "with": []
+    },
+    {
+      "find": "In this sub-topic, learners will learn to:",
+      "with": []
+    },
+    {
+      "find": "1.1.1.1 Show understanding of the importance of Commerce.",
+      "with": [
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Specific Competence",
+                "b": true,
+                "it": false,
+                "c": null
+              },
+              {
+                "t": "\n",
+                "b": false,
+                "it": false,
+                "c": null
+              },
+              {
+                "t": "1.1.1.1 Show understanding of the importance of Commerce.",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "find": "Remedial, Enrichment and Inclusion",
+      "next": "sort ten picture cards",
+      "with": [
+        {
+          "head": "Checking the Expected Standard"
+        },
+        {
+          "para": "Before moving on, check that learners have achieved the expected standard for this sub-topic: Understanding of the importance of Commerce shown accordingly. Use the observable performance indicators, the exercise answers and your observation of the learning activities as evidence, and record the results in the Individual Learner Performance Record."
+        },
+        {
+          "head": "Remedial, Enrichment and Inclusion"
+        }
+      ]
+    },
+    {
+      "find": "Remedial, Enrichment and Inclusion",
+      "next": "three-box flow chart with pictures for bread",
+      "with": [
+        {
+          "head": "Checking the Expected Standard"
+        },
+        {
+          "para": "Before moving on, check that learners have achieved the expected standard for this sub-topic: Knowledge of stages of production demonstrated accordingly. Use the observable performance indicators, the exercise answers and your observation of the learning activities as evidence, and record the results in the Individual Learner Performance Record."
+        },
+        {
+          "head": "Remedial, Enrichment and Inclusion"
+        }
+      ]
+    },
+    {
+      "find": "Remedial, Enrichment and Inclusion",
+      "next": "role-play a small production line",
+      "with": [
+        {
+          "head": "Checking the Expected Standard"
+        },
+        {
+          "para": "Before moving on, check that learners have achieved the expected standard for this sub-topic: Understanding of the importance of specialisation to trade exhibited accordingly. Use the observable performance indicators, the exercise answers and your observation of the learning activities as evidence, and record the results in the Individual Learner Performance Record."
+        },
+        {
+          "head": "Remedial, Enrichment and Inclusion"
+        }
+      ]
+    },
+    {
+      "find": "Remedial, Enrichment and Inclusion",
+      "next": "two-column matching chart",
+      "with": [
+        {
+          "head": "Checking the Expected Standard"
+        },
+        {
+          "para": "Before moving on, check that learners have achieved the expected standard for this sub-topic: Knowledge of the use of factors of production demonstrated accordingly. Technological factors of production applied appropriately in production processes. Use the observable performance indicators, the exercise answers and your observation of the learning activities as evidence, and record the results in the Individual Learner Performance Record."
+        },
+        {
+          "head": "Remedial, Enrichment and Inclusion"
+        }
+      ]
+    },
+    {
+      "find": "Remedial, Enrichment and Inclusion",
+      "next": "picture checklist of environmental problems",
+      "with": [
+        {
+          "head": "Checking the Expected Standard"
+        },
+        {
+          "para": "Before moving on, check that learners have achieved the expected standard for this sub-topic: Environmental management strategies in production processes practised appropriately. Use the observable performance indicators, the exercise answers and your observation of the learning activities as evidence, and record the results in the Individual Learner Performance Record."
+        },
+        {
+          "head": "Remedial, Enrichment and Inclusion"
+        }
+      ]
+    },
+    {
+      "find": "Remedial, Enrichment and Inclusion",
+      "next": "step-by-step profit template",
+      "with": [
+        {
+          "head": "Checking the Expected Standard"
+        },
+        {
+          "para": "Before moving on, check that learners have achieved the expected standard for this sub-topic: Running a retail business practised successfully. Use the observable performance indicators, the exercise answers and your observation of the learning activities as evidence, and record the results in the Individual Learner Performance Record."
+        },
+        {
+          "head": "Remedial, Enrichment and Inclusion"
+        }
+      ]
+    },
+    {
+      "find": "Remedial, Enrichment and Inclusion",
+      "next": "partly filled inventory list",
+      "with": [
+        {
+          "head": "Checking the Expected Standard"
+        },
+        {
+          "para": "Before moving on, check that learners have achieved the expected standard for this sub-topic: Running a wholesale business practised successfully. Use the observable performance indicators, the exercise answers and your observation of the learning activities as evidence, and record the results in the Individual Learner Performance Record."
+        },
+        {
+          "head": "Remedial, Enrichment and Inclusion"
+        }
+      ]
+    },
+    {
+      "find": "Remedial, Enrichment and Inclusion",
+      "next": "transaction-flow table as a card-sort",
+      "with": [
+        {
+          "head": "Checking the Expected Standard"
+        },
+        {
+          "para": "Before moving on, check that learners have achieved the expected standard for this sub-topic: Documents used in home trade prepared correctly. Use the observable performance indicators, the exercise answers and your observation of the learning activities as evidence, and record the results in the Individual Learner Performance Record."
+        },
+        {
+          "head": "Remedial, Enrichment and Inclusion"
+        }
+      ]
+    },
+    {
+      "find": "Remedial, Enrichment and Inclusion",
+      "next": "test three simple agreements",
+      "with": [
+        {
+          "head": "Checking the Expected Standard"
+        },
+        {
+          "para": "Before moving on, check that learners have achieved the expected standard for this sub-topic: Knowledge of a business contract exhibited accordingly. Use the observable performance indicators, the exercise answers and your observation of the learning activities as evidence, and record the results in the Individual Learner Performance Record."
+        },
+        {
+          "head": "Remedial, Enrichment and Inclusion"
+        }
+      ]
+    },
+    {
+      "find": "Remedial, Enrichment and Inclusion",
+      "next": "match each PEC to a simple everyday example",
+      "with": [
+        {
+          "head": "Checking the Expected Standard"
+        },
+        {
+          "para": "Before moving on, check that learners have achieved the expected standard for this sub-topic: Personal Entrepreneurial Characteristics (PECs) exhibited appropriately. Use the observable performance indicators, the exercise answers and your observation of the learning activities as evidence, and record the results in the Individual Learner Performance Record."
+        },
+        {
+          "head": "Remedial, Enrichment and Inclusion"
+        }
+      ]
+    },
+    {
+      "find": "Remedial, Enrichment and Inclusion",
+      "next": "ready-made expenses and sales table",
+      "with": [
+        {
+          "head": "Checking the Expected Standard"
+        },
+        {
+          "para": "Before moving on, check that learners have achieved the expected standard for this sub-topic: Entrepreneurial activities engaged in successfully. Use the observable performance indicators, the exercise answers and your observation of the learning activities as evidence, and record the results in the Individual Learner Performance Record."
+        },
+        {
+          "head": "Remedial, Enrichment and Inclusion"
+        }
+      ]
     }
   ],
   "removeRange": [
@@ -313,12 +516,46 @@
     },
     {
       "from": "Lumbo General Dealers owes your wholesale business",
-      "to": "Remedial, Enrichment and Inclusion"
+      "to": "Checking the Expected Standard"
     }
   ],
   "//backmatterSpacing": "At the default spacing the glossary ran its last two entries (Wants, Wholesaler) onto a page of their own. The tighter setting applies to the glossary and the references together (same values as the Form 2 TG).",
   "backmatterSpacing": {
     "leading": "0.6em",
     "spacing": "0.7em"
-  }
+  },
+  "//round1": "Round 1 (Siakumena, 22 Dec 2026, 150 comments, zeph round 1 of commerce-f1-tg).",
+  "//tocTitle": "Round 1 (#10202): reviewer dictated 'Table of Content'.",
+  "tocTitle": "Table of Content",
+  "//hyphenate": "Round 1: 27 marks 'Word split across lines. Turn off automatic hyphenation'.",
+  "hyphenate": false,
+  "//answerLabels": "Round 1: 51 marks 'Possible answer:' before each exercise/assessment answer; 46 marks number each learning activity's questions 1, 2, 3 with 'Possible response:' before each answer (both as the manuscript types them).",
+  "answerLabels": {
+    "exercise": "Possible answer:",
+    "activity": "Possible response:"
+  },
+  "//edit": "Round 1: #10203/#10204 Competence-Based as on all other pages; #10211 Ms Njira Mtonga is the editor (imprint), the Form 1 reviewer's name is still to come from the authors; #10285 Mulenga moves on foot, so a pedlar.",
+  "edit": [
+    {
+      "find": "Ministry of Education Competency-Based Curriculum",
+      "with": "Ministry of Education Competence-Based Curriculum"
+    },
+    {
+      "find": "required by the Competency-Based Curriculum",
+      "with": "required by the Competence-Based Curriculum"
+    },
+    {
+      "find": ", the independent reviewer, for her valuable guidance on curriculum alignment and effective teaching approaches.",
+      "with": ", the editor, for her careful editing of the manuscript."
+    },
+    {
+      "find": "Mulenga, a hawker, sells sweets",
+      "with": "Mulenga, a pedlar, sells sweets"
+    }
+  ],
+  "//replaceBlocks": "Exercise 9 graft (see //exercise9). Round 1: #10215 Sub-Topic 1.1.1 'Specific Competence' set like the other ten (no lead-in, no bullet); #10225…#10350 'Checking the Expected Standard' before each sub-topic's 'Remedial, Enrichment and Inclusion', text as the reviewer wrote it.",
+  "//pageBreakBefore": "Round 1 (#10320): the heading and its sentence ended a page above a blank gap; they now open the page with Learning Activity 3.",
+  "pageBreakBefore": [
+    "Identifying Parties to a Simple Business Contract"
+  ]
 }

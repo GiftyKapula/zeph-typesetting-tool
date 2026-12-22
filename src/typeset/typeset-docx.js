@@ -46,7 +46,14 @@ const zwspBlanks = (t) => t.replace(/_+/g, (run) => {
 // space, or a line ending on "Table" starts the next with "4." and reads as a
 // numbered item (Commerce Form 2 LB, Learning Activity 23). Applied only here, as
 // the text is written out, so every JS-side pattern still sees an ordinary space.
-const glueRefs = (t) => t.replace(/\b(Table|Tables|Fig\.|Figure|Figures|Exercise|Activity|Topic|Sub-topic|Unit|Chapter|Question|page)[ \t]+(?=\d)/g, "$1 ");
+// The same goes for a document reference and a number range: Typst may break after a
+// slash or an en dash, so "MS/LPO/027" ended a line on "MS/" and "(1–4)" on "(1–"
+// (Commerce Form 1 TG, round 1, five marks). A word joiner after the slash in a
+// capital-letter code, and after the dash between two numbers, keeps each one whole.
+const glueRefs = (t) => glueXRefs(t)
+  .replace(/\b[A-Z]{1,5}(?:\/[A-Z0-9]{1,8})+\b/g, (m) => m.replace(/\//g, "/⁠"))
+  .replace(/(\d)([–-])(?=\d)/g, "$1$2⁠");
+const glueXRefs = (t) => t.replace(/\b(Table|Tables|Fig\.|Figure|Figures|Exercise|Activity|Topic|Sub-topic|Unit|Chapter|Question|page)[ \t]+(?=\d)/g, "$1 ");
 
 // segments [{t,b,it,c}] -> Typst array of dicts. A math segment carries Typst
 // math source (m: true) rendered via eval(mode: "math"); display: true is a
@@ -55,7 +62,7 @@ const segArr = (segs) => arr(segs, (s) =>
   s.fr ? `(fr: true)`
   : s.brk ? `(brk: true)`
   : s.m ? `(m: true, display: ${s.display ? "true" : "false"}, t: ${S(s.t)})`
-      : `(t: ${S(zwspBlanks(glueRefs(s.t)))}, b: ${s.b ? "true" : "false"}, it: ${s.it ? "true" : "false"}, c: ${s.c ? S(s.c) : "none"}${s.u ? ", u: true" : ""}${s.hw ? ", hw: true" : ""}${s.mono ? ", mono: true" : ""})`);
+      : `(t: ${S(zwspBlanks(glueRefs(s.t)))}, b: ${s.b ? "true" : "false"}, it: ${s.it ? "true" : "false"}, c: ${s.c ? S(s.c) : "none"}${s.u ? ", u: true" : ""}${s.hw ? ", hw: true" : ""}${s.mono ? ", mono: true" : ""}${s.lab ? ", lab: true" : ""})`);
 
 const strArr = (a) => arr(a, S);
 // A box title/heading is USUALLY plain text (-> a Typst string literal via S()).
@@ -72,7 +79,7 @@ const EMPTY_CELL = { text: "", imgs: [] };
 const cellImgs = (imgs) => arr(imgs || [], (im) => `(file: ${S("_media/" + im.file)}, w: ${im.w || 0})`);
 // Rich table cell: text plus any images it contains (and rich segments with
 // math when the cell holds an equation).
-const cellArr = (c) => `(text: ${S(c.text || "")}, imgs: ${cellImgs(c.imgs)}${c.segs ? `, seg: ${segArr(c.segs)}` : ""}${c.colsum ? `, colsum: (rows: ${strArr(c.colsum.rows)}, answer: ${strArr(c.colsum.answer)})` : ""}${c.subs && c.subs.length ? `, subs: (${c.subs.map(rowArr).join(", ")},)` : ""}${Array.isArray(c.colw) ? `, colw: (${c.colw.map(Number).join(", ")},)` : ""})`;
+const cellArr = (c) => `(text: ${S(glueRefs(c.text || ""))}, imgs: ${cellImgs(c.imgs)}${c.segs ? `, seg: ${segArr(c.segs)}` : ""}${c.colsum ? `, colsum: (rows: ${strArr(c.colsum.rows)}, answer: ${strArr(c.colsum.answer)})` : ""}${c.subs && c.subs.length ? `, subs: (${c.subs.map(rowArr).join(", ")},)` : ""}${Array.isArray(c.colw) ? `, colw: (${c.colw.map(Number).join(", ")},)` : ""})`;
 const normRows = (rows) => { const n = Math.max(0, ...rows.map((r) => r.length)); return rows.map((r) => r.concat(Array(n - r.length).fill(EMPTY_CELL))); };
 const rowArr = (rows) => arr(normRows(rows), (r) => arr(r, cellArr));
 const imgArr = (imgs) => arr(imgs, (im) => `(file: ${S("_media/" + im.file)}, w: ${im.w || 0}, tall: ${im.tall ? "true" : "false"}, cap: ${im.caption ? S(im.caption) : "none"}, hmm: ${im.hmm || 0})`);
@@ -5716,8 +5723,59 @@ function convertTableActivities(blocks) {
 //     the activity whose title starts with `title` (first match not already used, in
 //     book order): a new title, a new mode label, and/or new guidance replacing
 //     everything between the mode label and the first numbered question.
+// `answerLabels` (opt-in, one book at a time): a reviewer who wants the manuscript's
+// answer labels back, against the house rule that an answer is marked by its italic
+// alone (Commerce Form 1 TG, round 1: 51 marks "Put the label 'Possible answer:' before
+// the answer to each question", 46 "Number the questions in this learning activity 1, 2,
+// 3 … Put the label 'Possible response:' before each answer"). `exercise` is the label
+// for every exercise / assessment answer; `activity` the label for each question-and-
+// answer pair inside a learning activity (the paragraphs splitAnswerLabels broke into
+// question + italic answer), which are also numbered 1, 2, 3 per box and set in the list
+// column the exercise questions use. The label run is flagged `lab` so answer() in the
+// template leaves it upright while it italicises the answer beside it.
+function applyAnswerLabels(blocks, opt) {
+  if (!opt) return;
+  const exLab = opt.exercise === undefined ? "Possible answer:" : opt.exercise;
+  const actLab = opt.activity === undefined ? "Possible response:" : opt.activity;
+  const lab = (t) => ({ t: t + " ", b: true, it: false, c: null, lab: true });
+  const hasText = (segs) => Array.isArray(segs) && segs.some((s) => s && (s.m || (s.t || "").trim()));
+  let nEx = 0, nAct = 0;
+  for (const b of blocks) {
+    if (!b || typeof b !== "object") continue;
+    if (exLab && (b.t === "exercise" || b.t === "assessment") && Array.isArray(b.parts)) {
+      for (const p of b.parts) {
+        if (!p || p.kind !== "q") continue;
+        if (!hasText(p.aseg)) {
+          if (!(p.a || "").trim()) continue;
+          p.aseg = [{ t: p.a, b: false, it: true, c: null }];
+        }
+        if (p.aseg.some((s) => s && s.lab)) continue;
+        const k = p.aseg.findIndex((s) => s && (s.m || (s.t || "").trim()));
+        p.aseg = p.aseg.slice(0, k).concat([lab(exLab)], p.aseg.slice(k));
+        nEx++;
+      }
+    }
+    if (actLab && b.t === "activity" && Array.isArray(b.body)) {
+      let n = 0;
+      for (const p of b.body) {
+        if (!p || p.t !== "para" || !Array.isArray(p.segs) || p.isList) continue;
+        // splitAnswerLabels' shape: question runs, then the answer opening "\n" in italic
+        const k = p.segs.findIndex((s) => s && !s.m && s.it && /^\n/.test(s.t || ""));
+        if (k <= 0 || !hasText(p.segs.slice(0, k))) continue;
+        const rest = p.segs[k].t.replace(/^\n/, "");
+        const ans = (rest ? [{ ...p.segs[k], t: rest }] : []).concat(p.segs.slice(k + 1));
+        if (!hasText(ans)) continue;
+        p.segs = p.segs.slice(0, k).concat([{ t: "\n", b: false, it: false, c: null }, lab(actLab)], ans);
+        p.marker = `${++n}.`;
+        p.isList = true;
+        nAct++;
+      }
+    }
+  }
+  console.log(`   answerLabels: ${nEx} exercise/assessment answer(s), ${nAct} activity question(s)`);
+}
 function applyActivityGuide(blocks, ov) {
-  const lead = ov.activityQuestionsLead, notes = ov.activityNotesHead, guide = ov.activityGuide || [];
+  const lead =ov.activityQuestionsLead, notes = ov.activityNotesHead, guide = ov.activityGuide || [];
   if (!lead && !notes && !guide.length && !ov.exerciseLeads) return;
   const txt = (p) => (p && Array.isArray(p.segs) ? p.segs.map((s) => s.t || "").join("") : "");
   const isQ1 = (p) => p && p.t === "para" && /^\s*1\.\s+\S/.test(txt(p));
@@ -8342,6 +8400,7 @@ function normaliseQuestionMarkBold(blocks) {
   // House style: a heading that is only a box label ends without punctuation…
   stripBoxLabelPunct(blocks);
   applyActivityGuide(blocks, ov);
+  applyAnswerLabels(blocks, ov.answerLabels);
   // …and every structural box label reads in one case across the book.
   uniformBoxLabelCase(blocks);
   // …no heading capitalises a function word in the middle of itself, asked for or not…
