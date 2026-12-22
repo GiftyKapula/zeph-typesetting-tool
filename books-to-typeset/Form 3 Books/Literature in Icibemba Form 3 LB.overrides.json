@@ -1,0 +1,360 @@
+{
+  "_note_source": "No Word manuscript exists: the .docx was rebuilt from the client's laid-out PDF 'Literature_in_Icibemba_Form_3_LB Post Verification Corrections.pdf' (53 pp: cover spread + 52 pages; printed page = PDF page - 12). Headings, activity boxes (grey), UMULIMO exercises, pictures and text were read from the PDF; the contents list is the engine's own.",
+  "_note_structure": "Rebuild normalised the labels to one form each: 'ISAMBILILO LILI MU FYAKUCITA N:' (the PDF also has FYA KUCITA, ISAMBIILO, ILILI, ISAMBILILILO, '2;:'), the end-of-topic head 'UKWESHIWA KWA PA MPELA YA ISAMBILILO' (also ...YA ILYASHI, PAMPELA, ISAMBILA, 'ISAMBILILO PA MPELA'), UMULIMO (one IMULIMO) and the unit openers UMUTWE N (3-12 said ISAMBILILO / ISAMBILIO N; the contents list and units 1-2 say Umutwe).",
+  "localLabels": true,
+  "coversInBook": true,
+  "subject": "Litilica mu Cibemba",
+  "authors": [
+    "V. N. Mwandama",
+    "S. Mwila",
+    "M. M. Kaonga",
+    "O. M. Chatengwa"
+  ],
+  "authorLabel": "Abalembele",
+  "hyphenate": false,
+  "isbn": "978-9982-01-757-8",
+  "activityTitles": [
+    "ISAMBILILO LILI MU FYAKUCITA"
+  ],
+  "tocTitle": "Ifili mu Citabo",
+  "_note_topSections": "Each UMUTWE N: is a unit opener (own page, banner), as in the PDF; body page numbers start at 1 on UMUTWE 1 (the PDF numbers the front matter i, ii... and the body 1-41).",
+  "topSections": "^UMUTWE \\d+:",
+  "coverWords": {
+    "authors": "ABALEMBELE",
+    "printedBy": "Calembelwe naba",
+    "contents": "Ifili mu Citabo"
+  },
+  "layoutCredit": [
+    "Teddy Ng`ambi",
+    "Macpherson Munema Munakaila"
+  ],
+  "_note_imprint": "Copyright page in the house model (Silozi G4 LB): bold label over plain value, the manuscript's own Icibemba labels and names. Layout: Teddy Ng`ambi first, the manual typesetter Macpherson Munema Munakaila kept second (house rule 22 Dec 2026). ISBN from the client's own cover barcode.",
+  "replaceBlocks": [
+    {
+      "find": "© Zambia Educational Publishing House, 2026",
+      "with": [
+        {
+          "para": "© Zambia Educational Publishing House, 2026",
+          "center": true
+        },
+        {
+          "para": "Insambu shonse shasungwa. Fyonse ifilembelwe, tafifwile fya lembululwa, ukusungwa umo fingafumishiwa nangu ukusabankanishiwa munshila iili yonse ukwabula ukupoka insambu ukufuma kuba fumishe ici citabo.",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Abaapitulwikemo niba:**",
+          "center": true
+        },
+        {
+          "para": "Mpembamoto Mary",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Abaalangile niba:**",
+          "center": true
+        },
+        {
+          "para": "……………………………………………",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Abaapekenye imimonekele ya citabo:**",
+          "center": true
+        },
+        {
+          "para": "Teddy Ng`ambi",
+          "center": true
+        },
+        {
+          "para": "Macpherson Munema Munakaila",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Ukusabankanya umuku wa kubalipo:**",
+          "center": true
+        },
+        {
+          "para": "……………………………………………",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "Zambia Educational Publishing House",
+          "center": true
+        },
+        {
+          "para": "Light Industrial Area",
+          "center": true
+        },
+        {
+          "para": "Chishango Road",
+          "center": true
+        },
+        {
+          "para": "P.O. Box 32708",
+          "center": true
+        },
+        {
+          "para": "Lusaka, Zambia",
+          "center": true
+        },
+        {
+          "vspace": "8mm"
+        },
+        {
+          "para": "**ISBN:**",
+          "center": true
+        },
+        {
+          "para": "978-9982-01-757-8",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Icitabo Capekanishiwa Naba:**",
+          "center": true
+        },
+        {
+          "para": "Zambia Educational Publishing House",
+          "center": true
+        }
+      ]
+    },
+    {
+      "find": "Ba Mwandama Vernon Ngosa bakwata Bachelor Degree mu ndimi shamu Africa na mululimi lwa Cingeleshi. Bali pa isukulu likalamba ilya Kwame Nkrumah University. Balikwata na Diploma yabukafundisha wakufunda ku secondale mu ndimi shamu Zambia (IciBemba) na History iyo bacitile pa Kwame Nkrumah College of Education lintu yaletungululwa na isukulu likalamba ilya University of Zambia .Teico ceka, Ba Mwandama Vernon Ngosa niba Editor balulimi lwa CiBemba mukabungwe ka bakafundisha bandimi; Languages Teachers’ Association of Zambia .Naicacila, mu mwaka wa 2024, balibulilemo ulubali mukupituluka na ukusuntinkanya intantiko ya masambililo ya Literature mu IciBemba ukwiminako Curriculum Development Centre. Kabili niba Kaconga ba Mashindano yakulekelesha, IciBemba Ipepala lya Bumo, ayaba Examination Council of Zambia na pa giledi 9 balibapo Bakaconga mukalamba (Chief Marker) mu Cisambililo ca CiBemba ku mu Mufulira. Pali ndakai ebangalila iciputulwa ca masambililo na ifyakubelenga na ndimi Baba pa Chankwa Secondary School, Mufulira, icitungu ca mikoti.",
+      "with": [
+        {
+          "para": "**Ba Vernon Ngosa Mwandama** bakwata Bachelor Degree mu ndimi shamu Africa na mululimi lwa Cingeleshi. Bali pa isukulu likalamba ilya Kwame Nkrumah University. Balikwata na Diploma yabukafundisha wakufunda ku secondale mu ndimi shamu Zambia (IciBemba) na History iyo bacitile pa Kwame Nkrumah College of Education lintu yaletungululwa na isukulu likalamba ilya University of Zambia. Teico ceka, Ba Vernon Ngosa Mwandama balibombapo umulimo wabu Editor balulimi lwa CiBemba mukabungwe ka bakafundisha bandimi; Languages Teachers’ Association of Zambia. Naicacila, mu mwaka wa 2024, balibulilemo ulubali mukupituluka na ukusuntinkanya intantiko ya masambililo ya Literature mu IciBemba ukwiminako Curriculum Development Centre. Kabili niba Kaconga ba Mashindano yakulekelesha, IciBemba Ipepala lya Bumo, ayaba Examination Council of Zambia na pa giledi 9 balibapo Bakaconga mukalamba (Chief Marker) mu Cisambililo ca CiBemba ku mu Mufulira. Pali ndakai ebangalila iciputulwa ca masambililo na ifyakubelenga na ndimi Baba pa Chankwa Secondary School, Mufulira, icitungu ca mikoti."
+        }
+      ]
+    },
+    {
+      "find": "Ba Simon Mwila bakwata Master of Arts mu masambililo yamu myumfwanine ya mukulemba na ukusambankanya ilyashi (Mass Communication) na bukalemba bwa iliyashi lya mufyalo fyonse (International Journalism) ukufuma pa isukulu likalamba ilya Livingstone International University of Tourism Excellence & Business Management (LIUTEBM) na Manchester Metropolitan University elyo balikwata na Diploma mu Journalism & Public Relations ukufuma pa isukulu likalamba ilya Zambia Institute of Mass Communication. Kabili balisambilila ifyakubomfya ifisela pakwafwilisha imikalile isuma ku bantu (Soaps & Society) ku isukulu lya milabasa ilya Radio Netherlands Training Centre (RNTC), ku calo ca Netherlands. Ba Mwila balibomba imyaka iingi pamo nga shimulabasa ku Zambia National Broadcasting Corporation, uko",
+      "with": [
+        {
+          "para": "**Ba Simon Mwila** bakwata Master of Arts mu masambililo yamu myumfwanine ya mukulemba na ukusambankanya ilyashi (Mass Communication) na bukalemba bwa iliyashi lya mufyalo fyonse (International Journalism) ukufuma pa isukulu likalamba ilya Livingstone International University of Tourism Excellence & Business Management (LIUTEBM) na Manchester Metropolitan University elyo balikwata na Diploma mu Journalism & Public Relations ukufuma pa isukulu likalamba ilya Zambia Institute of Mass Communication. Kabili balisambilila ifyakubomfya ifisela pakwafwilisha imikalile isuma ku bantu (Soaps & Society) ku isukulu lya milabasa ilya Radio Netherlands Training Centre (RNTC), ku calo ca Netherlands. Ba Mwila balibomba imyaka iingi pamo nga shimulabasa ku Zambia National Broadcasting Corporation, uko ba bombele imilimo ya kulemba na ukubelenga ilyashi mu Cingeleshi na mu CiBemba, ukupanga ama programme aya mu CiBemba na aya mu Cingeleshi, ukubikapofye na ukutolokela (interpreting) ilyo ba kateka balelanda; mpaka ilyo bakombweke pa ncito ninshi bali pa cifulo ca bukalamba bwa milabasa ya cilimba (Controller - Radio) ku ZNBC."
+        }
+      ]
+    },
+    {
+      "find": "ba bombele imilimo ya kulemba na ukubelenga ilyashi mu Cingeleshi na mu CiBemba, ukupanga ama programme aya mu CiBemba na aya mu Cingeleshi, ukubikapofye na ukutolokela (interpreting) ilyo ba kateka balelanda; mpaka ilyo bakombweke pa ncito ninshi bali pa cifulo ca bukalamba bwa milabasa ya cilimba (Controller - Radio) ku ZNBC.",
+      "with": []
+    },
+    {
+      "find": "Ba Kaonga Mary Mwandu bakwata Bachelor Degree mu ndimi shamu Africa na mululimi lwa Cingeleshi. Bali pasukulu likalamba ilya University of Zambia (UNZA). Balikwata na Degree ya bukafundisha wa kufunda ku secondale mu ndimi shamu Zambia (IciBemba) na Icingeleshi iiyo bacitile pa University of Zambia (UNZA). Teico ceka kabili niba bakaconga ba cisambililo ca CiBemba. Pali ndakai niba Kafundisha abangalila iciputulwa ca fyakubelenga na indimi masambililo ya pa isukulu lya Temweni Sekondale mu Ndola mu Citungu ca mikoti.",
+      "with": [
+        {
+          "para": "**Ba Mary Kaonga Mwandu** bakwata Bachelor Degree mu ndimi shamu Africa na mululimi lwa Cingeleshi. Bali pasukulu likalamba ilya University of Zambia (UNZA). Balikwata na Degree ya bukafundisha wa kufunda ku secondale mu ndimi shamu Zambia (IciBemba) na Icingeleshi iiyo bacitile pa University of Zambia (UNZA). Teico ceka kabili niba bakaconga ba cisambililo ca CiBemba. Pali ndakai niba Kafundisha abangalila iciputulwa ca fyakubelenga na indimi masambililo ya pa isukulu lya Temweni Sekondale mu Ndola mu Citungu ca mikoti."
+        }
+      ]
+    },
+    {
+      "find": "Ba Osward Chatengwa bakwata Degree mu masambililo ya mu myumfwanine ya mukulemba na ukusabankanya ilyashi na ifyakufwailisha (Investigative Journalism) ukufuma pa isukulu lya Radio Netherlands Training Centre ku caalo ca Netherlands. Elyo balikwata na Diploma mu masambililo ya bukalemba bwa ilyashi (Journalism) ukufuma pa isukulu likalamba mu Zambia ilya University of Zambia. Ba Chatengwa babomba ku mulabasa wa caalo uwa Zambia National Broadcasting Corporation (ZNBC) ku kuciputulwa ca CiBemba.",
+      "with": [
+        {
+          "para": "**Ba Osward Chatengwa** bakwata Degree mu masambililo ya mu myumfwanine ya mukulemba na ukusabankanya ilyashi na ifyakufwailisha (Investigative Journalism) ukufuma pa isukulu lya Radio Netherlands Training Centre ku caalo ca Netherlands. Elyo balikwata na Diploma mu masambililo ya bukalemba bwa ilyashi (Journalism) ukufuma pa isukulu likalamba mu Zambia ilya University of Zambia. Ba Chatengwa babomba ku mulabasa wa caalo uwa Zambia National Broadcasting Corporation (ZNBC) ku kuciputulwa ca CiBemba."
+        }
+      ]
+    },
+    {
+      "find": "icikonkelelo",
+      "with": []
+    },
+    {
+      "find": "Ifibombelo fya ilyashi pamo nga abantu atemwa ifintu ifisendelemo ulubali ulukalamba nangu ulunoono, ubwanshiko bwa ilyashi na inshita, incende na imikalile ya cikaya fyalinga ukufibomfya mu ilyashi pakuti likwate umulyo.",
+      "with": [
+        {
+          "para": "Ifibombelo fya ilyashi pamo nga abantu atemwa ifintu ifisendelemo ulubali ulukalamba nangu ulunoono, ubwanshiko bwa ilyashi na inshita, incende na imikalile ya cikaya fyalinga ukufibomfya mu ilyashi pakuti likwate umulyo."
+        },
+        {
+          "raw": {
+            "t": "pagebreak"
+          }
+        }
+      ]
+    },
+    {
+      "find": "lyaponena mu menshi lipanga iciunda ca “ndubwi”, imbushi ilila ati “meee”. Amashiwi ayalanga umucinshi na ukufisa umusalula pamo nga ifi; Munshita kutila, “namaayo ali na ifumo, tulanda ukuti namaayo ali pa bukulu nangu nafina amoolu”, Pakulanda ukuti, “naya ku cimbusu, tutila ‘naya ku ng’anda nkalamba”. Nomba naimwe kuti mwapelako ifisolobelo fya lulimi fimbi.",
+      "with": [
+        {
+          "para": "lyaponena mu menshi lipanga iciunda ca “ndubwi”, imbushi ilila ati “meee”. Amashiwi ayalanga umucinshi na ukufisa umusalula pamo nga ifi; Munshita kutila, “namaayo ali na ifumo, tulanda ukuti namaayo ali pa bukulu nangu nafina amoolu”, Pakulanda ukuti, “naya ku cimbusu, tutila ‘naya ku ng’anda nkalamba”. Nomba naimwe kuti mwapelako ifisolobelo fya lulimi fimbi."
+        },
+        {
+          "raw": {
+            "t": "pagebreak"
+          }
+        }
+      ]
+    },
+    {
+      "find": "Mu milembele ya ilyashi, kalemba kuti asala ukuibika mu ilyashi atemwa asala umuntu nangu ifintu fimbi efyo abika mu ilyashi. Ici cili kubufwayo bwakwa kalemba umwine.",
+      "with": [
+        {
+          "para": "Mu milembele ya ilyashi, kalemba kuti asala ukuibika mu ilyashi atemwa asala umuntu nangu ifintu fimbi efyo abika mu ilyashi. Ici cili kubufwayo bwakwa kalemba umwine."
+        },
+        {
+          "raw": {
+            "t": "pagebreak"
+          }
+        }
+      ]
+    }
+  ],
+  "_note_round1": "Round 1 = the reviewer marks on the client PDF itself (zeph form-3-ichibemba-lb round 1, 22 Dec 2026: 156 annotations = 78 strike+caret pairs). The reviewer set one spelling for the whole book - Kalemba/-lemba (not -leemba), mabumba (not mabuumba), muntu, bantu, pa mulandu, pa ntanshi, mu citabo - and marked a sample of each; wordFix applies it to every occurrence (one spelling per word). The rest are the marked edits below.",
+  "wordFix": {
+    "KALEEMBA": "KALEMBA",
+    "mukuleemba": "mukulemba",
+    "bukaleemba": "bukalemba",
+    "kuleemba": "kulemba",
+    "BALEEMBELE": "BALEMBELE",
+    "caleembwa": "calembwa",
+    "icileemba": "icilemba",
+    "cingaleembwa": "cingalembwa",
+    "bakaleemba": "bakalemba",
+    "ukuleemba": "ukulemba",
+    "leemba": "lemba",
+    "Kaleemba": "Kalemba",
+    "aleleemba": "alelemba",
+    "icaleembwa": "icalembwa",
+    "mufyaleembelwe": "mufyalembelwe",
+    "kaleemba": "kalemba",
+    "fileembelwe": "filembelwe",
+    "mufyaleembwa": "mufyalembwa",
+    "mufileembelwe": "mufilembelwe",
+    "ifileembelwe": "ifilembelwe",
+    "Ukuleemba": "Ukulemba",
+    "uleleembwapo": "ulelembwapo",
+    "FYALEEMBWA": "FYALEMBWA",
+    "caleembelwa": "calembelwa",
+    "ukwaleEmbelwa": "ukwalembelwa",
+    "ukwaleembelwa": "ukwalembelwa",
+    "Imileembelwe": "Imilembelwe",
+    "caleembelwe": "calembelwe",
+    "ukwaleembwa": "ukwalembwa",
+    "cileleembwa": "cilelembwa",
+    "calaleembwa": "calalembwa",
+    "fyaleembwa": "fyalembwa",
+    "ubuleembelwepo": "ubulembelwepo",
+    "kuleembafye": "kulembafye",
+    "lyaleembwa": "lyalembwa",
+    "ukuleembelamo": "ukulembelamo",
+    "uleembelwe": "ulembelwe",
+    "baleembelwe": "balembelwe",
+    "caaleembelwe": "caalembelwe",
+    "YALEEMBELWE": "YALEMBELWE",
+    "yaleembwa": "yalembwa",
+    "leembelwa": "lembelwa",
+    "UKULEEMBA": "UKULEMBA",
+    "yakuleembelamo": "yakulembelamo",
+    "pamileembele": "pamilembele",
+    "pakuleemba": "pakulemba",
+    "leembwa": "lembwa",
+    "ilyaleembwa": "ilyalembwa",
+    "aleembele": "alembele",
+    "KULEEMBA": "KULEMBA",
+    "ifyakuleemba": "ifyakulemba",
+    "ukuleembwa": "ukulembwa",
+    "leembulula": "lembulula",
+    "mabuumba": "mabumba",
+    "ibuumba": "ibumba",
+    "amabuumba": "amabumba",
+    "muuntu": "muntu",
+    "baantu": "bantu",
+    "Pamulandu": "Pa mulandu",
+    "pamulandu": "pa mulandu",
+    "pantanshi": "pa ntanshi",
+    "mucitabo": "mu citabo",
+    "Mucitabo": "Mu citabo",
+    "ICILEIMININAKO": "ICIMININAKO",
+    "ISAMBILIO": "UMUTWE"
+  },
+  "titleAgeLine": "UKUBELENGA BWINO ICITABO NA UBWANSHIKO BWA ILYASHI",
+  "_note_titleAgeLine": "The PDF title page carries this subtitle under the book type; the reviewer changed UBUTANTIKO to UBWANSHIKO (p2).",
+  "editAll": [
+    {
+      "find": "Mwibuumba,",
+      "with": "Mu mabumba,"
+    },
+    {
+      "find": "itontonkanyo likalamba ilili mu citabo",
+      "with": "itontonkanyo likalamba lili mu citabo"
+    },
+    {
+      "find": "ifyo tungapwisha ubu bwafya",
+      "with": "ifyo tungapwisha na ukucefya ubu bwafya"
+    },
+    {
+      "find": "Tutile, ubukata bwa mfumu",
+      "with": "Tutile, ubukata nangu amaka bwa mfumu"
+    },
+    {
+      "find": "Ukushimika ilyashi ukulingana na ifyo balecita",
+      "with": "Ukushimika atemwa ukushika ilyashi ukulingana na ifyo balecita"
+    },
+    {
+      "find": "YA KULANDA NA YALEMBELWE",
+      "with": "YA KULANDAFYE NA YALEMBWA"
+    },
+    {
+      "find": "iyingalenga lyumfwike",
+      "with": "iilenga ukumfwika"
+    },
+    {
+      "find": "mukulanda na mu kulemba ilyashi",
+      "with": "mukulanda namu kulemba ilyashi"
+    },
+    {
+      "find": "fileshibikwa na ukukwata",
+      "with": "fileshibikwa na ukukwata icikonkelelo"
+    },
+    {
+      "find": "imisango yaiko yonse,litilica",
+      "with": "imisango yaiko yonse, litilica"
+    },
+    {
+      "find": "ilyashi bwino,amalango",
+      "with": "ilyashi bwino, amalango"
+    },
+    {
+      "find": "akashimi na inshimi.Uku",
+      "with": "akashimi na inshimi. Uku"
+    }
+  ],
+  "_note_bios": "Author bios (p5-6): names in the reviewer order and bold as the reviewer retyped them; niba Editor -> balibombapo umulimo wabu Editor; the Simon Mwila bio was split in two at the PDF page turn (uko | ba bombele) and is one paragraph again.",
+  "_note_keepFrontOrder": "Front matter in the PDF order: Ishiwi lya ntanshi > Ba kalemba > Itontonkanyo lya balembele > Amashiwi ya kutotela > Umusapu.",
+  "keepFrontOrder": true,
+  "images": {
+    "65553c64f896ea5e0cfc8bf4012143871f0ab993.png": {
+      "w": 455
+    },
+    "672ce9d861a1e343b222c0360506f2a955d33f20.png": {
+      "w": 455
+    }
+  },
+  "_note_images": "UMUTWE 5 opens with two pictures, both on the opener page in the PDF; set a little narrower so both stay with the banner (at full width the second fell alone onto the next page).",
+  "_note_pageBreaks": "Unit 2: the end-of-unit assessment and UMULIMO 2 start the next page together (the box ran two lines over). Unit 10: ISAMBILILO 3 and 5 start fresh pages rather than leaving their title and one line at the foot.",
+  "pageBreakBefore": [
+    {
+      "find": "UKWESHIWA KWA PA MPELA YA ISAMBILILO",
+      "near": "Londolola umupwilapo ubukankala bwa bwanshiko"
+    }
+  ],
+  "_note_imprint2": "As the PDF: Ukusabankanya umuku wa kubalipo (first published) is left as a dotted line to fill; the ZEPH address below it is the publisher block, not its value.",
+  "_note_punct": "Full read: a space after five run-together commas/full stops (yonse, litilica / bwino, amalango / inshimi. Uku / Zambia. Teico / Zambia. Naicacila). Reduplicated bwino bwino and bwine bwine are Bemba emphasis, kept."
+}

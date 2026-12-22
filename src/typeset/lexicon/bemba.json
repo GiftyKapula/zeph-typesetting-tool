@@ -15,6 +15,11 @@
       "file": "ZEPH Local Language Words FOMU 5 ICIBEMBA LANGUAGE.docx",
       "author": "NAMPASA NORAH",
       "book": "FOMU 5 ICIBEMBA LANGUAGE"
+    },
+    {
+      "file": "Literature in Icibemba Form 3 TG (PDF)",
+      "author": "(from manuscript)",
+      "book": "Litilica mu Cibemba Fomu 3 TG"
     }
   ],
   "terms": {
@@ -43,17 +48,21 @@
       "Amasambililo ya pa muulu aya kubalilapo"
     ],
     "contents": [
-      "Ifili mu Citabo"
+      "Ifili mu Citabo",
+      "Ifili muli icitabo"
     ],
     "author_section": [
-      "Bakalemba"
+      "Bakalemba",
+      "Ba kalemba ba ici citabo"
     ],
     "foreword": [
-      "Ishiwi lyantanshi"
+      "Ishiwi lyantanshi",
+      "Ishiwi lya ntanshi"
     ],
     "preface": [
       "Umusapu",
-      "Itontonkanyo lya balembele"
+      "Itontonkanyo lya balembele",
+      "Itontonkanyo lya baleembele"
     ],
     "acknowledgement": [
       "Amashiwi Ukutotela",
@@ -137,13 +146,18 @@
       "Amasuko yaleenekelwa"
     ],
     "glossary": [
-      "Ubupilibu bwa mashiwi yamo-yamo ayali mu citabo"
+      "Ubupilibu bwa mashiwi yamo-yamo ayali mu citabo",
+      "Ubupilibulo bwa mashiwi yamo-yamo ayali muli ici citabo"
     ],
     "references": [
-      "Ifyabomfeshiwe pa kulemba ifili mu citabo"
+      "Ifyabomfeshiwe pa kulemba ifili mu citabo",
+      "Ifyabomfeshiwe pa kuleemba ifili mucitabo"
     ],
     "all_rights": [
       "Insambu shonse shasungwa"
+    ],
+    "how_to_use": [
+      "Ifyakubomfya icitabo cakwa kafundisha"
     ]
   },
   "extras": [

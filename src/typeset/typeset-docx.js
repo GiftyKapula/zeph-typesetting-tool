@@ -1548,6 +1548,31 @@ async function typesetOne(docxPath, themeName) {
     blocks.splice(j, 0, { t: "parspacing", v: front });
     blocks.splice(i + 1, 0, { t: "parspacing", v: ts.spacing || "1em" });
   }
+  // Hand signatures (user, 2026-12-22: "apply to the respective people on the front
+  // matter … from today onwards those should apply to any book"), as on the portrait
+  // branch (PR #292). A Foreword / Preface / Acknowledgement signatory whose name carries
+  // one of these SURNAMES prints that person's signature in the signing space above the
+  // name. Transparent PNGs in assets/, all re-inked the same near-black; `h` is each one's
+  // printed height, set per signer so the LETTERS come out the same size. A signatory not
+  // listed keeps the blank space.
+  const SIGNERS = [
+    { re: /\bMuneku\b/i, file: "sig-muneku.png", h: "19mm" },   // Permanent Secretary (Administration), MoE
+    { re: /\bChirwa\b/i, file: "sig-chirwa.png", h: "8.5mm" },  // ZEPH Board Chairperson
+    { re: /\bWilkins\b/i, file: "sig-wilkins.png", h: "11mm" }, // ZEPH Managing Director (Agness Mumba Wilkins)
+  ];
+  for (let i = 0; i < blocks.length; i++) {
+    const b = blocks[i];
+    if (b.t !== "signature" || !b.lines || !b.lines.length) continue;
+    const who = SIGNERS.find((s) => s.re.test(b.lines[0].text || ""));
+    const src = who && path.join(__dirname, "assets", who.file);
+    if (!src || !fs.existsSync(src)) continue;
+    // (the media copy into the workspace has already run on this branch, so copy it here)
+    const dest = path.join(mediaDir, "sig_" + who.file);
+    if (!fs.existsSync(dest)) fs.copyFileSync(src, dest);
+    b.img = { file: "sig_" + who.file, h: who.h };
+    // the signature fills the signing space: drop the blank gap above it
+    if (blocks[i - 1] && blocks[i - 1].t === "sigspace") blocks[i - 1] = { t: "vspace", h: "5mm" };
+  }
   if (ov.coverColor) themeOverrides.covSignature = String(ov.coverColor).replace(/^#/, "");
   // Last content pass: push every mark allocation flush against the text column's
   // right edge (house style — see splitMarksToFr). Must run after every pass that
