@@ -92,8 +92,17 @@ where the writer used flowing text.
   the manuscript styled it, including where the weight came from a Word Heading
   style; a label the manuscript styled as a Heading does **not** end the imprint, and
   a next label typed onto the tail of the ISBN's dotted placeholder is given its own
-  line. The **Cover and Book Layout** credit is always ours: whoever the manuscript
-  named there is replaced, whether on the label's own line or the line below it.
+  line. The **Cover and Book Layout** credit always starts with ours. A name the
+  manuscript already gives there (a book laid out by hand before it reached us, most
+  often a PDF from a manual typesetter) is **kept on the line below ours**, not removed
+  (user, 2026-12-22) — unless it is one of the book's own authors (sidecar `authors`,
+  cover byline or AUTHORS section, matched by surname) or a dot-leader placeholder.
+- **Hand signatures on the front matter.** A Foreword / Preface / Acknowledgement
+  signatory who is Noriana Muneku (PS), Dr Beatrice Chirwa (ZEPH Board Chairperson) or
+  Agness Mumba Wilkins (ZEPH MD) prints their signature above the name, in every book
+  (user, 2026-12-22). The files are `src/typeset/assets/sig-*.png`, all re-inked the
+  same near-black and sized per signer so the letters match; the `SIGNERS` table in
+  typeset-docx.js matches them by surname. Anyone else keeps the blank signing space.
 - **A table the author split in Word** (two `<w:tbl>` elements with a blank paragraph
   between) is glued back into one, so the header band repeats on every page the grid
   continues onto instead of the second half running on unlabelled.

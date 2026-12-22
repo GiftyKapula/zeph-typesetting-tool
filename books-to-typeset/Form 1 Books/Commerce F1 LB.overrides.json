@@ -1,0 +1,217 @@
+{
+  "//coverImage": "Cover hero REMADE 22 Dec 2026: the manuscript collage (word/media/image2.png) had the Bank of Zambia logo with lettering in its centre (house rule: no words in the cover picture) and its top-row heads were cut by the frame. gpt-image-2 images/edits (quality low), the collage as reference, re-composed the same scenes as six full panels at the cover frame shape (2816x1520, ~497 DPI at 144mm, no upscale needed), every head clear of the edges. Inclusion: a learner with albinism (supermarket), two wheelchair users, and a blue hearing aid on the learner in the maize field (a second low edit added it).",
+  "coverImage": "commerce-form1-lb-cover.png",
+  "//coverColor": "Matches the Commerce Form 1 TG cover (8B1E3F maroon) so the Form 1 pair reads as a set and differs from the Form 2 blue.",
+  "coverColor": "8B1E3F",
+  "//authors": "Title-page order and full names as the manuscript's title page and imprint give them (\"Francis Siakumena and Mirriam Mhone-Muzona\"), the same as the Form 1 TG. The AUTHORS section lists Mirriam first and the engine took that order and a shortened \"Mirriam Mhone\".",
+  "authors": [
+    "Francis Siakumena",
+    "Mirriam Mhone-Muzona"
+  ],
+  "//subtext": "From the Commerce Form 1 TG proofreading round 1 (Siakumena, 22 Dec 2026), applied to the LB where the same text occurs: Competence-Based throughout as on all the other pages (TG #10203/#10204; the bio sentences are the same in both books); Specific Competence lead-in set like the other ten sub-topics (TG #10215); no serial comma (house wording).",
+  "subtext": [
+    {
+      "from": "Ministry of Education Competency-Based Curriculum",
+      "to": "Ministry of Education Competence-Based Curriculum"
+    },
+    {
+      "from": "required by the Competency-Based Curriculum",
+      "to": "required by the Competence-Based Curriculum"
+    },
+    {
+      "from": "In this Sub-topic, you will:",
+      "to": "In this sub-topic, you will:"
+    },
+    {
+      "from": "In this section, you will:",
+      "to": "In this sub-topic, you will:"
+    },
+    {
+      "from": "Mimu College of Education, and a",
+      "to": "Mimu College of Education and a"
+    },
+    {
+      "from": "important in business transactions, and how entrepreneurial",
+      "to": "important in business transactions and how entrepreneurial"
+    },
+    {
+      "from": "contracts in business transactions, and how entrepreneurial",
+      "to": "contracts in business transactions and how entrepreneurial"
+    }
+  ],
+  "//fmSpacing": "Foreword, Preface and Acknowledgement ran one or two lines plus the signatory onto a page of their own at the default 1.9em; 1.2em (as the Commerce Form 2 LB) fits the Preface. 0.9em still could not hold the Foreword and Acknowledgement signatories and left one acronym (ZEPH) alone on a page, so those two start their closing paragraph on the next page with the signatory (pageBreakBefore): the next page opens with a whole paragraph, never a bare signature.",
+  "fmSpacing": "1.2em",
+  "sigGap": "6mm",
+  "//images": "Pictures below 300 DPI went through tools/upscale-images.js (-hires). Every photo with people was edited for inclusion with gpt-image-2 images/edits, quality low, at 2304px wide (~400 DPI, no upscale needed) -> Commerce F1 LB-art/<name>-inclusive.png: one visible marker where there are 1-3 people, albinism + wheelchair + hearing aid where there are more. Each was compared with its original: every sign, price tag and caption kept its lettering. Infographics with small photo panels (image4/5/7-12/14-18/22/26) were left as drawn pending the user (only upscaled).",
+  "images": {
+    "image5.png": {
+      "src": "Commerce F1 LB-hires/image5.png"
+    },
+    "image37.png": {
+      "src": "Commerce F1 LB-hires/image37.png"
+    },
+    "image39.png": {
+      "src": "Commerce F1 LB-hires/image39.png"
+    },
+    "image6.png": {
+      "src": "Commerce F1 LB-hires/image6.png"
+    },
+    "image10.png": {
+      "src": "Commerce F1 LB-hires/image10.png"
+    },
+    "image11.png": {
+      "src": "Commerce F1 LB-hires/image11.png"
+    },
+    "image14.png": {
+      "src": "Commerce F1 LB-hires/image14.png"
+    },
+    "image15.png": {
+      "src": "Commerce F1 LB-hires/image15.png"
+    },
+    "image17.png": {
+      "src": "Commerce F1 LB-hires/image17.png"
+    },
+    "image18.png": {
+      "src": "Commerce F1 LB-hires/image18.png"
+    },
+    "image19.png": {
+      "src": "Commerce F1 LB-hires/image19.png"
+    },
+    "image26.png": {
+      "src": "Commerce F1 LB-hires/image26.png"
+    },
+    "image28.png": {
+      "src": "Commerce F1 LB-hires/image28.png"
+    },
+    "image41.png": {
+      "src": "Commerce F1 LB-hires/image41.png"
+    },
+    "image30.png": {
+      "src": "Commerce F1 LB-hires/image30.png"
+    },
+    "image31.png": {
+      "src": "Commerce F1 LB-hires/image31.png"
+    },
+    "image35.png": {
+      "src": "Commerce F1 LB-hires/image35.png"
+    },
+    "image36.png": {
+      "src": "Commerce F1 LB-hires/image36.png"
+    },
+    "image38.png": {
+      "src": "Commerce F1 LB-hires/image38.png"
+    },
+    "image34.png": {
+      "src": "Commerce F1 LB-hires/image34.png"
+    },
+    "image29.png": {
+      "src": "Commerce F1 LB-hires/image29.png"
+    },
+    "image33.png": {
+      "src": "Commerce F1 LB-hires/image33.png"
+    },
+    "image4.png": {
+      "src": "Commerce F1 LB-hires/image4.png"
+    },
+    "image7.png": {
+      "src": "Commerce F1 LB-hires/image7.png"
+    },
+    "image9.png": {
+      "src": "Commerce F1 LB-hires/image9.png"
+    },
+    "image12.png": {
+      "src": "Commerce F1 LB-hires/image12.png"
+    },
+    "image13.png": {
+      "src": "Commerce F1 LB-hires/image13.png"
+    },
+    "image16.png": {
+      "src": "Commerce F1 LB-hires/image16.png"
+    },
+    "image22.png": {
+      "src": "Commerce F1 LB-hires/image22.png"
+    },
+    "image40.png": {
+      "src": "Commerce F1 LB-hires/image40.png"
+    },
+    "image3.png": {
+      "src": "Commerce F1 LB-art/image3-inclusive.png"
+    },
+    "image20.png": {
+      "src": "Commerce F1 LB-art/image20-inclusive.png"
+    },
+    "image21.png": {
+      "src": "Commerce F1 LB-art/image21-inclusive.png"
+    },
+    "image23.png": {
+      "src": "Commerce F1 LB-art/image23-inclusive.png"
+    },
+    "image24.png": {
+      "src": "Commerce F1 LB-art/image24-inclusive.png"
+    },
+    "image25.png": {
+      "src": "Commerce F1 LB-art/image25-inclusive.png"
+    },
+    "image27.png": {
+      "src": "Commerce F1 LB-art/image27-inclusive.png"
+    },
+    "image42.png": {
+      "src": "Commerce F1 LB-art/image42-inclusive.png"
+    },
+    "image43.png": {
+      "src": "Commerce F1 LB-art/image43-inclusive.png"
+    },
+    "image44.png": {
+      "src": "Commerce F1 LB-art/image44-inclusive.png"
+    },
+    "image45.png": {
+      "src": "Commerce F1 LB-art/image45-inclusive.png"
+    },
+    "image46.png": {
+      "src": "Commerce F1 LB-art/image46-inclusive.png"
+    },
+    "image47.png": {
+      "src": "Commerce F1 LB-art/image47-inclusive.png"
+    },
+    "image48.png": {
+      "src": "Commerce F1 LB-art/image48-inclusive.png"
+    },
+    "image49.png": {
+      "src": "Commerce F1 LB-art/image49-inclusive.png"
+    },
+    "image50.png": {
+      "src": "Commerce F1 LB-art/image50-inclusive.png"
+    },
+    "image51.png": {
+      "src": "Commerce F1 LB-art/image51-inclusive.png"
+    },
+    "image52.png": {
+      "src": "Commerce F1 LB-art/image52-inclusive.png"
+    },
+    "image32.png": {
+      "src": "Commerce F1 LB-hires/image32.png"
+    },
+    "image8.png": {
+      "src": "Commerce F1 LB-hires/image8.png"
+    }
+  },
+  "pageBreakBefore": [
+    "The Ministry of Education appreciates all those who have contributed",
+    "Finally, I express my sincere gratitude to all ZEPH staff"
+  ],
+  "hyphenate": false,
+  "//hyphenate": "User 22 Dec 2026: \"dont break words\" - no word is split across two lines anywhere in the book.",
+  "//edit": "From the TG round 1: #10211 Ms Njira Mtonga is the editor (imprint page), thanked as in the TG; #10285 Mulenga runs on foot, so a pedlar - the reviewer asked for the same change in this book (Topic 1.3, Exercise 1, Q3).",
+  "edit": [
+    {
+      "find": ", the independent reviewer, for her invaluable contribution in guiding the authors and ensuring that the content reflects sound pedagogical practices and the principles of the Competence-Based Curriculum.",
+      "with": ", the editor, for her careful editing of the manuscript."
+    },
+    {
+      "find": "Mulenga, a hawker, sells sweets",
+      "with": "Mulenga, a pedlar, sells sweets"
+    }
+  ],
+  "//tocTitle": "TG round 1 #10202: the reviewer dictated \"Table of Content\"; the LB matches its TG.",
+  "tocTitle": "Table of Content"
+}

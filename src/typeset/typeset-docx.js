@@ -422,7 +422,7 @@ function emit(blocks) {
       case "showpage": out += `#pagebreak(weak: true)\n#pgvisible.update(true)\n#set par(spacing: ${b.spacing || "1.9em"})\n`; break;
       case "bodystart": out += `#pagebreak(weak: true)\n#counter(page).update(1)\n#set page(numbering: "1")\n#set par(spacing: 0.86em)\n`; break;
       case "sigspace": out += b.h ? `#v(${b.h}, weak: true)\n` : `#sigspace()\n`; break;
-      case "signature": out += `#signature(${arr(b.lines, (l) => `(text: ${S(l.text)}, bold: ${l.bold ? "true" : "false"})`)})\n`; break;
+      case "signature": out += `#signature(${arr(b.lines, (l) => `(text: ${S(l.text)}, bold: ${l.bold ? "true" : "false"})`)}${b.img ? `, img: ${S("_media/" + b.img.file)}, imgh: ${b.img.h}` : ""})\n`; break;
       case "backcover": out += `#backcover(${strArr(b.lines || [])}, ${b.logo ? `(file: ${S(b.logo.file)})` : "none"}, ${b.isbn ? S(b.isbn) : "none"})\n`; break;
       case "h1": {
         const m = b.text.match(TOPIC_RE);
@@ -5400,13 +5400,42 @@ function applyHeadingCase(blocks, cfg) {
 // "the change of the name is changed just for this one"); every other book keeps this.
 // A list (["Gift Kapula", "Teddy Ng`ambi"]) credits a shared layout, one name a line.
 const LAYOUT_CREDIT = "Teddy Ng`ambi";
-function fillLayoutCredit(blocks, credit = LAYOUT_CREDIT) {
+function fillLayoutCredit(blocks, credit = LAYOUT_CREDIT, authors = []) {
   // `layoutCredit` may also be a list of names when the layout is shared — each name
   // then gets its own line under the label, like every other imprint credit.
   const names = (Array.isArray(credit) ? credit : [credit]).filter((n) => n && String(n).trim());
   if (!names.length) names.push(LAYOUT_CREDIT);
   credit = names[0];
   const extraLines = (align) => names.slice(1).map((n) => ({ t: "para", segs: [{ t: n, b: false, it: false, c: null }], align }));
+  // A book laid out by hand before it reached us (most often a PDF from a manual
+  // typesetter) names that person on this line. User, 2026-12-22: "add my first and his
+  // or hers second instead of removing it completely … as long as book and cover layout
+  // is not the author". So the name already there is KEPT, on the line below ours —
+  // unless it is ours (any apostrophe), a placeholder, or one of the book's authors
+  // (an author naming themselves here did not lay the book out). Authors are the
+  // sidecar's `authors`, the cover byline and the AUTHORS section, matched by surname.
+  const norm = (s) => String(s || "").toLowerCase().replace(/[’'`´ʼ]/g, "'").replace(/\s+/g, " ").trim();
+  const authorText = norm([
+    ...authors,
+    ...blocks.filter((b) => b && b.t === "cover").flatMap((b) => b.byline || []),
+    ...(() => {   // the AUTHORS / ABOUT THE AUTHORS section's text
+      const at = blocks.findIndex((b) => b && b.t === "h1" && /^(about\s+the\s+)?authors?$/i.test((b.text || "").trim()));
+      if (at < 0) return [];
+      const out = [];
+      for (let j = at + 1; j < blocks.length && !(blocks[j] && blocks[j].t === "h1"); j++) out.push(blockPlain(blocks[j]));
+      return out;
+    })(),
+  ].join(" | "));
+  const surnameOf = (n) => norm(n).replace(/\([^)]*\)/g, "").replace(/\b(dr|prof|mr|mrs|ms|miss|hon)\.?\s+/g, "").trim().split(" ").pop() || "";
+  const keepTheirs = (raw) => {
+    const n = String(raw || "").replace(/[.•․…·_]{3,}/g, "").trim();
+    if (!n || n.length > 60 || !/[A-Za-z]{2}/.test(n) || /:\s*$/.test(n)) return;
+    if (names.some((x) => norm(x) === norm(n))) return;                   // ours, or already listed
+    const sn = surnameOf(n);
+    if (sn.length >= 3 && new RegExp(`\\b${sn.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`).test(authorText)) return;   // an author
+    names.push(n);
+    console.log(`   layout credit: kept the manuscript's "${n}" after ours`);
+  };
   // Manuscripts word this credit several ways — "Cover and Book Layout:", "Cover
   // designed by:", "Book layout by:", "Design and layout:" — and matching only the
   // first spelling left the credit unfilled on any book using another. The ICT Form 2
@@ -5448,7 +5477,7 @@ function fillLayoutCredit(blocks, credit = LAYOUT_CREDIT) {
       // insert branch below then gives ours its own line, which is also how every
       // other credit on the imprint page is set (label line, then name line).
       const inlineName = dotMatch ? null : plain.match(/:\s*(\S.*?)\s*$/);
-      if (inlineName) editBlockText(b, inlineName[1], "");
+      if (inlineName) { keepTheirs(inlineName[1]); editBlockText(b, inlineName[1], ""); }
       let nameIdx = -1;
       if (!dotMatch && !inlineName) {
         // The name (or a dot-leader placeholder, or someone's self-credit) sits on its
@@ -5467,6 +5496,8 @@ function fillLayoutCredit(blocks, credit = LAYOUT_CREDIT) {
         }
       }
       if (nameIdx >= 0) {
+        // the line may hold two names ("A and B", "A, B") — judge each
+        for (const n of blockPlain(arr[nameIdx]).split(/\s*(?:,|&|\band\b|\n)\s*/)) keepTheirs(n);
         if (blockPlain(arr[nameIdx]).trim() !== credit) {
           setBlockSegs(arr[nameIdx], [{ t: credit, b: false, it: false, c: null }]);
         }
@@ -8340,7 +8371,7 @@ function normaliseQuestionMarkBold(blocks) {
   // the rule stays on for the rest of the book.
   if (ov.orIndividually !== false) ensureOrIndividually(blocks, ov.orIndividuallyKeep || []);
   normaliseQuestionMarkBold(blocks);
-  fillLayoutCredit(blocks, ov.layoutCredit || LAYOUT_CREDIT);  // credit the typesetter on the "Cover and Book Layout:" line
+  fillLayoutCredit(blocks, ov.layoutCredit || LAYOUT_CREDIT, Array.isArray(ov.authors) ? ov.authors : []);  // credit the typesetter on the "Cover and Book Layout:" line
   labelIntroductions(blocks);
   unnumberCompetenceCodes(blocks);
   boldAuthorNames(blocks);
@@ -8782,6 +8813,31 @@ function normaliseQuestionMarkBold(blocks) {
   // Acknowledgement signatory than the template's 12 mm, for a reviewer who asked for
   // more room to sign (Hospitality Form 3 LB, round 1). Opt-in per book.
   if (ov.sigGap) for (const b of blocks) if (b.t === "sigspace") b.h = ov.sigGap;
+
+  // Hand signatures (user, 2026-12-22: "apply to the respective people on the front
+  // matter … from today onwards those should apply to any book"). A Foreword / Preface /
+  // Acknowledgement signatory whose name carries one of these SURNAMES prints that
+  // person's signature in the signing space above the name. The files are transparent
+  // PNGs in assets/, all re-inked the same near-black (#101010); `h` is each one's
+  // printed height, set per signer so the LETTERS come out the same size (the PS's long
+  // tail makes hers taller overall). Matched by surname so "Dr. Beatrice Chirwa" and
+  // "Beatrice Chirwa (Dr.)" both find it; a signatory not listed keeps the blank space.
+  const SIGNERS = [
+    { re: /\bMuneku\b/i, file: "sig-muneku.png", h: "19mm" },   // Permanent Secretary (Administration), MoE
+    { re: /\bChirwa\b/i, file: "sig-chirwa.png", h: "8.5mm" },  // ZEPH Board Chairperson
+    { re: /\bWilkins\b/i, file: "sig-wilkins.png", h: "11mm" }, // ZEPH Managing Director (Agness Mumba Wilkins)
+  ];
+  for (let i = 0; i < blocks.length; i++) {
+    const b = blocks[i];
+    if (b.t !== "signature" || !b.lines || !b.lines.length) continue;
+    const who = SIGNERS.find((s) => s.re.test(b.lines[0].text || ""));
+    const src = who && path.join(__dirname, "assets", who.file);
+    if (!src || !fs.existsSync(src)) continue;
+    if (!media.some((m) => m.name === "sig_" + who.file)) media.push({ name: "sig_" + who.file, src });
+    b.img = { file: "sig_" + who.file, h: who.h };
+    // the signature fills the signing space: drop the blank gap above it
+    if (blocks[i - 1] && blocks[i - 1].t === "sigspace") blocks[i - 1] = { t: "vspace", h: "5mm" };
+  }
 
   // `backCover: true` — the house back cover (logo, "Published by", ISBN box) for a
   // portrait layout outside the series/science family, which never gets one from
