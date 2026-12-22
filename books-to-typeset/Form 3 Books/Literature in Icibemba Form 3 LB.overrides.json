@@ -208,6 +208,9 @@
     },
     "672ce9d861a1e343b222c0360506f2a955d33f20.png": {
       "w": 455
+    },
+    "9dc09c8d11f615b21bfa5c3359a7e64c1b5ccaee.png": {
+      "src": "Literature in Icibemba Form 3 LB-art/unit11-board.png"
     }
   },
   "_note_images": "UMUTWE 5 opens with two pictures, both on the opener page in the PDF; set a little narrower so both stay with the banner (at full width the second fell alone onto the next page).",
@@ -223,5 +226,6 @@
   "_note_pageBreaks": "Layout only: unit 2 end-of-unit assessment + UMULIMO 2 start the next page together (the box ran two lines over); ISAMBILILO 10 boxes 3 and 5 and ISAMBILILO 11 box 2 start fresh pages rather than leave a title or two lines at a page foot.",
   "_note_coverImage": "User 22 Dec 2026: \"change the image on the cover page use something traditional and literature like\". New picture (gpt-image-2, quality low, Real-ESRGAN 2x to 3072px): an elder grandmother telling a folktale by an evening fire in a Bemba village (thatched huts, mupundu tree, ngoma drum, basket), eight young people with books listening, in everyday evening clothes (user: \"remove the uniforms it is in the evening\" - clothes edited with images/edits, low) - four girls, four boys, incl. a girl with albinism, a boy in a wheelchair and a girl with a hearing aid; no lettering. Replaces the client classroom photo.",
   "coverImage": "Literature in Icibemba Form 3 LB-art/cover-storytelling.png",
-  "_note_dummy": "Dummy (22 Dec 2026): copy the .docx + this sidecar to \"... LB Dummy\", add anonymous: true and three editAll entries that drop the publisher name from the two ZEPH reference entries (\"Zambia Educational Publishing House. (2024).\" -> \"(2024).\", \"Lusaka: Zambia Educational Publishing House.\" -> \"Lusaka.\"), build, deliver as \"- Dummy Ready for Printing\"."
+  "_note_dummy": "Dummy (22 Dec 2026): copy the .docx + this sidecar to \"... LB Dummy\", add anonymous: true and three editAll entries that drop the publisher name from the two ZEPH reference entries (\"Zambia Educational Publishing House. (2024).\" -> \"(2024).\", \"Lusaka: Zambia Educational Publishing House.\" -> \"Lusaka.\"), build, deliver as \"- Dummy Ready for Printing\".",
+  "_note_unit11Board": "User 22 Dec 2026: \"on those images that has words in them make sure icibemba has the right grammar\". Only the ISAMBILILO 11 opener (blackboard) carries Icibemba. Chalk text corrected (gpt-image-2 images/edits, low; three stray marks painted out by hand; Real-ESRGAN to 1800px): AMASHIWI YAKUILANDILA NAYA KULANDA UMUNTU WACIBILI -> AMASHIWI YA KULANDA UMUNTU WA KUBALILAPO NA UMUNTU WA CIBILI; nshacishibo ukuti efilecitika -> nshaishibe ukuti efyo fyalecitika; Nshaliia bino / kino -> Nshalile ifi / ici; Ndline - Niine -> Ine - Nebo; Tawalila bino? -> Tawalile ifi?; Iwebo - Wewe -> Iwe - Webo. The other pictures carry English words only."
 }
