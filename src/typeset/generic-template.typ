@@ -1887,7 +1887,11 @@
   // right after the sentence — the fractional space consumes whatever room is left
   // on the current line, pushing the bracket to the end of it and wrapping whatever
   // comes after onto a fresh line, exam-paper style.
-  if s.at("fr", default: false) { return h(1fr) }
+  // A word joiner either side ties the filler to the last word before it and to the
+  // bracket after it: when the bracket does not fit on the question's last line, that
+  // word now drops with it, instead of "[4 marks]" falling to a line of its own
+  // (Commerce Form 1 TG, round 1: "Align it to the right on the last line").
+  if s.at("fr", default: false) { return [#sym.wj#h(1fr)#sym.wj] }
   // Forces the text after a MID-sentence mark bracket onto a fresh line (see
   // splitMarksToFr) — a plain fr-space alone only visibly pushes to the edge when
   // it's already the last thing on the line; with more real text still to come on
@@ -3982,10 +3986,17 @@
 // themselves before rendering, leaving math segments alone (a formula is not prose and
 // must not be slanted).
 #let answer(aseg, a) = context if show-answers.get() and (a != "" or aseg.len() > 0) {
-  let ital(ss) = ss.map(s => if s.at("m", default: false) { s } else { s + (it: true) })
-  let ai = ital(aseg)
+  // A run flagged `lab` is a book's own answer label (the `answerLabels` override): it
+  // stays upright and bold, and heads a list answer on a line of its own.
+  let isLab(s) = s.at("lab", default: false)
+  let ital(ss) = ss.map(s => if s.at("m", default: false) or isLab(s) { s } else { s + (it: true) })
+  let labs = aseg.filter(isLab)
+  let ai = ital(aseg.filter(s => not isLab(s)))
   let lst = answerlist(ai, a)
-  if lst != none { lst } else { [#text(style: "italic", fill: T.ex.title)[#rich(ai, a)]] }
+  if lst != none {
+    if labs.len() > 0 { block(sticky: true, below: 4pt)[#segs(labs)] }
+    lst
+  } else { [#text(style: "italic", fill: T.ex.title)[#rich(ital(aseg), a)]] }
 }
 #let qaparts(parts) = {
   // exercise/assessment text is left-aligned (not justified): fill-in-the-blank lines
