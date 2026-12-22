@@ -52,7 +52,11 @@ const zwspBlanks = (t) => t.replace(/_+/g, (run) => {
 // capital-letter code, and after the dash between two numbers, keeps each one whole.
 const glueRefs = (t) => glueXRefs(t)
   .replace(/\b[A-Z]{1,5}(?:\/[A-Z0-9]{1,8})+\b/g, (m) => m.replace(/\//g, "/⁠"))
-  .replace(/(\d)([–-])(?=\d)/g, "$1$2⁠");
+  .replace(/(\d)([–-])(?=\d)/g, "$1$2⁠")
+  // …and a marking tick "(1)" stays with the word it credits, never opening a line on
+  // its own as "(1)." did under the last answer of the Commerce Form 1 TG's Topic 1.3
+  // assessment, which pushed the "Total: 50 marks" line onto a page by itself.
+  .replace(/(\S) (\(\d\)[.,;]?)(?=\s|$)/g, "$1 $2");
 const glueXRefs = (t) => t.replace(/\b(Table|Tables|Fig\.|Figure|Figures|Exercise|Activity|Topic|Sub-topic|Unit|Chapter|Question|page)[ \t]+(?=\d)/g, "$1 ");
 
 // segments [{t,b,it,c}] -> Typst array of dicts. A math segment carries Typst
@@ -93,7 +97,7 @@ const partsArr = (parts) => arr(parts, (p) =>
   // "352 ___ ___ ___") that columnizeLists turned into a grid — emit it as a colgrid
   // part so qaparts renders the aligned columns instead of dropping to an empty q.
   : (p.k === "colgrid" || p.kind === "colgrid") ? `(kind: "colgrid", ${colgridArg(p)})`
-  : `(kind: "q", q: ${S(p.q)}, qseg: ${segArr(p.qseg || [])}, a: ${S(p.a)}, aseg: ${segArr(p.aseg || [])}, marker: ${S(p.marker || "")}, depth: ${p.depth || 0}${p.keepNext ? ", keep: true" : ""})`);
+  : `(kind: "q", q: ${S(p.q)}, qseg: ${segArr(p.qseg || [])}, a: ${S(p.a)}, aseg: ${segArr(p.aseg || [])}, marker: ${S(p.marker || "")}, depth: ${p.depth || 0}${p.keepNext ? ", keep: true" : ""}${p.breakOk ? ", brk: true" : ""})`);
 // A question's ANSWER SURFACE: the row of lettered choices a learner picks from
 // ("a) Ladder  b) Slide  c) Rope"), or the sentence with a blank to fill in ("We
 // should take ______ when using playground equipment."). A manuscript types it either
@@ -422,6 +426,7 @@ function emit(blocks) {
       case "showpage": out += `#pagebreak(weak: true)\n#pgvisible.update(true)\n#set par(spacing: ${b.spacing || "1.9em"})\n`; break;
       case "bodystart": out += `#pagebreak(weak: true)\n#counter(page).update(1)\n#set page(numbering: "1")\n#set par(spacing: 0.86em)\n`; break;
       case "sigspace": out += b.h ? `#v(${b.h}, weak: true)\n` : `#sigspace()\n`; break;
+      case "sigimg": out += `#sigimg(${S("_media/" + b.file)}, ${b.w})\n`; break;
       case "signature": out += `#signature(${arr(b.lines, (l) => `(text: ${S(l.text)}, bold: ${l.bold ? "true" : "false"})`)})\n`; break;
       case "backcover": out += `#backcover(${strArr(b.lines || [])}, ${b.logo ? `(file: ${S(b.logo.file)})` : "none"}, ${b.isbn ? S(b.isbn) : "none"})\n`; break;
       case "h1": {
@@ -3538,6 +3543,14 @@ function applyOverrides(blocks, ov) {
   // set as indented lines below it, so the engine has no rule binding the two. Book-
   // by-book on purpose: binding every such stem pushes whole answers over and empties
   // pages (tried on the Hospitality Management Form 3 TG, Exercise 3 of 3.5.2).
+  // breakParts: ["substring", …] — the opposite: a short question-and-answer pair that
+  // may break across a page instead of moving whole to the next one, for the one pair
+  // whose move leaves a gap at a page foot and strands a line at the end of the box
+  // (Commerce Form 1 TG, Topic 1.3 assessment: "Total: 50 marks" alone on a page).
+  for (const k of ov.breakParts || []) {
+    const b = flat.find((x) => blockPlain(x).includes(k));
+    if (b) b.breakOk = true; else console.warn("!  breakParts not matched:", k);
+  }
   for (const k of ov.keepWithNext || []) {
     // { find, after }: the first match AFTER a block containing `after` — for a line the
     // book repeats ("Pressure = Force ÷ Area" opens two questions of one assessment)
@@ -8006,7 +8019,7 @@ async function typesetOne(docxPath, themeName) {
   fixPhdCapitalisation(blocks);
   fixACappellaSpacing(blocks);
   plainHeadingScripts(blocks);
-  if (ov.fill || ov.textFix || ov.replace || ov.replaceExact || ov.editCell || ov.tableWidths || ov.tableNoHeader || ov.remove || ov.removeRange || ov.tables || ov.edit || ov.editAnswer || ov.setMarker || ov.keepWithNext || ov.moveBefore || ov.moveSectionBefore || ov.unitalic || ov.dropMath || ov.setCaption || ov.asHead || ov.pageBreakBefore || ov.forceFreshPage || ov.centre || ov.editAll || ov.unbold || ov.boldToItalic || ov.activityHeadsBlack || ov.insertHead || ov.recolor || ov.recolorHead || ov.italiciseFrom || ov.retext || ov.subtext || ov.replaceSection || ov.unlist || ov.asSection || ov.styleSection || ov.setHeading || ov.recase || ov.asPara || ov.mergePara || ov.renumberLessons || ov.renumberActivities || ov.renumberTopics || ov.renameNear || ov.centrePara || ov.boldFind || ov.underline || ov.splitBefore || ov.removeWhereNext || ov.fixExercise || ov.numberedTopics || ov.topicNumFirst || ov.stripCaptionLabels || ov.learnStatement || ov.recolorLabel || ov.insertText || ov.toTable || ov.stripUnderline || ov.replaceBlocks || ov.deleteRun || ov.monoLines || ov.imageToText || ov.imageToTable || ov.unboldBlock || ov.unitalicBlock || ov.splitBoxTitle || ov.tidyPunctSpace || ov.endStop || ov.splitSubParts || ov.headingLevels || ov.tocBefore) { applyOverrides(blocks, ov); }
+  if (ov.fill || ov.textFix || ov.replace || ov.replaceExact || ov.editCell || ov.tableWidths || ov.tableNoHeader || ov.remove || ov.removeRange || ov.tables || ov.edit || ov.editAnswer || ov.setMarker || ov.keepWithNext || ov.breakParts || ov.moveBefore || ov.moveSectionBefore || ov.unitalic || ov.dropMath || ov.setCaption || ov.asHead || ov.pageBreakBefore || ov.forceFreshPage || ov.centre || ov.editAll || ov.unbold || ov.boldToItalic || ov.activityHeadsBlack || ov.insertHead || ov.recolor || ov.recolorHead || ov.italiciseFrom || ov.retext || ov.subtext || ov.replaceSection || ov.unlist || ov.asSection || ov.styleSection || ov.setHeading || ov.recase || ov.asPara || ov.mergePara || ov.renumberLessons || ov.renumberActivities || ov.renumberTopics || ov.renameNear || ov.centrePara || ov.boldFind || ov.underline || ov.splitBefore || ov.removeWhereNext || ov.fixExercise || ov.numberedTopics || ov.topicNumFirst || ov.stripCaptionLabels || ov.learnStatement || ov.recolorLabel || ov.insertText || ov.toTable || ov.stripUnderline || ov.replaceBlocks || ov.deleteRun || ov.monoLines || ov.imageToText || ov.imageToTable || ov.unboldBlock || ov.unitalicBlock || ov.splitBoxTitle || ov.tidyPunctSpace || ov.endStop || ov.splitSubParts || ov.headingLevels || ov.tocBefore) { applyOverrides(blocks, ov); }
   if (fs.existsSync(ovPath)) console.log("   applied overrides:", path.basename(ovPath));
   dropEmptyParts(blocks);
   competenceLeadIn(blocks, isTeacherBookName(base), ov.competenceLeadIn);
@@ -8782,6 +8795,19 @@ function normaliseQuestionMarkBold(blocks) {
   // Acknowledgement signatory than the template's 12 mm, for a reviewer who asked for
   // more room to sign (Hospitality Form 3 LB, round 1). Opt-in per book.
   if (ov.sigGap) for (const b of blocks) if (b.t === "sigspace") b.h = ov.sigGap;
+  // `signatures: [{ name, img, w }]`: a supplied hand signature set in the signing space
+  // above the signatory whose name line contains `name` (img beside the docx, w its
+  // printed width). Each picture is used as given, so the person preparing them decides
+  // how alike they look (Commerce Form 1 TG: three signatures at one scale, one ink).
+  for (const sg of ov.signatures || []) {
+    const src = path.resolve(path.dirname(docxPath), sg.img);
+    const i = blocks.findIndex((b, k) => b.t === "sigspace" && blocks[k + 1] && blocks[k + 1].t === "signature"
+      && (blocks[k + 1].lines[0] || {}).text && blocks[k + 1].lines[0].text.includes(sg.name));
+    if (i < 0 || !fs.existsSync(src)) { console.warn("!  signatures not matched:", sg.name); continue; }
+    const name = `sig_${path.basename(src)}`;
+    media.push({ src, name, orig: name, crop: null, rot: 0, emf: false, asIs: true });
+    blocks[i] = { t: "sigimg", file: name, w: sg.w || "35mm" };
+  }
 
   // `backCover: true` — the house back cover (logo, "Published by", ISBN box) for a
   // portrait layout outside the series/science family, which never gets one from
@@ -8925,7 +8951,7 @@ function normaliseQuestionMarkBold(blocks) {
       // rotateImage does the crop itself, in the right order.
       } else if (m.rot && rotateImage(m.src, dest, m.rot, m.crop, fs)) { rotated++; wrote = true; }
       else if (m.crop && cropImage(m.src, dest, m.crop, fs)) { cropped++; wrote = true; }
-      else if (enhanceLineArt(m.src, dest, fs)) { enhanced++; wrote = true; }
+      else if (!m.asIs && enhanceLineArt(m.src, dest, fs)) { enhanced++; wrote = true; }
       else { fs.copyFileSync(m.src, dest); wrote = true; }
       // Take off any generator badge burnt into the picture ("AI-Generated", "Made
       // with AI" and the like, stamped into a corner). Authors paste these pictures in

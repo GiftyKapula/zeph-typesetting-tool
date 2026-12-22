@@ -74,6 +74,9 @@
 // vertical room left above a signatory's name (for a hand signature) on the
 // Foreword / Preface / Acknowledgements pages.
 #let sigspace() = v(12mm, weak: true)
+// A supplied hand signature in place of the signing space (the `signatures` override),
+// kept on the page with the name block below it.
+#let sigimg(f, w) = { v(4mm, weak: true); block(breakable: false, sticky: true, below: 2mm)[#image(f, width: w)] }
 // A signatory block (name / title / organisation) with EVEN spacing between the
 // lines — identical in every book. Kept together so it never splits across a page.
 #let signature(lines) = {
@@ -4157,7 +4160,7 @@
         let qa = grid(columns: (pad, mkw, 1fr), column-gutter: (0pt, 6pt), align: (left + top, right + top, left + top),
           [], [#it.marker], body)
         let h = measure(box(width: size.width)[#qa]).height
-        if h < 240pt { block(breakable: false, width: 100%, above: 0pt, below: 0pt)[#qa] } else { qa }
+        if h < 240pt and not it.at("brk", default: false) { block(breakable: false, width: 100%, above: 0pt, below: 0pt)[#qa] } else { qa }
       })
       // The sticky wrapper must not change how the item SITS, only where it may break.
       // `above: 0pt, below: 0pt` did both: it stripped the block spacing every other

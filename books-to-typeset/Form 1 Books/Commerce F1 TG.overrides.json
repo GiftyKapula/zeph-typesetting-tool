@@ -506,6 +506,227 @@
           "head": "Remedial, Enrichment and Inclusion"
         }
       ]
+    },
+    {
+      "find": "General Competences",
+      "next": "Communication, critical thinking, collaboration, financial literacy",
+      "with": []
+    },
+    {
+      "find": "Communication, critical thinking, collaboration, financial literacy, entrepreneurship, citizenship, self-awareness and inclusion.",
+      "with": [
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "General Competences",
+                "b": true,
+                "it": false,
+                "c": null
+              },
+              {
+                "t": "\n",
+                "b": false,
+                "it": false,
+                "c": null
+              },
+              {
+                "t": "Communication, critical thinking, collaboration, financial literacy, entrepreneurship, citizenship, self-awareness and inclusion.",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "find": "Expected Standard",
+      "next": "Understanding of the importance of Commerce shown accordingly.",
+      "with": []
+    },
+    {
+      "find": "Understanding of the importance of Commerce shown accordingly.",
+      "with": [
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Expected Standard",
+                "b": true,
+                "it": false,
+                "c": null
+              },
+              {
+                "t": "\n",
+                "b": false,
+                "it": false,
+                "c": null
+              },
+              {
+                "t": "Understanding of the importance of Commerce shown accordingly.",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "find": "Specific Competence 1.2.3.1 Demonstrate knowledge of the use of factors of production. 1.2.3.2 Apply technological factors of production in production processes.",
+      "with": [
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Specific Competence",
+                "b": true,
+                "it": false,
+                "c": null
+              },
+              {
+                "t": "\n",
+                "b": false,
+                "it": false,
+                "c": null
+              },
+              {
+                "t": "1.2.3.1 Demonstrate knowledge of the use of factors of production.\n1.2.3.2 Apply technological factors of production in production processes.",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "find": "Expected Standards",
+      "with": []
+    },
+    {
+      "find": "Knowledge of the use of factors of production demonstrated accordingly.",
+      "with": [
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Expected Standards",
+                "b": true,
+                "it": false,
+                "c": null
+              },
+              {
+                "t": "\n",
+                "b": false,
+                "it": false,
+                "c": null
+              },
+              {
+                "t": "Knowledge of the use of factors of production demonstrated accordingly.\nTechnological factors of production applied appropriately in production processes.",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "find": "Technological factors of production applied appropriately in production processes.",
+      "with": []
+    },
+    {
+      "find": "Expected Standard",
+      "next": "Environmental management strategies in production processes practised appropriately.",
+      "with": []
+    },
+    {
+      "find": "Environmental management strategies in production processes practised appropriately.",
+      "with": [
+        {
+          "raw": {
+            "t": "para",
+            "segs": [
+              {
+                "t": "Expected Standard",
+                "b": true,
+                "it": false,
+                "c": null
+              },
+              {
+                "t": "\n",
+                "b": false,
+                "it": false,
+                "c": null
+              },
+              {
+                "t": "Environmental management strategies in production processes practised appropriately.",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "find": "Read the case study below and answer the questions that follow.\nMwila has opened a small shop selling school supplies near Progress Preparatory School. She has limited capital, and a large supermarket nearby sells similar goods at lower prices. Some parents who bought on credit have not paid her, and she does not keep any records of her sales.\n(a) Identify three challenges faced by Mwila. [3 marks] Possible Answer: Limited capital (1), competition from a larger supermarket with lower prices (1) and bad debts from customers who have not paid for goods bought on credit (1).",
+      "with": [
+        {
+          "raw": {
+            "kind": "q",
+            "q": "Read the case study below and answer the questions that follow.\nMwila has opened a small shop selling school supplies near Progress Preparatory School. She has limited capital, and a large supermarket nearby sells similar goods at lower prices. Some parents who bought on credit have not paid her, and she does not keep any records of her sales.",
+            "qseg": [
+              {
+                "t": "Read the case study below and answer the questions that follow.\nMwila has opened a small shop selling school supplies near Progress Preparatory School. She has limited capital, and a large supermarket nearby sells similar goods at lower prices. Some parents who bought on credit have not paid her, and she does not keep any records of her sales.",
+                "b": false,
+                "it": false,
+                "c": null
+              }
+            ],
+            "a": "",
+            "aseg": [],
+            "marker": "9.",
+            "depth": 0
+          }
+        },
+        {
+          "raw": {
+            "kind": "q",
+            "q": "Identify three challenges faced by Mwila. [3 marks]",
+            "qseg": [
+              {
+                "t": "Identify three challenges faced by Mwila. [3 marks]",
+                "b": false,
+                "it": false,
+                "c": null
+              }
+            ],
+            "a": "Limited capital (1), competition from a larger supermarket with lower prices (1) and bad debts from customers who have not paid for goods bought on credit (1).",
+            "aseg": [
+              {
+                "t": "Limited capital (1), competition from a larger supermarket with lower prices (1) and bad debts from customers who have not paid for goods bought on credit (1).",
+                "b": false,
+                "it": true,
+                "c": null
+              }
+            ],
+            "marker": "a)",
+            "depth": 1
+          }
+        }
+      ]
     }
   ],
   "removeRange": [
@@ -534,7 +755,7 @@
     "exercise": "Possible answer:",
     "activity": "Possible response:"
   },
-  "//edit": "Round 1: #10203/#10204 Competence-Based as on all other pages; #10211 Ms Njira Mtonga is the editor (imprint), the Form 1 reviewer's name is still to come from the authors; #10285 Mulenga moves on foot, so a pedlar.",
+  "//edit": "Round 1: #10203/#10204 Competence-Based as on all other pages; #10211 Ms Njira Mtonga is the editor (imprint), the Form 1 reviewer's name is still to come from the authors; #10285 Mulenga moves on foot, so a pedlar. Full read: LA3 learner’s list -> learners list. Full read (22 Dec): contribute (agreement), Mrs (14 to 1), Kwacha, no serial comma, missing comma after (wagon jobbers), lower-case retail business / business contract in the competences, risk-taking (3 to 2), record keeping (6 to 2), glossary PECs entry takes a colon like the others.",
   "edit": [
     {
       "find": "Ministry of Education Competency-Based Curriculum",
@@ -551,11 +772,116 @@
     {
       "find": "Mulenga, a hawker, sells sweets",
       "with": "Mulenga, a pedlar, sells sweets"
+    },
+    {
+      "find": "Individually, have learner’s list five things",
+      "with": "Individually, have learners list five things"
+    },
+    {
+      "find": "and contributes to climate change",
+      "with": "and contribute to climate change"
+    },
+    {
+      "find": "case study of Mrs. Mudenda",
+      "with": "case study of Mrs Mudenda"
+    },
+    {
+      "find": "the national currency, the kwacha",
+      "with": "the national currency, the Kwacha"
+    },
+    {
+      "find": "online shopping, and retail-ready packaging",
+      "with": "online shopping and retail-ready packaging"
+    },
+    {
+      "find": "(wagon jobbers) rack jobbers",
+      "with": "(wagon jobbers), rack jobbers"
+    },
+    {
+      "find": "Practise running a Retail Business.",
+      "with": "Practise running a retail business."
+    },
+    {
+      "find": "Exhibit knowledge of a Business Contract.",
+      "with": "Exhibit knowledge of a business contract."
+    },
+    {
+      "find": "her loan shows calculated risk taking",
+      "with": "her loan shows calculated risk-taking"
+    },
+    {
+      "find": "risk taking does not mean taking reckless chances",
+      "with": "risk-taking does not mean taking reckless chances"
+    },
+    {
+      "find": "how record-keeping could have helped",
+      "with": "how record keeping could have helped"
+    },
+    {
+      "find": "sound record-keeping are just as central",
+      "with": "sound record keeping are just as central"
+    },
+    {
+      "find": " – The ten personal qualities",
+      "with": ": The ten personal qualities"
     }
   ],
-  "//replaceBlocks": "Exercise 9 graft (see //exercise9). Round 1: #10215 Sub-Topic 1.1.1 'Specific Competence' set like the other ten (no lead-in, no bullet); #10225…#10350 'Checking the Expected Standard' before each sub-topic's 'Remedial, Enrichment and Inclusion', text as the reviewer wrote it.",
+  "//replaceBlocks": "Exercise 9 graft (see //exercise9). Round 1: #10215 Sub-Topic 1.1.1 'Specific Competence' set like the other ten (no lead-in, no bullet); #10225…#10350 'Checking the Expected Standard' before each sub-topic's 'Remedial, Enrichment and Inclusion', text as the reviewer wrote it. Full read: Sub-Topic 1.1.1 General Competences and Expected Standard set like the other ten too (bold label, italic line, no bullet). Full read: Sub-Topics 1.2.3 and 1.2.4 set like the others as well (roman Specific Competence label; Expected Standard(s) as label + italic lines, no heading or bullets).",
   "//pageBreakBefore": "Round 1 (#10320): the heading and its sentence ended a page above a blank gap; they now open the page with Learning Activity 3.",
   "pageBreakBefore": [
     "Identifying Parties to a Simple Business Contract"
-  ]
+  ],
+  "//setMarker": "Full read: Topic 1.3 assessment Q9 - the manuscript typed (a) inside the question paragraph, so its (b) printed as a); (a) is now its own part (replaceBlocks) and the second part is b).",
+  "setMarker": [
+    {
+      "find": "Explain four ways Mwila can overcome these challenges",
+      "marker": "b)"
+    }
+  ],
+  "//signatures": "22 Dec: hand signatures supplied for the three signatories, trimmed, one black ink, sized so the letters and pen strokes match (the tall Permanent Secretary signature is set smaller with its strokes thickened to the same weight).",
+  "signatures": [
+    {
+      "name": "Noriana Muneku",
+      "img": "sig-permanent-secretary.png",
+      "w": "12.6mm"
+    },
+    {
+      "name": "Beatrice Chirwa",
+      "img": "sig-board-chairperson.png",
+      "w": "35mm"
+    },
+    {
+      "name": "Agness Mumba Wilkins",
+      "img": "sig-managing-director.png",
+      "w": "31.5mm"
+    }
+  ],
+  "//fmSpacing": "22 Dec: front-matter paragraph gap 1.1em (Form 2 TG uses 1em) so the Foreword sign-off and signature stay on the Foreword page and ZRA does not run onto a page of its own after the acronyms.",
+  "fmSpacing": "1.1em",
+  "//breakParts": "Full read: Topic 1.3 assessment Q7 moved whole and left a gap at the foot of printed p104, so the box ended with \"Total: 50 marks\" alone on a page; Q7 may now break.",
+  "breakParts": [
+    "Mukuba Supplies buys goods"
+  ],
+  "//unlist": "Full read: the bullet in front of the \"General Competences\" label in ten sub-topics (Specific Competence and Expected Standard beside it carry none). Also the bullet in front of \"Observable performance indicators\" in Sub-Topics 1.3.3 and 1.5.1.",
+  "unlist": [
+    "General Competences",
+    "General Competences",
+    "General Competences",
+    "Observable performance indicators:",
+    "Observable performance indicators:"
+  ],
+  "editAll": [
+    {
+      "find": "Documents Used in Home Trades",
+      "with": "Documents Used in Home Trade"
+    }
+  ],
+  "//editAll": "Full read: \"Home Trades\" in the Topic 1.3 heading and Learning Activity 10 title -> Home Trade.",
+  "moveBefore": [
+    {
+      "find": "S/N – Serial Number",
+      "before": "TPIN – Taxpayer Identification Number"
+    }
+  ],
+  "//moveBefore": "Full read: S/N sat after TPIN in the acronyms; now in alphabetical order after SMART."
 }
