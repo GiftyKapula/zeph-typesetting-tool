@@ -16,7 +16,7 @@
   "_note_authors": "The PDF's cover carries no author byline; the authors are named in BA KALEMBA BA ICI CITABO only.",
   "authors": [],
   "isbn": "978-9982-01-757-8",
-  "coverImage": "Literature in Icibemba Form 3 TG-hires/cover.png",
+  "coverImage": "Literature in Icibemba Form 3 TG-hires/cover-regen.png",
   "topSections": "^ISAMBILI?LO \\d+:",
   "_note_topSections": "Each ISAMBILILO N: is a lesson opener (own page, banner), as in the PDF; body folios start at 1 on ISAMBILILO 1. ISAMBILI?LO: lesson 12 is typed ISAMBILIO 12 in the PDF and is kept as typed.",
   "_note_setMarker": "The grey UKWESHIWA KWA PA MPELA YA ILYASHI boxes number none of their lines in the PDF; the engine would number every line of an assessment box 1, 2, 3..., so each line is pinned to no marker (the box with its own typed a) b) c) list keeps it). The Isambililo 10 box answers (Amasuko ayaleenekelwa) restart a) b) c) as typed; the engine had run them on as d) e) f).",
@@ -188,5 +188,6 @@
   "tocDepth": 1,
   "_note_tocDepth": "Contents list the lessons only, as the PDF contents page does.",
   "keepFrontOrder": true,
-  "_note_keepFrontOrder": "User 22 Dec: nothing changes apart from the reviewer comments - front matter stays in the PDF order."
+  "_note_keepFrontOrder": "User 22 Dec: nothing changes apart from the reviewer comments - front matter stays in the PDF order.",
+  "_note_coverImage": "Cover photo = the original PDF cover picture (1299x768, 204 ppi) regenerated 22 Dec at the user's request (\"use the image on the original pdf just regenerate it\"): gpt-image-2 edits, quality low, same scene/people/layout, board and posters without legible words; then Real-ESRGAN to 2800 px."
 }
