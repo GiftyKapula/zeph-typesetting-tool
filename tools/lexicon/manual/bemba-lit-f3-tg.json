@@ -1,0 +1,14 @@
+{
+  "_note": "Icibemba front/back-matter headings as the Literature in Icibemba Form 3 TG spells them (its PDF, 22 Dec 2026). Added as extra variants.",
+  "source": "Literature in Icibemba Form 3 TG (PDF)",
+  "header": { "language": "Icibemba", "your name": "(from manuscript)", "book and grade": "Litilica mu Cibemba Fomu 3 TG" },
+  "rows": [
+    ["Table of Contents", "Ifili muli icitabo"],
+    ["Authors", "Ba kalemba ba ici citabo"],
+    ["Foreword", "Ishiwi lya ntanshi"],
+    ["Preface", "Itontonkanyo lya baleembele"],
+    ["How to use this book / guide", "Ifyakubomfya icitabo cakwa kafundisha"],
+    ["Glossary", "Ubupilibulo bwa mashiwi yamo-yamo ayali muli ici citabo"],
+    ["References / Bibliography", "Ifyabomfeshiwe pa kuleemba ifili mucitabo"]
+  ]
+}
