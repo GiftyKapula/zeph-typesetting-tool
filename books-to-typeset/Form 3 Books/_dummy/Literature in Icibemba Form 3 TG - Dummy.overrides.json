@@ -1,0 +1,193 @@
+{
+  "_note_manuscript": "No Word manuscript of this book exists: it came as 'Literature_in_Ichibemba Form 3 TG Post Verification Corrections.pdf' (64 pp, Word export via Acrobat, 22 Dec 2026) with 6 reviewer marks (strike + replacement). The .docx beside this file was rebuilt from that PDF's text layer (lesson bars = H2, UMULIMO = H3, the grey UKWESHIWA boxes = shaded boxes) with the 6 corrections already applied.",
+  "subject": "Litilica mu Cibemba",
+  "_note_localLabels": "Cover, title page and running heads in the book's own words: LITILICA MU CIBEMBA / FOMU 3 / ICITABO CAKWA KAFUNDISHA (the PDF's own cover and running head); contents title IFILI MULI ICITABO as the PDF's contents page.",
+  "localLabels": {
+    "teachers_guide": "Icitabo Cakwa Kafundisha",
+    "form": "Fomu"
+  },
+  "coverWords": {
+    "booktype": "Icitabo Cakwa Kafundisha",
+    "contents": "IFILI MULI ICITABO",
+    "printedBy": "Calembelwe naba"
+  },
+  "tocTitle": "IFILI MULI ICITABO",
+  "coversInBook": true,
+  "_note_authors": "The PDF's cover carries no author byline; the authors are named in BA KALEMBA BA ICI CITABO only.",
+  "authors": [],
+  "coverImage": "Literature in Icibemba Form 3 TG-hires/cover.png",
+  "topSections": "^ISAMBILI?LO \\d+:",
+  "_note_topSections": "Each ISAMBILILO N: is a lesson opener (own page, banner), as in the PDF; body folios start at 1 on ISAMBILILO 1. ISAMBILI?LO: lesson 12 is typed ISAMBILIO 12 in the PDF and is kept as typed.",
+  "_note_setMarker": "The grey UKWESHIWA KWA PA MPELA YA ILYASHI boxes number none of their lines in the PDF; the engine would number every line of an assessment box 1, 2, 3..., so each line is pinned to no marker (the box with its own typed a) b) c) list keeps it). The Isambililo 10 box answers (Amasuko ayaleenekelwa) restart a) b) c) as typed; the engine had run them on as d) e) f).",
+  "setMarker": [
+    {
+      "find": "Ukubomfya ifilembelwe ifyo upelwe, palanya na ukupusanya umu",
+      "marker": "",
+      "depth": 0
+    },
+    {
+      "find": "Amasuko yaleenekelwa:",
+      "marker": "",
+      "depth": 0,
+      "near": "Ukubomfya ifilembelwe ifyo upelwe, palanya na ukupusanya umu"
+    },
+    {
+      "find": "Icibulilemo ulubali ulukalamba ecikatilila ukutwalilila kwa ",
+      "marker": "",
+      "depth": 0
+    },
+    {
+      "find": "Icikwete imibele iyaluka, ceena cilaluka mu lyashi lelo icis",
+      "marker": "",
+      "depth": 0
+    },
+    {
+      "find": "Ifyakukonka: kafundisha afwile ukukoselesha abasambi ukupeel",
+      "marker": "",
+      "depth": 0,
+      "near": "Ukubomfya ifilembelwe ifyo upelwe, palanya na ukupusanya umu"
+    },
+    {
+      "find": "Londolola umupwilapo ubukankala bwa bwanshiko bwa ilyashi uk",
+      "marker": "",
+      "depth": 0
+    },
+    {
+      "find": "Londolola ubukankala bwa nshita, incende na imikalile ya ban",
+      "marker": "",
+      "depth": 0
+    },
+    {
+      "find": "Ubwasuko buleenekelwa: ubulondoloshi bwa bukankala bwa inshi",
+      "marker": "",
+      "depth": 0
+    },
+    {
+      "find": "Ifyakukonka: kafundisha afwile ukukoselesha abasambi ukupela",
+      "marker": "",
+      "depth": 0,
+      "near": "Londolola ubukankala bwa nshita, incende na imikalile ya ban"
+    },
+    {
+      "find": "Londolola ubukankala bwa impika mu citabo ubelengele.",
+      "marker": "",
+      "depth": 0
+    },
+    {
+      "find": "Londolola ififwaikwa mu mishimikile ya ilyashi ilya mulyo.",
+      "marker": "",
+      "depth": 0
+    },
+    {
+      "find": "Amasuko yaleenekelwa: ifisolobelo na ifibombelo fya ilyashi ",
+      "marker": "",
+      "depth": 0
+    },
+    {
+      "find": "Ifyakukonka: kafundisha afwile ukukoselesha abasambi ukupela",
+      "marker": "",
+      "depth": 0,
+      "near": "Londolola ififwaikwa mu mishimikile ya ilyashi ilya mulyo."
+    },
+    {
+      "find": "Shimika ilyashi ilikwete amashiwi umwanda umo kabili usalepo",
+      "marker": "",
+      "depth": 0
+    },
+    {
+      "find": "Amasuko ayaleenekelwa: umusambi kuti ashimika ilyashi ilyo a",
+      "marker": "",
+      "depth": 0
+    },
+    {
+      "find": "Ifyakonka fimbi: ili lyashi lifwile lyakwata umutwe wa ilyas",
+      "marker": "",
+      "depth": 0
+    },
+    {
+      "find": "Londololeni ukwanshika na ukubika pa bwelu itontonkanyo lya ",
+      "marker": "",
+      "depth": 0
+    },
+    {
+      "find": "Ifibombelo fya ilyashi: abantu atemwa ifintu ifisendelemo",
+      "marker": "a)",
+      "depth": 0
+    },
+    {
+      "find": "ifisolobelo fya ilyashi filawamya ilyashi na ukuleeta umulyo wakubelenga",
+      "marker": "b)",
+      "depth": 0
+    },
+    {
+      "find": "Akasela kalafwilisha ukumfwikisha ilyashi ilya leembwa",
+      "marker": "c)",
+      "depth": 0
+    }
+  ],
+  "newPage": [],
+  "_note_newPage": "The MD signature block does not fit under the acknowledgements; its last paragraph goes over with it so the signature never stands alone.",
+  "setHeading": [
+    {
+      "find": "ISAMBILILO 11: APASHINTILILE ITONTONKANYO LYAKWA KALEMBA (ILYAKUBALILAPO ELYO NA ILYALENGA BUBILI)",
+      "as": "h1",
+      "unit": true
+    },
+    {
+      "find": "ISAMBILIO 12: UKUBIIKA PA BWELU NA UKULONDOLOLA ITONTONKANYO LYA KULEMBA ICITABO KU BANTU BAMBI",
+      "as": "h1",
+      "unit": true
+    },
+    {
+      "find": "ISAMBILILO LILI MU FYA KUCITA 1:",
+      "as": "head",
+      "all": true
+    },
+    {
+      "find": "ISAMBILILO LILI MU FYA KUCITA 2:",
+      "as": "head",
+      "all": true
+    },
+    {
+      "find": "ISAMBILILO LILI MU FYA KUCITA 3:",
+      "as": "head",
+      "all": true
+    },
+    {
+      "find": "ISAMBILILO LILI MU FYA KUCITA 4:",
+      "as": "head",
+      "all": true
+    },
+    {
+      "find": "ISAMBILILO LILI MU FYAKUCITA 1:",
+      "as": "head",
+      "all": true
+    },
+    {
+      "find": "ISAMBILILO LILI MU FYAKUCITA 2:",
+      "as": "head",
+      "all": true
+    },
+    {
+      "find": "ISAMBILILO LILI MU FYAKUCITA 3:",
+      "as": "head",
+      "all": true
+    },
+    {
+      "find": "ISAMBILILO LILI MU FYAKUCITA 5:",
+      "as": "head",
+      "all": true
+    }
+  ],
+  "_note_setHeading": "Lessons 11 and 12 open like the other ten (their titles are longer than topSections takes). Every activity bar, whether worded IFYAKUCITA MU ISAMBILILO N or ISAMBILILO LILI MU FYAKUCITA N as the PDF has it, in one heading style.",
+  "tocDepth": 1,
+  "_note_tocDepth": "Contents list the lessons only, as the PDF contents page does.",
+  "keepFrontOrder": true,
+  "_note_keepFrontOrder": "User 22 Dec: nothing changes apart from the reviewer comments - front matter stays in the PDF order.",
+  "removeRange": [
+    {
+      "from": "© Zambia Educational Publishing House (2026)",
+      "to": "UMUSAPU"
+    }
+  ]
+}
