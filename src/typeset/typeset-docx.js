@@ -331,7 +331,11 @@ async function typesetOne(docxPath, themeName) {
       // (an h1 too: one the author styled as a Word Heading 1 still needs marking as top-level)
       if (!/^(head|label|para|h1|h2|h3)$/.test(b.t)) continue;
       const t = plain(b);
-      if (t.length > 90 || !re.test(t) || /\s\d+\s*$/.test(t)) continue;   // (not a contents entry ending in its page number)
+      // (length cap keeps a body paragraph that happens to start with the word out; a line the
+      // author already styled as a heading may run longer — "ISAMBILILO 11: APASHINTILILE
+      // ITONTONKANYO LYAKWA KALEMBA (ILYAKUBALILAPO ELYO NA ILYALENGA BUBILI)" is 98 characters)
+      const cap = /^(h1|h2|h3|head)$/.test(b.t) ? 160 : 90;
+      if (t.length > cap || !re.test(t) || /\s\d+\s*$/.test(t)) continue;   // (not a contents entry ending in its page number)
       b.t = "h1"; b.text = t; b.top = true; delete b.segs; n++;
     }
     if (n) console.log(`   topSections: ${n} top-level section heading(s)`);
@@ -1572,6 +1576,28 @@ async function typesetOne(docxPath, themeName) {
     b.img = { file: "sig_" + who.file, h: who.h };
     // the signature fills the signing space: drop the blank gap above it
     if (blocks[i - 1] && blocks[i - 1].t === "sigspace") blocks[i - 1] = { t: "vspace", h: "5mm" };
+  }
+  // `anonymous: true` — the Dummy, judged blind (CDC/tender evaluation): nothing may name
+  // the authors, the reviewers or the publisher. The covers lose the logo, ISBN and byline;
+  // the title page and imprint go; so does every front-matter section that names people —
+  // one carrying a signature (Foreword, Preface, Acknowledgement, in any language) or the
+  // authors' bios. The contents, an unsigned introduction and the body stay as they are.
+  if (ov.anonymous) {
+    for (const b of blocks) if (b.t === "cover" || b.t === "backcover") { b.logo = null; b.isbn = null; b.byline = []; }
+    const tp = blocks.findIndex((b) => b.t === "titlepage"), toc = blocks.findIndex((b) => b.t === "toc");
+    if (tp >= 0 && toc > tp) blocks.splice(tp, toc - tp);
+    const dropped = [];
+    for (let i = blocks.findIndex((b) => b.t === "toc") + 1; i >= 1 && i < blocks.findIndex((b) => b.t === "bodystart"); ) {
+      if (blocks[i].t !== "h1") { i++; continue; }
+      let j = i + 1;
+      while (j < blocks.length && !["h1", "bodystart"].includes(blocks[j].t)) j++;
+      const title = String(blocks[i].text || "").trim();
+      const signed = blocks.slice(i, j).some((b) => b.t === "signature");
+      const authors = /^(the\s+|about\s+the\s+)?authors?\b/i.test(title) || LEXI.isExactly(["author_section"], title);
+      if (signed || authors) { blocks.splice(i, j - i); dropped.push(title); } else i = j;
+    }
+    themeOverrides.anon = true;
+    console.log(`   anonymous: covers without logo/ISBN/authors; removed the title page, imprint${dropped.length ? ", " + dropped.join(", ") : ""}`);
   }
   if (ov.coverColor) themeOverrides.covSignature = String(ov.coverColor).replace(/^#/, "");
   // Last content pass: push every mark allocation flush against the text column's

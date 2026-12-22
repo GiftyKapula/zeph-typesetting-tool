@@ -100,6 +100,10 @@
   if L.at("lb", default: "") != "" { s = s.replace(regex("(?i)learner['’]?s\s+book"), L.lb) }
   s
 }
+// `anonymous: true` (a Dummy for blind CDC/tender evaluation): no publisher name, "Printed
+// by" line or ISBN box anywhere; the engine has already dropped the logo, ISBN, byline and
+// the identifying prelims.
+#let anon = T.at("anon", default: false)
 #let authlabel(byline) = {
   let a = T.at("labels", default: (:)).at("authors", default: "")
   if a == "" { a = T.at("authorsWord", default: "") }
@@ -469,7 +473,7 @@
   place(top + center, dy: 199mm, block(width: 100%)[#align(center)[
     #box(fill: T.primary, width: 28mm, height: 2.5pt, radius: 1pt)
     #v(4mm)
-    #text(size: 12pt, weight: "bold", fill: T.ink)[Zambia Educational Publishing House]
+    #text(size: 12pt, weight: "bold", fill: T.ink)[#if not anon [Zambia Educational Publishing House]]
     #v(1mm)
     #text(size: 11pt, fill: T.ink)[Lusaka]]])
   // Turn the running header on only AFTER the title page, so the title page itself
@@ -582,8 +586,8 @@
       ])
       #place(top + left, dx: 0mm, dy: 150mm, box(width: 297mm)[
         #set align(center)
-        #text(font: T.bodyFont, size: 13pt, weight: "bold", fill: ftext)[Printed by] #linebreak()
-        #text(font: T.bodyFont, size: 13pt, weight: "bold", fill: ftext)[Zambia Educational Publishing House]
+        #text(font: T.bodyFont, size: 13pt, weight: "bold", fill: ftext)[#if not anon [Printed by]] #linebreak()
+        #text(font: T.bodyFont, size: 13pt, weight: "bold", fill: ftext)[#if not anon [Zambia Educational Publishing House]]
       ])
     ]
     pastcover.update(true)
@@ -894,7 +898,7 @@
           place(top + center, dy: cardTop + 4mm, bylineBlock)
           place(top + center, dy: cardTop + cardH + 5mm, align(center)[
             #if logo != none [ #image("_media/" + logo.file, height: 11mm) #v(2mm) ]
-            #text(size: 10.5pt, weight: "bold", fill: white)[Zambia Educational Publishing House]
+            #text(size: 10.5pt, weight: "bold", fill: white)[#if not anon [Zambia Educational Publishing House]]
           ])
         } else if byline.len() > 0 {
           let bylineDy = if hero != none { calc.max(196mm, heroDy + 78mm + 10mm) } else { 196mm }
@@ -904,7 +908,7 @@
       #if not earthCard [
         #place(bottom + center, dy: -12mm, align(center)[
           #if logo != none [ #image("_media/" + logo.file, height: 11mm) #v(2mm) ]
-          #text(size: 10.5pt, weight: "bold", fill: white)[Zambia Educational Publishing House]
+          #text(size: 10.5pt, weight: "bold", fill: white)[#if not anon [Zambia Educational Publishing House]]
         ])
       ]
     ]
@@ -960,7 +964,7 @@
       // publisher + logo
       #place(bottom + center, dy: -13mm, align(center)[
         #if logo != none [ #image("_media/" + logo.file, height: 12mm) #v(2mm) ]
-        #text(size: 10.5pt, weight: "bold", fill: T.primary)[Zambia Educational Publishing House]
+        #text(size: 10.5pt, weight: "bold", fill: T.primary)[#if not anon [Zambia Educational Publishing House]]
       ])
     ]
   } else if series and T.at("coverStyle", default: "") == "form2" {
@@ -1018,7 +1022,7 @@
       // publisher + logo
       #place(bottom + center, dy: -12mm, align(center)[
         #if logo != none [ #image("_media/" + logo.file, height: 12mm) #v(2mm) ]
-        #text(size: 10.5pt, weight: "bold", fill: T.primary)[Zambia Educational Publishing House]
+        #text(size: 10.5pt, weight: "bold", fill: T.primary)[#if not anon [Zambia Educational Publishing House]]
       ])
     ]
   } else if series and T.at("coverStyle", default: "") == "grade2" {
@@ -1082,7 +1086,7 @@
       ]
       #place(bottom + center, dy: -9mm, align(center)[
         #if logo != none [ #image("_media/" + logo.file, height: 11mm) #v(1.5mm) ]
-        #text(size: 10pt, weight: "bold", fill: white)[Zambia Educational Publishing House]
+        #text(size: 10pt, weight: "bold", fill: white)[#if not anon [Zambia Educational Publishing House]]
       ])
     ]
   } else if series and T.at("coverStyle", default: "") == "grade2card" {
@@ -1127,7 +1131,7 @@
       ]
       #place(bottom + center, dy: -8mm, align(center)[
         #if logo != none [ #image("_media/" + logo.file, height: 10mm) #v(1mm) ]
-        #text(size: 9.5pt, weight: "bold", fill: white)[Zambia Educational Publishing House]
+        #text(size: 9.5pt, weight: "bold", fill: white)[#if not anon [Zambia Educational Publishing House]]
       ])
     ]
   } else if series and T.at("coverStyle", default: "") == "grade3" {
@@ -1186,7 +1190,7 @@
       // publisher + logo
       #place(bottom + center, dy: -12mm, align(center)[
         #if logo != none [ #image("_media/" + logo.file, height: 12mm) #v(2mm) ]
-        #text(size: 10.5pt, weight: "bold", fill: T.primary)[Zambia Educational Publishing House]
+        #text(size: 10.5pt, weight: "bold", fill: T.primary)[#if not anon [Zambia Educational Publishing House]]
       ])
     ]
   } else if series {
@@ -1246,7 +1250,7 @@
       // --- publisher + logo, bottom centre ---
       #place(bottom + center, dy: -13mm, align(center)[
         #if logo != none [ #image("_media/" + logo.file, height: 12mm) #v(2mm) ]
-        #text(size: 10.5pt, weight: "bold", fill: deepteal)[Zambia Educational Publishing House]
+        #text(size: 10.5pt, weight: "bold", fill: deepteal)[#if not anon [Zambia Educational Publishing House]]
       ])
     ]
   } else if literary {
@@ -1280,7 +1284,7 @@
           ]
           #if logo != none [ #v(4mm) #image("_media/" + logo.file, height: 11mm) ]
           #v(3mm)
-          #text(size: 9pt, fill: white.transparentize(15%))[Zambia Educational Publishing House]
+          #text(size: 9pt, fill: white.transparentize(15%))[#if not anon [Zambia Educational Publishing House]]
         ]
       ])
     ]
@@ -1308,7 +1312,7 @@
         ]
         #if logo != none [ #v(4mm) #image("_media/" + logo.file, height: 11mm) ]
         #v(2mm)
-        #text(fill: T.primary2, size: 9pt)[Zambia Educational Publishing House]
+        #text(fill: T.primary2, size: 9pt)[#if not anon [Zambia Educational Publishing House]]
       ])
     ]
   } else {
@@ -1479,7 +1483,7 @@
       ]
       #if logo != none [ #v(4mm) #image("_media/" + logo.file, height: 12mm) ]
       #v(3mm)
-      #text(size: 9pt, fill: white.transparentize(20%))[Zambia Educational Publishing House]
+      #text(size: 9pt, fill: white.transparentize(20%))[#if not anon [Zambia Educational Publishing House]]
     ])
   ]
   }
@@ -1507,8 +1511,8 @@
         ])
         #place(bottom + center, dy: -30mm, box(width: 160mm)[
           #set align(center)
-          #text(font: T.bodyFont, size: 13pt, weight: "bold", fill: ftext)[Printed by] #linebreak()
-          #text(font: T.bodyFont, size: 13pt, weight: "bold", fill: ftext)[Zambia Educational Publishing House]
+          #text(font: T.bodyFont, size: 13pt, weight: "bold", fill: ftext)[#if not anon [Printed by]] #linebreak()
+          #text(font: T.bodyFont, size: 13pt, weight: "bold", fill: ftext)[#if not anon [Zambia Educational Publishing House]]
         ])
       ]
     }
@@ -1555,12 +1559,12 @@
     #place(top + left, polygon(fill: accentc, (176mm, 250mm), (176mm, 215mm), (137mm, 250mm)))
     // ISBN: if known, print it in the box; otherwise reserve the clean box for the
     // press to add the ISBN + barcode at print time.
-    #place(top + center, dy: 150mm, box(width: 60mm, height: 30mm, fill: white, stroke: 0.7pt + luma(60%), radius: 1pt)[
-      #align(center + horizon)[#if isbn != none { text(size: 11pt, weight: "bold", fill: black)[ISBN #isbn] } else { text(size: 8pt, fill: luma(55%))[ISBN & barcode] }]])
+    #if not anon { place(top + center, dy: 150mm, box(width: 60mm, height: 30mm, fill: white, stroke: 0.7pt + luma(60%), radius: 1pt)[
+      #align(center + horizon)[#if isbn != none { text(size: 11pt, weight: "bold", fill: black)[ISBN #isbn] } else { text(size: 8pt, fill: luma(55%))[ISBN & barcode] }]]) }
     #place(bottom + center, dy: -12mm, align(center)[
       #if logo != none [ #image("_media/" + logo.file, height: 10mm) #v(2mm) ]
-      #text(size: 8.5pt, fill: onfield)[#if T.printedBy != "" { T.printedBy } else [Printed by]] #linebreak()
-      #text(size: 8.5pt, fill: onfield)[Zambia Educational Publishing House]
+      #text(size: 8.5pt, fill: onfield)[#if anon [] else if T.printedBy != "" { T.printedBy } else [Printed by]] #linebreak()
+      #text(size: 8.5pt, fill: onfield)[#if not anon [Zambia Educational Publishing House]]
     ])
   ]
 }
