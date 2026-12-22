@@ -1,8 +1,8 @@
 {
   "//coverImage": "Cover hero REMADE 20 Dec 2026 (user: \"cover page some heads have been cut\"). The manuscript collage (word/media/image2.png) is 1.33:1 and the cover frame is 144x78mm (1.85:1), so fit:cover cut the top and bottom off and heads with them. gpt-image-2 images/edits (quality low), the collage as reference, re-composed the same four scenes as four full-height panels in a 2048x1104 banner at the frame shape: every head has room above it. Inclusion: the learner in the wheelchair (already in the collage) plus a learner with albinism (glasses) in the classroom panel. Real-ESRGAN realesrgan-x4plus -s 4 -g 0 (on battery), resampled to 2800x1509 (494 DPI at 144mm). The market vendor at the far left still meets the left edge (face fully visible); two further attempts to move her in were worse.",
   "coverImage": "commerce-form1-tg-cover.png",
-  "//coverColor": "User 20 Dec 2026: \"form 2 tg has the same color lets differentiate them\". The Form 2 Commerce books keep the theme blue; Form 1 gets a deep maroon taken from the cashier's shirt and the teacher's blazer in its cover picture. 8B1E3F is dE 68 from the commerce blue 0D47A1 and dE 17 from its nearest theme colour (lunda 6A2342). Cover only; the interior is unchanged.",
-  "coverColor": "8B1E3F",
+  "//coverColor": "User 20 Dec 2026: \"form 2 tg has the same color lets differentiate them\". The Form 2 Commerce books keep the theme blue; Form 1 gets a deep maroon taken from the cashier's shirt and the teacher's blazer in its cover picture. 8B1E3F is dE 68 from the commerce blue 0D47A1 and dE 17 from its nearest theme colour (lunda 6A2342). Cover only; the interior is unchanged. 22 Dec: \"we cant have the tg and lb have the same color\" -> the Form 1 LB takes the maroon 8B1E3F and the TG the house TG step deeper (tgCoverPrimary rule: lightness -0.13) = 541226, as the Form 2 TG is a deeper blue than its LB.",
+  "coverColor": "541226",
   "authors": [
     "Francis Siakumena",
     "Mirriam Mhone-Muzona"
