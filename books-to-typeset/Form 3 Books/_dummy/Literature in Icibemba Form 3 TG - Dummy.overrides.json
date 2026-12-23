@@ -22,7 +22,7 @@
   "_note_setMarker": "The grey UKWESHIWA KWA PA MPELA YA ILYASHI boxes number none of their lines in the PDF; the engine would number every line of an assessment box 1, 2, 3..., so each line is pinned to no marker (the box with its own typed a) b) c) list keeps it). The Isambililo 10 box answers (Amasuko ayaleenekelwa) restart a) b) c) as typed; the engine had run them on as d) e) f).",
   "setMarker": [
     {
-      "find": "Ukubomfya ifilembelwe ifyo upelwe, palanya na ukupusanya umu",
+      "find": "Ukubomfya ifileembelwe ifyo upeelwe, palanya na ukupusanya umu",
       "marker": "",
       "depth": 0
     },
@@ -30,7 +30,7 @@
       "find": "Amasuko yaleenekelwa:",
       "marker": "",
       "depth": 0,
-      "near": "Ukubomfya ifilembelwe ifyo upelwe, palanya na ukupusanya umu"
+      "near": "Ukubomfya ifileembelwe ifyo upeelwe, palanya na ukupusanya umu"
     },
     {
       "find": "Icibulilemo ulubali ulukalamba ecikatilila ukutwalilila kwa ",
@@ -46,7 +46,7 @@
       "find": "Ifyakukonka: kafundisha afwile ukukoselesha abasambi ukupeel",
       "marker": "",
       "depth": 0,
-      "near": "Ukubomfya ifilembelwe ifyo upelwe, palanya na ukupusanya umu"
+      "near": "Ukubomfya ifileembelwe ifyo upeelwe, palanya na ukupusanya umu"
     },
     {
       "find": "Londolola umupwilapo ubukankala bwa bwanshiko bwa ilyashi uk",
@@ -64,7 +64,7 @@
       "depth": 0
     },
     {
-      "find": "Ifyakukonka: kafundisha afwile ukukoselesha abasambi ukupela",
+      "find": "Ifyakukonka: kafundisha afwile ukukoselesha abasambi ukupeela",
       "marker": "",
       "depth": 0,
       "near": "Londolola ubukankala bwa nshita, incende na imikalile ya ban"
@@ -85,7 +85,7 @@
       "depth": 0
     },
     {
-      "find": "Ifyakukonka: kafundisha afwile ukukoselesha abasambi ukupela",
+      "find": "Ifyakukonka: kafundisha afwile ukukoselesha abasambi ukupeela",
       "marker": "",
       "depth": 0,
       "near": "Londolola ififwaikwa mu mishimikile ya ilyashi ilya mulyo."
@@ -96,17 +96,17 @@
       "depth": 0
     },
     {
-      "find": "Amasuko ayaleenekelwa: umusambi kuti ashimika ilyashi ilyo a",
+      "find": "Amasuko yaleenekelwa: umusambi kuti ashimika ilyashi ilyo a",
       "marker": "",
       "depth": 0
     },
     {
-      "find": "Ifyakonka fimbi: ili lyashi lifwile lyakwata umutwe wa ilyas",
+      "find": "Ifyakukonka fimbi: ili lyashi lifwile ukukwata umutwe wa ilyas",
       "marker": "",
       "depth": 0
     },
     {
-      "find": "Londololeni ukwanshika na ukubika pa bwelu itontonkanyo lya ",
+      "find": "Londololeni ukwashika na ukubika pa bwelu itontonkanyo lya ",
       "marker": "",
       "depth": 0
     },
@@ -121,7 +121,7 @@
       "depth": 0
     },
     {
-      "find": "Akasela kalafwilisha ukumfwikisha ilyashi ilya leembwa",
+      "find": "Akasela kalafwilisha ukumfwikisha ilyashi ilyaleembwa",
       "marker": "c)",
       "depth": 0
     }
@@ -191,5 +191,772 @@
   "_note_keepFrontOrder": "User 22 Dec: nothing changes apart from the reviewer comments - front matter stays in the PDF order.",
   "_note_coverImage": "Cover photo = the original PDF cover picture (1299x768, 204 ppi) regenerated 22 Dec at the user's request (\"use the image on the original pdf just regenerate it\"): gpt-image-2 edits, quality low, same scene/people/layout, board and posters without legible words; then Real-ESRGAN to 2800 px.",
   "anonymous": true,
-  "_note_anonymous": "The Dummy (CDC evaluation copy): engine anonymous pass drops title page, imprint, signed front matter and author bios; covers lose logo, ISBN and byline."
+  "_note_anonymous": "The Dummy (CDC evaluation copy): engine anonymous pass drops title page, imprint, signed front matter and author bios; covers lose logo, ISBN and byline.",
+  "_note_editAll": "User 23 Dec: \"lets fix it and give a list of words fixed so that i can consult\" - the Bemba wording check (typos, spacing, word agreement, one spelling per word: leemb/peel/caalo/imibele/ulunoono majority forms; activity heads IFYAKUCITA MU ISAMBILILO n). The 15 passages whose meaning is unclear are NOT changed (author to check). List: Downloads/Literature in Icibemba Form 3 TG - Bemba words fixed.",
+  "editAll": [
+    {
+      "find": "ifi iftabo",
+      "with": "ifi ifitabo"
+    },
+    {
+      "find": "bwa iliyashi lya",
+      "with": "bwa ilyashi lya"
+    },
+    {
+      "find": "na ukusambankanya ilyashi",
+      "with": "na ukusabankanya ilyashi"
+    },
+    {
+      "find": "uko ba bombele",
+      "with": "uko babombele"
+    },
+    {
+      "find": "CiBemba ku mu Mufulira",
+      "with": "CiBemba ku Mufulira"
+    },
+    {
+      "find": "na ndimi Baba pa",
+      "with": "na ndimi baba pa"
+    },
+    {
+      "find": "Icingeleshi iiyo bacitile",
+      "with": "Icingeleshi iyo bacitile"
+    },
+    {
+      "find": "niba Kafundisha abangalila",
+      "with": "niba kafundisha abangalila"
+    },
+    {
+      "find": "ku kuciputulwa ca",
+      "with": "ku ciputulwa ca"
+    },
+    {
+      "find": "ici ictabo ca suminisha",
+      "with": "ici icitabo casuminisha"
+    },
+    {
+      "find": "Ici ictabo ca bakafundisha",
+      "with": "Ici icitabo ca bakafundisha"
+    },
+    {
+      "find": "yaiko yonse,litilica",
+      "with": "yaiko yonse, litilica"
+    },
+    {
+      "find": "bwino,amalango",
+      "with": "bwino, amalango"
+    },
+    {
+      "find": "inshimi.Uku",
+      "with": "inshimi. Uku"
+    },
+    {
+      "find": "Shawa,abalolekesha",
+      "with": "Shawa, abalolekesha"
+    },
+    {
+      "find": "Officer -General",
+      "with": "Officer - General"
+    },
+    {
+      "find": "caku kabanga(Eastern Province).Ubutotelo",
+      "with": "ca ku Kabanga (Eastern Province). Ubutotelo"
+    },
+    {
+      "find": "masambililo.Ba Simon",
+      "with": "masambililo. Ba Simon"
+    },
+    {
+      "find": "Commossioner",
+      "with": "Commissioner"
+    },
+    {
+      "find": "likamba ilya Chalimbana",
+      "with": "likalamba ilya Chalimbana"
+    },
+    {
+      "find": "abakanshiwa naukuba",
+      "with": "abakanshiwa na ukuba"
+    },
+    {
+      "find": "kwa pampela ya ilyashi",
+      "with": "kwa pa mpela ya ilyashi"
+    },
+    {
+      "find": "mukumonabanyina",
+      "with": "mukumona banyina"
+    },
+    {
+      "find": "filabomba umilimo",
+      "with": "filabomba umulimo"
+    },
+    {
+      "find": "ukwshiba",
+      "with": "ukwishiba"
+    },
+    {
+      "find": "mu mabumba,",
+      "with": "mu mabuumba,"
+    },
+    {
+      "find": "ukucimfya mafya",
+      "with": "ukucimfya ubwafya"
+    },
+    {
+      "find": "icala ciine",
+      "with": "icaala ciine"
+    },
+    {
+      "find": "Eecaipwishe",
+      "with": "E caipwishe"
+    },
+    {
+      "find": "imo ine panka ilyashi",
+      "with": "imo ine mpaka ilyashi"
+    },
+    {
+      "find": "bwa ilyashi. intendekelo",
+      "with": "bwa ilyashi: intendekelo"
+    },
+    {
+      "find": "fya fikilishiwa",
+      "with": "fyafikilishiwa"
+    },
+    {
+      "find": "Ukulashanya pa",
+      "with": "Ukulanshanya pa"
+    },
+    {
+      "find": "ka ilyashi., ukusululuka",
+      "with": "ka ilyashi, ukusululuka"
+    },
+    {
+      "find": "ukulumbula imibele ya bwanshiko bwa ilyashi mu fileembelwe ifipeelwe.",
+      "with": "Ukulumbula imibele ya bwanshiko bwa ilyashi mu fileembelwe ifipeelwe."
+    },
+    {
+      "find": "Icisolobelo ya ‘aletundusa",
+      "with": "Icisolobelo ca ‘aletundusa"
+    },
+    {
+      "find": "ubwashiko bwa ilyashi",
+      "with": "ubwanshiko bwa ilyashi"
+    },
+    {
+      "find": "Muli Ili sambililo",
+      "with": "Muli ili isambililo"
+    },
+    {
+      "find": "balebombela ca pamo",
+      "with": "balebombela capamo"
+    },
+    {
+      "find": "icitabo ca lembelwa",
+      "with": "icitabo caleembelwa"
+    },
+    {
+      "find": "bwa lumbulwa bwino",
+      "with": "bwalumbulwa bwino"
+    },
+    {
+      "find": "imikallile ya abantu",
+      "with": "imikalile ya bantu"
+    },
+    {
+      "find": "ukwishiba; capamo, ukulanshanya, ukucimfya ubwafya ukutontonkanya ukwashika, ukubombela.",
+      "with": "ukwishiba; ukutontonkanya ukwashika, ukubombela capamo, ukulanshanya, ukucimfya ubwafya."
+    },
+    {
+      "find": "ubutantiko bwa, inshita",
+      "with": "ubutantiko bwa inshita"
+    },
+    {
+      "find": "ayapusanako naifyo basambilile",
+      "with": "ayapusanako na ifyo basambilile"
+    },
+    {
+      "find": "ukulanshanya pa inshita, incende na imikalile ya bantu ya citabo mupelwe",
+      "with": "Ukulanshanya pa inshita, incende na imikalile ya bantu ya citabo mupeelwe"
+    },
+    {
+      "find": "itotontonkanyo",
+      "with": "itontonkanyo"
+    },
+    {
+      "find": "ukutontonkanya kwa shika",
+      "with": "ukutontonkanya ukwashika"
+    },
+    {
+      "find": "Itontonkanya likalamba",
+      "with": "Itontonkanyo likalamba"
+    },
+    {
+      "find": "“amaka” Kabili nokulangisha",
+      "with": "“amaka”. Kabili no kulangisha"
+    },
+    {
+      "find": "umupwilapo Kabili mwisosa",
+      "with": "umupwilapo kabili mwisosa"
+    },
+    {
+      "find": "langisheni, ubupilibulo",
+      "with": "langisheni ubupilibulo"
+    },
+    {
+      "find": "kwa londololwa mu kulingana",
+      "with": "kwalondololwa mu kulingana"
+    },
+    {
+      "find": "ubukankala bwa ifintu ifileimininako fimbi mu citabo icipelwe",
+      "with": "Ubukankala bwa ifintu ifileimininako fimbi mu citabo icipeelwe"
+    },
+    {
+      "find": "lishiwifye limo",
+      "with": "ishiwi fye limo"
+    },
+    {
+      "find": "Ukulumbulu inshila",
+      "with": "Ukulumbula inshila"
+    },
+    {
+      "find": "pamo nga; iiya kulondolwelamo",
+      "with": "pamo nga: iya kulondolwelamo"
+    },
+    {
+      "find": "kushinikilamo umulandu ukuko nka nefyo",
+      "with": "kushimikilamo umulandu ukukonka nefyo"
+    },
+    {
+      "find": "imibeEele",
+      "with": "imibele"
+    },
+    {
+      "find": "icitabo ca leembelwe",
+      "with": "icitabo caleembelwe"
+    },
+    {
+      "find": "tusela, Mu mabuumba",
+      "with": "tusela, mu mabuumba"
+    },
+    {
+      "find": "ukubelanga",
+      "with": "ukubelenga"
+    },
+    {
+      "find": "umulandu wa leembelwa",
+      "with": "umulandu waleembelwa"
+    },
+    {
+      "find": "Muli isambililo, abasambi",
+      "with": "Muli ili isambililo, abasambi"
+    },
+    {
+      "find": "mu pekanyeni",
+      "with": "mupekanyeni"
+    },
+    {
+      "find": "ntambi shacikaya",
+      "with": "ntambi sha cikaya"
+    },
+    {
+      "find": "mu peelwe",
+      "with": "mupeelwe"
+    },
+    {
+      "find": "ayapusana pusana",
+      "with": "ayapusana-pusana"
+    },
+    {
+      "find": "UMULIMO4",
+      "with": "UMULIMO 4"
+    },
+    {
+      "find": "ifi:’ndumbwi’,’mee’,’nafina",
+      "with": "ifi: ‘ndumbwi’, ‘mee’, ‘nafina"
+    },
+    {
+      "find": "‘naya ku cimbusu, tutila",
+      "with": "‘naya ku cimbusu’, tutila"
+    },
+    {
+      "find": "amashiwi ya pangwa",
+      "with": "amashiwi yapangwa"
+    },
+    {
+      "find": "Nomba naimwe",
+      "with": "Nomba na imwe"
+    },
+    {
+      "find": "fyalulimi",
+      "with": "fya lulimi"
+    },
+    {
+      "find": "ilya leembwa",
+      "with": "ilyaleembwa"
+    },
+    {
+      "find": "lya leembwa",
+      "with": "lyaleembwa"
+    },
+    {
+      "find": "akasela , londololeni",
+      "with": "akasela, londololeni"
+    },
+    {
+      "find": "lilimo mukasela,",
+      "with": "lilimo mukasela."
+    },
+    {
+      "find": "fifikilishiwe. Pamo nga ukulolesha mu cilolaani, apo eminine elyo na ifyo alefwaya fifikilishiwe. Pamo nga",
+      "with": "fifikilishiwe. Pamo nga"
+    },
+    {
+      "find": "nai fyo basambilile",
+      "with": "na ifyo basambilile"
+    },
+    {
+      "find": "naifyo wasambilila",
+      "with": "na ifyo wasambilila"
+    },
+    {
+      "find": "Ifyakonka fimbi",
+      "with": "Ifyakukonka fimbi"
+    },
+    {
+      "find": "ISAMBILIO 12",
+      "with": "ISAMBILILO 12"
+    },
+    {
+      "find": "Ifilecetekela ukusangwamo,",
+      "with": "Ifilecetekelwa ukusangwamo:"
+    },
+    {
+      "find": "ya tantikwa bwino",
+      "with": "yatantikwa bwino"
+    },
+    {
+      "find": "fyalondololwa bwino.\\",
+      "with": "fyalondololwa bwino."
+    },
+    {
+      "find": "icisendelemo ulabali",
+      "with": "icisendelemo ulubali"
+    },
+    {
+      "find": "uwa yanguka",
+      "with": "uwayanguka"
+    },
+    {
+      "find": "Ukulondolola ukososa",
+      "with": "Ukulondolola ukusosa"
+    },
+    {
+      "find": "ulubali ulukamba",
+      "with": "ulubali ulukalamba"
+    },
+    {
+      "find": "Londololeni ukwanshika",
+      "with": "Londololeni ukwashika"
+    },
+    {
+      "find": "Sondwelela:",
+      "with": "Sondolwela:"
+    },
+    {
+      "find": "Diploma yabukafundisha wakufunda",
+      "with": "Diploma ya bukafundisha bwa kufunda"
+    },
+    {
+      "find": "Degree ya bukafundisha wa kufunda",
+      "with": "Degree ya bukafundisha bwa kufunda"
+    },
+    {
+      "find": "imilimo shaabo nashilenga",
+      "with": "imilimo yaabo nayalenga"
+    },
+    {
+      "find": "mu citabo yalumbulwa bwino",
+      "with": "mu citabo shalumbulwa bwino"
+    },
+    {
+      "find": "Kafundisha ukwafwilisha abasambi",
+      "with": "Kafundisha afwile ukwafwilisha abasambi"
+    },
+    {
+      "find": "afwile aeba abasambi",
+      "with": "afwile ukweba abasambi"
+    },
+    {
+      "find": "Panuma waici elyo",
+      "with": "Panuma ya ici elyo"
+    },
+    {
+      "find": "Panuma yaici ayafwilisha",
+      "with": "Panuma ya ici, afwilishe"
+    },
+    {
+      "find": "keminina we buumba",
+      "with": "keminina wa ibuumba"
+    },
+    {
+      "find": "Keminina we buumba",
+      "with": "Keminina wa ibuumba"
+    },
+    {
+      "find": "icabemanike",
+      "with": "icabeminike"
+    },
+    {
+      "find": "ukukaana panga",
+      "with": "ukukaana ukupanga"
+    },
+    {
+      "find": "wakukaana sunga",
+      "with": "wakukaana ukusunga"
+    },
+    {
+      "find": "ukukaana fikilisha",
+      "with": "ukukaana ukufikilisha"
+    },
+    {
+      "find": "bafwile bafikilisha",
+      "with": "bafwile ukufikilisha"
+    },
+    {
+      "find": "lifwile lyakwata umutwe",
+      "with": "lifwile ukukwata umutwe"
+    },
+    {
+      "find": "imimonekele ya cintu atemwa icintu",
+      "with": "imimonekele ya muntu atemwa icintu"
+    },
+    {
+      "find": "ili sambililo",
+      "with": "ili isambililo"
+    },
+    {
+      "find": "insambililo lilimo",
+      "with": "isambililo lilimo"
+    },
+    {
+      "find": "ilya imikalile ya cikaya",
+      "with": "ilya mikalile ya cikaya"
+    },
+    {
+      "find": "ifya yalwile",
+      "with": "ifyalalwile"
+    },
+    {
+      "find": "ifyabuuliilemo",
+      "with": "ifyabulilemo"
+    },
+    {
+      "find": "pa umulandu aleshimikapo",
+      "with": "pa mulandu aleshimikapo"
+    },
+    {
+      "find": "Kwishiba ukutila bushe",
+      "with": "Ukwishiba ukutila bushe"
+    },
+    {
+      "find": "Kulondolola pa mibele",
+      "with": "Ukulondolola pa mibele"
+    },
+    {
+      "find": "Kulangisha ifyo intambi",
+      "with": "Ukulangisha ifyo intambi"
+    },
+    {
+      "find": "esambililo ba kabelenga",
+      "with": "esambililo bakabelenga"
+    },
+    {
+      "find": "icisumino imikalile",
+      "with": "icisumino na imikalile"
+    },
+    {
+      "find": "ilya fyacitike kaale",
+      "with": "ilya fyacitike akale"
+    },
+    {
+      "find": "Lilya mulepituluka",
+      "with": "Ilyo mulepituluka"
+    },
+    {
+      "find": "ukwakubika pa bwelu",
+      "with": "ukubika pa bwelu"
+    },
+    {
+      "find": "imilandu ikalamba",
+      "with": "imilandu iikalamba"
+    },
+    {
+      "find": "usendelemo ulubali lukalamba",
+      "with": "usendelemo ulubali ulukalamba"
+    },
+    {
+      "find": "kwe lyashi",
+      "with": "kwa ilyashi"
+    },
+    {
+      "find": "nikaleemba wa citabo",
+      "with": "ni kaleemba wa citabo"
+    },
+    {
+      "find": "kaleemba wacitabo",
+      "with": "kaleemba wa citabo"
+    },
+    {
+      "find": "ISAMBILILO LILI MU FYA KUCITA",
+      "with": "IFYAKUCITA MU ISAMBILILO"
+    },
+    {
+      "find": "ISAMBILILO LILI MU FYAKUCITA",
+      "with": "IFYAKUCITA MU ISAMBILILO"
+    },
+    {
+      "find": "Amasuko ayaleenekelwa",
+      "with": "Amasuko yaleenekelwa"
+    },
+    {
+      "find": " ciBemba",
+      "with": " CiBemba"
+    },
+    {
+      "find": "mu form 3",
+      "with": "mu Fomu 3"
+    },
+    {
+      "find": "mu form 1 na 2",
+      "with": "mu Fomu 1 na 2"
+    },
+    {
+      "find": "icaba Form 3",
+      "with": "icaba Fomu 3"
+    },
+    {
+      "find": "ba fomu 3",
+      "with": "ba Fomu 3"
+    },
+    {
+      "find": "bwino-bwino",
+      "with": "bwino bwino"
+    },
+    {
+      "find": "mwine-mwine",
+      "with": "mwine mwine"
+    },
+    {
+      "find": "wine-wine",
+      "with": "wine wine"
+    },
+    {
+      "find": "maka-maka",
+      "with": "makamaka"
+    },
+    {
+      "find": "imibeele",
+      "with": "imibele"
+    },
+    {
+      "find": "Imibeele",
+      "with": "Imibele"
+    },
+    {
+      "find": "mibeele",
+      "with": "mibele"
+    },
+    {
+      "find": "ulunono",
+      "with": "ulunoono"
+    },
+    {
+      "find": "iinono",
+      "with": "iinoono"
+    },
+    {
+      "find": "calo ca Netherlands",
+      "with": "caalo ca Netherlands"
+    },
+    {
+      "find": "mulabasa wa calo",
+      "with": "mulabasa wa caalo"
+    },
+    {
+      "find": "isamba lya calo",
+      "with": "isamba lya caalo"
+    },
+    {
+      "find": "ukupela",
+      "with": "ukupeela"
+    },
+    {
+      "find": "ishakumipela",
+      "with": "ishakumipeela"
+    },
+    {
+      "find": "mupelwe",
+      "with": "mupeelwe"
+    },
+    {
+      "find": "upelwe",
+      "with": "upeelwe"
+    },
+    {
+      "find": "cipelwe",
+      "with": "cipeelwe"
+    },
+    {
+      "find": "ukupelwa",
+      "with": "ukupeelwa"
+    },
+    {
+      "find": "ifilembelwe",
+      "with": "ifileembelwe"
+    },
+    {
+      "find": "Mufilembelwe",
+      "with": "Mufileembelwe"
+    },
+    {
+      "find": "filembelwe",
+      "with": "fileembelwe"
+    },
+    {
+      "find": "lembululwa",
+      "with": "leembululwa"
+    },
+    {
+      "find": "yalembwa",
+      "with": "yaleembwa"
+    },
+    {
+      "find": "YALEMBWA",
+      "with": "YALEEMBWA"
+    },
+    {
+      "find": "calembwa",
+      "with": "caleembwa"
+    },
+    {
+      "find": "ukulembelamo",
+      "with": "ukuleembelamo"
+    },
+    {
+      "find": "LYAKWA KALEMBA",
+      "with": "LYAKWA KALEEMBA"
+    },
+    {
+      "find": "KULEMBA",
+      "with": "KULEEMBA"
+    },
+    {
+      "find": "mukulemba",
+      "with": "mukuleemba"
+    },
+    {
+      "find": "bukalemba",
+      "with": "bukaleemba"
+    },
+    {
+      "find": "bakalemba",
+      "with": "bakaleemba"
+    },
+    {
+      "find": "kalemba wa citabo",
+      "with": "kaleemba wa citabo"
+    },
+    {
+      "find": "kulembafye",
+      "with": "kuleembafye"
+    },
+    {
+      "find": "kulemba",
+      "with": "kuleemba"
+    },
+    {
+      "find": "icilemba",
+      "with": "icileemba"
+    },
+    {
+      "find": "cingalembwa",
+      "with": "cingaleembwa"
+    },
+    {
+      "find": "ulembelwepo",
+      "with": "uleembelwepo"
+    },
+    {
+      "find": "ulembelwe",
+      "with": "uleembelwe"
+    },
+    {
+      "find": "ukwalembelwa",
+      "with": "ukwaleembelwa"
+    },
+    {
+      "find": "calembelwe",
+      "with": "caleembelwe"
+    },
+    {
+      "find": "Lembeni",
+      "with": "Leembeni"
+    },
+    {
+      "find": "milembele",
+      "with": "mileembele"
+    },
+    {
+      "find": "tabafwile ukulaba bamobene lyonse. Kufwile kuleba ukubaseshanya",
+      "with": "tabafwile ukuba bamo bene lyonse. Kufwile ukulabaseshanya"
+    },
+    {
+      "find": "ya bantu wa citabo bapeelwe ukulondololwa mukushika ukupitila muli keminina wa ibuumba basalile",
+      "with": "ya bantu ya citabo mupeelwe filondololwe mukushika ukupitila muli keminina wa ibuumba musalile"
+    },
+    {
+      "find": "Keminina wa ibuumba bafwile ukumutasha ngaabomba bwino",
+      "with": "Abasambi bafwile ukutasha keminina wa ibuumba ngaabomba bwino"
+    },
+    {
+      "find": "ifimininako ifibiye ukukonka",
+      "with": "ifileimininako fimbi ukukonka"
+    },
+    {
+      "find": "ifimininako ubulondoloshi",
+      "with": "ifileimininako ubulondoloshi"
+    },
+    {
+      "find": "Inkoto ileimininako",
+      "with": "Inkonto ileimininako"
+    },
+    {
+      "find": "ubukankala bwa tunkofyonkofyo mu citabo",
+      "with": "ubukankala bwa mpika mu citabo"
+    },
+    {
+      "find": "Ifishitilwe nangula ukubombwa bwino",
+      "with": "Ifishacitilwe nangula ifishabombelwe bwino"
+    },
+    {
+      "find": "impendwa ya basambi,",
+      "with": "impendwa ya basambi;"
+    },
+    {
+      "find": "ilyashi ilya isambililo",
+      "with": "ilyashi ilya isambililo;"
+    },
+    {
+      "find": "UMULIMO 3",
+      "with": "UMULIMO 1"
+    },
+    {
+      "find": "UMULIMO 4",
+      "with": "UMULIMO 2"
+    }
+  ],
+  "_note_keepWhole": "Isambililo 10 UKWESHIWA box: after the 23 Dec wording fixes it started at the foot of p28 with just its title. Its summary paragraph goes over with it (keepWhole/pageBreakBefore cannot reach an assessment box).",
+  "pageBreakBefore": [
+    "Pakuti bakabelenga wa ilyashi"
+  ]
 }
