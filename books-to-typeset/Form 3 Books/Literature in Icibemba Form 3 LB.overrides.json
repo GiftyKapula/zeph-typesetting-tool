@@ -344,13 +344,21 @@
   "keepFrontOrder": true,
   "images": {
     "65553c64f896ea5e0cfc8bf4012143871f0ab993.png": {
-      "w": 455
+      "w": 455,
+      "src": "Literature in Icibemba Form 3 LB-art/elder-learners.png"
     },
     "672ce9d861a1e343b222c0360506f2a955d33f20.png": {
-      "w": 455
+      "w": 455,
+      "src": "Literature in Icibemba Form 3 LB-art/learners-sulking.png"
     },
     "9dc09c8d11f615b21bfa5c3359a7e64c1b5ccaee.png": {
       "src": "Literature in Icibemba Form 3 LB-art/unit11-board.png"
+    },
+    "075625a9072e6381000c529a97cc1213399b26ad.png": {
+      "src": "Literature in Icibemba Form 3 LB-art/elder-learners-2.png"
+    },
+    "827f18b5920949f0d1f5ac567b2735786fb30203.png": {
+      "src": "Literature in Icibemba Form 3 LB-art/fireside-stories.png"
     }
   },
   "_note_images": "UMUTWE 5 opens with two pictures, both on the opener page in the PDF; set a little narrower so both stay with the banner (at full width the second fell alone onto the next page).",
@@ -470,5 +478,6 @@
       "find": "ku fiunda; ilibwe nga"
     }
   ],
-  "_note_wording": "User 23 Dec 2026: \"lets fix it and give a list of words fixed so that i can consult\". Icibemba wording pass: spelling slips, punctuation, one form per label (FYAKUCITA, PA MPELA, UKWESHIWA KWA PA MPELA YA ISAMBILILO, UMUTWE for every unit), the reviewer's spellings throughout (-lemb-, mabumba, muntu, bantu, pa ntanshi, pa mulandu, mu citabo), the book's majority forms (caalo, maka-maka), grammar fixes to confirm with the Icibemba editor. Full list: Downloads \"Literature in Icibemba Form 3 LB - Icibemba corrections list.docx\". Not changed: quotations from Pano Calo, the proverb, p38 \"Abana banshiwa na bantu...\" (meaning unclear - authors)."
+  "_note_wording": "User 23 Dec 2026: \"lets fix it and give a list of words fixed so that i can consult\". Icibemba wording pass: spelling slips, punctuation, one form per label (FYAKUCITA, PA MPELA, UKWESHIWA KWA PA MPELA YA ISAMBILILO, UMUTWE for every unit), the reviewer's spellings throughout (-lemb-, mabumba, muntu, bantu, pa ntanshi, pa mulandu, mu citabo), the book's majority forms (caalo, maka-maka), grammar fixes to confirm with the Icibemba editor. Full list: Downloads \"Literature in Icibemba Form 3 LB - Icibemba corrections list.docx\". Not changed: quotations from Pano Calo, the proverb, p38 \"Abana banshiwa na bantu...\" (meaning unclear - authors).",
+  "_note_ai_badges": "23 Dec: \"Made with AI\" badges removed from 4 pictures and the blue box over the badge on the second elder picture; only the badge spot was filled, every other pixel is the original (verified). AI marks must never appear in our books."
 }
