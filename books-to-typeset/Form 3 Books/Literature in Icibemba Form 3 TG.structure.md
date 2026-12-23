@@ -289,7 +289,7 @@ _Panuma ya kulanshanya mu mabuumba, londololeni ku basambi bonse ukupitila muli 
 _Ifilecetekelwa ukwishiba; ukutontonkanya ukwashika, ukubombela capamo, ukulanshanya, ukucimfya ubwafya._
 Mwi lyashi lya citabo conse mulaba abantu nangu ifintu ifimininako ubulondoloshi bwa fimbi. Tutile, ubukata bwa mfumu ni nkonto.
 Mufilembelwe mu citabo, mulaba umuntu nangu icintu icileimininako ubulondoloshi bwa cimbi pamo nga ukulokwa imfula kuti kwalanga ukwaluka kwa mibeele ya muntu nangu lishiwifye limo ilibomfeshiwe mukupilibula fimbi.
-## **ISAMBILILO LILI MU FYAKUCITA 3:**
+## **ISAMBILILO LILI MU FYAKUCITA 2:**
 Ukulashanya pa ubukankala bwa abantu nangu ifintu ifileimininako fimbi mu citabo icipeelwe.
 _Mu mabuumba, lanshanyeni pa bukankala bwa bantu nangu ifintu ifileimininako fimbi mu citabo mupeelwe._
 _Panuma ya kulanshanya mu mabuumba, londololeni ku basambi bonse ukupitila muli keminina musalile._
