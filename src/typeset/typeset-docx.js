@@ -141,6 +141,64 @@ async function typesetOne(docxPath, themeName) {
   // table cells, cover lines), keeping each run's formatting. For a manuscript where a
   // find-and-replace damaged one kind of word (a Cinyanja TG whose "r" -> "l" swap also
   // hit the English words and names: "Pelmanent Secletaly", "Beatlice Chilwa").
+  // The language's own spelling list (lexicon `spellings`: { wrong: right }, confirmed by a
+  // reviewer or CDC) applies to EVERY book in that language, in lower case, Capitalised and
+  // ALL CAPS; a book's own wordFix wins on a clash, and `engineSpelling: false` opts a book
+  // out (one whose text must stay exactly as supplied).
+  {
+    const lex = ov.engineSpelling === false ? {} : (LEXI.LEX[LEXI.getLang()] || {});
+    const sp = { ...(lex.spellings || {}) };
+    // spellingRules: [{ find, replace }] — a spelling inside ANY word ("leemb" -> "lemb"
+    // takes kaleemba, ukuleembelamo, nikaleemba…): every word of this book that contains
+    // the pattern joins the list above, so new word forms are covered too.
+    if ((lex.spellingRules || []).length) {
+      const seen = new Set();
+      const walk = (o) => {
+        if (o == null || typeof o !== "object") return;
+        if (Array.isArray(o)) { for (const x of o) walk(x); return; }
+        for (const k of ["t", "text", "plain", "q", "a", "title", "heading", "caption"]) if (typeof o[k] === "string") for (const w of o[k].match(/[A-Za-zÀ-ɏ]+/g) || []) seen.add(w.toLowerCase());
+        for (const v of Object.values(o)) if (v && typeof v === "object") walk(v);
+      };
+      walk(blocks);
+      for (const w of seen) {
+        if (sp[w]) continue;
+        let r = w;
+        for (const rule of lex.spellingRules) r = r.split(rule.find).join(rule.replace);
+        if (r !== w) sp[w] = r;
+      }
+    }
+    if (Object.keys(sp).length) {
+      const all = {};
+      const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+      for (const [w, r] of Object.entries(sp)) { all[w] = r; all[cap(w)] = cap(r); all[w.toUpperCase()] = r.toUpperCase(); }
+      // A book's own edits were written against the manuscript's spelling; respell their
+      // search text (and replacement) the same way, or an edit that quotes an old spelling
+      // ("ifi iftabo") stops matching once the words are corrected and is silently lost.
+      const re = new RegExp(`(?<![A-Za-z\\u00C0-\\u024F])(${Object.keys(all).sort((a, b) => b.length - a.length).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})(?![A-Za-z\\u00C0-\\u024F])`, "g");
+      // (the pattern rules too: a sidecar can insert words the manuscript never had)
+      const byRule = (w) => {
+        let r = w.toLowerCase();
+        for (const rule of lex.spellingRules || []) r = r.split(rule.find).join(rule.replace);
+        if (r === w.toLowerCase()) return w;
+        return w === w.toUpperCase() ? r.toUpperCase() : w[0] === w[0].toUpperCase() ? cap(r) : r;
+      };
+      const fix = (s) => (typeof s === "string" ? s.replace(re, (m) => all[m]).replace(/[A-Za-zÀ-ɏ]+/g, byRule) : s);
+      for (const [key, val] of Object.entries(ov)) {
+        if (!Array.isArray(val) || key.startsWith("_") || /^(wordFix|authors|layoutCredit|images)$/.test(key)) continue;
+        for (let k = 0; k < val.length; k++) {
+          const e = val[k];
+          if (typeof e === "string") { val[k] = fix(e); continue; }
+          if (!e || typeof e !== "object") continue;
+          for (const f of ["find", "with", "near", "after", "title", "until", "before", "anchor"]) {
+            if (typeof e[f] === "string") e[f] = fix(e[f]);
+            else if (Array.isArray(e[f])) e[f] = e[f].map((x) => (typeof x === "string" ? fix(x) : x && typeof x.para === "string" ? { ...x, para: fix(x.para) } : x));
+          }
+        }
+      }
+      ov.wordFix = { ...all, ...(ov.wordFix || {}) };
+      console.log(`   engine spelling (${LEXI.getLang()}): ${Object.keys(sp).length} word form(s)`);
+    }
+  }
   if (ov.wordFix && Object.keys(ov.wordFix).length) {
     const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     const keys = Object.keys(ov.wordFix).sort((a, b) => b.length - a.length);

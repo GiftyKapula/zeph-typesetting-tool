@@ -21,7 +21,7 @@
   "topSections": "^(UMUTWE|ISAMBILILO|ISAMBILIO) \\d+:",
   "coverWords": {
     "authors": "ABALEMBELE",
-    "printedBy": "Calembelwe naba",
+    "printedBy": "Capekanishiwa naba",
     "contents": "Ifili mu Citabo"
   },
   "layoutCredit": [
@@ -141,22 +141,10 @@
       "with": []
     },
     {
-      "find": "Ba Simon Mwila bakwata Master of Arts mu masambililo yamu myumfwanine ya mukuleemba na ukusambankanya ilyashi (Mass Communication) na bukaleemba bwa iliyashi lya mufyalo fyonse (International Journalism) ukufuma pa isukulu likalamba ilya Livingstone International University of Tourism Excellence & Business Management (LIUTEBM) na Manchester Metropolitan University elyo balikwata na Diploma mu Journalism & Public Relations ukufuma pa isukulu likalamba ilya Zambia Institute of Mass Communication. Kabili balisambilila ifyakubomfya ifisela pakwafwilisha imikalile isuma ku bantu (Soaps & Society) ku isukulu lya milabasa ilya Radio Netherlands Training Centre (RNTC), ku calo ca Netherlands. Ba Mwila balibomba imyaka iingi pamo nga shimulabasa ku Zambia National Broadcasting Corporation, uko",
+      "find": "Mu milembele ya ilyashi, kalemba kuti asala ukuibika mu ilyashi atemwa asala umuntu nangu ifintu fimbi efyo abika mu ilyashi. Ici cili kubufwayo bwakwa kalemba umwine.",
       "with": [
         {
-          "para": "Ba Simon Mwila bakwata Master of Arts mu masambililo yamu myumfwanine ya mukuleemba na ukusambankanya ilyashi (Mass Communication) na bukaleemba bwa iliyashi lya mufyalo fyonse (International Journalism) ukufuma pa isukulu likalamba ilya Livingstone International University of Tourism Excellence & Business Management (LIUTEBM) na Manchester Metropolitan University elyo balikwata na Diploma mu Journalism & Public Relations ukufuma pa isukulu likalamba ilya Zambia Institute of Mass Communication. Kabili balisambilila ifyakubomfya ifisela pakwafwilisha imikalile isuma ku bantu (Soaps & Society) ku isukulu lya milabasa ilya Radio Netherlands Training Centre (RNTC), ku calo ca Netherlands. Ba Mwila balibomba imyaka iingi pamo nga shimulabasa ku Zambia National Broadcasting Corporation, uko ba bombele imilimo ya kuleemba na ukubelenga ilyashi mu Cingeleshi na mu CiBemba, ukupanga ama programme aya mu CiBemba na aya mu Cingeleshi, ukubikapofye na ukutolokela (interpreting) ilyo ba kateka balelanda; mpaka ilyo bakombweke pa ncito ninshi bali pa cifulo ca bukalamba bwa milabasa ya cilimba (Controller - Radio) ku ZNBC."
-        }
-      ]
-    },
-    {
-      "find": "ba bombele imilimo ya kuleemba na ukubelenga ilyashi mu Cingeleshi na mu CiBemba, ukupanga ama programme aya mu CiBemba na aya mu Cingeleshi, ukubikapofye na ukutolokela (interpreting) ilyo ba kateka balelanda; mpaka ilyo bakombweke pa ncito ninshi bali pa cifulo ca bukalamba bwa milabasa ya cilimba (Controller - Radio) ku ZNBC.",
-      "with": []
-    },
-    {
-      "find": "Mu milembele ya ilyashi, kalemba kuti asala ukuibika mu ilyashi atemwa asala umuntu nangu ifintu fimbi efyo abika mu ilyashi. Ici cili kubufwayo bwakwa kaleemba umwine.",
-      "with": [
-        {
-          "para": "Mu milembele ya ilyashi, kalemba kuti asala ukuibika mu ilyashi atemwa asala umuntu nangu ifintu fimbi efyo abika mu ilyashi. Ici cili kubufwayo bwakwa kaleemba umwine."
+          "para": "Mu milembele ya ilyashi, kalemba kuti asala ukuibika mu ilyashi atemwa asala umuntu nangu ifintu fimbi efyo abika mu ilyashi. Ici cili kubufwayo bwakwa kalemba umwine."
         },
         {
           "raw": {
@@ -198,6 +186,158 @@
     {
       "find": "fileshibikwa na ukukwata",
       "with": "fileshibikwa na ukukwata icikonkelelo"
+    },
+    {
+      "find": "yonse,litilica",
+      "with": "yonse, litilica"
+    },
+    {
+      "find": "bwino,amalango",
+      "with": "bwino, amalango"
+    },
+    {
+      "find": "inshimi.Uku",
+      "with": "inshimi. Uku"
+    },
+    {
+      "find": "Zambia .Teico",
+      "with": "Zambia. Teico"
+    },
+    {
+      "find": "Zambia .Naicacila",
+      "with": "Zambia. Naicacila"
+    },
+    {
+      "find": "pakalume ka ilyashi.,",
+      "with": "pakalume ka ilyashi,"
+    },
+    {
+      "find": "Litilica, Londolola ifyo",
+      "with": "Litilica, londolola ifyo"
+    },
+    {
+      "find": "“amaka” Kabili nokulangisha",
+      "with": "“amaka”. Kabili nokulangisha"
+    },
+    {
+      "find": "umupwilapo Kabili mwisosa kwati kulandafye,",
+      "with": "umupwilapo kabili mwisosa kwati kulandafye."
+    },
+    {
+      "find": "umulyo. pa mulandu",
+      "with": "umulyo. Pa mulandu"
+    },
+    {
+      "find": "mu peelwe",
+      "with": "mupeelwe"
+    },
+    {
+      "find": "elyo mu pekanye",
+      "with": "elyo mupekanye"
+    },
+    {
+      "find": "muka kanshiwa",
+      "with": "mukakanshiwa"
+    },
+    {
+      "find": "ku mu Mufulira",
+      "with": "ku Mufulira"
+    },
+    {
+      "find": "ciila ciintu",
+      "with": "cila cintu"
+    },
+    {
+      "find": "FYA KUCITA",
+      "with": "FYAKUCITA"
+    },
+    {
+      "find": "FYAKUCITA 2;",
+      "with": "FYAKUCITA 2:"
+    },
+    {
+      "find": "ISAMBILILO PA MPELA YA ISAMBILILO",
+      "with": "UKWESHIWA KWA PA MPELA YA ISAMBILILO"
+    },
+    {
+      "find": "UKWESHIWA KWA PA MPELA YA ILYASHI",
+      "with": "UKWESHIWA KWA PA MPELA YA ISAMBILILO"
+    },
+    {
+      "find": "ISAMBILILO 3:",
+      "with": "UMUTWE 3:"
+    },
+    {
+      "find": "ISAMBILILO 4:",
+      "with": "UMUTWE 4:"
+    },
+    {
+      "find": "ISAMBILILO 5:",
+      "with": "UMUTWE 5:"
+    },
+    {
+      "find": "ISAMBILILO 6:",
+      "with": "UMUTWE 6:"
+    },
+    {
+      "find": "ISAMBILILO 7:",
+      "with": "UMUTWE 7:"
+    },
+    {
+      "find": "ISAMBILILO 8:",
+      "with": "UMUTWE 8:"
+    },
+    {
+      "find": "ISAMBILILO 9:",
+      "with": "UMUTWE 9:"
+    },
+    {
+      "find": "ISAMBILILO 10:",
+      "with": "UMUTWE 10:"
+    },
+    {
+      "find": "ISAMBILILO 11:",
+      "with": "UMUTWE 11:"
+    },
+    {
+      "find": "ISAMBILIO 12:",
+      "with": "UMUTWE 12:"
+    },
+    {
+      "find": "caalo ceelo ica",
+      "with": "caalo ceesu ica"
+    },
+    {
+      "find": "pakati ya matako",
+      "with": "pakati ka matako"
+    },
+    {
+      "find": "ifyo ba cita cilabushiku",
+      "with": "ifyo bacita cila bushiku"
+    },
+    {
+      "find": "pa kulondola umocilolele",
+      "with": "pa kulondolola umo cilolele"
+    },
+    {
+      "find": "kuti lya shimikwa",
+      "with": "kuti lyashimikwa"
+    },
+    {
+      "find": "amashiwi ya pangwa",
+      "with": "amashiwi yapangwa"
+    },
+    {
+      "find": "ilya imikalile ya cikaya",
+      "with": "ilya mikalile ya cikaya"
+    },
+    {
+      "find": "lya ifyacitike",
+      "with": "lya fyacitike"
+    },
+    {
+      "find": "bakabelenga wa ilyashi",
+      "with": "ba kabelenga ba ilyashi"
     }
   ],
   "_note_keepFrontOrder": "Front matter in the PDF order: Ishiwi lya ntanshi > Ba kalemba > Itontonkanyo lya balembele > Amashiwi ya kutotela > Umusapu.",
@@ -208,12 +348,15 @@
     },
     "672ce9d861a1e343b222c0360506f2a955d33f20.png": {
       "w": 455
+    },
+    "9dc09c8d11f615b21bfa5c3359a7e64c1b5ccaee.png": {
+      "src": "Literature in Icibemba Form 3 LB-art/unit11-board.png"
     }
   },
   "_note_images": "UMUTWE 5 opens with two pictures, both on the opener page in the PDF; set a little narrower so both stay with the banner (at full width the second fell alone onto the next page).",
   "pageBreakBefore": [
     {
-      "find": "UKWESHIWA KWA PA MPELA YA ILYASHI",
+      "find": "UKWESHIWA KWA PA MPELA YA ISAMBILILO",
       "near": "Londolola umupwilapo ubukankala bwa bwanshiko"
     }
   ],
@@ -221,7 +364,111 @@
   "_note_round1": "Round 1 = the reviewer marks on the client PDF (zeph form-3-ichibemba-lb round 1, 22 Dec 2026: 78 strike+caret marks). User: nothing may change apart from the comments. Each mark is applied at its own spot only, in the rebuilt .docx (matched by its occurrence in reading order): 74 edits (KALEEMBA->KALEMBA heading, bios: Ba Vernon Ngosa Mwandama / niba -> balibombapo umulimo wabu / Ba Mary Kaonga Mwandu, Kaleemba->Kalemba x10, mabuumba->mabumba x40 at the marked lines only, Mwibuumba->Mu mabumba, Ukuleemba->Ukulemba x3, FYALEEMBWA, YALEEMBELWE->YALEMBWA, KULANDA->KULANDAFYE, KULEEMBA->KULEMBA, pamulandu/Pamulandu->pa mulandu, pantanshi->pa ntanshi, mucitabo->mu citabo, muuntu->muntu x2, baantu->bantu x2, ubuleembelwepo->ubulembelwepo, ilili/ILILI->lili, tungapwisha na ukucefya, ubukata nangu amaka, Ukushimika atemwa ukushika, ICILEIMININAKO->ICIMININAKO, iyingalenga->iilenga, lyumfwike->ukumfwika, na mu kuleemba->namu kulemba, Kulemba->kulemba); title-page subtitle UBUTANTIKO->UBWANSHIKO via titleAgeLine. Not applied: p5 lwa->ci (unclear, flagged); Ba Simon Mwila / Ba Osward Chatengwa (retyped unchanged). Every other word keeps the PDF wording, typos included.",
   "_note_join": "Two lines the PDF wraps across a break, set whole again as in the PDF: the Ba Simon Mwila bio (page turn: uko | ba bombele) and the unit 12 sub-heading (... na ukukwata | icikonkelelo).",
   "_note_pageBreaks": "Layout only: unit 2 end-of-unit assessment + UMULIMO 2 start the next page together (the box ran two lines over); ISAMBILILO 10 boxes 3 and 5 and ISAMBILILO 11 box 2 start fresh pages rather than leave a title or two lines at a page foot.",
-  "_note_coverImage": "The client PDF cover photo (classroom, page 1 image 665x680), lifted from the PDF and upscaled 4x with Real-ESRGAN to 2660px (no plain resize). As it was - the blackboard lettering is the client picture.",
-  "coverImage": "Literature in Icibemba Form 3 LB-art/cover-from-pdf.png",
-  "_note_dummy": "Dummy (22 Dec 2026): copy the .docx + this sidecar to \"... LB Dummy\", add anonymous: true and three editAll entries that drop the publisher name from the two ZEPH reference entries (\"Zambia Educational Publishing House. (2024).\" -> \"(2024).\", \"Lusaka: Zambia Educational Publishing House.\" -> \"Lusaka.\"), build, deliver as \"- Dummy Ready for Printing\"."
+  "_note_coverImage": "User 22 Dec 2026: \"change the image on the cover page use something traditional and literature like\". New picture (gpt-image-2, quality low, Real-ESRGAN 2x to 3072px): an elder grandmother telling a folktale by an evening fire in a Bemba village (thatched huts, mupundu tree, ngoma drum, basket), eight young people with books listening, in everyday evening clothes (user: \"remove the uniforms it is in the evening\" - clothes edited with images/edits, low) - four girls, four boys, incl. a girl with albinism, a boy in a wheelchair and a girl with a hearing aid; no lettering. Replaces the client classroom photo.",
+  "coverImage": "Literature in Icibemba Form 3 LB-art/cover-storytelling.png",
+  "_note_dummy": "Dummy (22 Dec 2026): copy the .docx + this sidecar to \"... LB Dummy\", add anonymous: true and three editAll entries that drop the publisher name from the two ZEPH reference entries (\"Zambia Educational Publishing House. (2024).\" -> \"(2024).\", \"Lusaka: Zambia Educational Publishing House.\" -> \"Lusaka.\"), build, deliver as \"- Dummy Ready for Printing\".",
+  "_note_unit11Board": "User 22 Dec 2026: \"on those images that has words in them make sure icibemba has the right grammar\". Only the ISAMBILILO 11 opener (blackboard) carries Icibemba. Chalk text corrected (gpt-image-2 images/edits, low; three stray marks painted out by hand; Real-ESRGAN to 1800px): AMASHIWI YAKUILANDILA NAYA KULANDA UMUNTU WACIBILI -> AMASHIWI YA KULANDA UMUNTU WA KUBALILAPO NA UMUNTU WA CIBILI; nshacishibo ukuti efilecitika -> nshaishibe ukuti efyo fyalecitika; Nshaliia bino / kino -> Nshalile ifi / ici; Ndline - Niine -> Ine - Nebo; Tawalila bino? -> Tawalile ifi?; Iwebo - Wewe -> Iwe - Webo. The other pictures carry English words only.",
+  "wordFix": {
+    "iftabo": "ifitabo",
+    "ukwshiba": "ukwishiba",
+    "ifntu": "ifintu",
+    "Ukulashanya": "Ukulanshanya",
+    "ukulashanya": "ukulanshanya",
+    "imikallile": "imikalile",
+    "itotontonkanyo": "itontonkanyo",
+    "Itontonkanya": "Itontonkanyo",
+    "nagu": "nangu",
+    "nsosela": "nsoselo",
+    "ukubelanga": "ukubelenga",
+    "ulabali": "ulubali",
+    "ukosaosa": "ukusosa",
+    "Commossioner": "Commissioner",
+    "likamba": "likalamba",
+    "ulukamba": "ulukalamba",
+    "iliyashi": "ilyashi",
+    "ukusambankanya": "ukusabankanya",
+    "ubuyantashi": "ubuyantanshi",
+    "mupelwe": "mupeelwe",
+    "Sondwelela": "Sondolwela",
+    "iiyo": "iyo",
+    "ukwaleEmbelwa": "ukwalembelwa",
+    "Kulondolola": "Ukulondolola",
+    "Kulangisha": "Ukulangisha",
+    "ISAMBIILO": "ISAMBILILO",
+    "ISAMBILILILO": "ISAMBILILO",
+    "ISAMBILA": "ISAMBILILO",
+    "IMULIMO": "UMULIMO",
+    "PAMPELA": "PA MPELA",
+    "Mukulalanshanya": "Mukalalanshanya",
+    "ukukabuluka": "ukukabulula",
+    "lishiwifye": "ishiwi fye",
+    "mukuleemba": "mukulemba",
+    "bukaleemba": "bukalemba",
+    "kuleemba": "kulemba",
+    "BALEEMBELE": "BALEMBELE",
+    "caleembwa": "calembwa",
+    "mabuumba": "mabumba",
+    "icileemba": "icilemba",
+    "cingaleembwa": "cingalembwa",
+    "bakaleemba": "bakalemba",
+    "ukuleemba": "ukulemba",
+    "leemba": "lemba",
+    "aleleemba": "alelemba",
+    "icaleembwa": "icalembwa",
+    "mufyaleembelwe": "mufyalembelwe",
+    "kaleemba": "kalemba",
+    "fileembelwe": "filembelwe",
+    "mufyaleembwa": "mufyalembwa",
+    "mufileembelwe": "mufilembelwe",
+    "ifileembelwe": "ifilembelwe",
+    "uleleembwapo": "ulelembwapo",
+    "caleembelwa": "calembelwa",
+    "ukwaleembelwa": "ukwalembelwa",
+    "Imileembelwe": "Imilembelwe",
+    "caleembelwe": "calembelwe",
+    "ukwaleembwa": "ukwalembwa",
+    "cileleembwa": "cilelembwa",
+    "calaleembwa": "calalembwa",
+    "fyaleembwa": "fyalembwa",
+    "kuleembafye": "kulembafye",
+    "lyaleembwa": "lyalembwa",
+    "ukuleembelamo": "ukulembelamo",
+    "uleembelwe": "ulembelwe",
+    "baleembelwe": "balembelwe",
+    "caaleembelwe": "caalembelwe",
+    "yaleembwa": "yalembwa",
+    "leembelwa": "lembelwa",
+    "yakuleembelamo": "yakulembelamo",
+    "pamileembele": "pamilembele",
+    "pakuleemba": "pakulemba",
+    "ibuumba": "ibumba",
+    "amabuumba": "amabumba",
+    "leembwa": "lembwa",
+    "ilyaleembwa": "ilyalembwa",
+    "aleembele": "alembele",
+    "ifyakuleemba": "ifyakulemba",
+    "ukuleembwa": "ukulembwa",
+    "leembulula": "lembulula",
+    "baantu": "bantu",
+    "pantanshi": "pa ntanshi",
+    "Mucitabo": "mu citabo",
+    "calo": "caalo",
+    "icalo": "icaalo",
+    "makamaka": "maka-maka"
+  },
+  "mergePara": [
+    {
+      "find": "Ba Mwila balibomba imyaka iingi pamo nga shimulabasa"
+    },
+    {
+      "find": "Bushiku bumo umwanakashi afumine mu mushi umo baikele na"
+    },
+    {
+      "find": "ubwanshiko bwa ilyashi kutampa na intendekelo apali ukwishiba abali mu filembelwe"
+    },
+    {
+      "find": "ku fiunda; ilibwe nga"
+    }
+  ],
+  "_note_wording": "User 23 Dec 2026: \"lets fix it and give a list of words fixed so that i can consult\". Icibemba wording pass: spelling slips, punctuation, one form per label (FYAKUCITA, PA MPELA, UKWESHIWA KWA PA MPELA YA ISAMBILILO, UMUTWE for every unit), the reviewer's spellings throughout (-lemb-, mabumba, muntu, bantu, pa ntanshi, pa mulandu, mu citabo), the book's majority forms (caalo, maka-maka), grammar fixes to confirm with the Icibemba editor. Full list: Downloads \"Literature in Icibemba Form 3 LB - Icibemba corrections list.docx\". Not changed: quotations from Pano Calo, the proverb, p38 \"Abana banshiwa na bantu...\" (meaning unclear - authors)."
 }

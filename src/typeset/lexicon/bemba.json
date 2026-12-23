@@ -56,13 +56,12 @@
       "Ba kalemba ba ici citabo"
     ],
     "foreword": [
-      "Ishiwi lyantanshi",
-      "Ishiwi lya ntanshi"
+      "Ishiwi lya ntanshi",
+      "Ishiwi lyantanshi"
     ],
     "preface": [
       "Umusapu",
-      "Itontonkanyo lya balembele",
-      "Itontonkanyo lya baleembele"
+      "Itontonkanyo lya balembele"
     ],
     "acknowledgement": [
       "Amashiwi Ukutotela",
@@ -125,7 +124,8 @@
     ],
     "assessment_topic": [
       "Ukwesha pa mpela ya mutwe",
-      "Ukweshiwa kwa pampela ya isambililo"
+      "Ukweshiwa kwa pa mpela ya isambililo",
+      "Ukweshiwa kwa pa mpela ya ilyashi"
     ],
     "assessment_unit": [
       "Ukwesha pa mpela ya cipande"
@@ -150,8 +150,7 @@
       "Ubupilibulo bwa mashiwi yamo-yamo ayali muli ici citabo"
     ],
     "references": [
-      "Ifyabomfeshiwe pa kulemba ifili mu citabo",
-      "Ifyabomfeshiwe pa kuleemba ifili mucitabo"
+      "Ifyabomfeshiwe pa kulemba ifili mu citabo"
     ],
     "all_rights": [
       "Insambu shonse shasungwa"
@@ -186,5 +185,92 @@
       "meaning": "Cross-cutting issues"
     }
   ],
-  "conflicts": []
+  "conflicts": [],
+  "spellings": {
+    "aleembele": "alembele",
+    "aleleemba": "alelemba",
+    "amabuumba": "amabumba",
+    "baantu": "bantu",
+    "bakaleemba": "bakalemba",
+    "baleembele": "balembele",
+    "baleembelwe": "balembelwe",
+    "bukaleemba": "bukalemba",
+    "caaleembelwe": "caalembelwe",
+    "calaleembwa": "calalembwa",
+    "caleembelwa": "calembelwa",
+    "caleembelwe": "calembelwe",
+    "caleembwa": "calembwa",
+    "cileleembwa": "cilelembwa",
+    "cingaleembwa": "cingalembwa",
+    "fileembelwe": "filembelwe",
+    "fyaleembwa": "fyalembwa",
+    "ibuumba": "ibumba",
+    "icaleembwa": "icalembwa",
+    "icileemba": "icilemba",
+    "ifileembelwe": "ifilembelwe",
+    "ifntu": "ifintu",
+    "iftabo": "ifitabo",
+    "ifyakuleemba": "ifyakulemba",
+    "iliyashi": "ilyashi",
+    "ilyaleembwa": "ilyalembwa",
+    "imikallile": "imikalile",
+    "imileembelwe": "imilembelwe",
+    "imulimo": "umulimo",
+    "isambiilo": "isambililo",
+    "isambilililo": "isambililo",
+    "itontonkanya": "itontonkanyo",
+    "itotontonkanyo": "itontonkanyo",
+    "kaleemba": "kalemba",
+    "kuleemba": "kulemba",
+    "kuleembafye": "kulembafye",
+    "leemba": "lemba",
+    "leembelwa": "lembelwa",
+    "leembulula": "lembulula",
+    "leembwa": "lembwa",
+    "likamba": "likalamba",
+    "lyaleembwa": "lyalembwa",
+    "mabuumba": "mabumba",
+    "mucitabo": "mu citabo",
+    "mufileembelwe": "mufilembelwe",
+    "mufyaleembelwe": "mufyalembelwe",
+    "mufyaleembwa": "mufyalembwa",
+    "mukuleemba": "mukulemba",
+    "nagu": "nangu",
+    "nsosela": "nsoselo",
+    "pakuleemba": "pakulemba",
+    "pamileembele": "pamilembele",
+    "pampela": "pa mpela",
+    "pantanshi": "pa ntanshi",
+    "sondwelela": "sondolwela",
+    "ubuyantashi": "ubuyantanshi",
+    "ukosaosa": "ukusosa",
+    "ukubelanga": "ukubelenga",
+    "ukulashanya": "ukulanshanya",
+    "ukuleemba": "ukulemba",
+    "ukuleembelamo": "ukulembelamo",
+    "ukuleembwa": "ukulembwa",
+    "ukusambankanya": "ukusabankanya",
+    "ukwaleembelwa": "ukwalembelwa",
+    "ukwaleembwa": "ukwalembwa",
+    "ukwshiba": "ukwishiba",
+    "ulabali": "ulubali",
+    "uleembelwe": "ulembelwe",
+    "uleleembwapo": "ulelembwapo",
+    "ulukamba": "ulukalamba",
+    "yakuleembelamo": "yakulembelamo",
+    "yaleembwa": "yalembwa"
+  },
+  "spellingRules": [
+    {
+      "find": "leemb",
+      "replace": "lemb",
+      "why": "reviewer: Kalemba, -lemba (not -leemba)"
+    },
+    {
+      "find": "buumb",
+      "replace": "bumb",
+      "why": "reviewer: mabumba (not mabuumba)"
+    }
+  ],
+  "_note_spellings": "Applied to every Icibemba book by the engine (typeset-docx.js, before wordFix; lower case, Capitalised, ALL CAPS). Source: reviewer marks + typing slips in Literature in Icibemba F3 LB, 22-23 Dec 2026 (user: correct the engine). Grammar changes still waiting for CDC are in tools/lexicon/manual/bemba-spelling-pending.json."
 }
