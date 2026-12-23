@@ -1,0 +1,572 @@
+{
+ "_note": "Icibemba spellings collected from book corrections, NOT yet in the engine. User 23 Dec 2026: follow the engine spelling for all local-language books; add words to the engine only when CDC comments confirm them. Move an entry into src/typeset/lexicon/bemba.json once CDC confirms (status: confirmed-cdc, with the round/date).",
+ "language": "bemba",
+ "source": "Literature in Icibemba Form 3 LB, wording pass 23 Dec 2026 (reviewer: Post Verification Corrections round 1)",
+ "engineClash": [
+  {
+   "engine": "Ukweshiwa kwa pampela ya isambililo (assessment_topic)",
+   "book": "UKWESHIWA KWA PA MPELA YA ISAMBILILO",
+   "note": "reviewer marked pa mpela; confirm with CDC before changing the engine"
+  }
+ ],
+ "words": [
+  {
+   "wrong": "iftabo",
+   "right": "ifitabo",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ukwshiba",
+   "right": "ukwishiba",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ifntu",
+   "right": "ifintu",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "Ukulashanya",
+   "right": "Ukulanshanya",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ukulashanya",
+   "right": "ukulanshanya",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "imikallile",
+   "right": "imikalile",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "itotontonkanyo",
+   "right": "itontonkanyo",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "Itontonkanya",
+   "right": "Itontonkanyo",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "nagu",
+   "right": "nangu",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "nsosela",
+   "right": "nsoselo",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ukubelanga",
+   "right": "ukubelenga",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ulabali",
+   "right": "ulubali",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ukosaosa",
+   "right": "ukusosa",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "Commossioner",
+   "right": "Commissioner",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "likamba",
+   "right": "likalamba",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ulukamba",
+   "right": "ulukalamba",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "iliyashi",
+   "right": "ilyashi",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ukusambankanya",
+   "right": "ukusabankanya",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ubuyantashi",
+   "right": "ubuyantanshi",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "mupelwe",
+   "right": "mupeelwe",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "Sondwelela",
+   "right": "Sondolwela",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "iiyo",
+   "right": "iyo",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ukwaleEmbelwa",
+   "right": "ukwalembelwa",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "Mukulalanshanya",
+   "right": "Mukalalanshanya",
+   "kind": "grammar - please confirm",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ukukabuluka",
+   "right": "ukukabulula",
+   "kind": "grammar - please confirm",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "lishiwifye",
+   "right": "ishiwi fye",
+   "kind": "grammar - please confirm",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "mukuleemba",
+   "right": "mukulemba",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "bukaleemba",
+   "right": "bukalemba",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "kuleemba",
+   "right": "kulemba",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "BALEEMBELE",
+   "right": "BALEMBELE",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "caleembwa",
+   "right": "calembwa",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "mabuumba",
+   "right": "mabumba",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "icileemba",
+   "right": "icilemba",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "cingaleembwa",
+   "right": "cingalembwa",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "bakaleemba",
+   "right": "bakalemba",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ukuleemba",
+   "right": "ukulemba",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "leemba",
+   "right": "lemba",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "aleleemba",
+   "right": "alelemba",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "icaleembwa",
+   "right": "icalembwa",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "mufyaleembelwe",
+   "right": "mufyalembelwe",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "kaleemba",
+   "right": "kalemba",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "fileembelwe",
+   "right": "filembelwe",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "mufyaleembwa",
+   "right": "mufyalembwa",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "mufileembelwe",
+   "right": "mufilembelwe",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ifileembelwe",
+   "right": "ifilembelwe",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "uleleembwapo",
+   "right": "ulelembwapo",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "caleembelwa",
+   "right": "calembelwa",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ukwaleembelwa",
+   "right": "ukwalembelwa",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "Imileembelwe",
+   "right": "Imilembelwe",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "caleembelwe",
+   "right": "calembelwe",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ukwaleembwa",
+   "right": "ukwalembwa",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "cileleembwa",
+   "right": "cilelembwa",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "calaleembwa",
+   "right": "calalembwa",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "fyaleembwa",
+   "right": "fyalembwa",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "kuleembafye",
+   "right": "kulembafye",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "lyaleembwa",
+   "right": "lyalembwa",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ukuleembelamo",
+   "right": "ukulembelamo",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "uleembelwe",
+   "right": "ulembelwe",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "baleembelwe",
+   "right": "balembelwe",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "caaleembelwe",
+   "right": "caalembelwe",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "yaleembwa",
+   "right": "yalembwa",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "leembelwa",
+   "right": "lembelwa",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "yakuleembelamo",
+   "right": "yakulembelamo",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "pamileembele",
+   "right": "pamilembele",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "pakuleemba",
+   "right": "pakulemba",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ibuumba",
+   "right": "ibumba",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "amabuumba",
+   "right": "amabumba",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "leembwa",
+   "right": "lembwa",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ilyaleembwa",
+   "right": "ilyalembwa",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "aleembele",
+   "right": "alembele",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ifyakuleemba",
+   "right": "ifyakulemba",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ukuleembwa",
+   "right": "ukulembwa",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "leembulula",
+   "right": "lembulula",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "baantu",
+   "right": "bantu",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "pantanshi",
+   "right": "pa ntanshi",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "Mucitabo",
+   "right": "mu citabo",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "calo",
+   "right": "caalo",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "icalo",
+   "right": "icaalo",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "makamaka",
+   "right": "maka-maka",
+   "kind": "reviewer mark / one spelling",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "mu peelwe",
+   "right": "mupeelwe",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "elyo mu pekanye",
+   "right": "elyo mupekanye",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "muka kanshiwa",
+   "right": "mukakanshiwa",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ku mu Mufulira",
+   "right": "ku Mufulira",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ciila ciintu",
+   "right": "cila cintu",
+   "kind": "typing slip",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "caalo ceelo ica",
+   "right": "caalo ceesu ica",
+   "kind": "grammar - please confirm",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "pakati ya matako",
+   "right": "pakati ka matako",
+   "kind": "grammar - please confirm",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ifyo ba cita cilabushiku",
+   "right": "ifyo bacita cila bushiku",
+   "kind": "grammar - please confirm",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "pa kulondola umocilolele",
+   "right": "pa kulondolola umo cilolele",
+   "kind": "grammar - please confirm",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "kuti lya shimikwa",
+   "right": "kuti lyashimikwa",
+   "kind": "grammar - please confirm",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "amashiwi ya pangwa",
+   "right": "amashiwi yapangwa",
+   "kind": "grammar - please confirm",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "ilya imikalile ya cikaya",
+   "right": "ilya mikalile ya cikaya",
+   "kind": "grammar - please confirm",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "lya ifyacitike",
+   "right": "lya fyacitike",
+   "kind": "grammar - please confirm",
+   "status": "pending-cdc"
+  },
+  {
+   "wrong": "bakabelenga wa ilyashi",
+   "right": "ba kabelenga ba ilyashi",
+   "kind": "grammar - please confirm",
+   "status": "pending-cdc"
+  }
+ ]
+}
