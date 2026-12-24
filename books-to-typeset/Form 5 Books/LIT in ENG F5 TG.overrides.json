@@ -33,6 +33,12 @@
       "before": "Explain why contemporary African literature is important in addressing",
       "head": "Question 9",
       "as": "h3"
+    },
+    {
+      "before": "LESSON 3: MEANING AND CHARACTERISTICS OF EPIC POETRY",
+      "near": "5.2.4.1.1 Demonstrate Understanding of Poetry; 5.2.4.2.1 Analyse Epic Poems; 5.2.4.2.2",
+      "head": "5.2.4.2 EPIC POEMS",
+      "as": "h2"
     }
   ],
   "setHeading": [
@@ -133,7 +139,7 @@
     },
     {
       "find": "5.4.1.6 AFRICAN LITERATURE OF CONTEMPORARY PERIOD (21ST CENTURY",
-      "text": "5.4.1.6 AFRICAN LITERATURE OF CONTEMPORARY PERIOD (21ST CENTURY)",
+      "text": "5.4.1.5 AFRICAN LITERATURE OF POST-COLONIAL PERIOD (LATE 20TH CENTURY)",
       "as": "h2"
     },
     {
@@ -162,7 +168,7 @@
     },
     {
       "find": "5.3.1 UNIT: CLASSICAL GREEK DRAMA",
-      "next": "5.3.2.1 GREEK COMEDY"
+      "next": "5.3.2.2 GREEK COMEDY"
     },
     {
       "find": "5.4.1 PERIODS OF AFRICAN LITERATURE",
@@ -178,7 +184,7 @@
     },
     {
       "find": "5.4.1 PERIODS OF AFRICAN LITERATURE",
-      "next": "5.4.1.6 AFRICAN LITERATURE OF"
+      "next": "5.4.1.5 AFRICAN LITERATURE OF"
     },
     {
       "find": "Literature and society",
@@ -343,6 +349,16 @@
     {
       "from": "Learner Activity 3.3: Editorial Action Required",
       "to": "Learner Activity 3.4: Analysing Biography"
+    },
+    {
+      "after": "5.2.4.4.3 Compose Panegyric Poems",
+      "from": "SPECIFIC COMPETENCES",
+      "to": "5.2.4.4.1 Analyse Panegyric Poems"
+    },
+    {
+      "after": "Write Elegiac Poems",
+      "from": "SPECIFIC COMPETENCES",
+      "to": "Analyse Elegiac Poems"
     }
   ],
   "replace": [
@@ -620,5 +636,59 @@
   "//authorsReturn24Dec": "2026-12-24: authors returned the TG as a Word conversion of our proof (Downloads \"Form 5 Literature in English TG Ready for typeset.docx\"); word-diffed against the 9 Dec Ready for Printing, the only edits are the Acknowledgements (rewritten: reviewer Mr Vision Milimo, UNZA) and the Authors page (Publisher/Place/Year lines dropped, \"Head of Department-Languages\"). Applied here; stray dash after \"National Planning\" (left from the deleted \"ZEPH shareholders -\") dropped, comma closing the appositive after \"University of Zambia\", the authors' hyphen set as an en dash on both authors.",
   "remove": [
     "Year of Publication:"
-  ]
+  ],
+  "editAll": [
+    {
+      "find": "5.3.2.1 GREEK COMEDY",
+      "with": "5.3.2.2 GREEK COMEDY"
+    },
+    {
+      "find": "5.3.2.1.1 Demonstrate understanding of Greek Comedy",
+      "with": "5.3.2.2.1 Demonstrate understanding of Greek Comedy"
+    },
+    {
+      "find": "5.3.2.1.2 Analyse texts of Greek Comedy",
+      "with": "5.3.2.2.2 Analyse texts of Greek Comedy"
+    },
+    {
+      "find": "5,4.1,6.1 Demonstrate understanding of African Literary works of the contemporary period",
+      "with": "5.4.1.5.1 Demonstrate understanding of African Literary works of the post-colonial period (late 20th century)"
+    },
+    {
+      "find": "5.4.1.6. 2 Analyse given texts of contemporary African Literature",
+      "with": "5.4.1.5.2 Analyse given texts of African Post-colonial Literature (late 20th century)"
+    },
+    {
+      "find": "Contemporary African literature explores the relationship between political independence",
+      "with": "Post-colonial African literature of the late 20th century explores the relationship between political independence"
+    },
+    {
+      "find": "5.4.1. 4.2",
+      "with": "5.4.1.4.2"
+    },
+    {
+      "find": "1.4.1.3.1 Demonstrate",
+      "with": "5.4.1.3.1 Demonstrate"
+    },
+    {
+      "find": "5.2.4.5.4 Write",
+      "with": "5.2.4.5.3 Write"
+    },
+    {
+      "find": "5.2.2.4.1 Demonstrate understanding.",
+      "with": "5.2.2.4.1 Demonstrate understanding of the essay."
+    },
+    {
+      "find": "Learner Activity 4.4: Composition and performance",
+      "with": "Learner Activity 4.9: Composition and performance"
+    }
+  ],
+  "moveSectionBefore": [
+    {
+      "find": "5.4.1.5 AFRICAN LITERATURE OF POST-COLONIAL PERIOD",
+      "until": "AFRICAN LITERATURE OF THE CONTEMPORARY PERIOD (21ST CENTURY)",
+      "before": "5.4.1.6 AFRICAN LITERATURE OF THE CONTEMPORARY PERIOD"
+    }
+  ],
+  "//numbering24Dec": "2026-12-24, user: \"fix them all\" (no Lit in English syllabus on hand; settled from the book and the Form 5 LB). 5.3.2.1 GREEK COMEDY -> 5.3.2.2 (+ its competences). The second \"5.4.1.6 ... CONTEMPORARY\" section teaches Devil on the Cross / Butterfly Burning = LB Unit 10 \"Post-colonial period, late 20th century\", the gap in 5.4.1.1-6: renumbered 5.4.1.5 with its competences and opening line, and moved before 5.4.1.6 (LB order; the uncoded Unit 30 contemporary block stays after 5.4.1.6). Epic poems (competences 5.2.4.2.x) had no heading: 5.2.4.2 EPIC POEMS before Lesson 3, the first epic lesson. Narrative Poems \"Learner Activity 4.4: Composition\" -> 4.9 (4.4 is the epic composition; LB has no 9, Panegyric starts at 4.10; 4.5 there is a deliberate cross-reference to the epic debate). Code slips 5.4.1. 4.2, 1.4.1.3.1, 5.2.4.5.4 (no .3; siblings use .3), 5.2.2.4.1 cut short. Panegyric and Elegiac printed SPECIFIC COMPETENCES twice: the second heading dropped. No 5.4.1.1 (pre-colonial) section exists in the TG - content only the authors can supply."
 }
