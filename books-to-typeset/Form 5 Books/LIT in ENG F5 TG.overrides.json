@@ -381,6 +381,10 @@
     {
       "from": "learner’s book",
       "to": "Learner’s Book"
+    },
+    {
+      "from": "Head of Department, Languages",
+      "to": "Head of Department – Languages"
     }
   ],
   "//teachingProcedure": "'Teaching procedure' is typed 107 times: as Heading 3, as a bold head and 39 times as a plain line, which then sat alone at page feet (pp. 27, 28, 79, 104, 120). One form: a heading, sticky to its steps.",
@@ -598,10 +602,8 @@
       "until": "INTRODUCTION",
       "items": [
         "The Zambia Educational Publishing House (ZEPH) wishes to express its sincere appreciation to all institutions and individuals whose contributions made the publication of the Literature in English Form 5 Teacher’s Guide possible.",
-        "Special gratitude is extended to the ZEPH shareholders - the Ministry of Education and the Ministry of Finance and National Planning - for their policy guidance, oversight and financial support during the development and production of this book. Appreciation is also accorded to the ZEPH Board of Directors for providing strategic leadership and governance.",
-        "Special recognition is given to the reviewers, curriculum specialists, subject experts and all contributors - for their valuable technical input and constructive feedback - and to the Curriculum Development Centre and the Examinations Council of Zambia for their guidance and support. The Publishing House also acknowledges Mr. Lackson Lungu for his guidance in ensuring full alignment of the content with the national Competency-Based Curriculum (CBC).",
-        "We extend our appreciation to all staff involved in the editorial, production and coordination processes, with special recognition to Mr. James Chiwele for his role in ensuring the successful completion of this publication.",
-        "Finally, ZEPH acknowledges the authors, Sibusenga Himaaka Eustance and Kambaya Pelekelo, for their dedication and professional contribution in producing a quality teaching resource. The authors in turn thank the literary scholars, writers and educators whose work informed this guide, and the Zambian communities whose oral traditions and experiences give its lessons their local meaning.",
+        "Special gratitude is extended to the Ministry of Education and the Ministry of Finance and National Planning for their policy guidance, oversight and financial support during the development and production of this book.",
+        "Special recognition is given to the reviewer, Mr Vision Milimo of the University of Zambia, for his meticulous guidance in ensuring full alignment of the content with the national Competency-Based Curriculum (CBC).",
         "Agness Mumba Wilkins (PhD)",
         "Managing Director/Chief Executive Officer",
         "ZAMBIA EDUCATIONAL PUBLISHING HOUSE"
@@ -614,5 +616,9 @@
       "with": "Award 1 mark for a relevant two-line poem with an identifiable literary device."
     }
   ],
-  "//q10": "End-of-Topic Test 1, Question 10: the marking line was cut off to 'identifiable literary device.'; completed in the pattern of the test's other marking lines ('Award 1 mark for ...')."
+  "//q10": "End-of-Topic Test 1, Question 10: the marking line was cut off to 'identifiable literary device.'; completed in the pattern of the test's other marking lines ('Award 1 mark for ...').",
+  "//authorsReturn24Dec": "2026-12-24: authors returned the TG as a Word conversion of our proof (Downloads \"Form 5 Literature in English TG Ready for typeset.docx\"); word-diffed against the 9 Dec Ready for Printing, the only edits are the Acknowledgements (rewritten: reviewer Mr Vision Milimo, UNZA) and the Authors page (Publisher/Place/Year lines dropped, \"Head of Department-Languages\"). Applied here; stray dash after \"National Planning\" (left from the deleted \"ZEPH shareholders -\") dropped, comma closing the appositive after \"University of Zambia\", the authors' hyphen set as an en dash on both authors.",
+  "remove": [
+    "Year of Publication:"
+  ]
 }
