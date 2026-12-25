@@ -410,7 +410,7 @@ function emit(blocks) {
       case "showpage": out += `#pagebreak(weak: true)\n#pgvisible.update(true)\n#set par(spacing: ${b.spacing || "1.9em"})\n`; break;
       case "bodystart": out += `#pagebreak(weak: true)\n#counter(page).update(1)\n#set page(numbering: "1")\n#set par(spacing: 0.86em)\n`; break;
       case "sigspace": out += b.h ? `#v(${b.h}, weak: true)\n` : `#sigspace()\n`; break;
-      case "signature": out += `#signature(${arr(b.lines, (l) => `(text: ${S(l.text)}, bold: ${l.bold ? "true" : "false"})`)})\n`; break;
+      case "signature": out += `#signature(${arr(b.lines, (l) => `(text: ${S(l.text)}, bold: ${l.bold ? "true" : "false"})`)}${b.img ? `, img: ${S("_media/" + b.img.file)}, imgh: ${b.img.h}` : ""})\n`; break;
       case "backcover": out += `#backcover(${strArr(b.lines || [])}, ${b.logo ? `(file: ${S(b.logo.file)})` : "none"}, ${b.isbn ? S(b.isbn) : "none"})\n`; break;
       case "h1": {
         const m = b.text.match(TOPIC_RE);
@@ -8621,6 +8621,31 @@ function normaliseQuestionMarkBold(blocks) {
   // Acknowledgement signatory than the template's 12 mm, for a reviewer who asked for
   // more room to sign (Hospitality Form 3 LB, round 1). Opt-in per book.
   if (ov.sigGap) for (const b of blocks) if (b.t === "sigspace") b.h = ov.sigGap;
+
+  // Hand signatures (user, 2026-12-22: "apply to the respective people on the front
+  // matter … from today onwards those should apply to any book"). A Foreword / Preface /
+  // Acknowledgement signatory whose name carries one of these SURNAMES prints that
+  // person's signature in the signing space above the name. The files are transparent
+  // PNGs in assets/, all re-inked the same near-black (#101010); `h` is each one's
+  // printed height, set per signer so the LETTERS come out the same size (the PS's long
+  // tail makes hers taller overall). Matched by surname so "Dr. Beatrice Chirwa" and
+  // "Beatrice Chirwa (Dr.)" both find it; a signatory not listed keeps the blank space.
+  const SIGNERS = [
+    { re: /\bMuneku\b/i, file: "sig-muneku.png", h: "19mm" },   // Permanent Secretary (Administration), MoE
+    { re: /\bChirwa\b/i, file: "sig-chirwa.png", h: "8.5mm" },  // ZEPH Board Chairperson
+    { re: /\bWilkins\b/i, file: "sig-wilkins.png", h: "11mm" }, // ZEPH Managing Director (Agness Mumba Wilkins)
+  ];
+  for (let i = 0; i < blocks.length; i++) {
+    const b = blocks[i];
+    if (b.t !== "signature" || !b.lines || !b.lines.length) continue;
+    const who = SIGNERS.find((s) => s.re.test(b.lines[0].text || ""));
+    const src = who && path.join(__dirname, "assets", who.file);
+    if (!src || !fs.existsSync(src)) continue;
+    if (!media.some((m) => m.name === "sig_" + who.file)) media.push({ name: "sig_" + who.file, src });
+    b.img = { file: "sig_" + who.file, h: who.h };
+    // the signature fills the signing space: drop the blank gap above it
+    if (blocks[i - 1] && blocks[i - 1].t === "sigspace") blocks[i - 1] = { t: "vspace", h: "5mm" };
+  }
 
   // `backCover: true` — the house back cover (logo, "Published by", ISBN box) for a
   // portrait layout outside the series/science family, which never gets one from
