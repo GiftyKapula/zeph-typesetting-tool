@@ -39,6 +39,37 @@
       "near": "5.2.4.1.1 Demonstrate Understanding of Poetry; 5.2.4.2.1 Analyse Epic Poems; 5.2.4.2.2",
       "head": "5.2.4.2 EPIC POEMS",
       "as": "h2"
+    },
+    {
+      "before": "Lesson 1: The Short Story and Its Characteristics",
+      "head": "PART I: TEACHING GUIDELINES FOR EACH LESSON",
+      "as": "h3"
+    },
+    {
+      "before": "Lesson 1: Meaning and characteristics of drama",
+      "head": "PART I: TEACHING GUIDELINES FOR EACH LESSON",
+      "as": "h3"
+    },
+    {
+      "before": "Lesson 1: Meaning and characteristics of tragedy",
+      "head": "PART I: TEACHING GUIDELINES FOR EACH LESSON",
+      "as": "h3"
+    },
+    {
+      "before": "Lesson 1: Meaning and characteristics of narrative poetry",
+      "head": "PART I: TEACHING GUIDELINES FOR EACH LESSON",
+      "as": "h3"
+    },
+    {
+      "before": "Lesson 1: Meaning and purposes of panegyric poetry",
+      "head": "PART I: TEACHING GUIDELINES FOR EACH LESSON",
+      "as": "h3"
+    },
+    {
+      "before": "LESSON 3: MEANING AND CHARACTERISTICS OF EPIC POETRY",
+      "near": "5.2.4.1.1 Demonstrate Understanding of Poetry; 5.2.4.2.1 Analyse Epic Poems; 5.2.4.2.2",
+      "head": "PART I: TEACHING GUIDELINES FOR EACH LESSON",
+      "as": "h3"
     }
   ],
   "setHeading": [
@@ -151,6 +182,25 @@
       "find": "Teaching procedure",
       "as": "h3",
       "all": true
+    },
+    {
+      "find": "AFRICAN LITERATURE OF THE CONTEMPORARY PERIOD (21ST CENTURY)",
+      "text": "EXPLORING MAJOR THEMES OF CONTEMPORARY AFRICAN LITERATURE THROUGH SELECTED LITERARY WORKS: A COWRIE OF HOPE BY BINWELL SINYANGWE AND BITTERNESS BY MALAMA KATULWENDE",
+      "as": "h3"
+    },
+    {
+      "find": "1.0 Introduction to the Unit",
+      "text": "Introduction"
+    },
+    {
+      "find": "Question",
+      "near": "Define panegyric poetry and explain its main purpose.",
+      "text": "Question 1"
+    },
+    {
+      "find": "Question",
+      "near": "Discuss three purposes of panegyric poetry in society.",
+      "text": "Question 3"
     }
   ],
   "removeWhereNext": [
@@ -189,6 +239,14 @@
     {
       "find": "Literature and society",
       "next": "Literature and society"
+    },
+    {
+      "find": "Lesson 7: Reviewing, Revising and Performing Original Scripts",
+      "next": "Suggested duration"
+    },
+    {
+      "find": "One lesson of 80 minutes",
+      "next": "Lesson 7: Reviewing, Revising and Performing Original Scripts"
     }
   ],
   "authors": [
@@ -401,6 +459,70 @@
     {
       "from": "Head of Department, Languages",
       "to": "Head of Department – Languages"
+    },
+    {
+      "from": "imagery, and cultural preservation",
+      "to": "imagery and cultural preservation"
+    },
+    {
+      "from": "literature as creative expression, and the artistic",
+      "to": "literature as creative expression and the artistic"
+    },
+    {
+      "from": "its artistic nature, and the relationship",
+      "to": "its artistic nature and the relationship"
+    },
+    {
+      "from": "historical and social context, and responsible",
+      "to": "historical and social context and responsible"
+    },
+    {
+      "from": "the elements of drama, and the use of irony",
+      "to": "the elements of drama and the use of irony"
+    },
+    {
+      "from": "improvisation, and scriptwriting",
+      "to": "improvisation and scriptwriting"
+    },
+    {
+      "from": "identify relevant stylistic features, and distinguish",
+      "to": "identify relevant stylistic features and distinguish"
+    },
+    {
+      "from": "imagery, style, and theme",
+      "to": "imagery, style and theme"
+    },
+    {
+      "from": "the qualities celebrated, and the contribution",
+      "to": "the qualities celebrated and the contribution"
+    },
+    {
+      "from": "interpreting its contextual meaning, and explaining",
+      "to": "interpreting its contextual meaning and explaining"
+    },
+    {
+      "from": "repetition to reinforce meaning, and imagery",
+      "to": "repetition to reinforce meaning and imagery"
+    },
+    {
+      "from": "obtain feedback, and prepare the final version",
+      "to": "obtain feedback and prepare the final version"
+    },
+    {
+      "from": "social responsibility, or the conflict",
+      "to": "social responsibility or the conflict"
+    },
+    {
+      "from": "approved digital materials, and local folktales",
+      "to": "approved digital materials and local folktales"
+    },
+    {
+      "from": "Unit 30 introduces learners",
+      "to": "This section introduces learners"
+    },
+    {
+      "from": "The unit uses selected Zambian novels",
+      "to": "The section uses selected Zambian novels"
     }
   ],
   "//teachingProcedure": "'Teaching procedure' is typed 107 times: as Heading 3, as a bold head and 39 times as a plain line, which then sat alone at page feet (pp. 27, 28, 79, 104, 120). One form: a heading, sticky to its steps.",
@@ -427,11 +549,48 @@
     "Lesson 4: Dramatising The Missing Letter",
     "Lesson 8: Guided Analysis of “When the Rain Returns”",
     "Lesson 7: Comparing Free Verse and Rhymed Poetry",
+    "Question 9. Critique the final couplet.",
+    "The word limits used in the Learner’s Book should be treated",
+    "Step 4: Writing dialogue and stage directions",
     {
-      "find": "Learner Activity 12",
-      "near": "6. Teaching Butterfly Burning"
+      "find": "PART II: SOLUTIONS TO LEARNER ACTIVITIES",
+      "near": "Learner Activity 4.7: Narrative poetry and epic poetry"
     },
-    "Question 9. Critique the final couplet."
+    "Lesson 3: Distinguishing an elegy from a eulogy",
+    {
+      "find": "Question 5",
+      "near": "Discuss how structure and form contribute to the meaning of"
+    },
+    "Learners label the rhyme scheme, exchange drafts and review",
+    "Activity C: Literary Response",
+    "Question 9. Distinguish between tone and mood",
+    {
+      "find": "Question 3",
+      "near": "Analyse how plot, character, setting and conflict work together"
+    },
+    "Lesson 2: Characteristics of panegyric poetry",
+    {
+      "find": "Question 6",
+      "near": "Discuss how structure, dialogue and style contribute"
+    },
+    {
+      "find": "Question 3",
+      "near": "Discuss three purposes of panegyric poetry in society."
+    },
+    "Question 2: How does the playwright demonstrate the suffering",
+    "Divide the poem into three sections and ask groups to identi",
+    {
+      "find": "Question 7",
+      "near": "Analyse the characteristics, diction and structure of The Empty Chair"
+    },
+    {
+      "find": "5.2.4.4.2 Critique Panegyric Poems",
+      "near": "Oral demonstration and performance"
+    },
+    {
+      "find": "Activity 4",
+      "near": "Effects of corruption on education in Zambia"
+    }
   ],
   "replaceBlocks": [
     {
@@ -630,12 +789,17 @@
     {
       "find": "identifiable literary device.",
       "with": "Award 1 mark for a relevant two-line poem with an identifiable literary device."
+    },
+    {
+      "find": "Lesson 1: Meaning of Literature",
+      "with": "Teaching procedure"
     }
   ],
   "//q10": "End-of-Topic Test 1, Question 10: the marking line was cut off to 'identifiable literary device.'; completed in the pattern of the test's other marking lines ('Award 1 mark for ...').",
   "//authorsReturn24Dec": "2026-12-24: authors returned the TG as a Word conversion of our proof (Downloads \"Form 5 Literature in English TG Ready for typeset.docx\"); word-diffed against the 9 Dec Ready for Printing, the only edits are the Acknowledgements (rewritten: reviewer Mr Vision Milimo, UNZA) and the Authors page (Publisher/Place/Year lines dropped, \"Head of Department-Languages\"). Applied here; stray dash after \"National Planning\" (left from the deleted \"ZEPH shareholders -\") dropped, comma closing the appositive after \"University of Zambia\", the authors' hyphen set as an en dash on both authors.",
   "remove": [
-    "Year of Publication:"
+    "Year of Publication:",
+    "Subject: Literature in English Level: Form 5 Curriculum:"
   ],
   "editAll": [
     {
@@ -681,14 +845,112 @@
     {
       "find": "Learner Activity 4.4: Composition and performance",
       "with": "Learner Activity 4.9: Composition and performance"
+    },
+    {
+      "find": "Lesson 2: A Cowrie of Hope",
+      "with": "Lesson 9: A Cowrie of Hope"
+    },
+    {
+      "find": "Lesson 3: Bitterness",
+      "with": "Lesson 10: Bitterness"
+    },
+    {
+      "find": "Lesson 4: Social and Political Issues",
+      "with": "Lesson 11: Social and Political Issues"
+    },
+    {
+      "find": "Lesson 5: Technology, Globalisation",
+      "with": "Lesson 12: Technology, Globalisation"
+    },
+    {
+      "find": "Lesson 6: Environmental Issues",
+      "with": "Lesson 13: Environmental Issues"
+    },
+    {
+      "find": "Lesson 7: Gender Equality",
+      "with": "Lesson 14: Gender Equality"
+    },
+    {
+      "find": "Lesson 8: Challenges Facing",
+      "with": "Lesson 15: Challenges Facing"
+    },
+    {
+      "find": "Lesson 9: Cultural Identity, Oral",
+      "with": "Lesson 16: Cultural Identity, Oral"
+    },
+    {
+      "find": "Lesson 3: Social and political criticism",
+      "with": "Lesson 2: Social and political criticism"
+    },
+    {
+      "find": "Lesson 4: Cultural identity and African heritage",
+      "with": "Lesson 3: Cultural identity and African heritage"
+    },
+    {
+      "find": "Lesson 5: The search for African identity",
+      "with": "Lesson 4: The search for African identity"
+    },
+    {
+      "find": "Lesson 6: A Grain of Wheat",
+      "with": "Lesson 5: A Grain of Wheat"
+    },
+    {
+      "find": "Lesson 7: The Beautyful Ones",
+      "with": "Lesson 6: The Beautyful Ones"
+    },
+    {
+      "find": "Lesson 8: Comparative study of the selected novels",
+      "with": "Lesson 7: Comparative study of the selected novels"
+    },
+    {
+      "find": "PART III: SOLUTIONS TO ALL LEARNER ACTIVITIES",
+      "with": "PART II: SOLUTIONS TO ALL LEARNER ACTIVITIES"
+    },
+    {
+      "find": "PART IV: ANSWERS TO END-OF-TOPIC TESTS",
+      "with": "PART III: ANSWERS TO END-OF-TOPIC TESTS"
+    },
+    {
+      "find": "PART IV: SOLUTIONS TO LEARNER ACTIVITIES ON TRAGEDY",
+      "with": "PART II: SOLUTIONS TO LEARNER ACTIVITIES ON TRAGEDY"
+    },
+    {
+      "find": "PART V: CREATING A TRAGEDY",
+      "with": "PART III: CREATING A TRAGEDY"
+    },
+    {
+      "find": "PART II: TEACHING GUIDELINES AND SUGGESTED",
+      "with": "PART I: TEACHING GUIDELINES AND SUGGESTED"
+    },
+    {
+      "find": "PART III: COMPREHENSIVE ANSWER GUIDE",
+      "with": "PART II: COMPREHENSIVE ANSWER GUIDE"
     }
   ],
   "moveSectionBefore": [
     {
       "find": "5.4.1.5 AFRICAN LITERATURE OF POST-COLONIAL PERIOD",
-      "until": "AFRICAN LITERATURE OF THE CONTEMPORARY PERIOD (21ST CENTURY)",
+      "until": "THROUGH SELECTED LITERARY WORKS: A COWRIE OF HOPE BY BINWELL SINYANGWE",
       "before": "5.4.1.6 AFRICAN LITERATURE OF THE CONTEMPORARY PERIOD"
     }
   ],
-  "//numbering24Dec": "2026-12-24, user: \"fix them all\" (no Lit in English syllabus on hand; settled from the book and the Form 5 LB). 5.3.2.1 GREEK COMEDY -> 5.3.2.2 (+ its competences). The second \"5.4.1.6 ... CONTEMPORARY\" section teaches Devil on the Cross / Butterfly Burning = LB Unit 10 \"Post-colonial period, late 20th century\", the gap in 5.4.1.1-6: renumbered 5.4.1.5 with its competences and opening line, and moved before 5.4.1.6 (LB order; the uncoded Unit 30 contemporary block stays after 5.4.1.6). Epic poems (competences 5.2.4.2.x) had no heading: 5.2.4.2 EPIC POEMS before Lesson 3, the first epic lesson. Narrative Poems \"Learner Activity 4.4: Composition\" -> 4.9 (4.4 is the epic composition; LB has no 9, Panegyric starts at 4.10; 4.5 there is a deliberate cross-reference to the epic debate). Code slips 5.4.1. 4.2, 1.4.1.3.1, 5.2.4.5.4 (no .3; siblings use .3), 5.2.2.4.1 cut short. Panegyric and Elegiac printed SPECIFIC COMPETENCES twice: the second heading dropped. No 5.4.1.1 (pre-colonial) section exists in the TG - content only the authors can supply."
+  "//numbering24Dec": "2026-12-24, user: \"fix them all\" (no Lit in English syllabus on hand; settled from the book and the Form 5 LB). 5.3.2.1 GREEK COMEDY -> 5.3.2.2 (+ its competences). The second \"5.4.1.6 ... CONTEMPORARY\" section teaches Devil on the Cross / Butterfly Burning = LB Unit 10 \"Post-colonial period, late 20th century\", the gap in 5.4.1.1-6: renumbered 5.4.1.5 with its competences and opening line, and moved before 5.4.1.6 (LB order; the uncoded Unit 30 contemporary block stays after 5.4.1.6). Epic poems (competences 5.2.4.2.x) had no heading: 5.2.4.2 EPIC POEMS before Lesson 3, the first epic lesson. Narrative Poems \"Learner Activity 4.4: Composition\" -> 4.9 (4.4 is the epic composition; LB has no 9, Panegyric starts at 4.10; 4.5 there is a deliberate cross-reference to the epic debate). Code slips 5.4.1. 4.2, 1.4.1.3.1, 5.2.4.5.4 (no .3; siblings use .3), 5.2.2.4.1 cut short. Panegyric and Elegiac printed SPECIFIC COMPETENCES twice: the second heading dropped. No 5.4.1.1 (pre-colonial) section exists in the TG - content only the authors can supply.",
+  "//houseRules25Dec": "2026-12-25, user: 'have you applied all house rules'. Rule-by-rule pass on the Ready for Printing copy. (1) No serial comma (HOUSE-STYLE s.3): 14 plain list commas dropped; clause commas and lists whose items contain 'and' kept. (2) The uncoded 'UNIT 30: AFRICAN LITERATURE OF THE CONTEMPORARY PERIOD' block is the second half of 5.4.1.6 (the LB's Unit 11 covers A Cowrie of Hope and Bitterness inside the contemporary unit): set as a sub-head under 5.4.1.6 with the LB's own heading wording, its lesson-plan cover line (Subject/Level/Curriculum/Unit 30/Focus, printed as list item 1 so the introduction ran 2-5) removed, introduction paragraphs unlisted, 'Unit 30'/'The unit' -> 'This section'/'The section', lessons 2-9 -> 9-16 (continuing 5.4.1.6's 1-8), PART III/IV -> II/III. (3) PART numbering: PART I heading added where a sub-topic started at PART II (Short Story, Types of Drama, Epic, Narrative, Panegyric); Tragedy PART IV/V -> II/III (no I-III printed); Colonial 5.4.1.2 PART II/III -> I/II (the authors' own contents list jumps from SUGGESTED LESSON ORGANISATION to PART II). (4) Lessons: 5.1.1.1 second 'Lesson 1: Meaning of Literature' heading inside Lesson 1 -> 'Teaching procedure' (as Lesson 4); Melodrama Lesson 7 heading + duration line printed twice -> once; 5.4.1.4 Lesson 1 then 3 (no content missing) -> 3-8 renumbered 2-7.",
+  "unlist": [
+    "This section introduces learners",
+    "The section uses selected Zambian novels",
+    "The teacher should ensure that learners do not merely memorise",
+    "Promote responsible citizenship, environmental awareness, gender equality, inclusion and respect"
+  ],
+  "//pageBreaks25Dec": "2026-12-25 house-rules pass (page-break standard: no 1-2 line carry-overs): each paragraph that ended as one or two lines at the top of a page starts the next page whole. A break never parts a question, label or heading from its answer: where the stub belonged to an answer, the break goes before the question/lesson heading instead. Panegyric test: Questions 1 and 3 printed as a bare \"Question\" - numbered.",
+  "keepWithNext": [
+    {
+      "find": "Suggested answers",
+      "after": "Activity 3: Understanding Major Literary Concerns"
+    },
+    {
+      "find": "Suggested answers",
+      "after": "Activity 4: Analysing a Literary Extract"
+    }
+  ]
 }
