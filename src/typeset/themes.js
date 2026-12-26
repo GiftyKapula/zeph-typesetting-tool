@@ -415,6 +415,12 @@ const THEMES = {
   // same playful "grade3" cover + header layout as the other Grade 3 primary
   // books so it reads as part of the same friendly, age-appropriate family.
   homeecon: { ...zeph({ subject: "Home Economics", level: "Primary Education Level", signature: "f6dcc9", primary: "c1592f", primary2: "e08a53", accent: "4f9b6e", cyan: "3f8fa0", coverStyle: "grade3" }), boxActivities: true, hyphenate: false, qgap: "1.5pt" },
+  // Primary Expressive Arts (art, music and PE in one book) — a lively magenta-plum
+  // with a sunny marigold accent and a teal Exercise box, distinct from Home
+  // Economics' terracotta, CTS's turquoise and Maths & Science's blue, on the same
+  // playful "grade3" primary cover + header layout. Before this the subject had no
+  // theme and fell through to `navy` (Times, classic layout) — not the house style.
+  expressivearts: { ...zeph({ subject: "Expressive Arts", level: "Primary Education Level", signature: "f5dcea", primary: "a3306f", primary2: "c75a95", accent: "f2a51c", cyan: "2a9d8f", coverStyle: "grade3" }), boxActivities: true, hyphenate: false, qgap: "1.5pt" },
 
   // ---- CDC SYLLABUSES (landscape; see syllabus() above) ------------------------
   // Travel & Tourism Teacher's Diploma (2026) — a warm tourism teal cover field with
@@ -447,6 +453,9 @@ function autoTheme(name) {
   // so a possible future SECONDARY Home Economics book (none exists yet; "Food and
   // Nutrition" covers that niche at Form level) wouldn't be mis-themed as primary.
   if (/grade\s*[1-7](?![0-9])/i.test(name) && /home\s*econom/i.test(name)) return "homeecon";
+  // Primary Expressive Arts — grade-guarded ("Grade 4" or "G4") so the CDC teacher-
+  // education syllabus of the same subject never lands on the B5 primary theme.
+  if (/(grade\s*|\bg)[1-7](?![0-9])/i.test(name) && /expressive\s*arts?/i.test(name)) return "expressivearts";
   if (/technolog|design studies|spreadsheet/i.test(name)) return "tech";
   if (/chemistr/i.test(name)) return "chemistry";
   if (/physics|physical science/i.test(name)) return "physics";
