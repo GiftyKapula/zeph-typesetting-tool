@@ -514,7 +514,8 @@ function paraSegs(pXml) {
       // …and the -yze verbs (analyse, paralyse, catalyse), and "centred" for the -centered
       // compounds ("learner-centered") — the CDC syllabuses typed both ways, often in one book
       .replace(/\b(analy|paraly|cataly)(z)(e|es|ed|ing|er|ers)\b/gi, (_, stem, z, suf) => stem + (z === "Z" ? "S" : "s") + suf)
-      .replace(/\b(cent)(er)(ed)\b/gi, (_, a, er, ed) => a + (er === "ER" ? "RE" : "re") + ed)
+      // (cent·er·ed → cent·r·ed: the e of "re" and of "ed" are one letter, not "centreed")
+      .replace(/\b(cent)(er)(ed)\b/gi, (_, a, er, ed) => a + (er === "ER" ? "R" : "r") + ed)
       // the examining body's own name (several manuscripts drop the s)
       .replace(/\bExamination Council of Zambia\b/g, "Examinations Council of Zambia")
       // British -our for a curated set (colour, behaviour, flavour, odour, vapour,

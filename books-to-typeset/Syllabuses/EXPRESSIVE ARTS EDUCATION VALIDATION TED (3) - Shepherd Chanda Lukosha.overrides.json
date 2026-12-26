@@ -4,7 +4,9 @@
     "TITLE / LEVEL / YEAR (2026-10-16). As the manuscript's cover says: EXPRESSIVE ARTS SYLLABUS, Primary Teachers' Diploma; 2025 from the copyright line. Without them the cover read 'EXPRESSIVE ARTS EDUCATION SYLLABUS / TEACHERS' DIPLOMA' (taken from the file name).",
     "HAND-TYPED CONTENTS (2026-10-16). Under the template's ISBN line (978-9982-54-066-7, the same number as in Music Methods: not this book's) the manuscript has its own contents as a table with its Word page numbers; it printed after the generated contents for two and a half pages. Both go, as in Music Methods; the imprint keeps its blank ISBN line.",
     "",
-    "ROUND 1 (2026-11-10): 22 Google Drive comments (charles walimaposo, Owen Mutema, Nampundu Special, 29-30 Oct 2026), all made. One-word and unanchored ones placed from the page order of each reviewer's batch -- see each _why. The duplicated Art and Design topics (1.15-1.18 = 1.19-1.22): the first copy removed on the user's instruction (removeRow); the topics after it renumber."
+    "ROUND 1 (2026-11-10): 22 Google Drive comments (charles walimaposo, Owen Mutema, Nampundu Special, 29-30 Oct 2026), all made. One-word and unanchored ones placed from the page order of each reviewer's batch -- see each _why. The duplicated Art and Design topics (1.15-1.18 = 1.19-1.22): the first copy removed on the user's instruction (removeRow); the topics after it renumber.",
+    "",
+    "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026): 40 comments on an older build (year 2025). The year comments were already made (13 Nov); the rest made here. Not made: p11 'Check with the ZECF 2023' on TIME ALLOCATION (needs the hours from CDC); p9 'UN BOLD' on the Outcomes list, already plain in this build. Also made: the spelling slips of the 24 Dec check (CHARACTERSTICS, ADMINSTRATIVE, ENTREPRENUERSHIP, Dalcrose, play(discuss, use(self)."
   ],
   "subject": "Expressive Arts",
   "level": "Primary Teachers' Diploma",
@@ -22,6 +24,11 @@
       "_why": "A stray '2' typed against the competence text: '2.10.1.1 2Create fixtures for games'.",
       "pattern": " 2(?=Create fixtures for games)",
       "with": " "
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p41 2.5.3.1: 'replace with Digital Cards designed skillfully' (house spelling: skilfully)",
+      "with": "Digital cards designed skilfully",
+      "pattern": "Cards designed digitally"
     }
   ],
   "removeRange": [
@@ -80,6 +87,11 @@
       "_why": "User, 13 Nov 2026: every syllabus ready for printing, consistent - year 2026 throughout",
       "find": "Curriculum Development Centre, 2025",
       "with": "Curriculum Development Centre, 2026"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p9 Aims: 'INCLUDE ASPECTS OF ART and PES' on 'rich musical heritage'",
+      "find": "rich musical heritage",
+      "with": "rich musical, artistic and sporting heritage"
     }
   ],
   "cellSubtext": [
@@ -180,11 +192,148 @@
       "_why": "ROUND 1 (Drive, charles walimaposo, 29 Oct 2026): unanchored 'Rewrite to, Various teaching methods in lesson execuetion applied correctly' (1.34.2.1 standard; 'execuetion' -> 'execution')",
       "from": "Methods used in a Physical Education and Sport practical lesson applied correctly",
       "to": "Various teaching methods in lesson execution applied correctly"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p24 1.7.1.1: 'Align it with the specific competence' (Appreciate music from different parts of Africa)",
+      "from": "Africa compared appropriately",
+      "to": "Africa appreciated appropriately"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p26 1.11.1.1: delete 'Rock art paintings from'",
+      "from": "Rock art paintings from pre-historic sites",
+      "to": "Pre-historic sites"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p28 1.14.1.1: 'Add s to word drawing'",
+      "from": "Types of drawing illustrated",
+      "to": "Types of drawings illustrated"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p28 1.16.1.1: 'interchange the words' tools and materials",
+      "from": "Painting tools and materials",
+      "to": "Painting materials and tools"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p29 1.19.1.1: 'Align expected standard to specific competence' (Create different types of sculptures)",
+      "from": "Sculptures created",
+      "to": "Different types of sculptures created"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p30 1.21.2: 'insert and' (Teaching learning)",
+      "from": "Teaching learning material",
+      "to": "Teaching and learning material"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p33 1.24.3.1: \"Remove 's' on the word stunts\"",
+      "from": "Tumbling and stunts performed",
+      "to": "Tumbling and stunt performed"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p33 1.26.1.1: \"Insert the word 'various' at the beginning of the expected standard\"",
+      "from": "Types of body movements performed",
+      "to": "Various types of body movements performed"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p34 1.27.2.1: 'Delete' on 'Various'",
+      "from": "Various traditional games performed",
+      "to": "Traditional games performed"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p36 1.29.2.1: \"delete the word 'the' on the specific competence\"",
+      "from": "Demonstrate the types",
+      "to": "Demonstrate types"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p37 1.30.1.1: \"delete one letter 'p'\"",
+      "from": "PPrepare",
+      "to": "Prepare"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p41 2.4.1.1: 'replace with Analyse cross cutting themes' (three comments)",
+      "from": "Analyse complex issues from multiple perspectives",
+      "to": "Analyse cross-cutting themes"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p41 2.5.2: \"Delete '2' at the beginning of the suggested activities\"",
+      "from": "2. Defining a card",
+      "to": "Defining a card"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p42: \"Delete one letter 'D'\"",
+      "from": "DDesign",
+      "to": "Design"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p43 2.7.1.1: 'delete A'",
+      "from": "AAlign",
+      "to": "Align"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p43 2.8.1.1: 'replace with; Art and Design exhibitions organised accordingly'",
+      "from": "Exhibition organised orderly",
+      "to": "Art and Design exhibitions organised accordingly"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p45 2.11.3.1 competence: 'replace with; Apply Principles of kinematics and kinestics to sports movement' ('kinestics' -> 'kinetics')",
+      "from": "Apply kinematics and kinetics principles to sports movements",
+      "to": "Apply principles of kinematics and kinetics to sports movement"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p45 2.11.3.1 standard: 'replace with; Principles of kinematics and kineticsapplied correctly to sports movement'",
+      "from": "Kinematics and kinetics principles applied correctly",
+      "to": "Principles of kinematics and kinetics applied correctly to sports movement"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p47 2.14.1.1: 'replace with; The ability to managing finances in sport demonstrated correctly' ('to managing' -> 'to manage')",
+      "from": "Managing of finances in sport demonstrated correctly",
+      "to": "The ability to manage finances in sport demonstrated correctly"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) spelling check 24 Dec 2026: 1.3 topic",
+      "from": "CHARACTERSTICS",
+      "to": "CHARACTERISTICS"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) spelling check 24 Dec 2026: 2.12 topic",
+      "from": "ADMINSTRATIVE",
+      "to": "ADMINISTRATIVE"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) spelling check 24 Dec 2026: 2.13 topic",
+      "from": "ENTREPRENUERSHIP",
+      "to": "ENTREPRENEURSHIP"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) spelling check 24 Dec 2026: Dalcroze",
+      "from": "Dalcrose",
+      "to": "Dalcroze"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) spelling check 24 Dec 2026: missing space; 'discuss' -> 'discus' (the field event)",
+      "from": "play(discuss,",
+      "to": "play (discus,"
+    },
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) spelling check 24 Dec 2026: missing space",
+      "from": "use(self- talk",
+      "to": "use (self-talk"
+    },
+    {
+      "_why": "spelling check 24 Dec 2026: same slip in the next cell ('Practicing techniques ...')",
+      "from": "psychologists use (self- talk",
+      "to": "psychologists use (self-talk"
     }
   ],
   "_coverSocialSciences": "CDC Social Sciences colour code is green; the Teaching Courses Creative and Technological Studies, Expressive Arts and Social Studies were added to Social Sciences (CDC, 2026-11-12). One green for all (#0f6b3a), peach band and dark Impact title as on the other Social Sciences syllabuses.",
   "coverColour": "0f6b3a",
   "coverBand": "ffd9c3",
   "coverTitleColour": "2c2e35",
-  "coverTitleFont": "Impact"
+  "coverTitleFont": "Impact",
+  "editAll": [
+    {
+      "_why": "ROUND 2 (CDC PDF \"EXPRESSIVES ARTS EDUCATION with comments (1)\", 2-14 Dec 2026) p6 Preface, twice: 'Include: Art and Design and Physical Education and Sport'",
+      "find": "understanding of music concepts and values",
+      "with": "understanding of concepts and values in Musical Arts, Art and Design and Physical Education and Sport"
+    }
+  ]
 }
