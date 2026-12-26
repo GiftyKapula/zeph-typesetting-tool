@@ -818,6 +818,59 @@ function relsMap(relsXml) {
   return map;
 }
 
+// The end of the <w:tbl> that opens at `s` (depth-tracked), just past its "</w:tbl>".
+function tblEnd(body, s) {
+  let depth = 0, j = s;
+  while (j < body.length) {
+    if (body.startsWith("<w:tbl>", j)) { depth++; j += 7; }
+    else if (body.startsWith("</w:tbl>", j)) { depth--; j += 8; if (depth === 0) break; }
+    else j++;
+  }
+  return j;
+}
+// A one-cell table the writer used only as a FRAME around two or more real boxes —
+// each its own titled table ("LEARNING ACTIVITY 6 …", "LEARNING ACTIVITY 7 …") with
+// ordinary notes between them. Read as one table, the frame's first line made the whole
+// thing a single box: the Expressive Arts Grade 4 TG printed Activity 7 and the notes
+// before it inside Activity 6. Replace such a frame with its cell's own content, so the
+// inner boxes and the prose between them are read as if typed loose. Narrow: one row,
+// one cell, and at least two inner tables that each open with a box title.
+function unwrapBoxFrames(body) {
+  let out = "", i = 0;
+  while (true) {
+    const s = body.indexOf("<w:tbl>", i);
+    if (s < 0) { out += body.slice(i); break; }
+    const j = tblEnd(body, s);
+    const tbl = body.slice(s, j);
+    out += body.slice(i, s);
+    // the frame's own (top-level) structure, with its nested tables blanked out
+    let top = "", k = 7;
+    const inner = [];
+    while (k < tbl.length - 8) {
+      if (tbl.startsWith("<w:tbl>", k)) { const e = tblEnd(tbl, k); inner.push(tbl.slice(k, e)); top += "@@T@@"; k = e; }
+      else top += tbl[k++];
+    }
+    const rows = (top.match(/<w:tr[ >]/g) || []).length;
+    const cells = (top.match(/<w:tc[ >]/g) || []).length;
+    const firstText = (t) => {
+      const p = (t.match(/<w:p\b[\s\S]*?<\/w:p>/) || [""])[0];
+      return (p.match(/<w:t(?:\s[^>]*)?>[^<]*<\/w:t>/g) || []).map((x) => x.replace(/<[^>]+>/g, "")).join("").trim();
+    };
+    const boxed = inner.filter((t) => boxKindFromTitle(firstText(t))).length;
+    if (rows === 1 && cells === 1 && boxed >= 2) {
+      // the cell's content: after its <w:tcPr> (when it has one), up to its </w:tc>
+      const tcOpen = tbl.search(/<w:tc[ >]/);
+      const tagEnd = tbl.indexOf(">", tcOpen) + 1;
+      const prEnd = tbl.indexOf("</w:tcPr>", tcOpen);
+      const firstChild = tbl.slice(tagEnd).search(/<w:(p|tbl)[ >]/) + tagEnd;
+      const from = prEnd > 0 && prEnd < firstChild ? prEnd + 9 : tagEnd;
+      out += unwrapBoxFrames(tbl.slice(from, tbl.lastIndexOf("</w:tc>")));
+    } else out += tbl;
+    i = j;
+  }
+  return out;
+}
+
 // Mask <w:tbl>…</w:tbl> regions (depth-tracked) so paragraph splitting doesn't
 // grab table-internal paragraphs. Returns {masked, tables[]}.
 function maskTables(body) {
@@ -3035,7 +3088,7 @@ async function importDocx(docxPath, opts = {}) {
   const mLtw = +((lastSec.match(/<w:pgMar\b[^>]*\bw:left="(\d+)"/) || [])[1]) || 1440;
   const mRtw = +((lastSec.match(/<w:pgMar\b[^>]*\bw:right="(\d+)"/) || [])[1]) || 1440;
   const textWidthPx = Math.max(200, (pgWtw - mLtw - mRtw) / 15);
-  const { masked, tables } = maskTables(body);
+  const { masked, tables } = maskTables(unwrapBoxFrames(body));
 
   const blocks = [];
   const mediaOut = []; // {src, name}
