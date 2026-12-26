@@ -189,6 +189,7 @@ where the writer used flowing text.
   extension was rewritten (both replaced by PNG overrides, or a cropped JPEG re-encoded
   beside a real PNG), and one picture then printed in both places. The second gets a
   "-2" suffix.
+- **The contents page is headed "Table of Content"** on every book (house rule, 26 Dec 2026). The English default is mapped in `themeTypst()`; a theme's local-language title and a sidecar `tocTitle` are kept.
 - **Primary Expressive Arts has its own theme** (`expressivearts`: magenta-plum and
   marigold, the "grade3" primary cover), picked for a file name carrying "Grade N" or
   "GN". The subject used to fall to `navy`, which is not the house style.
@@ -302,7 +303,7 @@ off, so a change only touches the books that opt in. Keys:
 | `renumberBoxes` | `"topic"`: number the LEARNING ACTIVITY and EXERCISE boxes 1..N afresh in every TOPIC, normalising the label to "LEARNING ACTIVITY n: Title" / "EXERCISE n" — for a manuscript whose box numbers restart at each sub-topic, repeat or are missing (Expressive Arts Grade 4 LB). Works on the box titles themselves, which `renumberActivities` never reaches; assessments are left alone |
 | `editBoxTitle` | `[{ find, with }]`: replace a substring in every activity / exercise / assessment BOX title, which `edit`/`editAll` cannot reach (box titles are not in the flat block list) |
 | `tocDepth` | how many heading levels the table of contents lists (default 2: top-level + one sub-level) |
-| `tocTitle` | the contents page's own title, e.g. `"Table of Content"` when a reviewer dictates other wording (default "Table of Contents") |
+| `tocTitle` | the contents page's own title, when a book needs other wording (default **"Table of Content"**, the house rule; a theme's local-language title is kept) |
 | `headingLevels` | `{ h1: "regex", h2: "regex", rest?: "h3" }`: re-level a manuscript that put Word Heading 1/2 on everything (lesson titles, PART labels, competence heads) — matching headings become unit titles (h1) / sub-topics (h2), every other h1/h2 drops to `rest`; Heading 3 untouched; runs before `setHeading` (Literature in English Form 5 TG) |
 | `tidyPunctSpace` | `true`: no space before , . ; : ? ! anywhere, doubled spaces squeezed, and a book's runs tidied first (a one-space run folded into the run before it, neighbouring runs with the same formatting joined, a lone punctuation run taking the formatting of the word it closes), so a `subtext` can match wording that crossed a converted PDF's old line ends |
 | `endStop` | `["…end of a sentence", …]`: adds the missing full stop to every paragraph, list item or question that ENDS with that wording and has no closing punctuation; safe where `subtext` is not (a recurring "Present your work to the class" that is sometimes already closed) |
