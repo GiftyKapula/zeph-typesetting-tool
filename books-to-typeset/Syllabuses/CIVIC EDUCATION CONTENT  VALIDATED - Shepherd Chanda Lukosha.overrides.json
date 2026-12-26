@@ -15,7 +15,9 @@
     "sub-topics 2.4.x); renumberMatrix counts them afresh: Year 1 has 13 topics (1.1-1.13), Year 2 six",
     "(2.1 Concept of Peace and Conflict ... 2.6 International Relations).",
     "",
-    "ISBN: none given; the imprint shows a blank ISBN line, as in the other syllabuses."
+    "ISBN: none given; the imprint shows a blank ISBN line, as in the other syllabuses.",
+    "",
+    "SPELLING CHECK (24 Dec 2026, made 26 Dec): three slips found by a spelling check, made before the upload to Drive."
   ],
   "level": "Secondary Teachers' Diploma",
   "year": 2026,
@@ -172,6 +174,26 @@
       "_why": "CDC round 2026-12-10 (Civic-Education-Syllabus-Paginated.pdf, highlight + note), p. 55, 2.2.3.1 expected standard rewritten as marked.",
       "from": "Different types of development described adequately",
       "to": "Different types of development and assess their interrelationships and implications for development priorities compared accordingly"
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): missing space",
+      "from": "reliance inteaching",
+      "to": "reliance in teaching"
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): typo",
+      "from": "BSAC rule analsed",
+      "to": "BSAC rule analysed"
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): doubled P (sub-topic 1.13.7)",
+      "from": "that Ppromote Gender",
+      "to": "that Promote Gender"
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): p51 (1.12.5.1) the manuscript types the bold label 'Group Research/Presentat ions:' with a space inside the word",
+      "from": "Group Research/Presentat ions:",
+      "to": "Group Research/Presentations:"
     }
   ],
   "_round20261210": "CDC round 2026-12-10: 9 highlights with notes. 7 above; p. vii (Director's office line broken \"Director – / Curriculum Development MINISTRY OF / EDUCATION\") is set by the engine as Director – Curriculum Development / MINISTRY OF EDUCATION."

@@ -26,7 +26,9 @@
     "ROUND 2 (Google Drive, Sylvia Shata Katongo, 12 Nov 2026): 2025 -> 2026 (year key: cover, footers; copyright and First Published lines).",
     "ROUND 2 (Drive, 11-12 Nov 2026, 30 comments): p1/p3 year 2026 already done (12 Nov); Kalapa's 'full stops at the end of all the sentences in the descriptor columns' (p79, p102) -> fullStops, every course's descriptors alike",
     "",
-    "FRONT MATTER (user, 13 Nov 2026: front matter made standard for specialist verification): Duration of the Programme, typed as item c) of Admission Requirements, a sub-heading like the others; its '2 Years' (set as a list number + 'Years') -> 'Two (2) years.'"
+    "FRONT MATTER (user, 13 Nov 2026: front matter made standard for specialist verification): Duration of the Programme, typed as item c) of Admission Requirements, a sub-heading like the others; its '2 Years' (set as a list number + 'Years') -> 'Two (2) years.'",
+    "",
+    "SPELLING CHECK (24 Dec 2026, made 26 Dec): the slips found by a spelling check plus a look at the pages, made before the upload to Drive. 'centreed' (4 places) was the engine's own -centered rule, fixed in import-docx.js. Left for CDC: 'Feshint Ltd & Others v Kawambwa Tea Company' (case name not certain)."
   ],
   "subject": "Business Studies",
   "level": "Secondary Teachers' Diploma",
@@ -434,6 +436,16 @@
       "_why": "ROUND 4 (user, 15 Nov) p96 Recommended textbooks: Case, K.E. ... year to change to 2019",
       "find": "Case, K.E., Fair, R.C. and Oster, S.M. (2023)",
       "with": "Case, K.E., Fair, R.C. and Oster, S.M. (2019)"
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): reference spacing",
+      "find": "Keenan,D.(2020) Business Law.11",
+      "with": "Keenan, D. (2020) Business Law. 11"
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): reference spacing",
+      "find": " ed.Pearson Education.",
+      "with": " ed. Pearson Education."
     }
   ],
   "cellSubtext": [
@@ -1149,6 +1161,83 @@
       "_why": "ROUND 4 (user, 15 Nov) p112 row 3 (2.12.3) first learning activity: delete what is in the brackets so that there are no brackets (undoes the five levels of the 13 Nov Mulenga comment)",
       "from": "Describing Economic Integration (Free trade area, Customs union, Common market, Economic union, Political union)",
       "to": "Describing Economic Integration"
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): missing space",
+      "from": "double entrysteps",
+      "to": "double entry steps",
+      "all": true,
+      "every": true
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): stab -> stub",
+      "from": "Cheque stab",
+      "to": "Cheque stub",
+      "all": true,
+      "every": true
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): missing space",
+      "from": "accounts balancesusing",
+      "to": "accounts balances using",
+      "all": true,
+      "every": true
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): brand names; Twitter typed twice",
+      "from": "(tick-tock, instagram, twitter, face book, whatsapp, twitter…)",
+      "to": "(TikTok, Instagram, Twitter, Facebook, WhatsApp…)",
+      "all": true,
+      "every": true
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): one word",
+      "from": "in-touch inter faces",
+      "to": "in-touch interfaces",
+      "all": true,
+      "every": true
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): the Phillips curve",
+      "from": "(Philips, Keynesian",
+      "to": "(Phillips, Keynesian",
+      "all": true,
+      "every": true
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): typo",
+      "from": "Expalining Business Law",
+      "to": "Explaining Business Law",
+      "all": true,
+      "every": true
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): case name",
+      "from": "Palsgrf v Long Island",
+      "to": "Palsgraf v Long Island",
+      "all": true,
+      "every": true
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): case name",
+      "from": "Raylands v Flether",
+      "to": "Rylands v Fletcher",
+      "all": true,
+      "every": true
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): spacing",
+      "from": "directors(Salomon v Salomon,1897)",
+      "to": "directors (Salomon v Salomon, 1897)",
+      "all": true,
+      "every": true
+    },
+    {
+      "_why": "SPELLING CHECK (24 Dec 2026, made 26 Dec): case name",
+      "from": "Yenidje Tonacco Co.Ltd",
+      "to": "Yenidje Tobacco Co. Ltd",
+      "all": true,
+      "every": true
     }
   ],
   "removeRow": [
