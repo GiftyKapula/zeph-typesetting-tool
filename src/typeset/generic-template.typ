@@ -1209,8 +1209,10 @@
       // scattered playful dots on the lower field
       #place(top + left, dx: 13mm, dy: 118mm, circle(radius: 5mm, fill: T.accent.transparentize(28%)))
       #place(top + right, dx: -11mm, dy: 130mm, circle(radius: 7mm, fill: T.primary.transparentize(58%)))
-      #place(top + right, dx: -19mm, dy: 214mm, circle(radius: 4mm, fill: T.accent.transparentize(32%)))
-      #place(top + left, dx: 19mm, dy: 206mm, circle(radius: 3.2mm, fill: T.primary.transparentize(52%)))
+      // the lower pair sits BELOW the byline: a two-line author list (seven authors on
+      // the Expressive Arts Grade 4 LB) runs edge to edge and used to print over them
+      #place(top + right, dx: -19mm, dy: 224mm, circle(radius: 4mm, fill: T.accent.transparentize(32%)))
+      #place(top + left, dx: 19mm, dy: 226mm, circle(radius: 3.2mm, fill: T.primary.transparentize(52%)))
       // colour header band with a SCALLOPED bottom edge (page-colour half-circles)
       #place(top + left, rect(width: 176mm, height: 92mm, fill: T.primary))
       #for i in range(0, 12) {

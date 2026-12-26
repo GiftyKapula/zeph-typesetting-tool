@@ -310,12 +310,20 @@ async function main() {
   // ---- 3. upscale, then resample down to exactly what the target DPI needs ---
   fs.mkdirSync(outDir, { recursive: true });
   const done = [];
+  // Output is always .png, so "image2.jpeg" and "image2.png" would share one file: the
+  // second was then "already done" and printed the first one's picture (Expressive Arts
+  // Grade 4 LB, six pairs). A stem shared by two media keeps the non-PNG one's extension.
+  const stemOf = (n) => path.basename(n, path.extname(n));
+  const stemCount = new Map();
+  for (const j of run) stemCount.set(stemOf(j.name), (stemCount.get(stemOf(j.name)) || 0) + 1);
+  const outStem = (n) => stemCount.get(stemOf(n)) > 1 && !/\.png$/i.test(n)
+    ? stemOf(n) + "-" + path.extname(n).slice(1).toLowerCase() : stemOf(n);
   for (let i = 0; i < run.length; i++) {
     const j = run[i];
-    const outFile = path.join(outDir, path.basename(j.name, path.extname(j.name)) + ".png");
+    const outFile = path.join(outDir, outStem(j.name) + ".png");
     const tag = `[${i + 1}/${run.length}] ${j.name}`;
     if (fs.existsSync(outFile)) { console.log(`${tag}: already done, skipping`); done.push({ j, outFile }); continue; }
-    const big = path.join(work, "up_" + path.basename(j.name, path.extname(j.name)) + ".png");
+    const big = path.join(work, "up_" + outStem(j.name) + ".png");
     const t0 = Date.now();
     let nPieces = 1;
     try {

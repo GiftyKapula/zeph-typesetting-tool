@@ -1182,7 +1182,10 @@ function fixStrayBodyH1s(blocks) {
   // section to h2 (losing its own page) purely because of the extra words. These
   // two are safe to match leniently by their lead phrase — the same tolerance the
   // FM/FM_SECTION front-matter regexes elsewhere already give ACRONYMS.
-  const FRONTBACK_LEAD = /^(LIST OF )?ACRONYMS\b|^(GENERAL|KEY)\s+COMPETEN\w*\b/i;
+  // The CDC competence table is also headed bare "COMPETENCES AND DESCRIPTORS"
+  // (Expressive Arts Grade 4 LB) — matched only as the whole heading, so an ordinary
+  // body h1 that merely starts with "Competence…" is still demoted.
+  const FRONTBACK_LEAD = /^(LIST OF )?ACRONYMS\b|^(GENERAL|KEY)\s+COMPETEN\w*\b|^COMPETEN\w*(\s+AND\s+DESCRIPTORS?)?$/i;
   // A back-matter "Scheme of Work" appendix (a term/week-by-week teaching-plan table,
   // standard in CDC-aligned Teacher's Guides) is routinely titled with the book's own
   // name prefixed ("FORM 1 FOOD AND NUTRITION – SAMPLE SCHEME OF WORK"), so — like
@@ -2711,6 +2714,40 @@ function applyOverrides(blocks, ov) {
       const next = `TOPIC ${major}.${n}${title ? ": " : ""}`;
       if (cur !== next) editBlockText(b, cur, next);
     }
+  }
+  // renumberBoxes: "topic" — number the LEARNING ACTIVITY and EXERCISE boxes 1..N afresh
+  // in every TOPIC, for a manuscript whose box numbers restart at each sub-topic, repeat
+  // ("LEARNING ACTIVITY 2" four times running) or are missing ("EXERCISE"). It works on
+  // the box titles themselves (`.title` / `.heading`), which `renumberActivities` — a
+  // heading-level pass reset by UNIT/LESSON — never reaches, and it normalises the label
+  // to "LEARNING ACTIVITY n: Title" / "EXERCISE n" on the way. Assessments are left alone.
+  if (ov.renumberBoxes === "topic") {
+    const ACT = /^LEARNING\s*ACTIVITY\s*\d*\s*[:.]?\s*/i;
+    const EX = /^EXERCISE\s*\d*\s*[:.]?\s*/i;
+    let a = 0, e = 0;
+    for (const b of blocks) {
+      if (b.t === "h1" && TOPIC_RE.test((b.text || "").trim())) { a = 0; e = 0; continue; }
+      if (b.t === "activity" && typeof b.title === "string" && ACT.test(b.title.trim())) {
+        const rest = b.title.trim().replace(ACT, "");
+        b.title = `LEARNING ACTIVITY ${++a}${rest ? ": " + rest : ""}`;
+      } else if (b.t === "exercise" && typeof b.heading === "string" && EX.test(b.heading.trim())) {
+        const rest = b.heading.trim().replace(EX, "");
+        b.heading = `EXERCISE ${++e}${rest ? ": " + rest : ""}`;
+      }
+    }
+  }
+  // editBoxTitle: [{ find, with }] — replace a substring in a Learning Activity, Exercise
+  // or Assessment BOX title (`.title` / `.heading`), which `edit`/`editAll` cannot reach:
+  // box titles never enter the flat block list. Every matching title is changed.
+  for (const et of ov.editBoxTitle || []) {
+    let n = 0;
+    for (const b of blocks) {
+      const key = b.t === "exercise" ? "heading" : (b.t === "activity" || b.t === "assessment") ? "title" : null;
+      if (!key || typeof b[key] !== "string" || !b[key].includes(et.find)) continue;
+      b[key] = b[key].split(et.find).join(et.with || "");
+      n++;
+    }
+    if (!n) console.warn("!  editBoxTitle not matched:", et.find);
   }
   // dedupLessonSubheads: true — Word manuscripts often repeat the strand name as a
   // Title-Case line ("Reading and Writing") directly beneath the all-caps lesson
@@ -6934,7 +6971,9 @@ function stripPrimaryScaffold(blocks) {
   // by it ("Sub-Topic: 2.5.1") — allow an optional leading number either way.
   const SUBTOPIC = /^(?:[\d.]+\s+)?sub[-\s‐-―]*topic\b/i;
   const SPECIFIC = /^(?:[\d.]+\s+)?specific competences?\b/i;
-  const INTRO = /^in this (section|sub-?topic|topic|unit),? you will\b/i;
+  // "learners will learn to:" is the Teacher's Guide wording, pasted into a Learner's
+  // Book often enough (Expressive Arts Grade 4 LB, Water Games) to need matching too
+  const INTRO = /^in this (section|sub-?topic|topic|unit),? (?:you|learners) will\b/i;
   const CODE = /^\d+\.\d+(?:\.\d+)*\b/;                 // competence code, e.g. "2.1.1.1"
   const isHeadish = (b) => /^h[123]$/.test(b.t) || b.t === "head" || b.t === "label";
   // some manuscripts leave these headings as bold PARAGRAPHS; treat a paragraph that
@@ -6966,6 +7005,11 @@ function stripPrimaryScaffold(blocks) {
         if (INTRO.test(jt) || CODE.test(jt)) { j++; continue; }
         break;
       }
+      // the competences themselves are often a Word bulleted list with no code typed
+      // ("• Use appropriate attire and tools") — the list run right under the label or
+      // its intro belongs to the block. Left in, it printed as a stray italic line a
+      // later pass numbered "4.1.1.1" (Expressive Arts Grade 4 LB, every sub-topic).
+      while (j < blocks.length && blocks[j].t === "listitem") j++;
       i = j - 1;
       continue;
     }
@@ -7841,7 +7885,7 @@ async function typesetOne(docxPath, themeName) {
   fixPhdCapitalisation(blocks);
   fixACappellaSpacing(blocks);
   plainHeadingScripts(blocks);
-  if (ov.fill || ov.textFix || ov.replace || ov.replaceExact || ov.editCell || ov.tableWidths || ov.tableNoHeader || ov.remove || ov.removeRange || ov.tables || ov.edit || ov.editAnswer || ov.setMarker || ov.keepWithNext || ov.moveBefore || ov.moveSectionBefore || ov.unitalic || ov.dropMath || ov.setCaption || ov.asHead || ov.pageBreakBefore || ov.forceFreshPage || ov.centre || ov.editAll || ov.unbold || ov.boldToItalic || ov.activityHeadsBlack || ov.insertHead || ov.recolor || ov.recolorHead || ov.italiciseFrom || ov.retext || ov.subtext || ov.replaceSection || ov.unlist || ov.asSection || ov.styleSection || ov.setHeading || ov.recase || ov.asPara || ov.mergePara || ov.renumberLessons || ov.renumberActivities || ov.renumberTopics || ov.renameNear || ov.centrePara || ov.boldFind || ov.underline || ov.splitBefore || ov.removeWhereNext || ov.fixExercise || ov.numberedTopics || ov.topicNumFirst || ov.stripCaptionLabels || ov.learnStatement || ov.recolorLabel || ov.insertText || ov.toTable || ov.stripUnderline || ov.replaceBlocks || ov.deleteRun || ov.monoLines || ov.imageToText || ov.imageToTable || ov.unboldBlock || ov.unitalicBlock || ov.splitBoxTitle || ov.tidyPunctSpace || ov.endStop || ov.splitSubParts || ov.headingLevels || ov.tocBefore) { applyOverrides(blocks, ov); }
+  if (ov.fill || ov.textFix || ov.replace || ov.replaceExact || ov.editCell || ov.tableWidths || ov.tableNoHeader || ov.remove || ov.removeRange || ov.tables || ov.edit || ov.editAnswer || ov.setMarker || ov.keepWithNext || ov.moveBefore || ov.moveSectionBefore || ov.unitalic || ov.dropMath || ov.setCaption || ov.asHead || ov.pageBreakBefore || ov.forceFreshPage || ov.centre || ov.editAll || ov.unbold || ov.boldToItalic || ov.activityHeadsBlack || ov.insertHead || ov.recolor || ov.recolorHead || ov.italiciseFrom || ov.retext || ov.subtext || ov.replaceSection || ov.unlist || ov.asSection || ov.styleSection || ov.setHeading || ov.recase || ov.asPara || ov.mergePara || ov.renumberLessons || ov.renumberActivities || ov.renumberTopics || ov.renumberBoxes || ov.editBoxTitle || ov.renameNear || ov.centrePara || ov.boldFind || ov.underline || ov.splitBefore || ov.removeWhereNext || ov.fixExercise || ov.numberedTopics || ov.topicNumFirst || ov.stripCaptionLabels || ov.learnStatement || ov.recolorLabel || ov.insertText || ov.toTable || ov.stripUnderline || ov.replaceBlocks || ov.deleteRun || ov.monoLines || ov.imageToText || ov.imageToTable || ov.unboldBlock || ov.unitalicBlock || ov.splitBoxTitle || ov.tidyPunctSpace || ov.endStop || ov.splitSubParts || ov.headingLevels || ov.tocBefore) { applyOverrides(blocks, ov); }
   if (fs.existsSync(ovPath)) console.log("   applied overrides:", path.basename(ovPath));
   dropEmptyParts(blocks);
   competenceLeadIn(blocks, isTeacherBookName(base), ov.competenceLeadIn);

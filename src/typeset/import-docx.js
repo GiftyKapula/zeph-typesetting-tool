@@ -3039,6 +3039,7 @@ async function importDocx(docxPath, opts = {}) {
 
   const blocks = [];
   const mediaOut = []; // {src, name}
+  const usedNames = new Map(); // output name -> manuscript media name that owns it
 
   // Split into an ordered list of parts (paragraph XML or @@TBLn@@ token).
   // The splitter must be NESTING-AWARE: Word wraps a floating picture in its own
@@ -3243,7 +3244,20 @@ async function importDocx(docxPath, opts = {}) {
           else if (isJpg && ext !== ".jpg" && ext !== ".jpeg") outBase = outBase.slice(0, -ext.length) + ".jpg";
         } catch (_) { /* sniff best-effort; fall through with the original name */ }
       }
-      const name = imgPrefix + outBase;
+      // Two manuscript pictures that share a stem ("image2.jpeg" and "image2.png") can
+      // land on ONE output name once an extension is rewritten — both replaced by PNG
+      // overrides, or a cropped JPEG re-encoded to .png beside a real PNG — and the
+      // second copy then overwrote the first, so one picture printed in both places
+      // (Expressive Arts Grade 4 LB: five swapped pairs). Keep each name unique.
+      let name = imgPrefix + outBase;
+      const owner = usedNames.get(name);
+      if (owner && owner !== base) {
+        const ext = path.extname(outBase), stem = outBase.slice(0, outBase.length - ext.length);
+        let k = 2;
+        while (usedNames.has(imgPrefix + stem + "-" + k + ext)) k++;
+        name = imgPrefix + stem + "-" + k + ext;
+      }
+      usedNames.set(name, base);
       // `orig` is the picture's name inside the manuscript, before the media prefix
       // and any corrected extension — the key a book's overrides file addresses it by.
       mediaOut.push({ src, name, orig: base, crop, rot, emf: isEmf });

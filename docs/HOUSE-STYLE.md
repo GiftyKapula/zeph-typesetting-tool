@@ -177,6 +177,21 @@ where the writer used flowing text.
   that number. The **wording is left as the author wrote it** — only the number is
   load-bearing — and if more than a third of the entries would have to go, the list is
   left alone and the mismatch reported instead.
+- **A primary Learner's Book drops the whole Specific Competence block**, including the
+  competences when they are a Word bulleted list with no code typed, and an intro
+  pasted in the Teacher's Guide wording ("In this sub-topic, learners will learn to:").
+  Left in, the list printed as a stray italic line that a later pass numbered
+  "4.1.1.1" under every sub-topic.
+- **"COMPETENCES AND DESCRIPTORS" is a front-matter section** like KEY COMPETENCES: it
+  keeps its own page and contents entry instead of being demoted to a sub-heading.
+- **Every imported picture keeps its own file name.** Two manuscript pictures that share
+  a stem ("image2.jpeg" and "image2.png") could collapse onto one name once an
+  extension was rewritten (both replaced by PNG overrides, or a cropped JPEG re-encoded
+  beside a real PNG), and one picture then printed in both places. The second gets a
+  "-2" suffix.
+- **Primary Expressive Arts has its own theme** (`expressivearts`: magenta-plum and
+  marigold, the "grade3" primary cover), picked for a file name carrying "Grade N" or
+  "GN". The subject used to fall to `navy`, which is not the house style.
 
 ## 5. Per-book revisions — the override sidecar
 
@@ -284,6 +299,8 @@ off, so a change only touches the books that opt in. Keys:
 | `centrePara` | centre a paragraph (and, inside an exercise, its "lead" part) rather than justify/left-align it — matches a manuscript's own centred diagram or ASCII layout |
 | `monoLines` | render a block as monospace, preserving every literal space — for an ASCII-art diagram or aligned columns the author built with spaces in Word |
 | `fixExercise` | repair a mis-parsed exercise/assessment heading: `renumber: true` renumbers it in place, `heading: "EXERCISE 9"` overwrites a wrong/missing title (matched via `match` + `near`), `parentBefore` fixes a lettered sub-part that lost its parent number; `markers` sets markers by position (`"lead"` turns a scenario numbered as question 1 into the plain lead-in line; `italic: true|false` sets the whole box italic or roman; an END OF TOPIC ASSESSMENT is matched by its title too), `addParts: [{ text, marker?, depth?, at?, keep? }]` adds answer lines a reviewer wrote out (`keep: true` binds a line to the next) |
+| `renumberBoxes` | `"topic"`: number the LEARNING ACTIVITY and EXERCISE boxes 1..N afresh in every TOPIC, normalising the label to "LEARNING ACTIVITY n: Title" / "EXERCISE n" — for a manuscript whose box numbers restart at each sub-topic, repeat or are missing (Expressive Arts Grade 4 LB). Works on the box titles themselves, which `renumberActivities` never reaches; assessments are left alone |
+| `editBoxTitle` | `[{ find, with }]`: replace a substring in every activity / exercise / assessment BOX title, which `edit`/`editAll` cannot reach (box titles are not in the flat block list) |
 | `tocDepth` | how many heading levels the table of contents lists (default 2: top-level + one sub-level) |
 | `tocTitle` | the contents page's own title, e.g. `"Table of Content"` when a reviewer dictates other wording (default "Table of Contents") |
 | `headingLevels` | `{ h1: "regex", h2: "regex", rest?: "h3" }`: re-level a manuscript that put Word Heading 1/2 on everything (lesson titles, PART labels, competence heads) — matching headings become unit titles (h1) / sub-topics (h2), every other h1/h2 drops to `rest`; Heading 3 untouched; runs before `setHeading` (Literature in English Form 5 TG) |
