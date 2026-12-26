@@ -1,0 +1,1467 @@
+{
+  "//first26Dec": "2026-12-26 first typeset, after the LB (PR #299). Theme expressivearts, black-and-white interior (TG). Foreword/Preface named topics the book does not have (African Music, Recreation, Entrepreneurship) and called it 'Grade 4 Teachers guide'; Introduction said 'Creative Arts curriculum'; How to Use named track and field and business planning: topic lists brought to the book's own eleven topics, the authors' sentences otherwise kept. Imprint 'Cover and Book layout by: Simbeye Alinjavwa' named an author: dropped (house credit). TOPIC 4 -> 4.4, TOPIC 9 -> 4.9, Sub-Topic 4.3 Tonic Solfa -> 4.4.3, 4.6.2.1 Gymnastics -> 4.6.2; Word list codes 4.1.2.2 -> 4.1.2.1, 4.4.3.2 -> 4.4.3.1. Boxes numbered 1..N per topic. No serial comma.",
+  "renumberTopics": true,
+  "topicPrefix": "4",
+  "renumberBoxes": "topic",
+  "keepUnmarked": [
+    "What was made: A house"
+  ],
+  "remove": [
+    "Permanent Secretary Ministry of Education",
+    "Simbeye Alinjavwa",
+    "ISBN: 9982-01-633-5"
+  ],
+  "replaceBlocks": [
+    {
+      "find": "Printed by:",
+      "with": [
+        {
+          "para": "**ISBN:**",
+          "center": true
+        },
+        {
+          "para": "9982-01-633-5",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Printed by:**",
+          "center": true
+        }
+      ]
+    }
+  ],
+  "replace": [
+    {
+      "find": "The Ministry of Education is pleased to present this learning material",
+      "with": "The Ministry of Education is pleased to present the Grade 4 Expressive Arts Teacher’s Guide. This book has been carefully structured to help teachers give learners comprehensive knowledge, practical skills, values and competences in art, music and physical education. It covers Safety and Health, Movement, Drawing and Painting, Notation, Zambian Music, Health and Fitness Management, Sports Skills Development, Swimming, Patterns, Crafts, and Lettering and Poster Work."
+    },
+    {
+      "find": "Special attention has been given to practical engagement.",
+      "with": "Special attention has been given to practical engagement. Learners are provided with opportunities to participate in movement activities, artistic expression, music performance and composition, sports skills, swimming and craft production. The End of Topic Assessments further strengthen the acquisition of competences and promote reflective learning."
+    },
+    {
+      "find": "This material also promotes creativity, innovation, teamwork",
+      "with": "This material also promotes creativity, innovation, teamwork and health awareness, which are essential for holistic learner development. By integrating theory with practical activities, the book supports the development of the physical, social, emotional and cognitive skills necessary for lifelong learning."
+    },
+    {
+      "find": "This book has been developed to provide Grade 4 Teachers Guide",
+      "with": "This Teacher’s Guide has been developed to give Grade 4 teachers a comprehensive and practical guide to teaching Expressive Arts: art, music and physical education. It is structured to promote the development of knowledge, skills, values and positive attitudes through well-organised topics and clearly defined sub-topics. Each section is carefully sequenced to ensure progressive learning and mastery of competences."
+    },
+    {
+      "find": "The content begins with Competences and Descriptors",
+      "with": "The content begins with Competences and Descriptors, which guide both teaching and learning throughout the book. The topics are Safety and Health, Movement, Drawing and Painting, Notation, Zambian Music, Health and Fitness Management, Sports Skills Development, Swimming, Patterns, Crafts, and Lettering and Poster Work. These areas have been selected to support holistic development by integrating creative expression, physical activity and health awareness."
+    },
+    {
+      "find": "Special emphasis has been placed on experiential learning.",
+      "with": "Special emphasis has been placed on experiential learning. Learners are given opportunities to engage in artistic creation, music performance, physical exercises, sports skills, swimming and craft production. This approach ensures that learning is meaningful, enjoyable and relevant to everyday life."
+    },
+    {
+      "find": "extends sincere appreciation to all who contributed to the successful publication of this Grade 4 Teachers Guide",
+      "with": "The Zambia Educational Publishing House (ZEPH) extends sincere appreciation to all who contributed to the successful publication of this Grade 4 Expressive Arts Teacher’s Guide. Gratitude is extended to its shareholders, the Ministry of Education and the Ministry of Finance and National Planning, for their guidance and financial support. Appreciation is also given to the ZEPH Board of Directors, under the leadership of Dr Beatrice Chirwa, for their visionary direction throughout the development process."
+    },
+    {
+      "find": "The development of this Grade 4 Teachers Guide was made possible",
+      "with": "The development of this Teacher’s Guide was made possible through the valuable contributions of many individuals and institutions. Special thanks go to curriculum specialists, education standards officers and teachers whose professional knowledge and classroom experience greatly enriched the content. Their input helped ensure that the material is accurate, age-appropriate, relevant and aligned to the Competency-Based Curriculum."
+    },
+    {
+      "find": "Recognition is also given to all stakeholders who participated in workshops",
+      "with": "Recognition is also given to all stakeholders who participated in workshops and review meetings during the development process. Special acknowledgement goes to Justin Sipho Chitengi for guiding the authors in aligning the content with Zambia’s Competency-Based Curriculum."
+    },
+    {
+      "find": "ZEPH further appreciates the institutions that released officers",
+      "with": "ZEPH further appreciates the institutions that released officers to take part in the writing process. Sincere thanks are extended to the staff at ZEPH for their dedication and teamwork in ensuring the successful production of this book. Finally, heartfelt appreciation goes to the authors for developing a valuable teaching resource that will support Grade 4 teachers in guiding learners to become knowledgeable, skilled, responsible and active members of society."
+    },
+    {
+      "find": "This Teacher’s Guide is designed to help you teach the Grade 4 Creative Arts curriculum",
+      "with": "This Teacher’s Guide is designed to help you teach the Grade 4 Expressive Arts curriculum, which includes Music, Art and Design, and Physical Education, with confidence. It provides clear guidance on lesson delivery, practical activities, assessment and the safe use of equipment and learning spaces. The guide follows the Competency-Based Curriculum and promotes a learner-centred approach. It encourages creativity, teamwork, discipline, confidence and problem-solving skills. Learners are guided to think critically, cooperate with others, respect different ideas and use materials safely and responsibly."
+    },
+    {
+      "find": "Welcome to the Grade 4 Expressive Arts, Physical Education and Health Teacher’s Guide.",
+      "with": "Welcome to the Grade 4 Expressive Arts Teacher’s Guide. This guide supports teachers in delivering the Learner’s Book content through structured teaching procedures, suggested activities and assessment strategies to ensure learner-centred instruction."
+    },
+    {
+      "find": "The topics cover Safety and Health, Movement, Drawing and Painting, and Notation",
+      "with": "The topics cover Safety and Health, Movement, Drawing and Painting, and Notation, providing guidance for teaching personal safety, physical coordination, creative expression and basic music concepts such as note values, rhythm and tonic solfa."
+    },
+    {
+      "find": "Further sections include Zambian Music, Health and Fitness Management",
+      "with": "Further sections include Zambian Music, Health and Fitness Management, Sports Skills Development and Swimming, offering structured approaches for teaching traditional music performance, fitness, gymnastics, ball games and water safety."
+    },
+    {
+      "find": "The guide also supports teaching Patterns, Crafts, Lettering and Poster Work",
+      "with": "The guide also supports teaching Patterns, Crafts, and Lettering and Poster Work, helping learners develop creativity, design skills and practical abilities."
+    },
+    {
+      "find": "Each topic integrates cross-cutting issues such as gender equity",
+      "with": "Each topic integrates cross-cutting issues such as gender equity, environmental awareness, health and safety, and includes end-of-topic assessments to monitor progress."
+    }
+  ],
+  "setMarker": [
+    {
+      "find": "Compose health related songs",
+      "marker": "4.1.2.1"
+    },
+    {
+      "find": "Perform Tonic Solfa (singing only)",
+      "marker": "4.4.3.1"
+    }
+  ],
+  "edit": [
+    {
+      "find": "comfortable, and   prevents",
+      "with": "comfortable and prevents"
+    },
+    {
+      "find": "Cover and Book layout by:",
+      "with": "Cover and Book Layout:"
+    },
+    {
+      "find": "Sub-Topic 4.3: Tonic Solfa",
+      "with": "Sub-Topic 4.4.3: Tonic Solfa"
+    },
+    {
+      "find": "Sub-Topic 4.6.2.1: Gymnastics",
+      "with": "Sub-Topic 4.6.2: Gymnastics"
+    },
+    {
+      "find": "In this section, learners will learn to:",
+      "with": "In this sub-topic, learners will learn to:"
+    },
+    {
+      "find": "participate fully in.intended aactivities",
+      "with": "participate fully in the intended activities."
+    },
+    {
+      "find": "prevents injuries which can be used due to slipping or falling slipping or falling",
+      "with": "prevents injuries caused by slipping or falling"
+    },
+    {
+      "find": "in a creative and enjoyable way",
+      "with": "in a creative and enjoyable way."
+    },
+    {
+      "find": "Wash your hands before you eat, clean hands keep germs away",
+      "with": "Wash your hands before you eat; clean hands keep germs away."
+    },
+    {
+      "find": "practise balancing skills Take turns",
+      "with": "practise balancing skills. Take turns"
+    },
+    {
+      "find": "In this topic, learners will practice observing objects",
+      "with": "In this topic, learners will practise observing objects"
+    },
+    {
+      "find": "more than just creative hobbies they are ways of seeing, feeling, and remembering",
+      "with": "more than just creative hobbies; they are ways of seeing, feeling and remembering."
+    },
+    {
+      "find": "Have each learners create a picture",
+      "with": "Have each learner create a picture"
+    },
+    {
+      "find": "keep the hand steady and accurately following their direction",
+      "with": "keep the hand steady and accurately follow their direction"
+    },
+    {
+      "find": "Exploring these lines is essential for understanding how to express creativity through art",
+      "with": "Exploring these lines is essential for understanding how to express creativity through art."
+    },
+    {
+      "find": "tell each group present their mixed colour",
+      "with": "tell each group to present their mixed colour"
+    },
+    {
+      "find": "may notice different details that can make it special",
+      "with": "may notice different details that make it special."
+    },
+    {
+      "find": "paints, or coloured pencils. .",
+      "with": "paints or coloured pencils."
+    },
+    {
+      "find": "Look carefully at them observation.",
+      "with": "Look carefully at them (observation)."
+    },
+    {
+      "find": "five lines called a stave",
+      "with": "five lines called a staff"
+    },
+    {
+      "find": "Perform musical Notes.",
+      "with": "Perform musical notes"
+    },
+    {
+      "find": "Musical Notes Performed Correctly.",
+      "with": "Musical notes performed correctly"
+    },
+    {
+      "find": "F, and Gand",
+      "with": "F and G, and"
+    },
+    {
+      "find": "When we practice reading notes",
+      "with": "When we practise reading notes"
+    },
+    {
+      "find": "Draw the semi- brave, minim",
+      "with": "Draw the semibreve, minim"
+    },
+    {
+      "find": "clay and play the notes",
+      "with": "clap and play the notes"
+    },
+    {
+      "find": "then practice clapping rhythm",
+      "with": "then practise clapping rhythm"
+    },
+    {
+      "find": "so we count slowly:1-2-3-4",
+      "with": "so we count slowly: 1-2-3-4"
+    },
+    {
+      "find": "short note (1/2beat)",
+      "with": "short note (½ beat)"
+    },
+    {
+      "find": "using semi-breves, minims",
+      "with": "using semibreves, minims"
+    },
+    {
+      "find": "Clap the rhythm in question 1 which you created to the class.",
+      "with": "Clap the rhythm you created in question 1 to the class."
+    },
+    {
+      "find": "count 1–2–3–4like a ticking clock",
+      "with": "count 1–2–3–4 like a ticking clock"
+    },
+    {
+      "find": "Tonic Solfa Performed correctly.",
+      "with": "Tonic solfa performed correctly"
+    },
+    {
+      "find": "Analytical thinking, creative and innovation, communication, collaboration",
+      "with": "Analytical thinking, creativity and innovation, communication, collaboration"
+    },
+    {
+      "find": "The note which is hollow and has no stem, what is it called.",
+      "with": "What is the note which is hollow and has no stem called?"
+    },
+    {
+      "find": "How many beats are in each of these notes, the semibreve, minim, crotchet and the quaver.",
+      "with": "How many beats are in each of these notes: the semibreve, minim, crotchet and quaver?"
+    },
+    {
+      "find": "Possible Answers: 4,2,1 and ½.",
+      "with": "Possible Answers: 4, 2, 1 and ½."
+    },
+    {
+      "find": "Possible Answers: (will draw note)",
+      "with": "Possible Answers: (learners draw the notes)"
+    },
+    {
+      "find": "Give marks following accuracy of note duration",
+      "with": "Give marks for accuracy of note duration"
+    },
+    {
+      "find": "Drums (ngoma),Shakers",
+      "with": "Drums (ngoma), shakers"
+    },
+    {
+      "find": "bottles with seeds).Rattles.",
+      "with": "bottles with seeds) and rattles."
+    },
+    {
+      "find": "Each learner contributes in a different way some sing",
+      "with": "Each learner contributes in a different way: some sing"
+    },
+    {
+      "find": "the performance of Zambian traditional tradition.",
+      "with": "the performance of Zambian traditional music."
+    },
+    {
+      "find": "important for you learners to perform",
+      "with": "important for you as learners to perform"
+    },
+    {
+      "find": "What is Familiar Zambian authentic traditional music?",
+      "with": "What is familiar Zambian authentic traditional music?"
+    },
+    {
+      "find": "bala nce",
+      "with": "balance"
+    },
+    {
+      "find": "Obstacle possible answer: activities help improve coordination and balance.",
+      "with": "Possible answer: Obstacle activities help improve coordination and balance."
+    },
+    {
+      "find": "These activities build body awareness, and concentration.",
+      "with": "These activities build body awareness and concentration."
+    },
+    {
+      "find": "practice fair play",
+      "with": "practise fair play"
+    },
+    {
+      "find": "Practice ball games",
+      "with": "Practise ball games"
+    },
+    {
+      "find": "overll health",
+      "with": "overall health"
+    },
+    {
+      "find": "Collaboration, critical thinking,.",
+      "with": "Collaboration, critical thinking"
+    },
+    {
+      "find": "Instruct learners to practice simple arm and leg movements",
+      "with": "Instruct learners to practise simple arm and leg movements"
+    },
+    {
+      "find": "Possible answer:Floating helps",
+      "with": "Possible answer: Floating helps"
+    },
+    {
+      "find": "communication among group members",
+      "with": "communication among group members."
+    },
+    {
+      "find": "In this topic, you will learn how to observe",
+      "with": "In this topic, learners will learn how to observe"
+    },
+    {
+      "find": "Make repeated patterns accurately",
+      "with": "Repeated patterns made accurately"
+    },
+    {
+      "find": "choose one motif a simple design from nature",
+      "with": "choose one motif (a simple design from nature)"
+    },
+    {
+      "find": "Mention two competences you develop when working in groups to make patterns. Possible Answer: Collaboration and creativity.",
+      "with": "Mention two competences you develop when working in groups to make patterns."
+    },
+    {
+      "find": "A simple sheet of paper can be folded, cut, or decorated to become something useful or beautiful.",
+      "with": "Many materials found in our community can be used for weaving."
+    },
+    {
+      "find": "plaiting materials in the environment,",
+      "with": "plaiting materials in the environment"
+    },
+    {
+      "find": "Possible: Banana fibre",
+      "with": "Possible answer: Banana fibre"
+    },
+    {
+      "find": "Move around the groups to observe their progress After the activity",
+      "with": "Move around the groups to observe their progress. After the activity"
+    },
+    {
+      "find": "which makes stronger and more complex desi",
+      "with": "which makes stronger and more complex designs. Plaiting can be used to make ropes, belts, mats and decorative items."
+    },
+    {
+      "find": "Sub-Topic 4.10.4: Knotting.",
+      "with": "Sub-Topic 4.10.4: Knotting"
+    },
+    {
+      "find": "Items made using knotting techniques",
+      "with": "Items made using knotting techniques creatively"
+    },
+    {
+      "find": "strong and useful art work",
+      "with": "strong and useful artwork"
+    },
+    {
+      "find": "and how the knots helped to hold and form.",
+      "with": "and how the knots helped to hold the item together."
+    },
+    {
+      "find": "The knots helps to hold",
+      "with": "The knots help to hold"
+    },
+    {
+      "find": "4.10.5.1Make objects",
+      "with": "4.10.5.1 Make objects"
+    },
+    {
+      "find": "Objects made using clay/plastcine creatively",
+      "with": "Objects made using clay/plasticine creatively"
+    },
+    {
+      "find": "Make Objects Using Clay/Plasticine",
+      "with": "Making Objects Using Clay/Plasticine"
+    },
+    {
+      "find": "such as a bowl, ashtray, cup, or pot",
+      "with": "such as a bowl, plate, cup or pot"
+    },
+    {
+      "find": "Move around the groups to observe their progress, After the activity",
+      "with": "Move around the groups to observe their progress. After the activity"
+    },
+    {
+      "find": "pressing the inside to form space",
+      "with": "pressing the inside to form a space."
+    },
+    {
+      "find": "such as bowls, ashtrays, cups",
+      "with": "such as bowls, plates, cups"
+    },
+    {
+      "find": "communiction",
+      "with": "communication"
+    },
+    {
+      "find": "In this sub- section, learners will learn to:",
+      "with": "In this sub-topic, learners will learn to:"
+    },
+    {
+      "find": "In this sub-section, learners will learn to:",
+      "with": "In this sub-topic, learners will learn to:"
+    },
+    {
+      "find": "smoothing the edges",
+      "with": "smoothing the edges."
+    },
+    {
+      "find": "(Note Refer to learner’s book for more information on Make objects using paper mache pulp)",
+      "with": "(Note: refer to the Learner’s Book for more information on making objects using paper mache pulp.)"
+    },
+    {
+      "find": "while you move around to observe. . After the activity",
+      "with": "while you move around to observe. After the activity"
+    },
+    {
+      "find": "Name the materials that can be used to form a mosaic picture?",
+      "with": "Name the materials that can be used to form a mosaic picture."
+    },
+    {
+      "find": "Subtopic 4.11.1: Lettering",
+      "with": "Sub-Topic 4.11.1: Lettering"
+    },
+    {
+      "find": "In this sub-topic, learners will learner:",
+      "with": "In this sub-topic, learners will learn to:"
+    },
+    {
+      "find": "Designing posters based on different themes",
+      "with": "Design posters based on different themes"
+    },
+    {
+      "find": "Instruct them to make the poster which is colourful",
+      "with": "Instruct them to make the poster colourful"
+    },
+    {
+      "find": "attention grabbing",
+      "with": "attention-grabbing"
+    },
+    {
+      "find": "internalise and remember and appreciate",
+      "with": "internalise, remember and appreciate"
+    },
+    {
+      "find": "on the grid which he/she will have drawn outside the classroom",
+      "with": "on a grid drawn outside the classroom before the lesson"
+    },
+    {
+      "find": "Crochet + minim = ______.",
+      "with": "Crotchet + minim = ______."
+    },
+    {
+      "find": "we must hold the strands ________",
+      "with": "we must hold the strands ________."
+    },
+    {
+      "find": "4.2.1.2 Display balancing skills",
+      "with": "4.2.2.1 Display balancing skills"
+    }
+  ],
+  "editBoxTitle": [
+    {
+      "find": "Painting object from observation",
+      "with": "Painting objects from observation"
+    },
+    {
+      "find": "Make objects using clay/plasticine",
+      "with": "Making objects using clay/plasticine"
+    },
+    {
+      "find": "Make objects using paper mache pulp",
+      "with": "Making objects using paper mache pulp"
+    },
+    {
+      "find": "Discussing the using of appropriate attire",
+      "with": "Discussing the use of appropriate attire"
+    },
+    {
+      "find": " |",
+      "with": ""
+    },
+    {
+      "find": "EXERCISE 1: 1",
+      "with": "EXERCISE 1"
+    }
+  ],
+  "editAll": [
+    {
+      "find": "Zambia Education Publishing House",
+      "with": "Zambia Educational Publishing House"
+    },
+    {
+      "find": "leaners",
+      "with": "learners"
+    },
+    {
+      "find": "End of topic assessment",
+      "with": "End of Topic Assessment"
+    },
+    {
+      "find": "END OF TOPIC ASSESSMENT",
+      "with": "End of Topic Assessment"
+    },
+    {
+      "find": "Dump bell",
+      "with": "Dumbbell"
+    },
+    {
+      "find": "ideas, and gradual",
+      "with": "ideas and gradual"
+    },
+    {
+      "find": "participation, and nurture",
+      "with": "participation and nurture"
+    },
+    {
+      "find": "problem-solving, and critical",
+      "with": "problem-solving and critical"
+    },
+    {
+      "find": "Kalala, and Alinjavwa",
+      "with": "Kalala and Alinjavwa"
+    },
+    {
+      "find": "resources, and learners’",
+      "with": "resources and learners’"
+    },
+    {
+      "find": "knowledge, and values",
+      "with": "knowledge and values"
+    },
+    {
+      "find": "usage, and basic",
+      "with": "usage and basic"
+    },
+    {
+      "find": "T-shirts, and tracksuits",
+      "with": "T-shirts and tracksuits"
+    },
+    {
+      "find": "skips, and cones",
+      "with": "skips and cones"
+    },
+    {
+      "find": "T-shirts, and balls",
+      "with": "T-shirts and balls"
+    },
+    {
+      "find": "movement, and performance",
+      "with": "movement and performance"
+    },
+    {
+      "find": "play, and perform",
+      "with": "play and perform"
+    },
+    {
+      "find": "materials, or sports",
+      "with": "materials or sports"
+    },
+    {
+      "find": "safe, and meaningful",
+      "with": "safe and meaningful"
+    },
+    {
+      "find": "responsibility, and respect",
+      "with": "responsibility and respect"
+    },
+    {
+      "find": "room, and physical",
+      "with": "room and physical"
+    },
+    {
+      "find": "body, and prevents",
+      "with": "body and prevents"
+    },
+    {
+      "find": "environment, and readiness",
+      "with": "environment and readiness"
+    },
+    {
+      "find": "injuries, or damage",
+      "with": "injuries or damage"
+    },
+    {
+      "find": "safely, and effectively",
+      "with": "safely and effectively"
+    },
+    {
+      "find": "diets, and regular",
+      "with": "diets and regular"
+    },
+    {
+      "find": "tune, and repeated",
+      "with": "tune and repeated"
+    },
+    {
+      "find": "water, or exercising",
+      "with": "water or exercising"
+    },
+    {
+      "find": "tune, and repeat",
+      "with": "tune and repeat"
+    },
+    {
+      "find": "coordination, and physical",
+      "with": "coordination and physical"
+    },
+    {
+      "find": "skipping, and simple",
+      "with": "skipping and simple"
+    },
+    {
+      "find": "balance, and overall",
+      "with": "balance and overall"
+    },
+    {
+      "find": "practices, and basic",
+      "with": "practices and basic"
+    },
+    {
+      "find": "competence, and encourage",
+      "with": "competence and encourage"
+    },
+    {
+      "find": "shapes, and colours",
+      "with": "shapes and colours"
+    },
+    {
+      "find": "feelings, and observations",
+      "with": "feelings and observations"
+    },
+    {
+      "find": "crayons, or pens",
+      "with": "crayons or pens"
+    },
+    {
+      "find": "people, and nature",
+      "with": "people and nature"
+    },
+    {
+      "find": "skills, and confidence",
+      "with": "skills and confidence"
+    },
+    {
+      "find": "zigzag, or coiled",
+      "with": "zigzag or coiled"
+    },
+    {
+      "find": "curved, or slanting",
+      "with": "curved or slanting"
+    },
+    {
+      "find": "tree, or a",
+      "with": "tree or a"
+    },
+    {
+      "find": "wavy, or coiled",
+      "with": "wavy or coiled"
+    },
+    {
+      "find": "crayons, or markers",
+      "with": "crayons or markers"
+    },
+    {
+      "find": "blue, or yellow",
+      "with": "blue or yellow"
+    },
+    {
+      "find": "paints, or coloured",
+      "with": "paints or coloured"
+    },
+    {
+      "find": "orange, and green",
+      "with": "orange and green"
+    },
+    {
+      "find": "trees, or flowers",
+      "with": "trees or flowers"
+    },
+    {
+      "find": "crayons, or coloured",
+      "with": "crayons or coloured"
+    },
+    {
+      "find": "observation, and accurately",
+      "with": "observation and accurately"
+    },
+    {
+      "find": "stories, and important",
+      "with": "stories and important"
+    },
+    {
+      "find": "blue, and yellow",
+      "with": "blue and yellow"
+    },
+    {
+      "find": "fast, or slow",
+      "with": "fast or slow"
+    },
+    {
+      "find": "rhythm, and steady",
+      "with": "rhythm and steady"
+    },
+    {
+      "find": "tap, or say",
+      "with": "tap or say"
+    },
+    {
+      "find": "well, and sing",
+      "with": "well and sing"
+    },
+    {
+      "find": "traditions, and recognise",
+      "with": "traditions and recognise"
+    },
+    {
+      "find": "communication, and critical",
+      "with": "communication and critical"
+    },
+    {
+      "find": "unity, and cultural",
+      "with": "unity and cultural"
+    },
+    {
+      "find": "dances, and instruments",
+      "with": "dances and instruments"
+    },
+    {
+      "find": "events, and teach",
+      "with": "events and teach"
+    },
+    {
+      "find": "tins, or bottles",
+      "with": "tins or bottles"
+    },
+    {
+      "find": "youth, and children",
+      "with": "youth and children"
+    },
+    {
+      "find": "instruments, or dancing",
+      "with": "instruments or dancing"
+    },
+    {
+      "find": "gatherings, and cultural",
+      "with": "gatherings and cultural"
+    },
+    {
+      "find": "drums, and shakers",
+      "with": "drums and shakers"
+    },
+    {
+      "find": "people, and celebrate",
+      "with": "people and celebrate"
+    },
+    {
+      "find": "clapping, and using",
+      "with": "clapping and using"
+    },
+    {
+      "find": "exercises, and support",
+      "with": "exercises and support"
+    },
+    {
+      "find": "balance, and core",
+      "with": "balance and core"
+    },
+    {
+      "find": "healthy, and flexible",
+      "with": "healthy and flexible"
+    },
+    {
+      "find": "jumps, and simple",
+      "with": "jumps and simple"
+    },
+    {
+      "find": "cartwheels, and handstands",
+      "with": "cartwheels and handstands"
+    },
+    {
+      "find": "control, and spatial",
+      "with": "control and spatial"
+    },
+    {
+      "find": "coordination, and confidence",
+      "with": "coordination and confidence"
+    },
+    {
+      "find": "lifts, or balances",
+      "with": "lifts or balances"
+    },
+    {
+      "find": "discipline, and an",
+      "with": "discipline and an"
+    },
+    {
+      "find": "performance, and enjoyment",
+      "with": "performance and enjoyment"
+    },
+    {
+      "find": "balance, and flexibility",
+      "with": "balance and flexibility"
+    },
+    {
+      "find": "speed, and teamwork",
+      "with": "speed and teamwork"
+    },
+    {
+      "find": "volleyball, and basketball",
+      "with": "volleyball and basketball"
+    },
+    {
+      "find": "catching, and controlling",
+      "with": "catching and controlling"
+    },
+    {
+      "find": "teamwork, and coordination",
+      "with": "teamwork and coordination"
+    },
+    {
+      "find": "others, and using",
+      "with": "others and using"
+    },
+    {
+      "find": "(buoyancy), and basic",
+      "with": "(buoyancy) and basic"
+    },
+    {
+      "find": "athletics, or ball",
+      "with": "athletics or ball"
+    },
+    {
+      "find": "coordination, and an",
+      "with": "coordination and an"
+    },
+    {
+      "find": "movements, and encourage",
+      "with": "movements and encourage"
+    },
+    {
+      "find": "flexibility, and enhance",
+      "with": "flexibility and enhance"
+    },
+    {
+      "find": "strength, and endurance",
+      "with": "strength and endurance"
+    },
+    {
+      "find": "colours, or motifs",
+      "with": "colours or motifs"
+    },
+    {
+      "find": "appealing, and meaningful",
+      "with": "appealing and meaningful"
+    },
+    {
+      "find": "triangles, and squares",
+      "with": "triangles and squares"
+    },
+    {
+      "find": "sketch, and organise",
+      "with": "sketch and organise"
+    },
+    {
+      "find": "lines, or natural",
+      "with": "lines or natural"
+    },
+    {
+      "find": "them, and repeat",
+      "with": "them and repeat"
+    },
+    {
+      "find": "crafts, and different",
+      "with": "crafts and different"
+    },
+    {
+      "find": "star, or a",
+      "with": "star or a"
+    },
+    {
+      "find": "crayons, or paints",
+      "with": "crayons or paints"
+    },
+    {
+      "find": "animals, or everyday",
+      "with": "animals or everyday"
+    },
+    {
+      "find": "clothing, and traditional",
+      "with": "clothing and traditional"
+    },
+    {
+      "find": "line, or colour",
+      "with": "line or colour"
+    },
+    {
+      "find": "attractive, and balanced",
+      "with": "attractive and balanced"
+    },
+    {
+      "find": "star, or triangle",
+      "with": "star or triangle"
+    },
+    {
+      "find": "line, or motif",
+      "with": "line or motif"
+    },
+    {
+      "find": "flower, or geometric",
+      "with": "flower or geometric"
+    },
+    {
+      "find": "circles, or other",
+      "with": "circles or other"
+    },
+    {
+      "find": "lines, and patterns",
+      "with": "lines and patterns"
+    },
+    {
+      "find": "lines, and fine",
+      "with": "lines and fine"
+    },
+    {
+      "find": "flowers, or footprints",
+      "with": "flowers or footprints"
+    },
+    {
+      "find": "shells, or fruits",
+      "with": "shells or fruits"
+    },
+    {
+      "find": "clothing, and decorative",
+      "with": "clothing and decorative"
+    },
+    {
+      "find": "clay, or creating",
+      "with": "clay or creating"
+    },
+    {
+      "find": "houses, or festive",
+      "with": "houses or festive"
+    },
+    {
+      "find": "house, or a",
+      "with": "house or a"
+    },
+    {
+      "find": "scissors, and glue",
+      "with": "scissors and glue"
+    },
+    {
+      "find": "motivate, and ensure",
+      "with": "motivate and ensure"
+    },
+    {
+      "find": "paper, and applying",
+      "with": "paper and applying"
+    },
+    {
+      "find": "glue, and crayons",
+      "with": "glue and crayons"
+    },
+    {
+      "find": "neatness, and how",
+      "with": "neatness and how"
+    },
+    {
+      "find": "paper, or any",
+      "with": "paper or any"
+    },
+    {
+      "find": "observe, and discuss",
+      "with": "observe and discuss"
+    },
+    {
+      "find": "fibre, and paper",
+      "with": "fibre and paper"
+    },
+    {
+      "find": "baskets, or hats",
+      "with": "baskets or hats"
+    },
+    {
+      "find": "leaves, and sisal",
+      "with": "leaves and sisal"
+    },
+    {
+      "find": "thread, and strips",
+      "with": "thread and strips"
+    },
+    {
+      "find": "texture, and colour",
+      "with": "texture and colour"
+    },
+    {
+      "find": "flexible, and often",
+      "with": "flexible and often"
+    },
+    {
+      "find": "yarn, or strips",
+      "with": "yarn or strips"
+    },
+    {
+      "find": "nets, or brooms",
+      "with": "nets or brooms"
+    },
+    {
+      "find": "nets, and brooms",
+      "with": "nets and brooms"
+    },
+    {
+      "find": "tearing, and shaping",
+      "with": "tearing and shaping"
+    },
+    {
+      "find": "fibre, or strips",
+      "with": "fibre or strips"
+    },
+    {
+      "find": "safely, and discuss",
+      "with": "safely and discuss"
+    },
+    {
+      "find": "fibre, and strips",
+      "with": "fibre and strips"
+    },
+    {
+      "find": "reeds, and sisal",
+      "with": "reeds and sisal"
+    },
+    {
+      "find": "thread, and paper",
+      "with": "thread and paper"
+    },
+    {
+      "find": "wool, or strips",
+      "with": "wool or strips"
+    },
+    {
+      "find": "laces, or a",
+      "with": "laces or a"
+    },
+    {
+      "find": "yarn, or old",
+      "with": "yarn or old"
+    },
+    {
+      "find": "used, and how",
+      "with": "used and how"
+    },
+    {
+      "find": "looping, and tying",
+      "with": "looping and tying"
+    },
+    {
+      "find": "laces, and bags",
+      "with": "laces and bags"
+    },
+    {
+      "find": "string, or strips",
+      "with": "string or strips"
+    },
+    {
+      "find": "rolling, and smoothing",
+      "with": "rolling and smoothing"
+    },
+    {
+      "find": "cups, and pots",
+      "with": "cups and pots"
+    },
+    {
+      "find": "patience, and the",
+      "with": "patience and the"
+    },
+    {
+      "find": "animal, or a",
+      "with": "animal or a"
+    },
+    {
+      "find": "questions, and offer",
+      "with": "questions and offer"
+    },
+    {
+      "find": "smoothing, and adding",
+      "with": "smoothing and adding"
+    },
+    {
+      "find": "paste, and pressed",
+      "with": "paste and pressed"
+    },
+    {
+      "find": "bicycle, or animal",
+      "with": "bicycle or animal"
+    },
+    {
+      "find": "boxes, or clay",
+      "with": "boxes or clay"
+    },
+    {
+      "find": "made, and how",
+      "with": "made and how"
+    },
+    {
+      "find": "clay, or recycled",
+      "with": "clay or recycled"
+    },
+    {
+      "find": "nails, or string",
+      "with": "nails or string"
+    },
+    {
+      "find": "sticks, or clay",
+      "with": "sticks or clay"
+    },
+    {
+      "find": "houses, or traditional",
+      "with": "houses or traditional"
+    },
+    {
+      "find": "reeds, or strips",
+      "with": "reeds or strips"
+    },
+    {
+      "find": "dough, or plasticine",
+      "with": "dough or plasticine"
+    },
+    {
+      "find": "toys, and decorations",
+      "with": "toys and decorations"
+    },
+    {
+      "find": "bold, and attention",
+      "with": "bold and attention"
+    },
+    {
+      "find": "colours, and themes",
+      "with": "colours and themes"
+    },
+    {
+      "find": "bold, and visually",
+      "with": "bold and visually"
+    },
+    {
+      "find": "wide, or bold",
+      "with": "wide or bold"
+    },
+    {
+      "find": "communication, or artwork",
+      "with": "communication or artwork"
+    },
+    {
+      "find": "cursive, or bold",
+      "with": "cursive or bold"
+    },
+    {
+      "find": "rulers, and colours",
+      "with": "rulers and colours"
+    },
+    {
+      "find": "carefully, and decorate",
+      "with": "carefully and decorate"
+    },
+    {
+      "find": "posters, and develop",
+      "with": "posters and develop"
+    },
+    {
+      "find": "creativity, and artistic",
+      "with": "creativity and artistic"
+    },
+    {
+      "find": "images, and colours",
+      "with": "images and colours"
+    },
+    {
+      "find": "environment, or a",
+      "with": "environment or a"
+    },
+    {
+      "find": "colours, and words",
+      "with": "colours and words"
+    },
+    {
+      "find": "creatively, and attractively",
+      "with": "creatively and attractively"
+    },
+    {
+      "find": "markers, or paints",
+      "with": "markers or paints"
+    },
+    {
+      "find": "clear, and easy",
+      "with": "clear and easy"
+    },
+    {
+      "find": "paints, or markers",
+      "with": "paints or markers"
+    },
+    {
+      "find": "issues, and inspires",
+      "with": "issues and inspires"
+    },
+    {
+      "find": "netball, and basketball",
+      "with": "netball and basketball"
+    },
+    {
+      "find": "movements, or artworks",
+      "with": "movements or artworks"
+    },
+    {
+      "find": "dances, and beliefs",
+      "with": "dances and beliefs"
+    },
+    {
+      "find": "flexibility, and coordination",
+      "with": "flexibility and coordination"
+    },
+    {
+      "find": "posture, and body",
+      "with": "posture and body"
+    },
+    {
+      "find": "nutrition, and exercise",
+      "with": "nutrition and exercise"
+    },
+    {
+      "find": "dance, or play",
+      "with": "dance or play"
+    },
+    {
+      "find": "movement, and healthy",
+      "with": "movement and healthy"
+    },
+    {
+      "find": "pray, or remember",
+      "with": "pray or remember"
+    }
+  ],
+  "editCell": [
+    {
+      "find": "analyse appreciate",
+      "with": "analyse, appreciate"
+    },
+    {
+      "find": "Test hypothesis(idea)",
+      "with": "Test hypotheses (ideas)"
+    },
+    {
+      "find": "manmade",
+      "with": "man-made"
+    },
+    {
+      "find": "leaning area",
+      "with": "learning area"
+    },
+    {
+      "find": "Breakdown",
+      "with": "Break down"
+    },
+    {
+      "find": "Express oneself (spoken and written) and effectively",
+      "with": "Express oneself effectively (spoken and written)"
+    },
+    {
+      "find": "Practice effective presentation",
+      "with": "Practise effective presentation"
+    },
+    {
+      "find": "relationships with other.",
+      "with": "relationships with others."
+    }
+  ],
+  "setHeading": [
+    {
+      "find": "COMPETENCES AND DESCRIPTORS",
+      "as": "h1"
+    },
+    {
+      "find": "Balancing skills",
+      "as": "head"
+    },
+    {
+      "find": "Key competences",
+      "as": "head",
+      "text": "Key competence",
+      "all": true
+    },
+    {
+      "find": "Key Competence:",
+      "as": "head",
+      "text": "Key competence",
+      "all": true
+    },
+    {
+      "find": "Specific Competence:",
+      "as": "head",
+      "text": "Specific Competence",
+      "all": true
+    },
+    {
+      "find": "Expected Standard:",
+      "as": "head",
+      "text": "Expected Standard",
+      "all": true
+    }
+  ],
+  "editAnswer": [
+    {
+      "find": "support, and improve",
+      "with": "support and improve"
+    },
+    {
+      "find": "running, or playing",
+      "with": "running or playing"
+    },
+    {
+      "find": "pitch, and cooperate",
+      "with": "pitch and cooperate"
+    },
+    {
+      "find": "clapping, and dancing",
+      "with": "clapping and dancing"
+    },
+    {
+      "find": "values, and history",
+      "with": "values and history"
+    },
+    {
+      "find": "shell, or footprint",
+      "with": "shell or footprint"
+    },
+    {
+      "find": "flexible, and easy",
+      "with": "flexible and easy"
+    },
+    {
+      "find": "neat, and well-shaped",
+      "with": "neat and well-shaped"
+    },
+    {
+      "find": "even, and well-shaped",
+      "with": "even and well-shaped"
+    },
+    {
+      "find": "strong, and keep",
+      "with": "strong and keep"
+    },
+    {
+      "find": "complete, and colourful",
+      "with": "complete and colourful"
+    },
+    {
+      "find": "Crochet + minim",
+      "with": "Crotchet + minim"
+    },
+    {
+      "find": "accept the responses which are not listed but are correct",
+      "with": "accept responses which are not listed but are correct."
+    },
+    {
+      "find": "to practice movements",
+      "with": "to practise movements"
+    }
+  ],
+  "subtext": [
+    {
+      "from": "shirts, and trainers",
+      "to": "shirts and trainers"
+    },
+    {
+      "from": "colours, and details",
+      "to": "colours and details"
+    },
+    {
+      "from": "healthy, and flexible",
+      "to": "healthy and flexible"
+    },
+    {
+      "from": "balance, and flexibility",
+      "to": "balance and flexibility"
+    },
+    {
+      "from": "clothing, and traditional",
+      "to": "clothing and traditional"
+    },
+    {
+      "from": "circles, or other",
+      "to": "circles or other"
+    },
+    {
+      "from": "made, and how",
+      "to": "made and how"
+    },
+    {
+      "from": "colours, and themes",
+      "to": "colours and themes"
+    },
+    {
+      "from": "how they made it",
+      "to": "how they made it."
+    },
+    {
+      "from": " would have been drawn before lesson",
+      "to": ""
+    },
+    {
+      "from": "will let the learners",
+      "to": "let the learners"
+    },
+    {
+      "from": "what they made,  and how they made the final product",
+      "to": "what they made and how they made the final product."
+    },
+    {
+      "from": "what they made, how they arranged the small pieces,",
+      "to": "what they made and how they arranged the small pieces."
+    }
+  ],
+  "asBullet": [
+    "Balancing skills using various equipment displayed"
+  ],
+  "images": {
+    "image1.png": {
+      "src": "Expressive Arts G4 TG-hires/image1.png"
+    },
+    "image3.png": {
+      "src": "Expressive Arts G4 TG-hires/image3.png"
+    }
+  },
+  "pageBreakBefore": [
+    "The Ministry appreciates the efforts of the authors",
+    "It is hoped that this book will serve as a valuable resource",
+    "ZEPH further appreciates the institutions",
+    "Movement activities help to develop physical fitness",
+    {
+      "find": "End of Topic Assessment",
+      "near": "What is paper work in crafts?"
+    }
+  ]
+}
