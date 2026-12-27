@@ -142,7 +142,7 @@
   "keepFrontOrder": true,
   "_note_keepFrontOrder": "Front matter in the PDF order: Abalembele icitabo > Ishiwi lya ntanshi > Itontonkanyo lya balembele > Ubutotelo > Umusapu.",
   "coverImage": "Icibemba Form 3 LB-art/cover.png",
-  "_note_coverImage": "The client's own cover picture (title page p3, 1441 px), Real-ESRGAN 4x.",
+  "_note_coverImage": "User 27 Dec 2026: \"remaking the cover image to look good\". New picture (gpt-image-2, quality low, Real-ESRGAN x4 on the iGPU, 2800 px; spec in the .artprompts.json): six Zambian learners in uniform reading and writing round a table - one boy in a wheelchair, one girl with albinism, one girl with a hearing aid (house rule for more than three people) - before a Bemba village, ngoma drummers, a dancer and a waterfall. No lettering, no AI badge, C2PA chunk stripped. The client picture is kept as cover.original.png.",
   "_note_round1": "Round 1 = the CDC reviewer's 25 highlight comments on the client PDF (27 Dec 2026). Applied at their own spots below; the words that are plain misspellings also went into the engine's Icibemba spelling list (src/typeset/lexicon/bemba.json) so every Icibemba book gets them. Not applied as asked, flagged: p5 IFILI MUCITABO and p12 'baleembele' (both clash with the engine's spelling list); p11/p13 'Ishiwi Lya Ntanshi' / 'Ubutotelo' only change the letter case of a banner heading, which the house style sets in capitals.",
   "editAll": [
     {
