@@ -1,0 +1,203 @@
+{
+  "_note_source": "No Word manuscript exists: the .docx was rebuilt from the client's laid-out PDF 'ICIBEMBA FORM 3 LB Post verification Corrections.pdf' (178 pp: cover spread, half-title, title, imprint, 5 contents pages, front matter i-x, body 1-163; printed page = PDF page - 15). Unit bars (tall orange), ICIPANDE bars (orange), cyan sub-heads, activity pills (IFYAKUCITA / IFYAKULEMBA), pictures, the one ruled table (p12) and the text were read from the PDF; the contents list is the engine's own.",
+  "localLabels": true,
+  "coversInBook": true,
+  "subject": "Icibemba",
+  "authors": [
+    "L. Mwape",
+    "M. G. Mpange",
+    "C. Mulenga",
+    "J. Mwansa"
+  ],
+  "authorLabel": "Abalembele",
+  "hyphenate": false,
+  "isbn": "978-9982-01-757-8",
+  "_note_isbn": "ISBN as printed on the client's cover barcode and imprint - the same number the Literature in Icibemba F3 TG carries; to be confirmed with ZEPH.",
+  "activityTitles": [
+    "IFYAKUCITA",
+    "IFYAKULEMBA"
+  ],
+  "oneActivityPerBox": true,
+  "tocTitle": "Ifili mu Citabo",
+  "_note_toc": "Reviewer p5: 'IFILI MUCITABO'. Not applied: the engine's Icibemba spelling list has mucitabo -> mu citabo (Literature in Icibemba F3 LB reviewer); the lexicon wins on a clash (user 23 Dec 2026). Flagged for CDC.",
+  "topSections": "^(UMUTWE|UKUMONA IFILENGWA|UKUSEFYA INTAMBI|IMYENDELE|IMIKALILE|UBUPILIBULO BWA MASHIWI)",
+  "coverWords": {
+    "authors": "ABALEMBELE",
+    "printedBy": "Capekanishiwa naba",
+    "contents": "Ifili mu Citabo"
+  },
+  "layoutCredit": [
+    "Teddy Ng`ambi",
+    "Munema Munakaila"
+  ],
+  "_note_imprint": "Copyright page in the house model: bold label over plain value, the PDF's own Icibemba labels and names. Layout: Teddy Ng`ambi first, the manual typesetter Munema Munakaila (as the PDF names him) kept second.",
+  "replaceBlocks": [
+    {
+      "find": "© Zambia Educational Publishing House, 2026",
+      "with": [
+        {
+          "para": "© Zambia Educational Publishing House (2026)",
+          "center": true
+        },
+        {
+          "para": "Insambu shonse shasungwa. Fyonse ifilembelwe, tafifwile fya lembululwa, ukusungwa umo fingafumishiwa nangu ukusabankanishiwa munshila iili yonse ukwabula ukupoka insambu ukufuma kuba fumishe ici citabo.",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Abapitulwike mu citabo:**",
+          "center": true
+        },
+        {
+          "para": "Ba Mwandama Vernon Ngosa",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Abaalangile niba:**",
+          "center": true
+        },
+        {
+          "para": "……………………………………………",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Abaapekenye imimonekele ya citabo:**",
+          "center": true
+        },
+        {
+          "para": "Teddy Ng`ambi",
+          "center": true
+        },
+        {
+          "para": "Munema Munakaila",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Ukusabankanya umuku wa kubalipo:**",
+          "center": true
+        },
+        {
+          "para": "……………………………………………",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "Zambia Educational Publishing House",
+          "center": true
+        },
+        {
+          "para": "Light Industrial Area",
+          "center": true
+        },
+        {
+          "para": "Chishango Road",
+          "center": true
+        },
+        {
+          "para": "P.O. Box 32708",
+          "center": true
+        },
+        {
+          "para": "Lusaka, Zambia",
+          "center": true
+        },
+        {
+          "vspace": "8mm"
+        },
+        {
+          "para": "**ISBN:**",
+          "center": true
+        },
+        {
+          "para": "978-9982-01-757-8",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Icitabo Capekanishiwa Naba:**",
+          "center": true
+        },
+        {
+          "para": "Zambia Educational Publishing House",
+          "center": true
+        }
+      ]
+    }
+  ],
+  "keepFrontOrder": true,
+  "_note_keepFrontOrder": "Front matter in the PDF order: Abalembele icitabo > Ishiwi lya ntanshi > Itontonkanyo lya balembele > Ubutotelo > Umusapu.",
+  "coverImage": "Icibemba Form 3 LB-art/cover.png",
+  "_note_coverImage": "The client's own cover picture (title page p3, 1441 px), Real-ESRGAN 4x.",
+  "_note_round1": "Round 1 = the CDC reviewer's 25 highlight comments on the client PDF (27 Dec 2026). Applied at their own spots below; the words that are plain misspellings also went into the engine's Icibemba spelling list (src/typeset/lexicon/bemba.json) so every Icibemba book gets them. Not applied as asked, flagged: p5 IFILI MUCITABO and p12 'baleembele' (both clash with the engine's spelling list); p11/p13 'Ishiwi Lya Ntanshi' / 'Ubutotelo' only change the letter case of a banner heading, which the house style sets in capitals.",
+  "editAll": [
+    {
+      "find": "ABALEEMBA ICITABO",
+      "with": "ABALEMBELE ICITABO"
+    },
+    {
+      "find": "mulimi lumo ukutwala",
+      "with": "mululimi lumo ukutwala"
+    },
+    {
+      "find": "ifikumine pa lyashi ulefwaya.",
+      "with": "ifikumine pa lyashi mulefwaya."
+    },
+    {
+      "find": "pa ukusanga amashiwi",
+      "with": "pa kusanga amashiwi"
+    },
+    {
+      "find": "Na abanakshi bonse",
+      "with": "Nabanakashi bonse"
+    },
+    {
+      "find": "nalio lyena",
+      "with": "nalimo lyena"
+    },
+    {
+      "find": "tabaleinukishe",
+      "with": "tabaleibukisha"
+    },
+    {
+      "find": "ifiila.ubwalwa. Bambi",
+      "with": "ifiila. Bambi"
+    },
+    {
+      "find": "bafyalwa na baana",
+      "with": "bafyala na baana"
+    },
+    {
+      "find": "Balitendeke pa ubuntunse.",
+      "with": "Balitendeke pa buntunse."
+    },
+    {
+      "find": "ukushimka icine",
+      "with": "ukushimika icine"
+    },
+    {
+      "find": "ku mulandu lipelwe.",
+      "with": "ku mulandu upeelwe."
+    },
+    {
+      "find": "IFYA KULEMBA:",
+      "with": "IFYAKULEMBA:"
+    }
+  ],
+  "topSectionsMatchCase": true,
+  "_note_labels": "One activity label typed with a space (IFYA KULEMBA:, printed p110) set as the book writes it everywhere else, so it is boxed like the other 137."
+}
