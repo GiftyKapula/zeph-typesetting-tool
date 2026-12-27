@@ -196,8 +196,136 @@
     {
       "find": "IFYA KULEMBA:",
       "with": "IFYAKULEMBA:"
+    },
+    {
+      "find": "9. Bukankala nshi ubwaba mu ukupumuna",
+      "with": "8. Bukankala nshi ubwaba mu ukupumuna"
+    },
+    {
+      "find": "5. Leemba ificoleko fibili.",
+      "with": "1. Leemba ificoleko fibili."
+    },
+    {
+      "find": "6. Londolola ilyashi ilya ukubelengela",
+      "with": "2. Londolola ilyashi ilya ukubelengela"
+    },
+    {
+      "find": "7. Lemba ifikomo ifikonkwa pa kulemba ifyacitike.",
+      "with": "3. Lemba ifikomo ifikonkwa pa kulemba ifyacitike."
+    },
+    {
+      "find": "6. Landa umulandu baleikakila",
+      "with": "5. Landa umulandu baleikakila"
+    },
+    {
+      "find": "7. Lumbula umukashi wa mfumu uwakulekelesha",
+      "with": "6. Lumbula umukashi wa mfumu uwakulekelesha"
+    },
+    {
+      "find": "8. Londolola umwalola amashiwi aya:",
+      "with": "7. Londolola umwalola amashiwi aya:"
+    },
+    {
+      "find": "as ling as there",
+      "with": "as long as there"
+    },
+    {
+      "find": "AMEEPUSHO YAKU SONDWELELA UMUTWE",
+      "with": "AMEEPUSHO YAKUSONDWELELA UMUTWE"
+    },
+    {
+      "find": "aya amashiwi. i.ukusekwila ii.ukusombola",
+      "with": "aya amashiwi. i. ukusekwila ii. ukusombola"
     }
   ],
   "topSectionsMatchCase": true,
-  "_note_labels": "One activity label typed with a space (IFYA KULEMBA:, printed p110) set as the book writes it everywhere else, so it is boxed like the other 137."
+  "_note_labels": "One activity label typed with a space (IFYA KULEMBA:, printed p110) set as the book writes it everywhere else, so it is boxed like the other 137.",
+  "_note_numbering": "Print check 27 Dec 2026 (house style §4: questions run 1..N): three numbering slips in the PDF set right - printed p13 AMEEPUSHO 1-7, 9 -> 8; p72 AMEEPUSHO 5, 6, 7, 4 -> 1, 2, 3, 4; p76 AMEPUSHO 1-4, 6, 7, 8 -> 5, 6, 7.",
+  "wordFix": {
+    "abanankashi": "abanakashi",
+    "Abanankashi": "Abanakashi",
+    "likalama": "likalamba",
+    "Likalama": "Likalamba",
+    "ibupilibulo": "ubupilibulo",
+    "Ibupilibulo": "Ubupilibulo",
+    "ululumi": "ululimi",
+    "Ululumi": "Ululimi",
+    "ictabo": "icitabo",
+    "Ictabo": "Icitabo",
+    "inceende": "incende",
+    "Inceende": "Incende",
+    "ifikaankala": "ifikankala",
+    "Ifikaankala": "Ifikankala",
+    "ubukankaala": "ubukankala",
+    "Ubukankaala": "Ubukankala",
+    "ukuleemnba": "ukulemba",
+    "Ukuleemnba": "Ukulemba",
+    "pantashi": "pa ntanshi",
+    "Pantashi": "Pa ntanshi",
+    "kalunwe": "kalundwe",
+    "Kalunwe": "Kalundwe",
+    "abakasnana": "abakashana",
+    "Abakasnana": "Abakashana",
+    "muchindikwa": "mucindikwa",
+    "Muchindikwa": "Mucindikwa",
+    "ubumii": "ubumi",
+    "Ubumii": "Ubumi",
+    "imilamdu": "imilandu",
+    "Imilamdu": "Imilandu",
+    "develipment": "development",
+    "Develipment": "Development",
+    "everthing": "everything",
+    "Everthing": "Everything",
+    "thins": "things",
+    "Thins": "Things",
+    "draught": "drought",
+    "Draught": "Drought"
+  },
+  "_note_wordFix": "Print check 27 Dec 2026: plain typing slips (a non-word whose right form the book uses elsewhere), this book only - not added to the engine (CDC has not confirmed them). English passages: develipment, everthing, as ling as, thins, draught. List: Downloads \"Icibemba Form 3 LB - print check fixes.csv\".",
+  "runOn": [
+    {
+      "find": "ICIPANDE",
+      "near": "Babili-babili lanshanyeni ubupilibulo bwa nundwa isha kulundulula"
+    },
+    {
+      "find": "ICIPANDE",
+      "near": "inshila winga bomfya pakuti ubunonshi bwa mu caalo"
+    },
+    {
+      "find": "ICIPANDE",
+      "near": "Babili babili langeni ifishinka ifi pusene kwi tontonkayo pa makwebo"
+    },
+    {
+      "find": "ICIPANDE",
+      "near": "Sala insoselo ishikwete ubupilibulo bumo bwine"
+    },
+    {
+      "find": "ICIPANDE",
+      "near": "Londolola intampulo umuntu enga konka pakufuma mubupina"
+    },
+    {
+      "find": "ICIPANDE",
+      "near": "pa mibofeshe ya miti ikola"
+    }
+  ],
+  "_note_runOn": "Print check 27 Dec 2026: six ICIPANDE parts run on after the last lines of the part before (each fresh page would have left one to three lines or a small box alone on the page above).",
+  "pageBreakBefore": [
+    {
+      "find": "AMEEPUSHO YAKUSONDWELELA UMUTWE",
+      "near": "Lumbula impendwa ya abantu abafwile ukusangwa mu kasela"
+    },
+    {
+      "find": "AMEEPUSHO YAKUSONDWELELA UMUTWE",
+      "near": "Pwishishisha uyu umuseela"
+    },
+    {
+      "find": "AMEEPUSHO YAKUSONDWELELA UMUTWE",
+      "near": "Tantika ifikonka panuma iyakupwisha ukubelenga umulandu"
+    },
+    {
+      "find": "UKUBELENGA NA UKUSANSAMUKA",
+      "near": "Ulwimbo lwa cishipa"
+    }
+  ],
+  "_note_pageBreakBefore": "Print check 27 Dec 2026: three end-of-unit question lists (units 4, 9, 10) start on the next page with their heading - they ran one to three lines over, alone on a page before the next unit opener."
 }

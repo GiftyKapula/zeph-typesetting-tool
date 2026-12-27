@@ -208,9 +208,14 @@ function reshapeBoxes(blocks, ov) {
   }
   //   runOn: ["Sub-Topic 3.11.1"] — that sub-topic heading runs on after the text above it
   //          instead of opening a fresh page (the page before it was left nearly empty)
+  //          `{ find, near }`: the first such heading after the block containing `near` (a book
+  //          whose units repeat the same titles: "ICIPANDE CALENGA BUTATU: UKULEMBA", Icibemba F3 LB)
   for (const ro of ov.runOn || []) {
-    const h = out.find((b) => b && b.t === "h2" && String(b.text || "").includes(ro));
-    if (h) h.nobreak = true; else console.warn("!  runOn not matched:", ro);
+    const find = typeof ro === "string" ? ro : ro.find;
+    let k0 = 0;
+    if (typeof ro === "object" && ro.near) { const p = positions(out).find((q) => textAt(q).includes(ro.near)); k0 = p ? p[0] : out.length; }
+    const h = out.slice(k0).find((b) => b && b.t === "h2" && String(b.text || "").includes(find));
+    if (h) h.nobreak = true; else console.warn("!  runOn not matched:", JSON.stringify(ro));
   }
   for (const np of ov.newPage || []) {
     const ps = positions(out);

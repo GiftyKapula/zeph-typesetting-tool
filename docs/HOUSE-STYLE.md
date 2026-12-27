@@ -156,7 +156,7 @@ off, so a change only touches the books that opt in. Keys:
 | `keepNext` | `[{ find, near? }]` — a line inside a box kept on the same page as the line after it (a 2-line "Expected Competences:" otherwise left alone over the page); it runs last, so it can name a retyped code line, and it extends a group the line already closes (a bold lead-in kept with its paragraph) |
 | `splitTable` / `dropTable` | `["text"]` — a (one-cell) table holding an activity: its lines back as paragraphs, list items kept / the table deleted (its content rebuilt elsewhere) |
 | `keepWhole` / `newPage` | `[{ find, near? }]` — that box moves to the next page whole when it does not fit / a page break before that block |
-| `runOn` | `["Sub-Topic 3.11.1"]` — that sub-topic runs on after the text above instead of opening a fresh page |
+| `runOn` | `["Sub-Topic 3.11.1"]` — that sub-topic runs on after the text above instead of opening a fresh page; `{ find, near }` takes the first such heading after the block containing `near`, for a book whose units repeat the same sub-topic titles (Icibemba F3 LB: "ICIPANDE CALENGA BUTATU: UKULEMBA") |
 | `boldLead` | `["What You Should Learn:" \| { lead, near }]` — the label bold wherever it opens a paragraph (or only the first after `near`) |
 | `codeConsole` / `codeSql` | `true` — every Python console session (`>>>` / `...` lines and their output) / every SQL statement line in the code font |
 | `mergeTables` | `[{ first, second }]` — one table the PDF's page break cut in two joined back (a heading between them goes first) |
