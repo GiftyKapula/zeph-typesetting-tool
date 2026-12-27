@@ -889,7 +889,7 @@
   "images": {
     "image8.png": {
       "w": 370,
-      "src": "Expressive Arts G4 LB-hires/image8.png"
+      "src": "Expressive Arts G4 LB-art/image4-jpeg-inclusive.png"
     },
     "image9.jpeg": {
       "w": 300,
@@ -972,7 +972,8 @@
       "src": "Expressive Arts G4 LB-art/image25-png-inclusive.png"
     },
     "image4.png": {
-      "src": "Expressive Arts G4 LB-hires/image4.png"
+      "src": "Expressive Arts G4 LB-art/image4-png-lines.png",
+      "w": 340
     },
     "image14.png": {
       "src": "Expressive Arts G4 LB-hires/image14.png"
@@ -987,10 +988,10 @@
       "src": "Expressive Arts G4 LB-hires/image12.png"
     },
     "image29.png": {
-      "src": "Expressive Arts G4 LB-hires/image29.png"
+      "src": "Expressive Arts G4 LB-art/image29-png-labels.png"
     },
     "image30.png": {
-      "src": "Expressive Arts G4 LB-hires/image30.png"
+      "src": "Expressive Arts G4 LB-art/image30-png-labels.png"
     },
     "image20.png": {
       "src": "Expressive Arts G4 LB-hires/image20.png"
@@ -999,13 +1000,13 @@
       "src": "Expressive Arts G4 LB-hires/image23.png"
     },
     "image31.png": {
-      "src": "Expressive Arts G4 LB-hires/image31.png"
+      "src": "Expressive Arts G4 LB-art/image31-png-labels.png"
     },
     "image28.png": {
       "src": "Expressive Arts G4 LB-hires/image28.png"
     },
     "image5.jpeg": {
-      "src": "Expressive Arts G4 LB-hires/image5-jpeg.png"
+      "src": "Expressive Arts G4 LB-art/image5-jpeg-centre.png"
     },
     "image21.png": {
       "src": "Expressive Arts G4 LB-hires/image21.png"
