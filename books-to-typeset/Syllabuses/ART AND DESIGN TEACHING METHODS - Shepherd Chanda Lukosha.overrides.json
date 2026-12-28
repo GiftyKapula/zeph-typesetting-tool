@@ -17,8 +17,11 @@
   "year": 2026,
   "descriptorBullets": true,
   "tocGap": "6pt",
-  "_coverColour": "The subject hash gave navy 16284f, which Music Content already prints on; maroon 7a1f3d is used by no other syllabus.",
-  "coverColour": "7a1f3d",
+  "_coverSocialSciences": "CDC Social Sciences colour code is green (Mr. Musonda, CDC, 2026-11-11); Art and Design is one of the eight Social Sciences subjects, so the group cover: green #0f6b3a, peach band, dark Impact title, as PE, RE and Music (user 2026-12-28: colours are grouped, keep them).",
+  "coverColour": "0f6b3a",
+  "coverBand": "ffd9c3",
+  "coverTitleColour": "2c2e35",
+  "coverTitleFont": "Impact",
   "setHeading": [
     {
       "_why": "lettered sub-items of Admission Requirements, not sections",
