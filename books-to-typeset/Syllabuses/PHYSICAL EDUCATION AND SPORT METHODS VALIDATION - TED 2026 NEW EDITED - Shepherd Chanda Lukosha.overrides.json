@@ -47,6 +47,36 @@
     {
       "find": "First Published 2025",
       "with": "First Published 2026"
+    },
+    {
+      "_why": "PROOFREAD round 1 (2 Dec 2026), p5: remove comma and insert and between Life Skills and Health Education",
+      "find": "Life Skills, Health Education, Climate",
+      "with": "Life Skills and Health Education, Climate"
+    },
+    {
+      "_why": "PROOFREAD round 1 (2 Dec 2026), p5: competencies -> competences",
+      "find": "expected competencies",
+      "with": "expected competences"
+    },
+    {
+      "_why": "PROOFREAD round 1 (2 Dec 2026), p5 word fix carried (not the Muzumara reference title)",
+      "find": "pedagogical competencies",
+      "with": "pedagogical competences"
+    },
+    {
+      "_why": "PROOFREAD round 1 (2 Dec 2026), p5 word fix carried",
+      "find": "developing competencies",
+      "with": "developing competences"
+    },
+    {
+      "_why": "PROOFREAD round 1 (2 Dec 2026), p5 word fix carried",
+      "find": "key competencies",
+      "with": "key competences"
+    },
+    {
+      "_why": "PROOFREAD round 1 (2 Dec 2026), p7: insert and Health Education after life skills",
+      "find": "digital literacy, life skills, climate change",
+      "with": "digital literacy, life skills and health education, climate change"
     }
   ],
   "cellSubtext": [
