@@ -1308,13 +1308,17 @@
   v(8pt)
   set par(leading: 0.9em)
   let tgap = T.at("tocGap", default: 10pt)
-  show outline.entry: it => { v(5pt, weak: true); upper(it) }
+  // Capitals for the entry's title only: upper() on the whole entry turned the
+  // front matter's roman page numbers into "IV", "VIII".
+  let capsentry(it) = link(it.element.location(), it.indented(if it.prefix() != none { upper(it.prefix()) },
+    [#upper(it.body()) #if it.fill != none { box(width: 1fr, it.fill) } else { h(1fr) } #it.page()]))
+  show outline.entry: it => { v(5pt, weak: true); capsentry(it) }
   let tdepth = T.at("tocDepth", default: 2)
   if serieslike {
-    show outline.entry.where(level: 1): it => { v(tgap, weak: true); text(fill: iaccent, weight: "bold")[#upper(it)] }
+    show outline.entry.where(level: 1): it => { v(tgap, weak: true); text(fill: iaccent, weight: "bold")[#capsentry(it)] }
     outline(title: none, depth: tdepth, indent: 1.2em)
   } else {
-    show outline.entry.where(level: 1): it => { v(tgap, weak: true); strong(upper(it)) }
+    show outline.entry.where(level: 1): it => { v(tgap, weak: true); strong(capsentry(it)) }
     outline(title: none, depth: tdepth, indent: 1.2em)
   }
 }

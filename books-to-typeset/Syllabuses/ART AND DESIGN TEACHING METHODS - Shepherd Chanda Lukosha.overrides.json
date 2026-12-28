@@ -1,0 +1,381 @@
+{
+  "_comment": [
+    "Art and Design Teaching Methods -- Secondary Teachers' Diploma syllabus, Years 1-2. Shepherd Chanda Lukosha.",
+    "First typeset by us 2026-12-28. No Word manuscript came in: Downloads\\missing-syllabi-teddy held only a PDF",
+    " (\"ART AND DESIGN METHODS VALIDATED DRAFT June 2026 - Shepherd Chanda Lukosha - Nampundu Special - typeset.pdf\", 29 pp), built",
+    " outside this repo with an older copy of the engine. The .docx here was rebuilt from that PDF's text and positions (headings, bullets,",
+    " italics, the Key Competences and matrix tables), wording verbatim, with these structural repairs made in the rebuild itself:",
+    " 1.1.1.1 the three educators (typed as bullets of their own) put in one bracket after the activity; 1.4.2.1 one activity broken over two",
+    " bullets joined; 1.5.2 was a sub-topic number with no title -> its competence (eye movement/coordination) folded into 1.5.1 Preparation",
+    " for Board Management as 1.5.1.2, and 1.5.3 became 1.5.2 (AUTHOR QUERY: if 1.5.2 had a title of its own, supply it);",
+    " \"pre-product\" and two DOIs rejoined where the PDF broke them; the Mulenga & Kabombwe reference and its URL rejoined.",
+    "",
+    "CHECK 28 Dec 2026 (user: fix all the issues) -- the wording below, each entry marked. House forms: practise (verb), -ise, programme."
+  ],
+  "subject": "Art and Design Teaching Methods",
+  "level": "Secondary Teachers' Diploma",
+  "year": 2026,
+  "descriptorBullets": true,
+  "tocGap": "6pt",
+  "_coverColour": "The subject hash gave navy 16284f, which Music Content already prints on; maroon 7a1f3d is used by no other syllabus.",
+  "coverColour": "7a1f3d",
+  "setHeading": [
+    {
+      "_why": "lettered sub-items of Admission Requirements, not sections",
+      "find": "a) Age limit",
+      "as": "label",
+      "keep": true
+    },
+    {
+      "find": "b) Academic Qualification",
+      "as": "label",
+      "keep": true
+    },
+    {
+      "find": "ASSESSMENT:",
+      "text": "ASSESSMENT",
+      "as": "h2"
+    },
+    {
+      "_why": "the two reading lists are sub-heads of REFERENCES, not contents entries",
+      "find": "RECOMMENDED",
+      "as": "label",
+      "keep": true
+    },
+    {
+      "find": "PRESCRIBED READING",
+      "as": "label",
+      "keep": true
+    },
+    {
+      "_why": "lead lines of the two lists under Outcomes of the Course",
+      "find": "HERE ARE SOME POTENTIAL OUTCOMES OF THIS PROGRAM:",
+      "text": "Here are some potential outcomes of this programme:",
+      "as": "label",
+      "keep": true
+    },
+    {
+      "find": "THE CAREER PROSPECTS RESULTING FROM THESE OUTCOMES INCLUDE:",
+      "text": "The career prospects resulting from these outcomes include:",
+      "as": "label",
+      "keep": true
+    }
+  ],
+  "subtext": [
+    {
+      "_why": "Preface typo",
+      "from": "The Role of Art I the Community",
+      "to": "The Role of Art in the Community"
+    },
+    {
+      "from": "Entrepreneurship, , with",
+      "to": "Entrepreneurship, with"
+    },
+    {
+      "_why": "full stop missing",
+      "from": "overall direction of this syllabus",
+      "to": "overall direction of this syllabus."
+    },
+    {
+      "from": "The program focuses",
+      "to": "The programme focuses"
+    },
+    {
+      "from": "applicable in the programme",
+      "to": "applicable in the programme."
+    },
+    {
+      "from": "teaching subject (s)",
+      "to": "teaching subject(s)"
+    },
+    {
+      "from": "(2 periods /week of 60 minutes each)",
+      "to": "(2 periods/week of 60 minutes each)."
+    },
+    {
+      "_why": "references: web-page tags pasted in with the entries",
+      "from": " UCL Discovery+1",
+      "to": ""
+    },
+    {
+      "from": " (Use for CBE/CBC design principles and assessment models.) ERIC",
+      "to": ""
+    },
+    {
+      "from": " SpringerLink",
+      "to": ""
+    },
+    {
+      "from": " SAGE Journals",
+      "to": ""
+    },
+    {
+      "from": "Routledge. Routledge",
+      "to": "Routledge."
+    },
+    {
+      "from": "10.pdf. ijern.com",
+      "to": "10.pdf."
+    },
+    {
+      "from": "e.tal.",
+      "to": "et al."
+    },
+    {
+      "_why": "Richard Hickman, Why We Make Art and Why It Is Taught",
+      "from": "Hichman",
+      "to": "Hickman"
+    },
+    {
+      "from": "Hickman, R. (2005).",
+      "to": "Hickman, R. (2005). "
+    },
+    {
+      "from": "International Conference proceedings",
+      "to": "International Conference proceedings."
+    }
+  ],
+  "cellSubtext": [
+    {
+      "_why": "Key Competences: 'urgency' for 'identity' (understanding oneself in relation to others)",
+      "from": "developing a sense of urgency",
+      "to": "developing a sense of identity"
+    },
+    {
+      "from": "Develop a distinctive and original artistic products",
+      "to": "Develop distinctive and original artistic products"
+    },
+    {
+      "from": "balance, contrast, and proportional",
+      "to": "balance, contrast and proportion"
+    },
+    {
+      "from": "Exhibit Proficiency",
+      "to": "Exhibit proficiency"
+    },
+    {
+      "from": "digital presentation and portfolios",
+      "to": "digital presentations and portfolios"
+    },
+    {
+      "from": "identify, key issues, and developing well-reasoned",
+      "to": "identify key issues and develop well-reasoned"
+    },
+    {
+      "from": "and how the impact artistic",
+      "to": "and how they impact artistic"
+    },
+    {
+      "from": "Recognising ones emotions",
+      "to": "Recognising one’s emotions"
+    },
+    {
+      "from": "convey meaning understanding the relationship",
+      "to": "convey meaning, understanding the relationship"
+    },
+    {
+      "from": "community-based projects activism",
+      "to": "community-based projects, activism"
+    },
+    {
+      "from": "strategies in Art and design",
+      "to": "strategies in art and design"
+    },
+    {
+      "_why": "matrix",
+      "from": "Chales Lwanga",
+      "to": "Charles Lwanga"
+    },
+    {
+      "from": "Mindolo Ecumenical Mongu",
+      "to": "Mindolo Ecumenical, Mongu"
+    },
+    {
+      "from": "Zambian Skills Center and Trade Schools",
+      "to": "Zambian Skills Centres and Trade Schools"
+    },
+    {
+      "from": "historical, culture and theoretical",
+      "to": "historical, cultural and theoretical"
+    },
+    {
+      "from": "Reviewing historical cultural and",
+      "to": "Reviewing historical, cultural and"
+    },
+    {
+      "_why": "bracket never closed",
+      "from": "(Maximum Mukobeko Prison,",
+      "to": "(Mukobeko Maximum Security Prison…)"
+    },
+    {
+      "_why": "bracket never closed",
+      "from": "(education, parenting, Community Art Assessment",
+      "to": "(education, parenting, community art assessment…)"
+    },
+    {
+      "from": "Designing and conduct research projects",
+      "to": "Designing and conducting research projects"
+    },
+    {
+      "from": "justified according",
+      "to": "justified accordingly"
+    },
+    {
+      "from": "Practice Peer teaching",
+      "to": "Practise peer teaching"
+    },
+    {
+      "from": "Practicing Peer teaching",
+      "to": "Practising peer teaching"
+    },
+    {
+      "from": "Evaluating of peer teaching",
+      "to": "Evaluating peer teaching"
+    },
+    {
+      "from": "Peer teaching practiced and correctly",
+      "to": "Peer teaching practised correctly"
+    },
+    {
+      "from": "Preparation for board Management",
+      "to": "Preparation for Board Management"
+    },
+    {
+      "from": "Practice finger exercise",
+      "to": "Practise finger exercise"
+    },
+    {
+      "from": "Practice eye movement/ coordination",
+      "to": "Practise eye movement/coordination"
+    },
+    {
+      "from": "Eye movement/ coordination practiced",
+      "to": "Eye movement/coordination practised"
+    },
+    {
+      "from": "posture practiced correctly",
+      "to": "posture practised correctly"
+    },
+    {
+      "from": "Practice Effective use of the board",
+      "to": "Practise effective use of the board"
+    },
+    {
+      "from": "Practicing finger",
+      "to": "Practising finger"
+    },
+    {
+      "from": "Practicing eye",
+      "to": "Practising eye"
+    },
+    {
+      "from": "Practicing board",
+      "to": "Practising board"
+    },
+    {
+      "_why": "set bold with a colon, as a label with nothing under it",
+      "from": "Brainstorming, team work, individual, structured discussion and project:",
+      "to": "Brainstorming, teamwork, individual work, structured discussion and project work"
+    },
+    {
+      "from": "Assigning students, a project",
+      "to": "Assigning students a project"
+    },
+    {
+      "from": "Roger Fly formalism",
+      "to": "Roger Fry formalism"
+    },
+    {
+      "_why": "standard typed as a competence",
+      "from": "Classify teaching and learning materials effectively",
+      "to": "Teaching and learning materials classified effectively"
+    },
+    {
+      "from": "Selecting a hands on exercise",
+      "to": "Selecting a hands-on exercise"
+    },
+    {
+      "from": "selected cautiously",
+      "to": "selected appropriately"
+    },
+    {
+      "_why": "competence typed as an activity",
+      "from": "Identifying resource constraints in the improvisation",
+      "to": "Identify resource constraints in the improvisation"
+    },
+    {
+      "_why": "activity typed as a noun phrase",
+      "from": "Factors that lead to the constraints",
+      "to": "Identifying factors that lead to the constraints"
+    },
+    {
+      "from": "creating a modified teaching/learning materials in 2D and 3D using localized material",
+      "to": "creating modified teaching/learning materials in 2D and 3D using localised materials"
+    },
+    {
+      "_why": "bracket never closed",
+      "from": "Presentation of School Experiences (clarity, coherence, evidence to support justification of points raised",
+      "to": "Presenting school experiences (clarity, coherence, evidence to support justification of points raised)"
+    },
+    {
+      "from": "Conduct school experience Review",
+      "to": "Conduct school experience review"
+    },
+    {
+      "from": "School experience Review conducted",
+      "to": "School experience review conducted"
+    },
+    {
+      "from": "Applying educational Knowledge",
+      "to": "Applying educational knowledge"
+    },
+    {
+      "from": "Business start ups",
+      "to": "Business Start-ups"
+    },
+    {
+      "from": "Validating needs assessments findings for entrepreneurship. (pre-product launch)",
+      "to": "Validating needs assessment findings for entrepreneurship (pre-product launch)"
+    },
+    {
+      "from": "establishment of an enterprises",
+      "to": "establishment of enterprises"
+    },
+    {
+      "from": "execute entrepreneurial ideas. (Starting a private schools) focusing on vocational subjects, Producing P.V.C tiles, Ceramic tiles, Graphic design studio, Print making studios, Fashion design...)",
+      "to": "execute entrepreneurial ideas (starting private schools focusing on vocational subjects, producing PVC tiles, ceramic tiles, graphic design studios, printmaking studios, fashion design…)"
+    },
+    {
+      "from": "Needs assessment for entrepreneurship Business conducted",
+      "to": "Needs assessment for entrepreneurship conducted"
+    }
+  ],
+  "boldFind": [
+    {
+      "_why": "the two kinds of assessment set as run-in heads, as in the other Methods syllabuses",
+      "find": "College-Based Assessment"
+    },
+    {
+      "find": "Written Final Examinations"
+    }
+  ],
+  "pageBreakBefore": [
+    {
+      "_why": "page break: the Written Final Examinations head sat at the foot of the page, its text overleaf",
+      "find": "2. Written Final Examinations"
+    }
+  ],
+  "editCell": [
+    {
+      "_why": "1.7.2.1 activity typed as the competence ('Design valid ...'); the competence cell carries its number, so ^ matches only the activity",
+      "pattern": "^([•\\s]*)Design valid, reliable and effective tests and examinations",
+      "with": "$1Designing valid, reliable and effective tests and examinations"
+    },
+    {
+      "_why": "1.9.3.2 standard was a copy of 1.9.3.1's (resource constraints identified); written from its own competence",
+      "row": "1.9.3.2 Design an improvised teaching/ learning material",
+      "col": 4,
+      "with": "Improvised teaching/learning material designed appropriately"
+    }
+  ]
+}
