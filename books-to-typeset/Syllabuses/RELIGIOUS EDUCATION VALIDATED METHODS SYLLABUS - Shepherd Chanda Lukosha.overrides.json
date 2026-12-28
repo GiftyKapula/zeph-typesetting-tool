@@ -24,7 +24,12 @@
     "",
     "ROUND 2 (reviewer highlights on the 14 Nov print, Walima, 3 Dec 2026): 4 comments, all p22, answering the AUTHOR QUERY above.",
     " 1.5.3 Management of TLSM gets its own SUB-TOPIC cell beside \"Integrate different TLSM\" (editCell x2); renumberMatrix then counts",
-    " Use reflection and feedback 1.5.2.1, Integrate different TLSM 1.5.3.1, Implement classroom routines 1.5.3.2, as the reviewer marked (and as the manuscript typed them)."
+    " Use reflection and feedback 1.5.2.1, Integrate different TLSM 1.5.3.1, Implement classroom routines 1.5.3.2, as the reviewer marked (and as the manuscript typed them).",
+    "",
+    "CHECK 28 Dec 2026 (user: fix all the issues): front matter set like its neighbours. Outcomes of the Programme, Admission",
+    " Requirements and Teaching and Learning Methods made section heads (typed plain / as a bold lead line); Age limit and Academic Qualification",
+    " set as labels under Admission Requirements (as PE Methods); Upon completing the programme a label; the 18 outcome lines bulleted; Time",
+    " Allocation given its head; \"1. College-Based Assessments\" bold again like \"2. Written Final Examinations\" (the round-1 edit had dropped it)."
   ],
   "subject": "Religious Education Teaching Methods",
   "level": "Secondary Teachers' Diploma",
@@ -70,7 +75,7 @@
     {
       "_why": "editor notes typed into the text (\"(a was missing)\", \"(of was missing)\"); the words they asked for are already in (user, 13 Nov 2026: make it standard)",
       "find": "Time Allocation minimum of 3 hours and a (a was missing) maximum of (of was missing) 4 hours per week",
-      "with": "Time allocation: a minimum of 3 hours and a maximum of 4 hours per week."
+      "with": "A minimum of 3 hours and a maximum of 4 hours per week."
     },
     {
       "_why": "round 1 #4791",
@@ -110,5 +115,218 @@
       "from": "PRESCRIBED READINGS"
     }
   ],
-  "descriptorBullets": true
+  "descriptorBullets": true,
+  "setHeading": [
+    {
+      "_why": "CHECK 28 Dec: a section head typed plain",
+      "find": "Outcomes of the programme",
+      "text": "Outcomes of the Programme",
+      "as": "h2"
+    },
+    {
+      "find": "Upon completing the programme",
+      "text": "Upon completing the programme:",
+      "as": "label",
+      "keep": true
+    },
+    {
+      "find": "Admission Requirements",
+      "as": "h2"
+    },
+    {
+      "find": "Age limit",
+      "text": "Age Limit",
+      "as": "label",
+      "keep": true
+    },
+    {
+      "find": "Academic Qualification",
+      "as": "label",
+      "keep": true
+    },
+    {
+      "find": "Teaching and learning methods:",
+      "text": "Teaching and Learning Methods",
+      "as": "h2"
+    }
+  ],
+  "replaceBlocks": [
+    {
+      "_why": "CHECK 28 Dec: the outcome lines typed as plain paragraphs, bulleted",
+      "find": "Select and apply appropriate teaching methods and strategies for effective delivery of RE.",
+      "with": [
+        {
+          "listitem": "Select and apply appropriate teaching methods and strategies for effective delivery of RE.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Competently design schemes of work, lesson plans and both formative and summative assessments aligned with the competence-based curriculum.",
+      "with": [
+        {
+          "listitem": "Competently design schemes of work, lesson plans and both formative and summative assessments aligned with the competence-based curriculum.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Demonstrate the ability to facilitate active, participatory and inquiry-based learning in RE classrooms.",
+      "with": [
+        {
+          "listitem": "Demonstrate the ability to facilitate active, participatory and inquiry-based learning in RE classrooms.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Connect educational theories, philosophies, and learning approaches to practical RE teaching.",
+      "with": [
+        {
+          "listitem": "Connect educational theories, philosophies, and learning approaches to practical RE teaching.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Show sensitivity to diverse learners and promote respect, tolerance and ethical values through RE.",
+      "with": [
+        {
+          "listitem": "Show sensitivity to diverse learners and promote respect, tolerance and ethical values through RE.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Integrate ICT and varied instructional materials to enrich RE lessons.",
+      "with": [
+        {
+          "listitem": "Integrate ICT and varied instructional materials to enrich RE lessons.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Develop confidence, creativity and adaptability in addressing classroom challenges in RE.",
+      "with": [
+        {
+          "listitem": "Develop confidence, creativity and adaptability in addressing classroom challenges in RE.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Help learners apply religious values to real-life situations, fostering responsible citizenship, moral development and intercultural understanding",
+      "with": [
+        {
+          "listitem": "Help learners apply religious values to real-life situations, fostering responsible citizenship, moral development and intercultural understanding",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Develop schemes of work and lesson plans that align with the Competence-Based Curriculum (CBC) for RE.",
+      "with": [
+        {
+          "listitem": "Develop schemes of work and lesson plans that align with the Competence-Based Curriculum (CBC) for RE.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Integrate cross-cutting competences (critical thinking, citizenship, digital literacy, etc.) into RE lessons.",
+      "with": [
+        {
+          "listitem": "Integrate cross-cutting competences (critical thinking, citizenship, digital literacy, etc.) into RE lessons.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Use learner-centred, participatory, and innovative approaches such as discussions, projects, role play, inquiry, ICT and storytelling to make RE meaningful.",
+      "with": [
+        {
+          "listitem": "Use learner-centred, participatory, and innovative approaches such as discussions, projects, role play, inquiry, ICT and storytelling to make RE meaningful.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Teach learners from diverse religious, cultural and ability backgrounds with sensitivity and fairness.",
+      "with": [
+        {
+          "listitem": "Teach learners from diverse religious, cultural and ability backgrounds with sensitivity and fairness.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Promote values of tolerance, respect, moral integrity and peaceful co-existence.",
+      "with": [
+        {
+          "listitem": "Promote values of tolerance, respect, moral integrity and peaceful co-existence.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Design and use both formative and summative assessments, including performance-based tasks, to measure learners’ competences in RE.",
+      "with": [
+        {
+          "listitem": "Design and use both formative and summative assessments, including performance-based tasks, to measure learners’ competences in RE.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Apply educational theories, philosophies and models of learning to practical RE classroom situations.",
+      "with": [
+        {
+          "listitem": "Apply educational theories, philosophies and models of learning to practical RE classroom situations.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Select, adapt and create appropriate teaching and learning materials, including ICT tools, to support effective RE teaching.",
+      "with": [
+        {
+          "listitem": "Select, adapt and create appropriate teaching and learning materials, including ICT tools, to support effective RE teaching.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Guide learners to apply religious principles in solving real-life challenges, ethical decision-making and responsible citizenship.",
+      "with": [
+        {
+          "listitem": "Guide learners to apply religious principles in solving real-life challenges, ethical decision-making and responsible citizenship.",
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "find": "Reflect on their own teaching practices, adapt to changing educational needs and continuously improve their professional competence.",
+      "with": [
+        {
+          "listitem": "Reflect on their own teaching practices, adapt to changing educational needs and continuously improve their professional competence.",
+          "marker": "•"
+        }
+      ]
+    }
+  ],
+  "boldFind": [
+    {
+      "_why": "CHECK 28 Dec: as 2. Written Final Examinations",
+      "find": "College-Based Assessments"
+    }
+  ],
+  "insertHead": [
+    {
+      "_why": "CHECK 28 Dec: Time Allocation gets its head (the line opened \"Time allocation:\")",
+      "before": "maximum of 4 hours per week",
+      "head": "Time Allocation",
+      "as": "h2"
+    }
+  ]
 }
