@@ -895,7 +895,7 @@
   "images": {
     "image8.png": {
       "w": 370,
-      "src": "Expressive Arts G4 LB-art/image4-jpeg-inclusive.png"
+      "src": "Expressive Arts G4 LB-art/image4-jpeg-real.png"
     },
     "image9.jpeg": {
       "w": 300,
@@ -933,10 +933,10 @@
       "src": "Expressive Arts G4 LB-art/image24-png-inclusive.png"
     },
     "image32.png": {
-      "src": "Expressive Arts G4 LB-art/image32-png-inclusive.png"
+      "src": "Expressive Arts G4 LB-art/image32-png-real.png"
     },
     "image1.png": {
-      "src": "Expressive Arts G4 LB-art/cover-hero.png"
+      "src": "Expressive Arts G4 LB-art/cover-hero-v2.png"
     },
     "image2.jpeg": {
       "src": "Expressive Arts G4 LB-art/image2-jpeg-inclusive.png"
@@ -951,7 +951,7 @@
       "src": "Expressive Arts G4 LB-art/image3-png-inclusive.png"
     },
     "image4.jpeg": {
-      "src": "Expressive Arts G4 LB-art/image4-jpeg-inclusive.png"
+      "src": "Expressive Arts G4 LB-art/image4-jpeg-real.png"
     },
     "image5.png": {
       "src": "Expressive Arts G4 LB-art/image5-png-inclusive.png"
@@ -994,10 +994,10 @@
       "src": "Expressive Arts G4 LB-hires/image12.png"
     },
     "image29.png": {
-      "src": "Expressive Arts G4 LB-art/image29-png-labels.png"
+      "src": "Expressive Arts G4 LB-art/image29-png-real.png"
     },
     "image30.png": {
-      "src": "Expressive Arts G4 LB-art/image30-png-labels.png"
+      "src": "Expressive Arts G4 LB-art/image30-png-real.png"
     },
     "image20.png": {
       "src": "Expressive Arts G4 LB-hires/image20.png"
@@ -1006,13 +1006,13 @@
       "src": "Expressive Arts G4 LB-hires/image23.png"
     },
     "image31.png": {
-      "src": "Expressive Arts G4 LB-art/image31-png-labels.png"
+      "src": "Expressive Arts G4 LB-art/image31-png-real.png"
     },
     "image28.png": {
       "src": "Expressive Arts G4 LB-hires/image28.png"
     },
     "image5.jpeg": {
-      "src": "Expressive Arts G4 LB-art/image5-jpeg-centre.png"
+      "src": "Expressive Arts G4 LB-art/image5-jpeg-real.png"
     },
     "image21.png": {
       "src": "Expressive Arts G4 LB-hires/image21.png"
