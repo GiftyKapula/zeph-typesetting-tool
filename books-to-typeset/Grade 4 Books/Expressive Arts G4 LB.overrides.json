@@ -3,6 +3,8 @@
   "renumberTopics": true,
   "topicPrefix": "4",
   "renumberBoxes": "topic",
+  "//subtopics29Dec": "2026-12-29 reviewer: sub-topics were missing from the contents and the body - keepSubtopics brings the Sub-Topic headings back.",
+  "keepSubtopics": true,
   "moveBefore": [
     {
       "find": "Tumbling activities help improve flexibility and coordination",
@@ -98,6 +100,10 @@
     {
       "find": "collect simple plaiting materials such as grass",
       "with": "*In groups or individually, collect simple plaiting materials such as grass, sisal, banana fibre, yarn or strips of paper. Prepare the materials by cleaning and dividing them into equal strands. Practise different plaiting techniques such as the three-strand plait and the four-strand plait. Use these techniques to make small items like a belt, a rope or a decorative mat. When finished, display your plaited items to the class and explain which technique you used and how you arranged the strands.*"
+    },
+    {
+      "find": "Sub-Topic 4.4.2: Simple rhythmic Patterns",
+      "with": "Sub-Topic 4.4.2: Simple Rhythmic Patterns"
     }
   ],
   "edit": [

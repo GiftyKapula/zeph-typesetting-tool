@@ -6964,7 +6964,7 @@ function displayifyColumnMath(blocks) {
   };
   walk(blocks);
 }
-function stripPrimaryScaffold(blocks) {
+function stripPrimaryScaffold(blocks, { keepSubtopics = false } = {}) {
   const textOf = (b) => ((b.text) || (b.segs ? b.segs.map((s) => s.t).join("") : "")).trim();
   const SECTION = /^(ACRONYMS|GLOSSARY|LIST OF FIGURES|REFERENCES|BIBLIOGRAPHY)\b/i;
   // the label may be preceded by its competence code ("2.1.3 SUBTOPIC:") or followed
@@ -6994,8 +6994,9 @@ function stripPrimaryScaffold(blocks) {
       i = j - 1;
       continue;
     }
-    // a Sub-Topic heading (kept: the parent TOPIC heading)
-    if (isScaffoldHead(b, t) && SUBTOPIC.test(t)) continue;
+    // a Sub-Topic heading (kept: the parent TOPIC heading) — unless the book asks to
+    // keep its sub-topics in the body and the contents (`keepSubtopics: true`)
+    if (isScaffoldHead(b, t) && SUBTOPIC.test(t) && !keepSubtopics) continue;
     // a Specific Competence block: its label, the "you will learn to:" intro, and the
     // numbered competence-code paragraphs that immediately follow it
     if (isScaffoldHead(b, t) && SPECIFIC.test(t)) {
@@ -8315,9 +8316,10 @@ function normaliseQuestionMarkBold(blocks) {
   // Primary Learner's Books drop the teacher/curriculum scaffolding (Sub-Topics,
   // Specific Competences, Acronyms, Glossary, List of Figures, References). Gated on the
   // grade-derived level + "not a Teacher's Guide"; a per-book `keepScaffold: true`
-  // override opts a specific Learner's Book back out.
+  // override opts a specific Learner's Book back out; `keepSubtopics: true` keeps only
+  // the Sub-Topic headings (the rest of the scaffolding still goes).
   const isPrimaryLB = eduLevel === "Primary Education Level" && !isTeacherBookName(base);
-  if (isPrimaryLB && !ov.keepScaffold) blocks = stripPrimaryScaffold(blocks);
+  if (isPrimaryLB && !ov.keepScaffold) blocks = stripPrimaryScaffold(blocks, { keepSubtopics: !!ov.keepSubtopics });
 
   // ZEPH house style: put the OFFICIAL ZEPH logo (zeph-logo/image.png — a clean
   // transparent-background mark) on the front + back covers of EVERY book,
