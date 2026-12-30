@@ -1,0 +1,383 @@
+{
+  "_note_source": "No Word manuscript exists: the .docx was rebuilt from the client's laid-out PDF 'ICIBEMBA FORM 3 TG Post Verification Corrections.pdf' (226 pp: cover spread, title, imprint, 3 contents pages, front matter iv-xi, body 1-212; printed page = PDF page - 14). Unit openers (dark circle), front-matter pills, ICIPANDE bars, grey activity boxes, the ruled tables and the text were read from the PDF; the contents list is the engine's own.",
+  "localLabels": true,
+  "coversInBook": true,
+  "subject": "Icibemba",
+  "authors": [
+    "L. Mwape",
+    "M. G. Mpange",
+    "C. Mulenga",
+    "J. Mwansa"
+  ],
+  "authorLabel": "Abalembele",
+  "hyphenate": false,
+  "_note_isbn": "No ISBN: the TG's own imprint leaves it as dots (the Literature TG / Icibemba LB number 978-9982-01-757-8 is not this book's). To come from ZEPH.",
+  "tocTitle": "Ifili mu Citabo",
+  "_note_toc": "As the Icibemba F3 LB: 'Ifili mu Citabo' (engine spelling list mucitabo -> mu citabo).",
+  "topSections": "^(UMUTWE W|Ubupilibulo bwa Mashiwi|Ifyabomfeshiwe)",
+  "topSectionsMatchCase": true,
+  "coverWords": {
+    "authors": "ABALEMBELE",
+    "printedBy": "Capekanishiwa naba",
+    "contents": "Ifili mu Citabo"
+  },
+  "layoutCredit": [
+    "Teddy Ng`ambi",
+    "Macpherson Munema Munakaila"
+  ],
+  "_note_imprint": "Copyright page in the house model (as the Icibemba F3 LB): the PDF's own Icibemba labels and names; layout Teddy Ng`ambi first, the manual typesetter Macpherson Munema Munakaila (as this PDF names him) second.",
+  "replaceBlocks": [
+    {
+      "find": "© Zambia Educational Publishing House, 2026",
+      "with": [
+        {
+          "para": "© Zambia Educational Publishing House (2026)",
+          "center": true
+        },
+        {
+          "para": "Insambu shonse shasungwa. Fyonse ifilembelwe, tafifwile fya lembululwa, ukusungwa umo fingafumishiwa nangu ukusabankanishiwa munshila iili yonse ukwabula ukupoka insambu ukufuma kuba fumishe ici citabo.",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Abapitulwike mu citabo:**",
+          "center": true
+        },
+        {
+          "para": "Ba Mwandama Vernon Ngosa",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Abaalangile niba:**",
+          "center": true
+        },
+        {
+          "para": "……………………………………………",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Abaapekenye imimonekele ya citabo:**",
+          "center": true
+        },
+        {
+          "para": "Teddy Ng`ambi",
+          "center": true
+        },
+        {
+          "para": "Macpherson Munema Munakaila",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Ukusabankanya umuku wa kubalipo:**",
+          "center": true
+        },
+        {
+          "para": "……………………………………………",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "Zambia Educational Publishing House",
+          "center": true
+        },
+        {
+          "para": "Light Industrial Area",
+          "center": true
+        },
+        {
+          "para": "Chishango Road",
+          "center": true
+        },
+        {
+          "para": "P.O. Box 32708",
+          "center": true
+        },
+        {
+          "para": "Lusaka, Zambia",
+          "center": true
+        },
+        {
+          "vspace": "8mm"
+        },
+        {
+          "para": "**ISBN:**",
+          "center": true
+        },
+        {
+          "para": "……………………………………………",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Icitabo Capekanishiwa Naba:**",
+          "center": true
+        },
+        {
+          "para": "Zambia Educational Publishing House",
+          "center": true
+        }
+      ]
+    }
+  ],
+  "keepFrontOrder": true,
+  "coverImage": "Icibemba Form 3 TG-art/cover.png",
+  "_note_coverImage": "The Icibemba F3 LB's cover picture (27 Dec 2026, inclusion figures, no lettering) so the LB and TG match. The client's TG picture (cover.original.png) has English words (Speaking/Reading/Writing/Culture) and earrings - both against house rules for local-language covers.",
+  "editAll": [
+    {
+      "find": "ABALEEMBA ICITABO",
+      "with": "ABALEMBELE ICITABO"
+    },
+    {
+      "find": "TONTONKANYO LYA BALEMBELE",
+      "with": "ITONTONKANYO LYA BALEEMBELE"
+    },
+    {
+      "find": "IFYA KUBOMFYA ICI ICITABO",
+      "with": "IFYAKUBOMFYA ICITABO"
+    },
+    {
+      "find": "ku Pulaimale iibafushe ku",
+      "with": "ku Pulaimale iyo bafumishe ku"
+    },
+    {
+      "find": "3. Lumbula ifintu ifyo wishibisha nga ulelembesha",
+      "with": "2. Lumbula ifintu ifyo wishibisha nga ulelembesha"
+    },
+    {
+      "find": "7.Pilibula aya mashiwi",
+      "with": "7. Pilibula aya mashiwi"
+    }
+  ],
+  "_note_round1": "Round 1 = the CDC reviewer's 11 highlight comments on the client PDF (zeph form-3-icibemba-language-tg, 30 Dec 2026), as on the Icibemba F3 LB: #10545 ABALEEMBA -> ABALEMBELE ICITABO; #10549 ITONTONKANYO LYA BALEEMBELE (the engine's leemb -> lemb rule sets BALEMBELE, as the LB); #10551 IFYAKUBOMFYA ICITABO; #10546 iyo bafumishe; #10553/#10554/#10555 ifilesoswa, balanshanye, imisango - fixed at every occurrence and added to the engine's Icibemba spelling list. #10547/#10548/#10550/#10552 only change the letter case of a banner heading, which the house style (and the Icibemba F3 LB) sets in capitals: not applied.",
+  "wordFix": {
+    "abanankashi": "abanakashi",
+    "Abanankashi": "Abanakashi",
+    "likalama": "likalamba",
+    "Likalama": "Likalamba",
+    "ibupilibulo": "ubupilibulo",
+    "Ibupilibulo": "Ubupilibulo",
+    "ululumi": "ululimi",
+    "Ululumi": "Ululimi",
+    "ictabo": "icitabo",
+    "Ictabo": "Icitabo",
+    "inceende": "incende",
+    "Inceende": "Incende",
+    "ifikaankala": "ifikankala",
+    "Ifikaankala": "Ifikankala",
+    "ubukankaala": "ubukankala",
+    "Ubukankaala": "Ubukankala",
+    "ukuleemnba": "ukulemba",
+    "Ukuleemnba": "Ukulemba",
+    "pantashi": "pa ntanshi",
+    "Pantashi": "Pa ntanshi",
+    "kalunwe": "kalundwe",
+    "Kalunwe": "Kalundwe",
+    "abakasnana": "abakashana",
+    "Abakasnana": "Abakashana",
+    "muchindikwa": "mucindikwa",
+    "Muchindikwa": "Mucindikwa",
+    "ubumii": "ubumi",
+    "Ubumii": "Ubumi",
+    "imilamdu": "imilandu",
+    "Imilamdu": "Imilandu",
+    "develipment": "development",
+    "Develipment": "Development",
+    "everthing": "everything",
+    "Everthing": "Everything",
+    "thins": "things",
+    "Thins": "Things",
+    "draught": "drought",
+    "Draught": "Drought",
+    "aabasambi": "abasambi",
+    "Aabasambi": "Abasambi",
+    "abasaambi": "abasambi",
+    "Abasaambi": "Abasambi",
+    "abasambii": "abasambi",
+    "Abasambii": "Abasambi",
+    "akaselaa": "akasela",
+    "Akaselaa": "Akasela",
+    "baakafundisha": "bakafundisha",
+    "Baakafundisha": "Bakafundisha",
+    "bakafubdisha": "bakafundisha",
+    "Bakafubdisha": "Bakafundisha",
+    "bakfundisha": "bakafundisha",
+    "Bakfundisha": "Bakafundisha",
+    "bakafundusha": "bakafundisha",
+    "Bakafundusha": "Bakafundisha",
+    "bakafudisha": "bakafundisha",
+    "Bakafudisha": "Bakafundisha",
+    "kafunsdisha": "kafundisha",
+    "Kafunsdisha": "Kafundisha",
+    "bakaleemb": "bakaleemba",
+    "Bakaleemb": "Bakaleemba",
+    "balanshanyen": "balanshanye",
+    "Balanshanyen": "Balanshanye",
+    "balanshyanya": "balanshanya",
+    "Balanshyanya": "Balanshanya",
+    "balanshyanye": "balanshanye",
+    "Balanshyanye": "Balanshanye",
+    "balashanye": "balanshanye",
+    "Balashanye": "Balanshanye",
+    "ballondolola": "balondolola",
+    "Ballondolola": "Balondolola",
+    "beepwishe": "beepushe",
+    "Beepwishe": "Beepushe",
+    "boomfwe": "bomfwe",
+    "Boomfwe": "Bomfwe",
+    "caaalo": "caalo",
+    "Caaalo": "Caalo",
+    "educaton": "education",
+    "Educaton": "Education",
+    "ifakuleemba": "ifyakuleemba",
+    "Ifakuleemba": "Ifyakuleemba",
+    "ifikankalaa": "ifikankala",
+    "Ifikankalaa": "Ifikankala",
+    "ifilectekelwa": "ifilecetekelwa",
+    "Ifilectekelwa": "Ifilecetekelwa",
+    "ifinti": "ifintu",
+    "Ifinti": "Ifintu",
+    "ifkomo": "ifikomo",
+    "Ifkomo": "Ifikomo",
+    "iflembelwe": "ifilembelwe",
+    "Iflembelwe": "Ifilembelwe",
+    "ifsangwa": "ifisangwa",
+    "Ifsangwa": "Ifisangwa",
+    "illyashi": "ilyashi",
+    "Illyashi": "Ilyashi",
+    "ilyshi": "ilyashi",
+    "Ilyshi": "Ilyashi",
+    "lyshi": "lyashi",
+    "Lyshi": "Lyashi",
+    "imisanogo": "imisango",
+    "Imisanogo": "Imisango",
+    "imufundile": "imifundile",
+    "Imufundile": "Imifundile",
+    "inende": "incende",
+    "Inende": "Incende",
+    "intampiulo": "intampulo",
+    "Intampiulo": "Intampulo",
+    "intapulo": "intampulo",
+    "Intapulo": "Intampulo",
+    "inunbwa": "inundwa",
+    "Inunbwa": "Inundwa",
+    "kabilili": "kabili",
+    "Kabilili": "Kabili",
+    "kuntasnhi": "kuntanshi",
+    "Kuntasnhi": "Kuntanshi",
+    "lenegeni": "lengeni",
+    "Lenegeni": "Lengeni",
+    "lindolola": "londolola",
+    "Lindolola": "Londolola",
+    "londoloa": "londolola",
+    "Londoloa": "Londolola",
+    "llandilwa": "landilwa",
+    "Llandilwa": "Landilwa",
+    "lyakulodolola": "lyakulondolola",
+    "Lyakulodolola": "Lyakulondolola",
+    "nangum": "nangu",
+    "Nangum": "Nangu",
+    "nnelyo": "nelyo",
+    "Nnelyo": "Nelyo",
+    "nynshi": "ninshi",
+    "Nynshi": "Ninshi",
+    "shmu": "shamu",
+    "Shmu": "Shamu",
+    "snshita": "inshita",
+    "Snshita": "Inshita",
+    "ufwilw": "ufwile",
+    "Ufwilw": "Ufwile",
+    "ukibimbamo": "ukuibimbamo",
+    "Ukibimbamo": "Ukuibimbamo",
+    "ukubpmbela": "ukubombela",
+    "Ukubpmbela": "Ukubombela",
+    "ukubomela": "ukubombela",
+    "Ukubomela": "Ukubombela",
+    "ukuchita": "ukucita",
+    "Ukuchita": "Ukucita",
+    "ukufwailiasha": "ukufwailisha",
+    "Ukufwailiasha": "Ukufwailisha",
+    "ukuladapo": "ukulandapo",
+    "Ukuladapo": "Ukulandapo",
+    "ukulanaga": "ukulanga",
+    "Ukulanaga": "Ukulanga",
+    "ukulnda": "ukulanda",
+    "Ukulnda": "Ukulanda",
+    "ukulundolola": "ukulondolola",
+    "Ukulundolola": "Ukulondolola",
+    "ukunmfwikisha": "ukumfwikisha",
+    "Ukunmfwikisha": "Ukumfwikisha",
+    "umseela": "umuseela",
+    "Umseela": "Umuseela",
+    "umuseeela": "umuseela",
+    "Umuseeela": "Umuseela",
+    "umulumendon": "umulumendo",
+    "Umulumendon": "Umulumendo",
+    "filangilolo": "filangililo",
+    "Filangilolo": "Filangililo",
+    "cisankna": "cisankano",
+    "Cisankna": "Cisankano",
+    "iminonekele": "imimonekele",
+    "Iminonekele": "Imimonekele",
+    "iminonelele": "imimonekele",
+    "Iminonelele": "Imimonekele",
+    "umimonekele": "imimonekele",
+    "Umimonekele": "Imimonekele",
+    "mucubemba": "mucibemba",
+    "Mucubemba": "Mucibemba",
+    "mukukysha": "mukukosha",
+    "Mukukysha": "Mukukosha",
+    "ukumyafw": "ukumyafwa",
+    "Ukumyafw": "Ukumyafwa",
+    "wakukasana": "wakukansana",
+    "Wakukasana": "Wakukansana"
+  },
+  "_note_wordFix": "Word check 30 Dec 2026 (user: 'use the other books to correct some of the words'): typing slips - non-words whose right form this TG or the other Icibemba books (F3 LB, Literature F3 LB/TG, G1/G4 TG+LB, ECE TG/LB) use - this book only, not the engine; plus the Icibemba F3 LB's own wordFix (same authors, same slips). List: Downloads \"Icibemba Form 3 TG - words fixed.csv\".",
+  "subtopicsRunOn": true,
+  "_note_subtopicsRunOn": "Every ICIPANDE part runs on after the part before, as the client PDF sets them; only the eleven units open a fresh page (a fresh page per part left 50+ pages a third empty or less).",
+  "tableWidths": [
+    {
+      "find": "UBULONDOLOSHI",
+      "widths": [
+        0.9,
+        2.8,
+        6.2
+      ]
+    }
+  ],
+  "fmSpacing": "1.4em",
+  "_note_pageBreaks": "Page check 30 Dec 2026: key-competences table in the PDF's own column proportions (SN 36 / 109 / 241 pt) so its last row is not left alone on a page; four end-of-unit question boxes (units 2, 5, 8, 10) start on the next page (newPage) instead of leaving two or three lines there; front-matter spacing 1.4em so the ZEPH signature stays with Ubutotelo.",
+  "newPage": [
+    {
+      "find": "Ameepusho yakusondwelela umutwe",
+      "near": "Ifyangalo fikankala mukukuula imibela"
+    },
+    {
+      "find": "Ameepusho ya kwesha",
+      "near": "Boonse balanga abasambi banabo ifyo bacita"
+    },
+    {
+      "find": "Amasuko ya mepusho ya kwesha",
+      "near": "potential income"
+    },
+    {
+      "find": "Ameepusho ya kwesha",
+      "near": "Pela umutwe we lyashi ili wa belenga"
+    }
+  ],
+  "_note_numbering": "Numbering check 30 Dec 2026: printed p191 Ukwesha abasambi ran 1, 3 -> 1, 2 (house style 4). The unit 2 closing box runs a-e then 6-8 as the PDF does (not renumbered)."
+}
