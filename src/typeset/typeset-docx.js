@@ -1661,6 +1661,16 @@ async function typesetOne(docxPath, themeName) {
     console.log(`   anonymous: covers without logo/ISBN/authors; removed the title page, imprint${dropped.length ? ", " + dropped.join(", ") : ""}`);
   }
   if (ov.coverColor) themeOverrides.covSignature = String(ov.coverColor).replace(/^#/, "");
+  // coverPalette: { primary, primary2, accent, cyan, title } — the cover's own trim (title,
+  // level pill, corner bands, picture backing), for a coverColor the theme's trim clashes
+  // with. Cover only; the interior keeps the theme's colours. `title` = the masthead text
+  // (eyebrow, subject, book type), otherwise the trim colour darkened.
+  if (ov.coverPalette) {
+    const p = ov.coverPalette, hex = (v) => String(v).replace(/^#/, "");
+    for (const [k, t] of [["primary", "covPrimary"], ["primary2", "covPrimary2"], ["accent", "covAccent"], ["cyan", "covCyan"]])
+      if (p[k]) themeOverrides[t] = hex(p[k]);
+    if (p.title) themeOverrides.covName = hex(p.title);
+  }
   // Last content pass: push every mark allocation flush against the text column's
   // right edge (house style — see splitMarksToFr). Must run after every pass that
   // still expects a plain `.t` string on each segment in a run.
