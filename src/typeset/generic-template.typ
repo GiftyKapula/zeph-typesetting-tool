@@ -1197,7 +1197,7 @@
     let gl = grade
     let formtxt = if gl != none { let m = gl.match(regex("(?i)(form|fo+mu|grade|level|levo|musela|zaka|imyaka|yaaka|myaka)\\s+\\d+(\\s*[-–]\\s*\\d+)?(\\s+(zaka|imyaka|yaaka|myaka)\\s+\\d+\\s*[-–]\\s*\\d+)?|\\bECE(\\s+(level|levo)\\s+\\d+)?\\b")); if m != none { m.text } else { "" } } else { "" }
     let name = if gl != none { gl.replace(regex("(?i)\\s*((form|fo+mu|grade|level|levo|musela|zaka|imyaka|yaaka|myaka)\\s+\\d+(\\s*[-–]\\s*\\d+)?(\\s+(zaka|imyaka|yaaka|myaka)\\s+\\d+\\s*[-–]\\s*\\d+)?|\\bECE(\\s+(level|levo)\\s+\\d+)?\\b)"), "").trim() } else { subject }
-    let deepteal = T.primary.darken(30%)
+    let deepteal = if T.at("covName", default: none) != none { T.covName } else { T.primary.darken(30%) }
     page(margin: 0pt, header: none, footer: none, fill: T.signature, width: 176mm, height: 250mm)[
       #set text(font: T.displayFont)
       // teal corner wedges (one cohesive teal)
@@ -1578,7 +1578,7 @@
   let signature = T.at("covSignature", default: T.signature)
   let primary = T.at("covPrimary", default: T.primary)
   let accent = T.at("covAccent", default: T.accent)
-  let onfield = if science { white } else { primary.darken(30%) }
+  let onfield = if science { white } else if T.at("covName", default: none) != none { T.covName } else { primary.darken(30%) }
   let accentc = if science { accent } else { primary }
   let H = 250mm
   let logoH = calc.min(width * 0.6, 8mm)

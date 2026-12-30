@@ -3,6 +3,8 @@
   "localLabels": true,
   "coversInBook": true,
   "subject": "Icibemba",
+  "coverColor": "8c1c3a",
+  "coverPalette": { "primary": "4a0c1e", "primary2": "6e1630", "cyan": "6e1630", "accent": "edab3a", "title": "ffffff" },
   "authors": [
     "L. Mwape",
     "M. G. Mpange",
