@@ -265,7 +265,8 @@ function applySeriesFront(blocks, { numberLessons = true, fmSpacing = "1.9em" } 
     const withBreaks = [];
     for (let i = 0; i < b.length; i++) {
       const x = b[i], next = b[i + 1], prev = b[i - 1];
-      if (next && next.t === "h2" && /^(h3|head|label)$/.test(x.t) && isHeading(x) && !isHeading(prev)) withBreaks.push({ t: "pagebreak" });
+      // (a lesson set to run on — subtopicsRunOn / runOn — takes no page break, so neither does its strand heading)
+      if (next && next.t === "h2" && !next.nobreak && /^(h3|head|label)$/.test(x.t) && isHeading(x) && !isHeading(prev)) withBreaks.push({ t: "pagebreak" });
       if (x.t === "h2" && isHeading(prev)) { x.nobreak = true; if (prev.t === "h2") prev.group = true; }
       withBreaks.push(x);
     }
