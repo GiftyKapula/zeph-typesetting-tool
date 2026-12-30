@@ -54,7 +54,7 @@ const EMPTY_CELL = { text: "", imgs: [] };
 const cellImgs = (imgs) => arr(imgs || [], (im) => `(file: ${S("_media/" + im.file)}, w: ${im.w || 0})`);
 // Rich table cell: text plus any images it contains (and rich segments with
 // math when the cell holds an equation).
-const cellArr = (c) => `(text: ${S(c.text || "")}, imgs: ${cellImgs(c.imgs)}${c.segs ? `, seg: ${segArr(c.segs)}` : ""}${c.colsum ? `, colsum: (rows: ${strArr(c.colsum.rows)}, answer: ${strArr(c.colsum.answer)})` : ""}${c.subs && c.subs.length ? `, subs: (${c.subs.map(rowArr).join(", ")},)` : ""}${c.keep ? ", keep: true" : ""}${c.cont ? ", cont: true" : ""}${c.tight ? ", tight: true" : ""})`;
+const cellArr = (c) => `(text: ${S(c.text || "")}, imgs: ${cellImgs(c.imgs)}${c.segs ? `, seg: ${segArr(c.segs)}` : ""}${c.colsum ? `, colsum: (rows: ${strArr(c.colsum.rows)}, answer: ${strArr(c.colsum.answer)})` : ""}${c.subs && c.subs.length ? `, subs: (${c.subs.map(rowArr).join(", ")},)` : ""}${c.keep ? ", keep: true" : ""}${c.cont ? ", cont: true" : ""}${c.tight ? ", tight: true" : ""}${c.bul ? ", bul: true" : ""}${c.vm ? ", vm: true" : ""})`;
 const normRows = (rows) => { const n = Math.max(0, ...rows.map((r) => r.length)); return rows.map((r) => r.concat(Array(n - r.length).fill(EMPTY_CELL))); };
 const rowArr = (rows) => arr(normRows(rows), (r) => arr(r, cellArr));
 const imgArr = (imgs) => arr(imgs, (im) => `(file: ${S("_media/" + im.file)}, w: ${im.w || 0}, tall: ${im.tall ? "true" : "false"}, cap: ${im.caption ? S(im.caption) : "none"}, hmm: ${im.hmm || 0})`);
@@ -193,7 +193,7 @@ function emit(blocks) {
       // block must keep its own spacing) and reset to normal at the first unit.
       case "showpage": out += `#pagebreak(weak: true)\n#pgvisible.update(true)\n#set par(spacing: ${b.spacing || "1.9em"})\n`; break;
       case "bodystart": out += `#pagebreak(weak: true)\n#counter(page).update(1)\n#set page(numbering: "1")\n#set par(spacing: 0.86em)\n`; break;
-      case "sigspace": out += `#sigspace()\n`; break;
+      case "sigspace": out += b.mm ? `#sigspace(h: ${b.mm}mm)\n` : `#sigspace()\n`; break;
       case "signature": out += `#signature(${arr(b.lines, (l) => `(text: ${S(l.text)}, bold: ${l.bold ? "true" : "false"})`)}${b.img ? `, img: ${S(b.img)}` : ""})\n`; break;
       case "backcover": out += `#backcover(${strArr(b.lines || [])}, ${b.logo ? `(file: ${S(b.logo.file)})` : "none"}, ${b.isbn ? S(b.isbn) : "none"})\n`; break;
       case "h1": {
@@ -227,7 +227,7 @@ function emit(blocks) {
       case "colsum": out += `#colsum(${strArr(b.rows || [])}, ${strArr(b.answerRows || [])})\n`; break;
       case "numbond": out += `#numbond(${S(b.whole)}, ${S(b.a)}, ${S(b.b)})\n`; break;
       case "vspace": out += `#v(${b.h || "6mm"})\n`; break;
-      case "listitem": out += `#listitem(${segArr(b.segs)}, ${S(b.marker || "•")}${wideAt.has(bi) ? ", wide: true" : ""})\n`; break;
+      case "listitem": out += `#listitem(${segArr(b.segs)}, ${S(b.marker || "•")}${wideAt.has(bi) ? ", wide: true" : ""}${b.sylIndent ? ", indent: true" : ""})\n`; break;
       case "figcaption": out += `#figcaption(${S(b.text)})\n`; break;
       case "loentry": out += `#loentry(${S(b.num)}, ${S(b.title)}, ${S(b.page)})\n`; break;
       case "image": {
@@ -256,7 +256,7 @@ function emit(blocks) {
       case "box": out += `#genericbox(${bodyArr(b.body)})\n`; break;
       case "framedsection": out += `#framedsection(${S(b.kind)}, ${S(b.title)}, ${bodyArr(b.body)})\n`; break;
       case "lessonmeta": out += `#lessonmeta(${S(b.title)}, ${bodyArr(b.body)})\n`; break;
-      case "table": out += `#dtable(${rowArr(b.rows)}${b.noHeader ? ", noHeader: true" : ""})\n`; break;
+      case "table": out += `#dtable(${rowArr(b.rows)}${b.noHeader ? ", noHeader: true" : ""}${Array.isArray(b.widths) ? `, widths: (${b.widths.join(", ")},)` : ""})\n`; break;
       case "colgrid": out += `#colgrid(${colgridArg(b)})\n`; break;
       default: break;
     }
@@ -1496,6 +1496,17 @@ function applyOverrides(blocks, ov) {
                   return [{ ...s, t: head }, own, { ...s, t: tail }];
                 }).filter((s) => s.t !== "");
               }
+            } else if (Array.isArray(cell.segs) && cell.segs.some((s) => s.m)) {
+              // a cell carrying a superscript ("21st", a maths run): the change is made in
+              // the text runs around it, one run at a time (Business Studies 1.2.1.1:
+              // "…of an Effective 21st Century … teacher Exhibited")
+              let hit = false;
+              for (const s of cell.segs) {
+                if (s.m || typeof s.t !== "string" || (hit && !cs.every) || !re.test(s.t)) continue;
+                s.t = s.t.replace(cs.every ? reAll : re, () => to);
+                hit = true;
+              }
+              if (!hit) console.warn("!  cellSubtext: the match runs across a superscript, text only:", cs.from);
             }
             n++;
           }
@@ -1578,6 +1589,81 @@ function applyOverrides(blocks, ov) {
     };
     walkM(blocks);
     console.log(`   methodLabels: ${n} label(s) set as methods`);
+  }
+  // methodFirstLine: true — a matrix whose activity cells open on the teaching method typed
+  // as a plain first bullet ("• Exploration/Research", then the activities): that line is
+  // set as a method, bold and flush left without its bullet, as a cell typed with a bold
+  // method line is (CTS ECE Year 1 against its Year 2). Only the first line, and only when
+  // it reads as a method list — names split by "/", each of one to four words, no brackets
+  // or punctuation — or one word ("Demonstration"); a cell that opens on an activity
+  // ("• Discussing personal safety …") is left alone. "all" sets every cell's first bullet
+  // so, method or not — for a reviewer who wants every cell to open alike.
+  // Every method line in the column, set here or typed bold, is then written alike: no
+  // spaces round "/" ("Research/Case study/ Exploration"), each name with a capital
+  // ("Demonstration/exploration").
+  if (ov.methodFirstLine) {
+    let n = 0, tidied = 0;
+    const isMethod = (s) => s.length <= 70 && !/[()…,.;:]/.test(s) &&
+      (s.includes("/") || /^\S+$/.test(s)) &&
+      s.split("/").every((p) => { const w = p.trim().split(/\s+/).filter(Boolean).length; return w >= 1 && w <= 4; });
+    // `methodNames`: { "Role play": "Role-play", … } — one spelling per method name, in the
+    // method line only (a whole-cell replace would also catch "Role playing" below it)
+    const names = ov.methodNames || {};
+    const tidy = (s) => s.split("/").map((p) => {
+      const q = p.trim().replace(/^\p{Ll}/u, (c) => c.toUpperCase());
+      return Object.prototype.hasOwnProperty.call(names, q) ? names[q] : q;
+    }).join("/");
+    const walkF = (arr) => {
+      for (const b of arr) {
+        if (!b || typeof b !== "object") continue;
+        if (Array.isArray(b.rows) && (b.t === "table" || b.kind === "table") && Array.isArray(b.rows[0])) {
+          const ci = b.rows[0].findIndex((c) => c && /ACTIVIT/i.test(c.text || ""));
+          if (ci >= 0) for (const row of b.rows.slice(1)) {
+            const cell = Array.isArray(row) && row[ci];
+            if (!cell || typeof cell.text !== "string") continue;
+            // a cell typed in plain runs only comes with its text and no runs: one plain run
+            const segs = Array.isArray(cell.segs) && cell.segs.length ? cell.segs : [{ t: cell.text, b: false, it: false, c: null }];
+            if (segs.some((s) => s.m || typeof s.t !== "string")) continue;
+            const joined = segs.map((s) => s.t).join("");
+            const nl = joined.indexOf("\n");
+            if (nl < 0) continue;
+            const first = joined.slice(0, nl);
+            const m = first.match(/^\s*[•▪◦●·‣∙]\s*(\S.*?)\s*$/);
+            let label;
+            if (m) {
+              if (ov.methodFirstLine !== "all" && !isMethod(m[1])) continue;
+              label = isMethod(m[1]) ? tidy(m[1]) : m[1];
+              n++;
+            } else {
+              // typed bold already: only tidied
+              const boldAt = segs.flatMap((s) => Array.from(s.t, () => !!s.b));
+              const t = first.trim();
+              if (!t || !isMethod(t) || !Array.from(first).every((ch, i) => !/[A-Za-z]/.test(ch) || boldAt[i])) continue;
+              label = tidy(t);
+              if (label === t) continue;
+              tidied++;
+            }
+            // the runs after the first line, as they are
+            let pos = 0;
+            const rest = segs.flatMap((s) => {
+              const sa = pos; pos += s.t.length;
+              if (pos <= nl) return [];
+              return [{ ...s, t: s.t.slice(Math.max(0, nl - sa)) }];
+            });
+            // Printed tidied, with a zero-width break after each "/" so a long run can still
+            // wrap. The text — which the template sizes the columns from — keeps the line as
+            // typed, less its bullet: tidied there, the runs' spacing changed the longest
+            // "word" in the column and with it every column width (CTS ECE went 36 -> 35
+            // pages with the competences overprinting, then 43 with the activities squeezed).
+            cell.segs = [{ ...segs[0], t: label.replace(/\//g, "/​"), b: true, it: false }, ...rest];
+            cell.text = cell.text.replace(/^\s*[•▪◦●·‣∙][ \t]*/, "");
+          }
+        }
+        for (const k of Object.keys(b)) if (Array.isArray(b[k]) && k !== "rows") walkF(b[k]);
+      }
+    };
+    walkF(blocks);
+    console.log(`   methodFirstLine: ${n} first line(s) set as methods, ${tidied} method line(s) tidied`);
   }
   // removeRow: [{ find }] — delete a whole TABLE ROW, matched by any one of its cells
   // whose trimmed text equals `find` (or starts with it, with `startsWith` instead).
@@ -1682,13 +1768,21 @@ function applyOverrides(blocks, ov) {
         if (Array.isArray(b.rows) && (b.t === "table" || b.kind === "table")) {
           const from = b.rows.findIndex((row, ri) => ri > 0 && opens(row, mr.startsWith));
           const anchor = mr.after != null ? mr.after : mr.before;
-          if (from > 0 && b.rows.some((row, ri) => ri > 0 && ri !== from && opens(row, anchor))) {
-            const [row] = b.rows.splice(from, 1);
-            const to = b.rows.findIndex((r, ri) => ri > 0 && opens(r, anchor));
-            b.rows.splice(mr.after != null ? to + 1 : to, 0, row);
-            done = true;
-            console.log(`   moveRow ${mr.startsWith}: ${mr.after != null ? "after" : "before"} ${anchor}`);
-            continue;
+          if (from > 0) {
+            // the anchor in this table, else in any other: a row can go to another year's
+            // matrix (History Content: Year 1 topics 1.12-1.15 made Year 2's first topics)
+            const tables = [];
+            const collect = (a) => { for (const x of a) { if (!x || typeof x !== "object") continue; if (Array.isArray(x.rows) && (x.t === "table" || x.kind === "table")) tables.push(x); for (const k of Object.keys(x)) if (Array.isArray(x[k]) && k !== "rows") collect(x[k]); } };
+            collect(blocks);
+            const dest = [b, ...tables.filter((t) => t !== b)].find((t) => t.rows.some((row, ri) => ri > 0 && !(t === b && ri === from) && opens(row, anchor)));
+            if (dest) {
+              const [row] = b.rows.splice(from, 1);
+              const to = dest.rows.findIndex((r, ri) => ri > 0 && opens(r, anchor));
+              dest.rows.splice(mr.after != null ? to + 1 : to, 0, row);
+              done = true;
+              console.log(`   moveRow ${mr.startsWith}: ${mr.after != null ? "after" : "before"} ${anchor}${dest !== b ? " (other table)" : ""}`);
+              continue;
+            }
           }
         }
         for (const k of Object.keys(b)) if (Array.isArray(b[k]) && k !== "rows") walkM(b[k]);
@@ -3307,6 +3401,33 @@ function tightTables(blocks, ov) {
   }
 }
 
+// tableWidths: [{ startsWith: "<a cell's opening text>", widths: [45, 45, 45, 60, 45] }]
+// pins the column weights of the table holding that cell. The template otherwise sizes
+// each column from its content and its longest unbreakable word, so a correction that
+// splits a long glued word ("Classrooms(VLEs)," -> "Classrooms (VLEs),") can re-balance
+// the columns and re-flow every page of the matrix (Business Studies, Teaching Methods
+// Year 1: the activities column narrowed, two pages longer, one left near-empty).
+function tableWidths(blocks, ov) {
+  for (const tw of ov.tableWidths || []) {
+    if (!tw || typeof tw.startsWith !== "string" || !Array.isArray(tw.widths)) continue;
+    const want = tw.startsWith.replace(/\s+/g, " ").trim();
+    let n = 0;
+    const walkT = (arr) => {
+      for (const b of arr) {
+        if (!b || typeof b !== "object") continue;
+        if (b.t === "table" && Array.isArray(b.rows) && b.rows.some((r) => Array.isArray(r)
+            && r.some((c) => c && String(c.text || "").replace(/\s+/g, " ").trim().startsWith(want)))) {
+          if ((b.rows[0] || []).length === tw.widths.length) { b.widths = tw.widths.map(Number); n++; }
+          else console.warn(`!  tableWidths: ${tw.widths.length} widths for a ${(b.rows[0] || []).length}-column table:`, want);
+        }
+        for (const k of Object.keys(b)) if (Array.isArray(b[k]) && k !== "rows") walkT(b[k]);
+      }
+    };
+    walkT(blocks);
+    if (!n) console.warn("!  tableWidths not matched:", want);
+  }
+}
+
 function keepRowsWhole(blocks, ov) {
   for (const kr of ov.keepRowWhole || []) {
     const want = kr.find != null ? String(kr.find) : null;
@@ -3403,13 +3524,44 @@ function tidyCellLines(blocks) {
   if (n) console.log(`   table cells tidied (stray full stops, hand-wrapped lines, empty bullets): ${n}`);
 }
 
-function unifyFullStops(blocks) {
+// `descriptorBullets` (overrides, opt-in): the DESCRIPTORS column of a Key Competences
+// table (COMPETENCE | DESCRIPTORS, not the matrix) set one bullet per descriptor, its
+// wrapped lines hanging -- a reviewer's "descriptors should be put in bullet form"
+// (RE Teaching Methods round 1). Off, the descriptors stay plain lines as before.
+function bulletDescriptors(blocks) {
+  let n = 0;
+  const walk = (arr) => {
+    for (const b of arr) {
+      if (!b || typeof b !== "object") continue;
+      if (Array.isArray(b.rows) && Array.isArray(b.rows[0])) {
+        const H = b.rows[0].map((c) => String((c && c.text) || "").replace(/\s+/g, " ").trim().toUpperCase());
+        const dc = H.findIndex((h) => /DESCRIPT/.test(h));
+        if (dc >= 0 && H.some((h) => /COMPETEN/.test(h)) && !H.some((h) => /^TOPIC/.test(h))) {
+          for (const row of b.rows.slice(1)) {
+            const c = Array.isArray(row) && row[dc];
+            if (c && typeof c.text === "string" && c.text.trim()) { c.bul = true; n++; }
+          }
+        }
+        continue;
+      }
+      for (const k of Object.keys(b)) if (Array.isArray(b[k])) walk(b[k]);
+    }
+  };
+  walk(blocks);
+  if (!n) console.warn("!  descriptorBullets: no COMPETENCE | DESCRIPTORS table found");
+  else console.log(`   descriptorBullets: ${n} descriptor cell(s) bulleted`);
+}
+
+// `fullStops` (overrides) settles a group a reviewer ruled on, whatever its majority:
+// { "Key Competences descriptors": "dot" } (Business Studies, Harriet Kalapa: "add
+// fullstops at the end of all the sentences in the descriptor columns") -- "dot" or "none".
+function unifyFullStops(blocks, forced = {}) {
   const units = stopUnits(blocks);
   const byGroup = {};
   for (const u of units) (byGroup[u.group] = byGroup[u.group] || []).push(u);
   const done = [], todo = [];
   for (const [g, us] of Object.entries(byGroup)) {
-    const want = stopTarget(g, us);
+    const want = /^(?:dot|none)$/.test(forced[g]) ? forced[g] : stopTarget(g, us);
     if (!want) continue;
     const odd = us.filter((u) => u.end !== want);
     for (const u of odd) todo.push([u, want]);
@@ -3474,8 +3626,9 @@ function foldActivityRows(blocks) {
       const sep = runOn && /[A-Za-z,]$/.test(ut.trimEnd()) && /^[a-z]/.test(String(c.text || "").trimStart()) ? " " : "\n";
       u.text = !ut ? c.text : sep === " " ? ut.trimEnd() + " " + String(c.text).trimStart() : ut + "\n" + c.text;
       if (Array.isArray(u.segs) || Array.isArray(c.segs)) {
-        const segs = (x) => Array.isArray(x.segs) && x.segs.length ? x.segs : [{ t: String(x.text || ""), b: false, it: false, c: null }];
-        u.segs = ut ? [...segs(u), { t: sep, b: false, it: false, c: null }, ...segs(c)] : segs(c);
+        // the upper cell's own text, not u.text (already the joined whole by now)
+        const segs = (x, t) => Array.isArray(x.segs) && x.segs.length ? x.segs : [{ t: String(t || ""), b: false, it: false, c: null }];
+        u.segs = ut ? [...segs(u, ut), { t: sep, b: false, it: false, c: null }, ...segs(c, c.text)] : segs(c, c.text);
       }
     };
     for (let ri = b.rows.length - 1; ri >= 2; ri--) {
@@ -3803,6 +3956,10 @@ function topCompetenceHeadings(blocks) {
   for (let i = 0; i < blocks.length; i++) {
     const b = blocks[i];
     if (!(b && b.t === "h2" && /competen/i.test(b.text || "") && !LEVEL.test(String(b.text || "").trim()))) continue;
+    // a heading numbered within the front matter ("1.6.4 General Competences ...",
+    // "1.7 Key Competences") is one of its sections and stays nested with 1.1, 1.2 ...
+    // (CS-ICT Teaching Methods reviewer: "indent this and unbold it" in the contents)
+    if (/^\d+\.\d+/.test(String(b.text || "").trim())) continue;
     let j = i + 1;
     while (j < blocks.length && !isHead(blocks[j])) j++;
     if (j < blocks.length && LEVEL.test(String(blocks[j].text || "").replace(/\s+/g, " ").trim())) b.top = true;
@@ -4154,7 +4311,7 @@ function reorderBackmatter(blocks) {
 // no separate line for a name at all — the very next paragraph there is unrelated
 // real content (e.g. "First Published 2026 by:"), so blindly overwriting "the next
 // non-empty block" would destroy that section instead of crediting anyone.
-const LAYOUT_CREDIT = "Ng`ambi Teddy";
+const LAYOUT_CREDIT = "Teddy Ng`ambi";
 function fillLayoutCredit(blocks) {
   const LABEL = /cover\s+and\s+book\s+layout/i;
   // Another front-matter label (ends with a colon, or a known "…by:" line) — never a
@@ -5392,7 +5549,7 @@ function markCourses(blocks, courses) {
   console.log(`   courses:${blocks.filter((b) => b.course).length} of ${courses.length} set as sections`);
 }
 
-function applySyllabusFront(blocks, { year = "", level = "", isbn = null, levelAfterCompetences = false } = {}) {
+function applySyllabusFront(blocks, { year = "", level = "", isbn = null, levelAfterCompetences = false, copyrightBold = false } = {}) {
   const coverIdx = blocks.findIndex((b) => b.t === "cover");
   const cov = coverIdx >= 0 ? blocks[coverIdx] : null;
   // Where the VISIBLE roman numbering starts: the first prose front-matter section.
@@ -5430,13 +5587,8 @@ function applySyllabusFront(blocks, { year = "", level = "", isbn = null, levelA
       && /^published by\b.*curriculum development centre/i.test(((b.text || blockPlain(b)) || "").trim()));
     if (pubAt >= 0) blocks.splice(pubAt, 1);
     blocks.splice(covAt + 1, 0,
-      line("Published by the Curriculum Development Centre", true),
-      line(String(year || ""), true),
-      line(`© Curriculum Development Centre, ${year || ""}`.trim().replace(/,\s*$/, ""), true),
-      line("All rights reserved."),
-      line("No part of this publication may be reproduced, stored in a retrieval system, "
-        + "or transmitted by electronic, mechanical, photocopying, recording or otherwise "
-        + "without prior written permission of the copyright owner."));
+      line(`© Curriculum Development Centre, ${year || ""}`.trim().replace(/,\s*$/, "")),
+      line("All rights reserved."));
   }
   // The "© Curriculum Development Centre, 2025" line over the notice. Religious Education
   // Methods and Social Studies styled it Heading 1 (or typed it as the first heading of
@@ -5450,7 +5602,30 @@ function applySyllabusFront(blocks, { year = "", level = "", isbn = null, levelA
       blocks.splice(at, 0, { t: "para", plain: t, segs: [{ t, b: true, it: false, c: null }], align: "center" });
     }
   }
-  const crIdx = blocks.findIndex((b) => b.t === "para" && /all rights reserved/i.test(blockPlain(b) || ""));
+  // One copyright notice across the family. Manuscripts typed the CDC boilerplate
+  // several ways (a semicolon, serial commas, "No reproduction, copy or transmission
+  // …", the notice split over two paragraphs, the owner line in bold), so a shelf of
+  // syllabuses showed several different copyright pages. Set the house wording, in
+  // one paragraph, under a plain owner line -- or a bold one where a reviewer asked
+  // for it (`copyrightBold`, Geography Content).
+  {
+    const at = blocks.findIndex((b) => b.t === "para" && /all rights reserved/i.test(blockPlain(b) || ""));
+    if (at >= 0) {
+      const t = "All rights reserved. No part of this publication may be reproduced, stored in a retrieval system, "
+        + "or transmitted in any form or by any means, electronic, mechanical, photocopying, recording or otherwise "
+        + "without prior written permission of the copyright owner.";
+      let end = at;
+      while (end + 1 < blocks.length && blocks[end + 1].t === "para"
+        && /no part of this publication|no reproduction|no paragraph of this|retrieval system|written permission/i.test(blockPlain(blocks[end + 1]) || "")) end++;
+      blocks.splice(at, end - at + 1, { t: "para", plain: t, segs: [{ t, b: false, it: false, c: null }], align: "center" });
+      for (let i = Math.max(0, at - 3); i < at; i++) {
+        const b = blocks[i];
+        if (b.t === "para" && /^©\s*curriculum development centre/i.test((blockPlain(b) || "").trim()) && Array.isArray(b.segs))
+          b.segs = b.segs.map((x) => ({ ...x, b: copyrightBold }));
+      }
+    }
+  }
+  const crIdx =blocks.findIndex((b) => b.t === "para" && /all rights reserved/i.test(blockPlain(b) || ""));
   // The copyright notice usually runs on past "All rights reserved." into the
   // no-reproduction sentence. The imprint and contents page go after the WHOLE notice:
   // anchored to the "All rights reserved" line alone they were pushed in ahead of that
@@ -5489,6 +5664,17 @@ function applySyllabusFront(blocks, { year = "", level = "", isbn = null, levelA
     const ct = blocks.findIndex((b) => b.t === "table" && Array.isArray(b.rows) && Array.isArray(b.rows[0])
       && hdrHas(b, /^competen/i) && hdrHas(b, /descriptor/i));
     for (let k = ct - 1; k > crIdx && k >= ct - 4; k--) if (isHead(blocks[k])) { compIdx = k; break; }
+  }
+  // …and a manuscript that is the matrix alone, no competences section at all (the
+  // Mathematics Primary Diploma Year 2 extract: "YEAR 2 TERM 1" and its matrix): the body
+  // opens on its first level heading (YEAR / FORM / GRADE), else on its first matrix, so
+  // it still gets its level divider and arabic folios instead of roman to the last page.
+  if (compIdx < 0) {
+    const LEVEL_H = /^(?:year|form|grade)\s+\S+$/i;
+    const isMx = (b) => Array.isArray(b.rows) && b.rows.length && (b.rows[0] || []).length >= 5;
+    let at = blocks.findIndex((b, i) => i > crIdx && /^h[12]$/.test(b.t) && LEVEL_H.test(String(b.text || "").trim()));
+    if (at < 0) at = blocks.findIndex((b, i) => i > crIdx && isMx(b));
+    if (at >= 0) compIdx = at;
   }
   // Where a late level page goes: in front of the first YEAR heading, or the first
   // matrix, past the competences section. -1 = the usual place, ahead of that section.
@@ -5652,7 +5838,7 @@ async function typesetOne(docxPath, themeName) {
   }
 
   if (variant === "syllabus") mergeSplitMatrices(blocks);
-  if (ov.fill || ov.textFix || ov.replace || ov.replaceExact || ov.editCell || ov.removeRow || ov.insertRow || ov.moveRow || ov.cellSubtext || ov.methodLabels || ov.remove || ov.removeRange || ov.tables || ov.edit || ov.setMarker || ov.moveBefore || ov.moveSectionBefore || ov.unitalic || ov.dropMath || ov.setCaption || ov.asHead || ov.pageBreakBefore || ov.forceFreshPage || ov.centre || ov.editAll || ov.unbold || ov.boldToItalic || ov.activityHeadsBlack || ov.insertHead || ov.recolor || ov.recolorHead || ov.italiciseFrom || ov.retext || ov.subtext || ov.replaceSection || ov.unlist || ov.asSection || ov.styleSection || ov.setHeading || ov.recase || ov.asPara || ov.mergePara || ov.renumberLessons || ov.renumberActivities || ov.renumberTopics || ov.renameNear || ov.centrePara || ov.boldFind || ov.underline || ov.splitBefore || ov.removeWhereNext || ov.fixExercise || ov.numberedTopics || ov.topicNumFirst || ov.stripCaptionLabels || ov.learnStatement || ov.recolorLabel || ov.insertText || ov.toTable || ov.stripUnderline || ov.replaceBlocks || ov.deleteRun || ov.monoLines) { applyOverrides(blocks, ov); }
+  if (ov.fill || ov.textFix || ov.replace || ov.replaceExact || ov.editCell || ov.removeRow || ov.insertRow || ov.moveRow || ov.cellSubtext || ov.methodLabels || ov.methodFirstLine || ov.remove || ov.removeRange || ov.tables || ov.edit || ov.setMarker || ov.moveBefore || ov.moveSectionBefore || ov.unitalic || ov.dropMath || ov.setCaption || ov.asHead || ov.pageBreakBefore || ov.forceFreshPage || ov.centre || ov.editAll || ov.unbold || ov.boldToItalic || ov.activityHeadsBlack || ov.insertHead || ov.recolor || ov.recolorHead || ov.italiciseFrom || ov.retext || ov.subtext || ov.replaceSection || ov.unlist || ov.asSection || ov.styleSection || ov.setHeading || ov.recase || ov.asPara || ov.mergePara || ov.renumberLessons || ov.renumberActivities || ov.renumberTopics || ov.renameNear || ov.centrePara || ov.boldFind || ov.underline || ov.splitBefore || ov.removeWhereNext || ov.fixExercise || ov.numberedTopics || ov.topicNumFirst || ov.stripCaptionLabels || ov.learnStatement || ov.recolorLabel || ov.insertText || ov.toTable || ov.stripUnderline || ov.replaceBlocks || ov.deleteRun || ov.monoLines) { applyOverrides(blocks, ov); }
   if (fs.existsSync(ovPath)) console.log("   applied overrides:", path.basename(ovPath));
   reformatAcronyms(blocks);
   formatGlossary(blocks);
@@ -6235,9 +6421,26 @@ function normaliseQuestionMarkBold(blocks) {
       for (let i = 0; i < blocks.length; i++) {
         const b = blocks[i];
         if (b.t !== "signature") continue;
+        // the office line's dash, typed "Permanent Secretary- Education Services" in several
+        // manuscripts: a spaced en dash as most syllabuses have it. A dash with a space on
+        // either side only, so a hyphenated word ("Co-ordinator") is left alone -- except straight
+        // after the office's head word ("Permanent Secretary-Educational Services", Autism Spectrum
+        // Disorder), which is never a hyphenated word.
+        // The PS's office is "Educational Services" in every syllabus (user, 13 Nov 2026); about
+        // half the manuscripts type "Education Services".
+        b.lines = b.lines.map((l, k) => (k === 0 ? l : { ...l, text: l.text.replace(/(\S)(?:\s+[-–]\s*|\s*[-–]\s+)(?=\S)/g, "$1 – ").replace(/^((?:permanent )?secretary|director)[-–](?=\S)/i, "$1 – ").replace(/^(permanent secretary – )education services\b/i, "$1Educational Services") }));
         const who = SIGNERS.find((s) => b.lines.slice(1).some((l) => s.office.test(l.text.replace(/\s+/g, " "))));
         if (!who) continue;
         if (who.name) b.lines[0] = { ...b.lines[0], text: who.name };
+        // One signatory block across the family (user, 13 Nov 2026: "consistency is key"):
+        // name bold, office plain, MINISTRY OF EDUCATION bold. The manuscripts typed the
+        // Director's office three ways ("Director – Directorate of Curriculum Development",
+        // "… – Curriculum Development Centre") and three books left the ministry line off;
+        // "Kelvin Mambwe, (PhD)" carried a stray comma before the title.
+        b.lines[0] = { ...b.lines[0], bold: true, text: b.lines[0].text.replace(/,\s*(\((?:PhD|Dr\.?|Prof\.?)\))/i, " $1") };
+        const ofc = b.lines.findIndex((l, k) => k > 0 && who.office.test(l.text.replace(/\s+/g, " ")));
+        if (who.file === "director-signature.png" && ofc > 0) b.lines[ofc] = { ...b.lines[ofc], text: "Director – Curriculum Development" };
+        if (ofc > 0) b.lines = [b.lines[0], { ...b.lines[ofc], bold: false }, { text: "MINISTRY OF EDUCATION", bold: true }];
         if (!fs.existsSync(path.join(__dirname, "assets", who.file))) continue;
         b.img = "syl_" + who.file;
         used.add(who.file);
@@ -6393,11 +6596,17 @@ function normaliseQuestionMarkBold(blocks) {
         for (const row of b.rows.slice(1)) {
           if (!Array.isArray(row)) continue;
           if (yc >= 0 && row[yc]) { const y = yearOf(row[yc].text); if (y) { year = y; k = j = m = 0; } }
+          // a YEAR cell holding a dotted number and nothing else is the Word list number of
+          // an empty paragraph, never a year or a term: emptied ("1.2", "1.4" … down the
+          // YEAR column of Geography Content's scope chart)
+          if (yc >= 0 && row[yc] && /^\s*\d+(?:\.\d+)+\.?\s*$/.test(row[yc].text || "")) { row[yc].text = ""; row[yc].segs = null; }
           if (renum(row[tc], () => { k++; j = m = 0; return `${year}.${k}`; })) tally[year] = k;
           // A scope-and-sequence chart (a YEARS column) lists a topic's sub-topics one per
           // line with no numbers: left so. Numbering only the first line set "1.1.1
           // Definitions of Religion" over five unnumbered titles (Religious Education Content).
-          const bareList = yc >= 0 && row[sc] && (toLines(row[sc]) || []).length > 1
+          // A single line too: Geography Content's one-line "Components of Digital Literacy"
+          // came out "2.5.1" among unnumbered lists.
+          const bareList = yc >= 0 && row[sc] && (toLines(row[sc]) || []).length >= 1
             && !(toLines(row[sc]) || []).some((l) => NUM.test(txt(l)));
           const subs = bareList ? 0 : renum(row[sc], () => { j++; m = 0; return `${year}.${k}.${j}`; });
           const comps = cc >= 0 ? renum(row[cc], () => { m++; return `${year}.${k}.${j}.${m}`; }) : 0;
@@ -6627,6 +6836,16 @@ function normaliseQuestionMarkBold(blocks) {
     // "RECOMMENDED READINGS" had only the last recognised, so it alone opened a page.)
     const BACKSECTION = /^(appendi(x|ces)|glossar(y|ies)|references?|bibliograph(y|ies)|(prescribed|recommended|prescribed\s+(and|&)\s+recommended)\s+(text\s*books?|references?|readings?))\b[\s.:]*$/i;
     const isCaps = (s) => s === s.toUpperCase() && /[A-Z]{3}/.test(s);
+    // One spelling of the Director's section head across the family: most manuscripts
+    // write ACKNOWLEDGEMENT, two wrote ACKNOWLEDGEMENTS (E&FE, Religious Education Content).
+    for (let i = 0; i < frontEnd; i++) {
+      const b = blocks[i];
+      if (isSectionLabel(b) && /^acknowledge?ments?\.?$/i.test((b.text || "").trim())) {
+        b.text = "ACKNOWLEDGEMENT";
+        if (Array.isArray(b.segs)) b.segs = [{ ...(b.segs[0] || {}), t: "ACKNOWLEDGEMENT" }];
+        if (b.plain != null) b.plain = "ACKNOWLEDGEMENT";
+      }
+    }
     const frontLabels = [];
     for (let i = 0; i < frontEnd; i++) if (isSectionLabel(blocks[i])) frontLabels.push((blocks[i].text || "").trim());
     const nCaps = frontLabels.filter(isCaps).length;
@@ -6702,18 +6921,31 @@ function normaliseQuestionMarkBold(blocks) {
       // …and the SCOPE AND SEQUENCE CHART that closes some syllabuses, whatever follows
       // the words ("… CHART (PROPOSED FRAME-WORK)"): set as a sub-section it started
       // hard under the last row of the matrix and was filed in the contents under YEAR 2.
-      const isBack = (b) => { const t = isHeadB(b) ? (b.text || "").trim() : ""; return !!t && (t.split(/\s*\/\s*/).every((p) => BACKSECTION.test(p)) || /^scope\s+and\s+sequence\b/i.test(t)); };
+      // …and, only past the last matrix, the course sections some syllabuses close on
+      // (Teaching and Learning Methods, Assessment … Weightings, Time Allocation). In the
+      // front matter they are sub-sections and stay so; after the matrix they were set as
+      // small sub-heads and filed in the contents under YEAR 2 (CTS ECE round 2: the
+      // reviewer had all three put after the Year 2 content).
+      const CLOSING = /^(teaching\s+(and|&)\s+learning\s+(methods?|strategies)|teaching\s+methodology|assessment(\s+(methods|criteria|procedures))?(\s+(and|&)\s+weightings?)?|time\s+allocation)\b[\s.:]*$/i;
+      let lastMat = -1;
+      blocks.forEach((b, k) => {
+        if (b && b.t === "table" && Array.isArray(b.rows) && b.rows.length) {
+          const h = (b.rows[0] || []).map((c) => String((c && c.text) || "").toUpperCase()).join("|");
+          if (/\bTOPIC\b/.test(h) && /SUB[\s-]*TOPIC/.test(h)) lastMat = k;
+        }
+      });
+      const isBack = (b, i) => { const t = isHeadB(b) ? (b.text || "").trim() : ""; return !!t && (t.split(/\s*\/\s*/).every((p) => BACKSECTION.test(p)) || /^scope\s+and\s+sequence\b/i.test(t) || (lastMat >= 0 && i > lastMat && CLOSING.test(t))); };
       let underParent = false;
       for (let i = frontEnd; i < blocks.length; i++) {
         const b = blocks[i];
         if (!isHeadB(b)) continue;
         const t = (b.text || "").trim();
-        if (!isBack(b)) { if (b.t === "h1") underParent = false; continue; }
+        if (!isBack(b, i)) { if (b.t === "h1") underParent = false; continue; }
         if (underParent) { blocks[i] = { t: "h2", text: t }; continue; }
         blocks[i] = { t: "h1", text: t };
         let n = i + 1;
         while (n < blocks.length && blocks[n].t === "para" && !(blockPlain(blocks[n]) || "").trim()) n++;
-        if (isBack(blocks[n])) underParent = true;
+        if (isBack(blocks[n], n)) underParent = true;
       }
     }
     // COMPETENCES AND DESCRIPTORS table: the competence NAMES set in full capitals
@@ -6781,6 +7013,9 @@ function normaliseQuestionMarkBold(blocks) {
           // other heading closes it.
           inNumbered = numbered(plain); continue;
         }
+        // a bullet list in that body lines up with its paragraphs (round 1, Literature in
+        // Zambian Languages Methods: "align the bullets with the text under 6")
+        if (b.t === "listitem" && inNumbered) { b.sylIndent = true; continue; }
         if (b.t !== "para") { inNumbered = false; continue; }
         if (!plain) continue;
         if (numbered(plain)) inNumbered = true;      // a numbered item written as a paragraph
@@ -6853,7 +7088,7 @@ function normaliseQuestionMarkBold(blocks) {
     markCourses(blocks, ov.courses);
     blocks = applySyllabusFront(blocks, { year: sylYear || sylMsYear || "",
       level: (sylId ? sylId.level.toUpperCase() : Tsyl.eyebrow) || "", isbn: ov.isbn || null,
-      levelAfterCompetences: !!ov.levelPageAfterCompetences });
+      levelAfterCompetences: !!ov.levelPageAfterCompetences, copyrightBold: !!ov.copyrightBold });
   }
 
   // Restructure the front matter (title page, roman/arabic numbering, etc.).
@@ -6910,7 +7145,7 @@ function normaliseQuestionMarkBold(blocks) {
         const b = arr[i];
         if (b && b.t === "image" && lost(b.file)) { arr.splice(i, 1); continue; }
         if (b && Array.isArray(b.imgs)) b.imgs = b.imgs.filter((x) => !lost(x));
-        if (b && Array.isArray(b.rows)) for (const r of b.rows) for (const c of r || []) if (c && Array.isArray(c.imgs)) c.imgs = c.imgs.filter((x) => !lost(x));
+        if (b && Array.isArray(b.rows)) for (const r of b.rows) for (const c of (Array.isArray(r) ? r : (r && r.cells) || [])) if (c && Array.isArray(c.imgs)) c.imgs = c.imgs.filter((x) => !lost(x));
         for (const k of ["body", "parts", "items"]) if (b && Array.isArray(b[k])) prune(b[k]);
       }
     };
@@ -7097,11 +7332,13 @@ function normaliseQuestionMarkBold(blocks) {
     // Full stops and first letters one way per kind of text (see unifyFullStops), on the
     // finished blocks -- after every heading, cell and list has taken its final form.
     tidyCellLines(blocks);
-    unifyFullStops(blocks);
+    unifyFullStops(blocks, ov.fullStops || {});
+    if (ov.descriptorBullets) bulletDescriptors(blocks);
     topCompetenceHeadings(blocks);
     hyphenateSubTopicHeader(blocks);
     splitRows(blocks, ov);
     keepRowsWhole(blocks, ov);
+    tableWidths(blocks, ov);
     // a book of several courses (markCourses): the contents lists each course with its
     // competences and years under it, not every topic -- as by-course Computer Science does
     if (blocks.some((b) => b.course)) {
@@ -7113,6 +7350,9 @@ function normaliseQuestionMarkBold(blocks) {
     try { auditSyllabusNumbering(blocks); }
     catch (e) { console.warn("!  numbering check could not run:", e.message); }
   }
+  // sigSpace: <mm> -- room above every signatory's name (default 12mm), for a book whose
+  // reviewers ask for space to sign in.
+  if (ov.sigSpace) for (const b of blocks) if (b.t === "sigspace") b.mm = Number(ov.sigSpace);
   const tmpl = fs.readFileSync(path.join(__dirname, "generic-template.typ"), "utf8");
   // Inject the theme dict ABOVE the template so its functions capture it.
   const doc = `${themeTypst(theme, themeOverrides)}${tmpl}\n#show: doc.with(title: ${S(title)})\n\n${emit(blocks)}\n`;
