@@ -20,6 +20,11 @@
       "file": "Literature in Icibemba Form 3 TG (PDF)",
       "author": "(from manuscript)",
       "book": "Litilica mu Cibemba Fomu 3 TG"
+    },
+    {
+      "file": "ICIBEMBA FORM 3 LB Post verification Corrections.pdf",
+      "author": "(CDC reviewer marks)",
+      "book": "Icibemba Fomu 3 Icitabo ca Musambi"
     }
   ],
   "terms": {
@@ -53,7 +58,8 @@
     ],
     "author_section": [
       "Bakalemba",
-      "Ba kalemba ba ici citabo"
+      "Ba kalemba ba ici citabo",
+      "Abalembele icitabo"
     ],
     "foreword": [
       "Ishiwi lya ntanshi",
@@ -65,7 +71,8 @@
     ],
     "acknowledgement": [
       "Amashiwi Ukutotela",
-      "Amashiwi ya kutotela"
+      "Amashiwi ya kutotela",
+      "Ubutotelo"
     ],
     "introduction": [
       "Ukutendeka",
@@ -187,11 +194,14 @@
   ],
   "conflicts": [],
   "spellings": {
+    "aaweaafilwa": "awe afilwa",
+    "abanakshi": "abanakashi",
     "aleembele": "alembele",
     "aleleemba": "alelemba",
     "amabuumba": "amabumba",
     "baantu": "bantu",
     "bakaleemba": "bakalemba",
+    "balansahanye": "balanshanye",
     "baleembele": "balembele",
     "baleembelwe": "balembelwe",
     "bukaleemba": "bukalemba",
@@ -201,13 +211,17 @@
     "caleembelwe": "calembelwe",
     "caleembwa": "calembwa",
     "cileleembwa": "cilelembwa",
+    "cilyabaila": "cilya bwaila",
     "cingaleembwa": "cingalembwa",
+    "encede": "encende",
     "fileembelwe": "filembelwe",
     "fyaleembwa": "fyalembwa",
     "ibuumba": "ibumba",
     "icaleembwa": "icalembwa",
+    "icibimfyebomfye": "icibomfye bomfye",
     "icileemba": "icilemba",
     "ifileembelwe": "ifilembelwe",
+    "ifililesoswa": "ifilesoswa",
     "ifntu": "ifintu",
     "iftabo": "ifitabo",
     "ifyakuleemba": "ifyakulemba",
@@ -215,6 +229,7 @@
     "ilyaleembwa": "ilyalembwa",
     "imikallile": "imikalile",
     "imileembelwe": "imilembelwe",
+    "imsango": "imisango",
     "imulimo": "umulimo",
     "isambiilo": "isambililo",
     "isambilililo": "isambililo",
@@ -236,12 +251,15 @@
     "mufyaleembwa": "mufyalembwa",
     "mukuleemba": "mukulemba",
     "nagu": "nangu",
+    "naifishiliwa": "na ifishiliwa",
+    "nisnhi": "ninshi",
     "nsosela": "nsoselo",
     "pakuleemba": "pakulemba",
     "pamileembele": "pamilembele",
     "pampela": "pa mpela",
     "pantanshi": "pa ntanshi",
     "sondwelela": "sondolwela",
+    "ubunseneeme": "ubuseneme",
     "ubuyantashi": "ubuyantanshi",
     "ukosaosa": "ukusosa",
     "ukubelanga": "ukubelenga",
@@ -250,6 +268,7 @@
     "ukuleembelamo": "ukulembelamo",
     "ukuleembwa": "ukulembwa",
     "ukusambankanya": "ukusabankanya",
+    "ukushimka": "ukushimika",
     "ukwaleembelwa": "ukwalembelwa",
     "ukwaleembwa": "ukwalembwa",
     "ukwshiba": "ukwishiba",
@@ -270,7 +289,12 @@
       "find": "buumb",
       "replace": "bumb",
       "why": "reviewer: mabumba (not mabuumba)"
+    },
+    {
+      "find": "sondwelel",
+      "replace": "sondolwel",
+      "why": "reviewer: sondolwela (not sondwelela); the rule takes every form - yakusondwelela, ukusondwelela (Icibemba F3 LB print check)"
     }
   ],
-  "_note_spellings": "Applied to every Icibemba book by the engine (typeset-docx.js, before wordFix; lower case, Capitalised, ALL CAPS). Source: reviewer marks + typing slips in Literature in Icibemba F3 LB, 22-23 Dec 2026 (user: correct the engine). Grammar changes still waiting for CDC are in tools/lexicon/manual/bemba-spelling-pending.json."
+  "_note_spellings": "Applied to every Icibemba book by the engine (typeset-docx.js, before wordFix; lower case, Capitalised, ALL CAPS). Source: reviewer marks + typing slips in Literature in Icibemba F3 LB, 22-23 Dec 2026 (user: correct the engine); CDC reviewer marks on the Icibemba Form 3 LB, 27 Dec 2026 (9 words); CDC reviewer marks on the Icibemba Form 3 TG, 30 Dec 2026 (3 words: ifilesoswa, balanshanye, imisango). Grammar changes still waiting for CDC are in tools/lexicon/manual/bemba-spelling-pending.json."
 }

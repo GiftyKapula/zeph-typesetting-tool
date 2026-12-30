@@ -1,0 +1,10 @@
+{
+  "_note": "Cover picture for Icibemba Form 3 LB (Icitabo ca Musambi), remade 27 Dec 2026 at the user's request ('remaking the cover image to look good'). Same idea as the client's cover (learners reading and writing in front of a Zambian village scene with a waterfall and traditional drummers) but a clearly Zambian group, with the inclusion figures the house rule asks for when a picture shows more than three people.",
+  "figures": {
+    "cover": {
+      "aspect": "landscape",
+      "targetWidthPx": 2800,
+      "prompt": "A warm, bright cover picture for a Form 3 Icibemba language textbook in Zambia. In the foreground, six Zambian secondary-school learners (three boys, three girls, about 15-16 years old, in neat green-and-white Zambian school uniforms) sit together around a sturdy wooden table outdoors, happily reading and writing in exercise books and open textbooks. One girl has albinism (very light skin, light blonde hair, sun-protective wide-brimmed hat), clearly part of the group and reading with them. One boy uses a wheelchair, pulled right up to the table, writing in his book. One girl wears a visible behind-the-ear hearing aid, turned towards a friend who is pointing at a page. Everyone is smiling and engaged, faces clearly visible, nobody cut off by the frame edge. Behind them, in soft focus: a Bemba village of thatched round huts, a large mupundu tree, two elders playing ngoma drums and a woman dancing in a chitenge, and in the far distance a wide waterfall like Kundalila or Lumangwe Falls framed by miombo woodland under a clear morning sky with one fish eagle in flight. Golden morning light, rich natural colours, sharp detail on the learners. The pages of the books show only faint unreadable lines, no real writing. Keep the main group in the central two thirds of the frame so the picture can be cropped a little at the sides."
+    }
+  }
+}
