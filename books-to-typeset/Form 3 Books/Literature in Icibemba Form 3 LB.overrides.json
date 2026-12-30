@@ -4,11 +4,9 @@
   "localLabels": true,
   "coversInBook": true,
   "subject": "Litilica mu Cibemba",
+  "_note_authorNames": "User 30 Dec 2026: leave the names as the writers wrote them - title-page byline exactly as the client PDF: MWANDAMA V.N, MWILA S, KAONGA M.M, CHATENGWA O.M.",
   "authors": [
-    "V. N. Mwandama",
-    "S. Mwila",
-    "M. M. Kaonga",
-    "O. M. Chatengwa"
+    "MWANDAMA V.N, MWILA S, KAONGA M.M, CHATENGWA O.M."
   ],
   "authorLabel": "Abalembele",
   "hyphenate": false,
