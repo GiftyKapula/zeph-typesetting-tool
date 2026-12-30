@@ -136,7 +136,7 @@
   ],
   "keepFrontOrder": true,
   "coverImage": "Icibemba Form 3 TG-art/cover.png",
-  "_note_coverImage": "The Icibemba F3 LB's cover picture (27 Dec 2026, inclusion figures, no lettering) so the LB and TG match. The client's TG picture (cover.original.png) has English words (Speaking/Reading/Writing/Culture) and earrings - both against house rules for local-language covers.",
+  "_note_coverImage": "User 30 Dec 2026: \"recreate the cover image to be different from the lb\". New picture (spec in the .artprompts.json; gpt-image-2, quality low; Real-ESRGAN x4 on the iGPU, 2800 px): a woman teacher in a chitenge leads an outdoor lesson under a mupundu tree above Lake Bangweulu (dugout canoes, fish traps); five learners in uniform - one girl with albinism, one boy in a wheelchair, one girl with a hearing aid (house rule for more than three people). The blackboard is blank; the teacher's stud earring was painted out (49 pixels); C2PA chunk stripped; no AI badge. The LB's picture is kept as cover.lb-picture.png, the client's as cover.original.png.",
   "editAll": [
     {
       "find": "ABALEEMBA ICITABO",
