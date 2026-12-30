@@ -26,11 +26,13 @@
     "  * ADMISSION REQUIREMENTS still carries the template's own prompt, '(Specify entry",
     "    qualifications)'. Set as written.",
     "  * TIME ALLOCATION is given twice (front matter, and again after the weightings).",
-    "  * The level on the cover and divider is 'Teachers' Diploma' (the file name gives no",
-    "    level). The manuscript's course name says 'Early Childhood Education, Primary and",
+    "  * LEVEL (user, 30 Dec 2026): set to the manuscript's own course name, \"Early Childhood Education,",
+    "    Primary and Secondary Teachers' Diploma\" (was \"Teachers' Diploma\", the file name gives no level).",
     "    Secondary Teachers' Diploma'.",
-    "  * No year and no ISBN yet."
+    "  * No ISBN yet. Year set to 2026 (user, 30 Dec 2026; manuscript says 2025, ECE Maths moved to 2026 at CDC's request)."
   ],
+  "level": "Early Childhood Education, Primary and Secondary Teachers' Diploma",
+  "year": 2026,
   "removeRange": [
     {
       "_why": "The second copy of the syllabus (see _comment). Removes everything from the last line of the first copy up to the identical last line of the second, which then closes the book in its place.",
@@ -85,6 +87,105 @@
           "para": "​2 Years, First Year Theory and Second Year Practice and Final Examinations"
         }
       ]
+    },
+    {
+      "_why": "TEACHING AND LEARNING METHODS: the 24 methods are plain indented paragraphs in the manuscript (a list style with no bullets). Set as a bulleted list in two columns, read down (alphabetical as typed), so the section fits its page: as one column the last two (Simulation exercises / Workshop participation) carried onto a page of their own. Wording unchanged. Paired with the deleteRun below, which removes the original paragraphs. Full stops as the rest of the list (21 of 24 have none): Document review., Panel discussions., Simulation exercises. lose theirs.",
+      "find": "Workshop participation",
+      "with": [
+        {
+          "raw": {
+            "t": "colgrid",
+            "rows": [
+              {
+                "marker": "",
+                "cells": [
+                  "• Active Teaching and Learning Approaches",
+                  "• Group projects"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "• Behaviour management workshop",
+                  "• Group role play"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "• Brainstorming; group tasks",
+                  "• Group tasks"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "• Case study analysis",
+                  "• Hands-on exercises"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "• Case study method",
+                  "• Industry visit"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "• Classroom role play",
+                  "• Microteaching"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "• Community dialogue",
+                  "• Panel discussions"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "• Debate; role play",
+                  "• Play-Based Approaches"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "• Document review",
+                  "• Research assignment"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "• Field interviews",
+                  "• Sample transition IEP workshop"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "• Game-based lesson design",
+                  "• Simulation exercises"
+                ]
+              },
+              {
+                "marker": "",
+                "cells": [
+                  "• Group discussions",
+                  "• Workshop participation"
+                ]
+              }
+            ],
+            "ncol": 2,
+            "hasMarker": false
+          }
+        }
+      ]
     }
   ],
   "deleteExact": [
@@ -100,6 +201,14 @@
       "_why": "OUTCOMES OF THE PROGRAMME and its first item ('1. Knowledge and Understanding') sat at the foot of p. ix, with the item's text over the page. The section now opens the next page whole.",
       "find": "Outcomes of the programme",
       "near": "Support Lifelong Outcomes for Learners"
+    },
+    {
+      "_why": "In the course outline, TERM THREE sat at the foot of a page with its topics overleaf, and its last line (3.4.6 Action Research Project) carried alone onto the page that opens Term One. Term Three's outline now opens a page whole.",
+      "find": "TERM THREE: TRANSITION, PROFESSIONAL PRACTICE"
+    },
+    {
+      "_why": "With Term Three opening its page, its outline ran two lines (3.4.5, 3.4.6) onto the page that opens Term One. Topic 3.4 and its six sub-topics now go over together.",
+      "find": "Topic 4: Practicum and Action Research"
     }
   ],
   "remove": [
@@ -202,6 +311,27 @@
       "_why": "Course outline: the colon left out, alone among the twelve topic lines.",
       "find": "Topic 2 Advanced Evidence-Based Practices",
       "with": "Topic 2: Advanced Evidence-Based Practices"
+    }
+  ],
+  "deleteRun": [
+    {
+      "_why": "The original paragraphs of the methods list, rebuilt as bullets by the replaceBlocks on Workshop participation.",
+      "from": "Active Teaching and Learning Approaches",
+      "to": "Simulation exercises.",
+      "maxSpan": 30
+    }
+  ],
+  "tableWidths": [
+    {
+      "_why": "The three term matrices: the SPECIFIC COMPETENCE column was the narrowest of the five, so its clauses ran to four or five lines and set every row's height; Term Two then ran a row onto Term Three's page and Term Three left one row (3.4.6) on a page of its own. That column wider, TOPIC and SUB-TOPIC (short titles) a little narrower, the same in all three matrices.",
+      "startsWith": "SPECIFIC COMPETENCE",
+      "widths": [
+        38,
+        42,
+        58,
+        58,
+        54
+      ]
     }
   ]
 }

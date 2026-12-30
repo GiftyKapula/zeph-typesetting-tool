@@ -45,7 +45,7 @@
 // the generated table of contents), not via a render-time counter here.
 // vertical room left above a signatory's name (for a hand signature) on the
 // Foreword / Preface / Acknowledgements pages.
-#let sigspace() = v(12mm, weak: true)
+#let sigspace(h: 12mm) = v(h, weak: true)
 // A signatory block (name / title / organisation) with EVEN spacing between the
 // lines — identical in every book. Kept together so it never splits across a page.
 // `img`: a hand signature set above the name, in place of the blank sigspace.
@@ -65,6 +65,10 @@
 // Register a heading so the real outline (TOC) can find it, but render nothing
 // itself — the visible heading is drawn by the functions below.
 #show heading: none
+// "C++" / "C#" never break across a line ("C+" / "+" in a narrow matrix cell). A box,
+// not word joiners: joiners keep the line but swallow the "++" in the PDF's text layer.
+#show "C++": box
+#show "C#": box
 #let mark(lvl, body) = heading(level: lvl, outlined: true, numbering: none)[#body]
 // Register a heading so the real outline (TOC) finds it at THIS page, but render nothing
 // on the page — used to list the matrix TOPICS (which live inside table cells) in the
@@ -272,7 +276,10 @@
             #block(width: 100%, par(justify: false, std.align(center,
               text(font: T.displayFont, size: c.title, weight: "black", fill: T.ink, tracking: 0.5pt)[#upper(name) SYLLABUS])))
             #v(4mm * c.g)
-            #text(font: T.bodyFont, size: c.eyebrow, weight: "bold", fill: T.ink)[#upper(T.eyebrow)]
+            // the level line ragged too: a two-line one ("Early Childhood Education, Primary
+            // and Secondary Teachers' Diploma") justified its first line across the column.
+            #block(width: 100%, par(justify: false, std.align(center,
+              text(font: T.bodyFont, size: c.eyebrow, weight: "bold", fill: T.ink)[#upper(T.eyebrow)])))
             #v(7mm * c.g)
             #line(length: 100%, stroke: 3pt + grey)
             #v(11mm * c.g)
@@ -1410,6 +1417,10 @@
   if s.at("m", default: false) {
     if s.at("display", default: false) {
       block(width: 100%, above: 9pt, below: 9pt, breakable: false)[#dispmath(s.t)]
+    } else if s.t.contains("frac(") {
+      // a fraction in a line of text: room above and below, or two on facing lines
+      // ("such as (ax+b)³/… and (ex+f)⁴/…") ran into each other
+      box(inset: (y: 3pt), eval(s.t, mode: "math"))
     } else {
       eval(s.t, mode: "math")
     }
@@ -1535,7 +1546,7 @@
   else { flowsegs(ss) }
 }
 // A list item rendered with the writer's real marker (a) / 1. / i. / •).
-#let listitem(ss, marker, wide: false) = {
+#let listitem(ss, marker, wide: false, indent: false) = {
   let isbullet = marker == "•"
   // A numbered/lettered marker used to be bold unconditionally — right for the
   // common case (a bold numbered step), but it left the marker visibly bolder
@@ -1568,6 +1579,11 @@
   let txts = ss.map(s => { let t = s.at("t", default: ""); if type(t) == str { t } else { "x" } })
   let alltxt = txts.join("").trim()
   let allBold = ss.all(s => { let t = s.at("t", default: ""); (type(t) == str and t.trim() == "") or s.at("b", default: false) })
+  // `indent`: a syllabus list in the body of a numbered section head ("6. Teaching and
+  // Learning Methods") sits 7mm in, its bullets lined up with the indented paragraphs
+  // above it (Literature in Zambian Languages Methods, round 1: "align the bullets with
+  // the text under 6").
+  let item = if indent { pad(left: 7mm, item) } else { item }
   if syllabus and not isbullet and allBold and alltxt.len() <= 60 and not alltxt.ends-with(".") {
     block(sticky: true, breakable: false, item)
   } else { item }
@@ -1696,8 +1712,8 @@
      Zambia Educational Publishing House \
      Light Industrial Area \
      Chishango Road \
-     P.O. BOX 32708 \
-     Lusaka Zambia]
+     P.O. Box 32708 \
+     Lusaka, Zambia]
     v(20pt)
     [Printed by: \
      *Zambia Educational Publishing House (ZEPH)*]
@@ -2105,7 +2121,7 @@
 ]
 
 // ---- data table (rich cells: each cell is (text, img)) -------------------
-#let dtable(rows, noHeader: false) = if rows.len() > 0 and rows.at(0).len() > 0 {
+#let dtable(rows, noHeader: false, widths: none) = if rows.len() > 0 and rows.at(0).len() > 0 {
   v(2pt)
   // table text matches the body size (12pt) for readability; very wide tables
   // (5+ columns) step down so they still fit the page width. A theme may set a larger
@@ -2133,6 +2149,10 @@
   // Syllabus matrix cells are ragged-right (not justified): with hyphenation OFF, justified
   // narrow columns open ugly word gaps. Other books keep the document's justified cells.
   set par(justify: T.variant != "syllabus")
+  // ...and filled line by line: the document's "optimized" breaking balances a ragged
+  // cell's lines, which left a bullet's first word alone ("Classifying" / "and
+  // Categorising existing ...", CS-ICT Teaching Methods round 1).
+  set par(linebreaks: if T.variant == "syllabus" { "simple" } else { auto })
   // Is a cell completely empty? Such cells appear in "Complete the table" / "Fill
   // in the table" grids the learner writes into. When many body cells are empty
   // the table is a FILL-IN table — give every empty cell a minimum writing height
@@ -2150,6 +2170,12 @@
     if cs != none {
       // column arithmetic stacked inside this cell (e.g. a regrouping worksheet)
       colsum(cs.rows, cs.answer, size: fs(13pt))
+    } else if c.at("bul", default: false) and sg.len() == 0 and c.text != "" {
+      // sidecar `descriptorBullets`: one bullet per descriptor, wrapped lines hanging.
+      // Items are spaced by the cell's own line leading, so a wrapped line never sits
+      // further below its first line than the next descriptor does (as the plain lines were).
+      context grid(columns: (8pt, 1fr), column-gutter: 2pt, row-gutter: par.leading, align: (left + top, left + top),
+        ..c.text.split("\n").filter(t => t.trim() != "").map(t => (text[•], t.trim())).flatten())
     } else if sg.len() > 0 {
       // rich cell (holds an equation): render the segments (with real math)
       segs(sg)
@@ -2239,7 +2265,8 @@
   let uniformgrid = not fillin and not hasimg and ncols >= 2 and rows.all(r => r.all(c =>
     c.text != "" and not c.text.contains(" ") and c.text.len() <= 10
     and c.at("seg", default: ()).len() == 0 and c.imgs.len() == 0))
-  let cols = if uniformgrid { range(ncols).map(_ => 1fr) } else { range(ncols).map(ci => if narrowNum(ci) { auto } else { colweight(ci) * 1fr }) }
+  // `tableWidths` (overrides) pins the weights: widths = (45, 45, 45, 60, 45)
+  let cols = if widths != none and widths.len() == ncols { widths.map(w => w * 1fr) } else if uniformgrid { range(ncols).map(_ => 1fr) } else { range(ncols).map(ci => if narrowNum(ci) { auto } else { colweight(ci) * 1fr }) }
   // ---- CDC SYLLABUS matrix look: a GREY header row that REPEATS on every page, a black
   // inner grid + thicker outer frame, no zebra, the TOPIC column bold, the activities
   // column bulleted, and the TOPIC/SUB-TOPIC row-span merge (empty left cells continue the
@@ -2311,13 +2338,20 @@
     // ("     Research") are dropped; otherwise it stood indented against its siblings.
     let trimL(l) = if type(l) == array { let m = l; if m.len() > 0 { m.at(0) = (..m.at(0), t: m.at(0).t.trim(at: start)) }; m } else { l.trim(at: start) }
     let lineOut(x) = if type(x) == array { segs(x) } else { x }
+    // A lettered or Roman sub-item under an activity ("Solving … simultaneously using:" /
+    // "i. Graphical Method" / "ii. Elimination Method."): its own line in the activity's
+    // text column, wrapped lines hanging behind its marker. It opens with a small letter,
+    // so runsOn() alone would have run it into the activity above (Mathematics Primary
+    // Diploma: "using: i. Graphical Method ii. Elimination Method. iii. …" as one line).
+    let isSub(l) = ltext(l).trim(at: start).match(regex("^\\(?(?:[ivx]+|[a-h])[.)]\\s")) != none
+    let subOut(x) = { set par(hanging-indent: 14pt); lineOut(trimL(x)) }
     // Lay out ("h", method) / ("b", activity) items: a method flush left across both
     // columns, an activity behind its bullet.
     // A method never stands alone at the foot of a page: it and its first activity are one
     // unbreakable block (Social Studies: "Mock trial or mock parliament:" closed page 10,
     // its activity opened page 11). A cell with no methods is one grid, as it always was.
     let actRows(items) = grid(columns: (8pt, 1fr), column-gutter: 2pt, row-gutter: 4pt, align: (left + top, left + top),
-      ..items.map(it => if it.at(0) == "h" { (grid.cell(colspan: 2, lineOut(it.at(1))),) } else { (text[•], lineOut(it.at(1))) }).flatten())
+      ..items.map(it => if it.at(0) == "h" { (grid.cell(colspan: 2, lineOut(it.at(1))),) } else if it.at(0) == "s" { ([], subOut(it.at(1))) } else { (text[•], lineOut(it.at(1))) }).flatten())
     let actGrid(items) = if not items.any(it => it.at(0) == "h") { actRows(items) } else {
       let groups = ()
       let i = 0
@@ -2341,6 +2375,7 @@
       for l in lines {
         if isBul(l) { items.push(("b", clean(l))) }
         else if allBold(l) { items.push(("h", trimL(l))) }
+        else if isSub(l) and items.len() > 0 { items.push(("s", l)) }
         else if items.len() == 0 or items.last().at(0) == "h" or not runsOn(l) { items.push(("b", l)) }
         else {
           let prev = items.pop()
@@ -2362,7 +2397,7 @@
       let methods = (lines.len() >= 2 and allBold(lines.first()) and noBold(lines.last())
         and lines.all(l => allBold(l) or noBold(l))
         and range(1, lines.len()).all(i => not (allBold(lines.at(i)) and allBold(lines.at(i - 1)))))
-      actGrid(lines.map(l => { let cl = clean(l); if methods and allBold(l) { ("h", trimL(cl)) } else { ("b", cl) } }))
+      actGrid(lines.enumerate().map(((i, l)) => { let cl = clean(l); if methods and allBold(l) { ("h", trimL(cl)) } else if i > 0 and isSub(l) { ("s", l) } else { ("b", cl) } }))
     }
   }
   let isEmptyCell(x, y) = {
@@ -2374,7 +2409,9 @@
   }
   // (a sidecar `splitRow` continuation row joins the row above in every column: no rule)
   let isCont(y) = y >= 1 and y < rows.len() and rows.at(y).len() > 0 and rows.at(y).at(0).at("cont", default: false)
-  let mergeTop(x, y) = (x <= tc + 1 and y >= 1 and isEmptyCell(x, y)) or isCont(y)
+  // (an empty cell Word merged into the one above, `vm`, joins it in any column)
+  let isVm(x, y) = y >= 1 and y < rows.len() and x < rows.at(y).len() and rows.at(y).at(x).at("vm", default: false)
+  let mergeTop(x, y) = (y >= 1 and isEmptyCell(x, y) and (x <= tc + 1 or isVm(x, y))) or isCont(y)
   let sylStroke = (x, y) => {
     let lastr = rows.len() - 1
     let lastc = rows.at(0).len() - 1
