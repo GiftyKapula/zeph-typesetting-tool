@@ -221,7 +221,7 @@ function emit(blocks) {
         // Same for a short label paragraph (e.g. "(b) Frequency Polygon") sitting just
         // above its diagram — keep the two on the same page.
         const plain = (b.segs || []).map((s) => s.t || "").join("").trim();
-        out += (nextIsImg && FIGLABEL.test(plain) && plain.length > 0 && plain.length <= 60) ? stickyWrap(p) : p;
+        out += (b.keepNext || (nextIsImg && FIGLABEL.test(plain) && plain.length > 0 && plain.length <= 60)) ? stickyWrap(p) : p;
         break;
       }
       case "colsum": out += `#colsum(${strArr(b.rows || [])}, ${strArr(b.answerRows || [])})\n`; break;
@@ -6261,7 +6261,9 @@ function normaliseQuestionMarkBold(blocks) {
           if (t == null) { cur.push(row); continue; }
           flush();
           if (YEARROW.test(t)) out.push({ t: "h2", text: t.toUpperCase() });
-          else out.push({ t: "para", plain: t, segs: [{ t, b: true, it: false, c: null }], align: "center" });
+          // keepNext: the lifted head ("TERM THREE (3): ...") rides with the matrix it heads,
+          // never left alone at the foot of a page with its table starting overleaf.
+          else out.push({ t: "para", plain: t, segs: [{ t, b: true, it: false, c: null }], align: "center", keepNext: true });
         }
         flush();
       }

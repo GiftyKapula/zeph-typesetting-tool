@@ -276,7 +276,10 @@
             #block(width: 100%, par(justify: false, std.align(center,
               text(font: T.displayFont, size: c.title, weight: "black", fill: T.ink, tracking: 0.5pt)[#upper(name) SYLLABUS])))
             #v(4mm * c.g)
-            #text(font: T.bodyFont, size: c.eyebrow, weight: "bold", fill: T.ink)[#upper(T.eyebrow)]
+            // the level line ragged too: a two-line one ("Early Childhood Education, Primary
+            // and Secondary Teachers' Diploma") justified its first line across the column.
+            #block(width: 100%, par(justify: false, std.align(center,
+              text(font: T.bodyFont, size: c.eyebrow, weight: "bold", fill: T.ink)[#upper(T.eyebrow)])))
             #v(7mm * c.g)
             #line(length: 100%, stroke: 3pt + grey)
             #v(11mm * c.g)
