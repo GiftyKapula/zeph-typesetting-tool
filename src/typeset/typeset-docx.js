@@ -349,7 +349,10 @@ async function typesetOne(docxPath, themeName) {
   // Only the language's UNIT word counts (never the Topic word), and when the book uses
   // several Unit words (Cinyanja: CAPAMUTU chapters holding CIGAWO sections) only the
   // least frequent one is the top level.
-  if (getLang()) {
+  // (not when the book names its own top level with `topSections`: in an Icibemba language
+  // book "ICIPANDE CALENGA BUMO: UKUMFWA NA UKULANDA" is a part INSIDE an UMUTWE unit, and
+  // promoting every Icipande to a unit banner floods the contents with them)
+  if (getLang() && !ov.topSections) {
     // (h1 included: a Unit word whose headings are ALREADY top-level still counts, so a
     // more frequent word below it is not mistaken for the top level)
     // a plain paragraph counts too when it is short and the unit word is followed by a

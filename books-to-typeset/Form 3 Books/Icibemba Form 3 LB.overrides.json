@@ -1,0 +1,331 @@
+{
+  "_note_source": "No Word manuscript exists: the .docx was rebuilt from the client's laid-out PDF 'ICIBEMBA FORM 3 LB Post verification Corrections.pdf' (178 pp: cover spread, half-title, title, imprint, 5 contents pages, front matter i-x, body 1-163; printed page = PDF page - 15). Unit bars (tall orange), ICIPANDE bars (orange), cyan sub-heads, activity pills (IFYAKUCITA / IFYAKULEMBA), pictures, the one ruled table (p12) and the text were read from the PDF; the contents list is the engine's own.",
+  "localLabels": true,
+  "coversInBook": true,
+  "subject": "Icibemba",
+  "authors": [
+    "L. Mwape",
+    "M. G. Mpange",
+    "C. Mulenga",
+    "J. Mwansa"
+  ],
+  "authorLabel": "Abalembele",
+  "hyphenate": false,
+  "isbn": "978-9982-01-757-8",
+  "_note_isbn": "ISBN as printed on the client's cover barcode and imprint - the same number the Literature in Icibemba F3 TG carries; to be confirmed with ZEPH.",
+  "activityTitles": [
+    "IFYAKUCITA",
+    "IFYAKULEMBA"
+  ],
+  "oneActivityPerBox": true,
+  "tocTitle": "Ifili mu Citabo",
+  "_note_toc": "Reviewer p5: 'IFILI MUCITABO'. Not applied: the engine's Icibemba spelling list has mucitabo -> mu citabo (Literature in Icibemba F3 LB reviewer); the lexicon wins on a clash (user 23 Dec 2026). Flagged for CDC.",
+  "topSections": "^(UMUTWE|UKUMONA IFILENGWA|UKUSEFYA INTAMBI|IMYENDELE|IMIKALILE|UBUPILIBULO BWA MASHIWI)",
+  "coverWords": {
+    "authors": "ABALEMBELE",
+    "printedBy": "Capekanishiwa naba",
+    "contents": "Ifili mu Citabo"
+  },
+  "layoutCredit": [
+    "Teddy Ng`ambi",
+    "Munema Munakaila"
+  ],
+  "_note_imprint": "Copyright page in the house model: bold label over plain value, the PDF's own Icibemba labels and names. Layout: Teddy Ng`ambi first, the manual typesetter Munema Munakaila (as the PDF names him) kept second.",
+  "replaceBlocks": [
+    {
+      "find": "© Zambia Educational Publishing House, 2026",
+      "with": [
+        {
+          "para": "© Zambia Educational Publishing House (2026)",
+          "center": true
+        },
+        {
+          "para": "Insambu shonse shasungwa. Fyonse ifilembelwe, tafifwile fya lembululwa, ukusungwa umo fingafumishiwa nangu ukusabankanishiwa munshila iili yonse ukwabula ukupoka insambu ukufuma kuba fumishe ici citabo.",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Abapitulwike mu citabo:**",
+          "center": true
+        },
+        {
+          "para": "Ba Mwandama Vernon Ngosa",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Abaalangile niba:**",
+          "center": true
+        },
+        {
+          "para": "……………………………………………",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Abaapekenye imimonekele ya citabo:**",
+          "center": true
+        },
+        {
+          "para": "Teddy Ng`ambi",
+          "center": true
+        },
+        {
+          "para": "Munema Munakaila",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "**Ukusabankanya umuku wa kubalipo:**",
+          "center": true
+        },
+        {
+          "para": "……………………………………………",
+          "center": true
+        },
+        {
+          "vspace": "3mm"
+        },
+        {
+          "para": "Zambia Educational Publishing House",
+          "center": true
+        },
+        {
+          "para": "Light Industrial Area",
+          "center": true
+        },
+        {
+          "para": "Chishango Road",
+          "center": true
+        },
+        {
+          "para": "P.O. Box 32708",
+          "center": true
+        },
+        {
+          "para": "Lusaka, Zambia",
+          "center": true
+        },
+        {
+          "vspace": "8mm"
+        },
+        {
+          "para": "**ISBN:**",
+          "center": true
+        },
+        {
+          "para": "978-9982-01-757-8",
+          "center": true
+        },
+        {
+          "vspace": "5mm"
+        },
+        {
+          "para": "**Icitabo Capekanishiwa Naba:**",
+          "center": true
+        },
+        {
+          "para": "Zambia Educational Publishing House",
+          "center": true
+        }
+      ]
+    }
+  ],
+  "keepFrontOrder": true,
+  "_note_keepFrontOrder": "Front matter in the PDF order: Abalembele icitabo > Ishiwi lya ntanshi > Itontonkanyo lya balembele > Ubutotelo > Umusapu.",
+  "coverImage": "Icibemba Form 3 LB-art/cover.png",
+  "_note_coverImage": "User 27 Dec 2026: \"remaking the cover image to look good\". New picture (gpt-image-2, quality low, Real-ESRGAN x4 on the iGPU, 2800 px; spec in the .artprompts.json): six Zambian learners in uniform reading and writing round a table - one boy in a wheelchair, one girl with albinism, one girl with a hearing aid (house rule for more than three people) - before a Bemba village, ngoma drummers, a dancer and a waterfall. No lettering, no AI badge, C2PA chunk stripped. The client picture is kept as cover.original.png.",
+  "_note_round1": "Round 1 = the CDC reviewer's 25 highlight comments on the client PDF (27 Dec 2026). Applied at their own spots below; the words that are plain misspellings also went into the engine's Icibemba spelling list (src/typeset/lexicon/bemba.json) so every Icibemba book gets them. Not applied as asked, flagged: p5 IFILI MUCITABO and p12 'baleembele' (both clash with the engine's spelling list); p11/p13 'Ishiwi Lya Ntanshi' / 'Ubutotelo' only change the letter case of a banner heading, which the house style sets in capitals.",
+  "editAll": [
+    {
+      "find": "ABALEEMBA ICITABO",
+      "with": "ABALEMBELE ICITABO"
+    },
+    {
+      "find": "mulimi lumo ukutwala",
+      "with": "mululimi lumo ukutwala"
+    },
+    {
+      "find": "ifikumine pa lyashi ulefwaya.",
+      "with": "ifikumine pa lyashi mulefwaya."
+    },
+    {
+      "find": "pa ukusanga amashiwi",
+      "with": "pa kusanga amashiwi"
+    },
+    {
+      "find": "Na abanakshi bonse",
+      "with": "Nabanakashi bonse"
+    },
+    {
+      "find": "nalio lyena",
+      "with": "nalimo lyena"
+    },
+    {
+      "find": "tabaleinukishe",
+      "with": "tabaleibukisha"
+    },
+    {
+      "find": "ifiila.ubwalwa. Bambi",
+      "with": "ifiila. Bambi"
+    },
+    {
+      "find": "bafyalwa na baana",
+      "with": "bafyala na baana"
+    },
+    {
+      "find": "Balitendeke pa ubuntunse.",
+      "with": "Balitendeke pa buntunse."
+    },
+    {
+      "find": "ukushimka icine",
+      "with": "ukushimika icine"
+    },
+    {
+      "find": "ku mulandu lipelwe.",
+      "with": "ku mulandu upeelwe."
+    },
+    {
+      "find": "IFYA KULEMBA:",
+      "with": "IFYAKULEMBA:"
+    },
+    {
+      "find": "9. Bukankala nshi ubwaba mu ukupumuna",
+      "with": "8. Bukankala nshi ubwaba mu ukupumuna"
+    },
+    {
+      "find": "5. Leemba ificoleko fibili.",
+      "with": "1. Leemba ificoleko fibili."
+    },
+    {
+      "find": "6. Londolola ilyashi ilya ukubelengela",
+      "with": "2. Londolola ilyashi ilya ukubelengela"
+    },
+    {
+      "find": "7. Lemba ifikomo ifikonkwa pa kulemba ifyacitike.",
+      "with": "3. Lemba ifikomo ifikonkwa pa kulemba ifyacitike."
+    },
+    {
+      "find": "6. Landa umulandu baleikakila",
+      "with": "5. Landa umulandu baleikakila"
+    },
+    {
+      "find": "7. Lumbula umukashi wa mfumu uwakulekelesha",
+      "with": "6. Lumbula umukashi wa mfumu uwakulekelesha"
+    },
+    {
+      "find": "8. Londolola umwalola amashiwi aya:",
+      "with": "7. Londolola umwalola amashiwi aya:"
+    },
+    {
+      "find": "as ling as there",
+      "with": "as long as there"
+    },
+    {
+      "find": "AMEEPUSHO YAKU SONDWELELA UMUTWE",
+      "with": "AMEEPUSHO YAKUSONDWELELA UMUTWE"
+    },
+    {
+      "find": "aya amashiwi. i.ukusekwila ii.ukusombola",
+      "with": "aya amashiwi. i. ukusekwila ii. ukusombola"
+    }
+  ],
+  "topSectionsMatchCase": true,
+  "_note_labels": "One activity label typed with a space (IFYA KULEMBA:, printed p110) set as the book writes it everywhere else, so it is boxed like the other 137.",
+  "_note_numbering": "Print check 27 Dec 2026 (house style §4: questions run 1..N): three numbering slips in the PDF set right - printed p13 AMEEPUSHO 1-7, 9 -> 8; p72 AMEEPUSHO 5, 6, 7, 4 -> 1, 2, 3, 4; p76 AMEPUSHO 1-4, 6, 7, 8 -> 5, 6, 7.",
+  "wordFix": {
+    "abanankashi": "abanakashi",
+    "Abanankashi": "Abanakashi",
+    "likalama": "likalamba",
+    "Likalama": "Likalamba",
+    "ibupilibulo": "ubupilibulo",
+    "Ibupilibulo": "Ubupilibulo",
+    "ululumi": "ululimi",
+    "Ululumi": "Ululimi",
+    "ictabo": "icitabo",
+    "Ictabo": "Icitabo",
+    "inceende": "incende",
+    "Inceende": "Incende",
+    "ifikaankala": "ifikankala",
+    "Ifikaankala": "Ifikankala",
+    "ubukankaala": "ubukankala",
+    "Ubukankaala": "Ubukankala",
+    "ukuleemnba": "ukulemba",
+    "Ukuleemnba": "Ukulemba",
+    "pantashi": "pa ntanshi",
+    "Pantashi": "Pa ntanshi",
+    "kalunwe": "kalundwe",
+    "Kalunwe": "Kalundwe",
+    "abakasnana": "abakashana",
+    "Abakasnana": "Abakashana",
+    "muchindikwa": "mucindikwa",
+    "Muchindikwa": "Mucindikwa",
+    "ubumii": "ubumi",
+    "Ubumii": "Ubumi",
+    "imilamdu": "imilandu",
+    "Imilamdu": "Imilandu",
+    "develipment": "development",
+    "Develipment": "Development",
+    "everthing": "everything",
+    "Everthing": "Everything",
+    "thins": "things",
+    "Thins": "Things",
+    "draught": "drought",
+    "Draught": "Drought"
+  },
+  "_note_wordFix": "Print check 27 Dec 2026: plain typing slips (a non-word whose right form the book uses elsewhere), this book only - not added to the engine (CDC has not confirmed them). English passages: develipment, everthing, as ling as, thins, draught. List: Downloads \"Icibemba Form 3 LB - print check fixes.csv\".",
+  "runOn": [
+    {
+      "find": "ICIPANDE",
+      "near": "Babili-babili lanshanyeni ubupilibulo bwa nundwa isha kulundulula"
+    },
+    {
+      "find": "ICIPANDE",
+      "near": "inshila winga bomfya pakuti ubunonshi bwa mu caalo"
+    },
+    {
+      "find": "ICIPANDE",
+      "near": "Babili babili langeni ifishinka ifi pusene kwi tontonkayo pa makwebo"
+    },
+    {
+      "find": "ICIPANDE",
+      "near": "Sala insoselo ishikwete ubupilibulo bumo bwine"
+    },
+    {
+      "find": "ICIPANDE",
+      "near": "Londolola intampulo umuntu enga konka pakufuma mubupina"
+    },
+    {
+      "find": "ICIPANDE",
+      "near": "pa mibofeshe ya miti ikola"
+    }
+  ],
+  "_note_runOn": "Print check 27 Dec 2026: six ICIPANDE parts run on after the last lines of the part before (each fresh page would have left one to three lines or a small box alone on the page above).",
+  "pageBreakBefore": [
+    {
+      "find": "AMEEPUSHO YAKUSONDWELELA UMUTWE",
+      "near": "Lumbula impendwa ya abantu abafwile ukusangwa mu kasela"
+    },
+    {
+      "find": "AMEEPUSHO YAKUSONDWELELA UMUTWE",
+      "near": "Pwishishisha uyu umuseela"
+    },
+    {
+      "find": "AMEEPUSHO YAKUSONDWELELA UMUTWE",
+      "near": "Tantika ifikonka panuma iyakupwisha ukubelenga umulandu"
+    },
+    {
+      "find": "UKUBELENGA NA UKUSANSAMUKA",
+      "near": "Ulwimbo lwa cishipa"
+    }
+  ],
+  "_note_pageBreakBefore": "Print check 27 Dec 2026: three end-of-unit question lists (units 4, 9, 10) start on the next page with their heading - they ran one to three lines over, alone on a page before the next unit opener."
+}
