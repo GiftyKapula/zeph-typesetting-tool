@@ -1541,7 +1541,7 @@
   let deepteal = primary.darken(30%)
   // on a LIGHT signature (yellow) text is deep brand colour; on a DARK signature
   // (indigo) it is white, with an accent-coloured rule/wedges.
-  let onfield = if science { white } else { deepteal }
+  let onfield = if science { white } else if T.at("covName", default: none) != none { T.covName } else { deepteal }
   let accentc = if science { accent } else { primary }
   let pubsub = if science { white } else { ink }
   let rawsub = lines.at(0, default: "")
