@@ -217,10 +217,6 @@
       "with": "na ndimi baba pa"
     },
     {
-      "find": "Icingeleshi iiyo bacitile",
-      "with": "Icingeleshi iyo bacitile"
-    },
-    {
       "find": "niba Kafundisha abangalila",
       "with": "niba kafundisha abangalila"
     },
@@ -358,7 +354,7 @@
     },
     {
       "find": "imikallile ya abantu",
-      "with": "imikalile ya bantu"
+      "with": "imikallile ya bantu"
     },
     {
       "find": "ukwishiba; capamo, ukulanshanya, ukucimfya ubwafya ukutontonkanya ukwashika, ukubombela.",
@@ -418,7 +414,7 @@
     },
     {
       "find": "pamo nga; iiya kulondolwelamo",
-      "with": "pamo nga: iya kulondolwelamo"
+      "with": "pamo nga: iiya kulondolwelamo"
     },
     {
       "find": "kushinikilamo umulandu ukuko nka nefyo",
@@ -426,7 +422,7 @@
     },
     {
       "find": "imibeEele",
-      "with": "imibele"
+      "with": "imibeele"
     },
     {
       "find": "icitabo ca leembelwe",
@@ -645,10 +641,6 @@
       "with": "ifyalalwile"
     },
     {
-      "find": "ifyabuuliilemo",
-      "with": "ifyabulilemo"
-    },
-    {
       "find": "pa umulandu aleshimikapo",
       "with": "pa mulandu aleshimikapo"
     },
@@ -751,18 +743,6 @@
     {
       "find": "maka-maka",
       "with": "makamaka"
-    },
-    {
-      "find": "imibeele",
-      "with": "imibele"
-    },
-    {
-      "find": "Imibeele",
-      "with": "Imibele"
-    },
-    {
-      "find": "mibeele",
-      "with": "mibele"
     },
     {
       "find": "ulunono",
@@ -956,5 +936,6 @@
   "_note_keepWhole": "Isambililo 10 UKWESHIWA box: after the 23 Dec wording fixes it started at the foot of p28 with just its title. Its summary paragraph goes over with it (keepWhole/pageBreakBefore cannot reach an assessment box).",
   "pageBreakBefore": [
     "Pakuti bakabelenga wa ilyashi"
-  ]
+  ],
+  "_note_doubleLetters": "User 31 Dec 2026 (as on the Lit LB): the writers' doubled letters in the middle of a word (imibeele, iiyo, iiya, imikallile, ifyabuuliilemo) are kept - our own fixes never take a doubled letter out; only a reviewer mark changes them."
 }
